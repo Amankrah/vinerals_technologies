@@ -276,14 +276,15 @@ export default function FoodSystemsPage() {
                 Cahier · Vinerals ateliers
               </div>
               <h3 className="mb-6 font-display text-3xl leading-tight text-[var(--ink)] md:text-[2.25rem]">
-                Cahier, the supply chain records app for Canadian SMEs.
+                Cahier, the supply chain record book for Canadian SMEs.
               </h3>
               <p className="mb-4 leading-relaxed text-[var(--ink-muted)]">
                 For growing food-system SMEs, especially the ones whose buyers, inspectors, or
                 export customers are starting to ask sharper questions. One place to write down
-                what you buy, make, and ship, and send out the reports FSMA 204, Bill S-211,
-                EUDR, CBAM, and CFIA SFCR each ask for. Rollout mapped to MAPAQ Transformation
-                Alimentaire, Investissement Québec ESSOR, SCAP, and CanExport.
+                what you buy, make, and ship, so a retailer&rsquo;s questionnaire, a CFIA trace
+                request, or an FSMA 204 batch record all come out of the same records. Rollout
+                mapped to the funding programmes that are actually open, ESSOR Component 1C and
+                Fonds Écoleader among them.
               </p>
               <p className="mb-8 leading-relaxed text-[var(--ink-muted)]">
                 In development through mid-2026. Early access is open now for processors, co-ops,

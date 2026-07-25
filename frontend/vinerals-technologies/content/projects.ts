@@ -224,17 +224,17 @@ export const projects: Project[] = [
     imageAlt:
       'Wooden packing table with a paper shipping notebook, clipboard, and laptop in a food warehouse loading bay',
     description:
-      'The supply chain records app from Vinerals Technologies. One place for Canadian SMEs to write down what you buy, make, and ship, so you can answer a buyer, an inspector, or an export customer without hunting through spreadsheets.',
+      'The supply chain record book from Vinerals Technologies. Canadian SMEs write down what they buy, make, and ship once, then answer any buyer, inspector, or lender in an afternoon instead of a week.',
     challenge:
-      'Serious supply chain software is priced for large procurement teams. Cheaper inventory tools stop at inventory and skip the regulator-facing records EU, US, and Canadian buyers now expect. Growing businesses end up with a few spreadsheets and a chat thread when someone asks where a batch came from.',
+      'Serious supply chain software is priced per procurement department. The cheap alternative is a separate tool per regulation, priced per seat, that someone still has to stitch together. So growing businesses run on a few spreadsheets and a chat thread until a customer sends a questionnaire with a two-week deadline.',
     solution:
-      'Cahier is shaped around how product actually moves through an SME. Batch-level records at the moment work happens, reports ready for FSMA 204, Bill S-211, EUDR, CBAM, and CFIA SFCR, and a shared version so groups can split the cost of the same setup.',
-    tags: ['Supply Chain', 'Traceability', 'Regulatory', 'SME', 'Québec'],
+      'Cahier is shaped around how product actually moves through an SME. Batch-level records captured where the work happens, a request workflow that assembles the answer for whoever is asking, a timed recall drill, and an exposure view calculated from the same records rather than from a survey nobody has time to fill in.',
+    tags: ['Supply Chain', 'Traceability', 'Resilience', 'SME', 'Québec'],
     features: [
-      'One set of records that covers six sets of regulator paperwork',
+      'One set of records that answers buyers, inspectors, and brokers alike',
+      'Recall drills that leave a dated record behind',
+      'Single-source inputs, concentration, and real lead times, computed not surveyed',
       'A shared version for groups of SMEs to split the cost',
-      'Rollout mapped to MAPAQ, ESSOR, SCAP, CanExport',
-      'ISO 14040/14044 life-cycle and CBAM emissions on the same records',
     ],
     featured: false,
   },
