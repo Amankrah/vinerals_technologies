@@ -8,7 +8,7 @@ import Button from '@/components/ui/Button';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 
 /**
- * Homepage promo for Cahier (the supply chain records app).
+ * Homepage promo for Cahier (supply chain intelligence for food processors).
  * Mid-page announcement: one job, one visual, early-access CTAs.
  * Background Image mounts only when near viewport so it cannot steal LCP from the hero.
  */
@@ -55,7 +55,7 @@ const BlueprintPromo = () => {
         >
           <motion.div variants={fadeInUp} className="mb-5">
             <span className="font-mono text-[0.65rem] uppercase tracking-[0.24em] text-secondary-200">
-              Cahier · Supply chain blueprint · In development
+              Cahier · Supply chain intelligence · In development
             </span>
           </motion.div>
 
@@ -75,10 +75,10 @@ const BlueprintPromo = () => {
             variants={fadeInUp}
             className="mb-8 max-w-[44ch] font-body text-lg leading-relaxed text-white/90 md:text-[1.2rem]"
           >
-            Meet <span className="font-display italic text-white">Cahier</span>. One place to
-            write down what you buy, make, and ship, so any of them can be answered without
-            hunting through spreadsheets. Built for SMEs across Québec and Canada. Early access
-            is open while we finish it.
+            Meet <span className="font-display italic text-white">Cahier</span>. It maps
+            your suppliers, lots, and customers, then checks them against recalls, tariffs, and
+            new rules. Built for Canadian food processors. Still in development, with a
+            prototype you can try.
           </motion.p>
 
           <motion.div

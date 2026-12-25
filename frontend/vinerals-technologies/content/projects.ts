@@ -224,17 +224,17 @@ export const projects: Project[] = [
     imageAlt:
       'Wooden packing table with a paper shipping notebook, clipboard, and laptop in a food warehouse loading bay',
     description:
-      'The supply chain record book from Vinerals Technologies. Canadian SMEs write down what they buy, make, and ship once, then answer any buyer, inspector, or lender in an afternoon instead of a week.',
+      'Supply chain intelligence for Canadian food processors. One map of suppliers, lots, products, and customers, checked against recalls, tariffs, and rule changes.',
     challenge:
-      'Serious supply chain software is priced per procurement department. The cheap alternative is a separate tool per regulation, priced per seat, that someone still has to stitch together. So growing businesses run on a few spreadsheets and a chat thread until a customer sends a questionnaire with a two-week deadline.',
+      'Growing food processors keep suppliers, lots, and customers across an ERP, inboxes, and spreadsheets. Few have a trade-compliance team, so a recall, a tariff, or a new rule lands on one person.',
     solution:
-      'Cahier is shaped around how product actually moves through an SME. Batch-level records captured where the work happens, a request workflow that assembles the answer for whoever is asking, a timed recall drill, and an exposure view calculated from the same records rather than from a survey nobody has time to fill in.',
-    tags: ['Supply Chain', 'Traceability', 'Resilience', 'SME', 'Québec'],
+      'Four modules share one map of the business: traceability, market access, risk, and compliance watch. The prototype runs on a fictional cheese plant.',
+    tags: ['Supply Chain', 'Traceability', 'Trade Compliance', 'Risk', 'Food Processing'],
     features: [
-      'One set of records that answers buyers, inspectors, and brokers alike',
-      'Recall drills that leave a dated record behind',
-      'Single-source inputs, concentration, and real lead times, computed not surveyed',
-      'A shared version for groups of SMEs to split the cost',
+      'Lot-level map with FSMA 204 and SFCR exports',
+      'Open markets and sourcing options by product and input',
+      'Exposure scores, tariff scenarios, and playbooks',
+      'Rule changes matched to your products and routes',
     ],
     featured: false,
   },

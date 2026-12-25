@@ -276,19 +276,16 @@ export default function FoodSystemsPage() {
                 Cahier · Vinerals ateliers
               </div>
               <h3 className="mb-6 font-display text-3xl leading-tight text-[var(--ink)] md:text-[2.25rem]">
-                Cahier, the supply chain record book for Canadian SMEs.
+                Cahier, supply chain intelligence for Canadian food processors.
               </h3>
               <p className="mb-4 leading-relaxed text-[var(--ink-muted)]">
-                For growing food-system SMEs, especially the ones whose buyers, inspectors, or
-                export customers are starting to ask sharper questions. One place to write down
-                what you buy, make, and ship, so a retailer&rsquo;s questionnaire, a CFIA trace
-                request, or an FSMA 204 batch record all come out of the same records. Rollout
-                designed to fit funding programmes such as ESSOR Component 1C and Fonds
-                Écoleader. We confirm what is open before you plan around it.
+                For processors who sell across borders or provinces without a trade-compliance team. One
+                map of your suppliers, lots, products, and customers, checked against tariff,
+                market, and rule changes, with FSMA 204 and SFCR records you can export.
               </p>
               <p className="mb-8 leading-relaxed text-[var(--ink-muted)]">
-                Still in development. Early access is open now for processors, co-ops,
-                and agri-food producers with a buyer or inspector deadline on the calendar.
+                Still in development. You can try the prototype, which runs on a fictional cheese
+                plant, and we are looking for our first clients.
               </p>
               <Link
                 href="/blueprints/cahier"

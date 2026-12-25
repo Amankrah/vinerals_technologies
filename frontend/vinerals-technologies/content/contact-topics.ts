@@ -28,15 +28,15 @@ const GENERAL: ContactTopic = {
 const CAHIER: ContactTopic = {
   heading: 'Ask about Cahier early access.',
   nextStep:
-    'Cahier is still in development, and we are looking for our first clients. The first conversation has no fee. If you go ahead, the next step is a paid, fixed-fee discovery engagement, credited against year one. Ask us for the amount in that first conversation.',
+    'Cahier is still in development, and we are looking for our first clients. It will be one annual subscription, sized to your company and the modules you use, plus a one-time onboarding fee to connect your data. The first conversation has no fee, and you can ask about price there.',
   subject: 'Cahier early access — Vinerals Technologies',
   opening: "I'd like to talk about early access to Cahier.",
   prompts: [
     'Name and company:',
     'What you make, and roughly how many people work there:',
-    'Who is asking you questions you cannot answer quickly (buyer, inspector, lender):',
-    'What you keep records in today:',
-    'Any deadline you are facing:',
+    'Where you sell (provinces and countries):',
+    'What you keep records in today (ERP, spreadsheets):',
+    'What you would want Cahier to help with first:',
   ],
 };
 

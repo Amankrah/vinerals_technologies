@@ -5,7 +5,7 @@
 ## Current facts (confirmed 25 December 2026, these override anything below)
 - **No subsidy is available right now.** Do not say or imply that Vinerals has funded, subsidised or partly covered work. We may point people to outside programmes.
 - **No minimum price.** Do not publish a minimum project amount. Small projects are welcome, larger ones can be phased.
-- **Cahier has no clients yet.** We are looking for the first ones. The prototype (https://prototype-nine-ivory.vercel.app/) runs on a fictional cheese plant.
+- **Cahier has no clients yet.** We are looking for the first ones. The prototype (https://prototype-nine-ivory.vercel.app/) runs on a fictional cheese plant. **What we sell is what the prototype shows:** supply chain intelligence for Canadian food processors, as one annual subscription plus a one-time onboarding fee. Core buyer: processors with roughly 100 to 500 employees, and smaller ones that export or sell interprovincially. The prototype is scripted and its connections are simulated, so never present it as live monitoring. Do not publish prices, market sizing, or fundraising details. It is not a custom build, and the client does not own the code.
 - **We reply within 24 hours.**
 
 ## Product
