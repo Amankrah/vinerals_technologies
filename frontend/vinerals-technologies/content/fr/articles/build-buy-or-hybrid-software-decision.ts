@@ -22,7 +22,7 @@ const article: ArticleText = {
   navTitle: 'Bâtir, acheter ou combiner',
   content: {
     intro: [
-      'Il ne se passe pas plusieurs mois sans qu’un fondateur nous dise vouloir faire bâtir un logiciel sur mesure. En général, la raison est fondée. Parfois, une démonstration s’est mal passée, ou un concurrent a parlé de son outil maison dans un congrès, et « il nous faut notre propre système » est devenu le plan du jour au lendemain. La première chose utile à faire est de ralentir et de se demander à quoi le logiciel doit réellement servir.',
+      'Une entreprise décide qu’il lui faut un logiciel sur mesure. En général, la raison est fondée. Parfois, une démonstration s’est mal passée, ou un concurrent a parlé de son outil maison dans un congrès, et « il nous faut notre propre système » est devenu le plan du jour au lendemain. La première chose utile à faire est de ralentir et de se demander à quoi le logiciel doit réellement servir.',
       'La plupart du temps, une partie du travail devrait se faire dans des outils que vous louez, et une petite part mérite un outil qui vous appartient. La difficulté est de savoir laquelle. Ce cadre ne vous donnera pas un chiffre unique qui clôt le débat. Il vous donnera de meilleures questions et une idée plus claire de ce à quoi vous vous engagez sur cinq ans.',
     ],
     sections: [
@@ -253,7 +253,7 @@ const article: ArticleText = {
       },
     ],
     closing: [
-      'Nous bâtissons des logiciels à la main pour les petites et moyennes entreprises. Bon nombre de nos premières conversations se terminent par le conseil d’acheter le produit SaaS et de garder l’argent pour la partie qui compte réellement. Cela nous oblige à rester francs, et c’est généralement la bonne décision.',
+      'Nous bâtissons des logiciels à la main pour les petites et moyennes entreprises. Si le produit SaaS fait le travail, nous vous dirons de l’acheter et de garder votre argent pour la partie qui compte réellement.',
       'Si vous êtes devant cette décision et que vous souhaitez esquisser le portrait sur cinq ans avec une personne d’expérience, sans argumentaire de vente, nous prendrons volontiers le temps d’y travailler avec vous. Apportez la description de la tâche en une phrase. Nous partirons de là.',
     ],
   },

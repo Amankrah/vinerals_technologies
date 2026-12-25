@@ -329,7 +329,7 @@ const article: ArticleText = {
     ],
     closing: [
       'La préparation des données n’est pas une certification obtenue une fois pour toutes. Les systèmes changent, les fournisseurs modifient des champs, et l’exportation propre de l’an dernier devient le CSV mélangé de cette année. La liste mérite d’être refaite chaque fois que le cas d’usage, la source ou le contexte de vie privée change.',
-      'Nous bâtissons des logiciels à la main pour les PME, et une bonne part de notre travail en IA commence sans aucun modèle : des inventaires, des pipelines, de l’étiquetage et les corrections discrètes qui font qu’un projet pilote vaut la peine d’être lancé. Si vous avez un cas d’usage en tête et voulez un avis clair sur l’état de vos données, nous parcourrons volontiers cette liste avec vous. Apportez votre liste de sources et un échantillon désordonné. Nous partirons de là.',
+      'Nous bâtissons des logiciels à la main pour les PME, et un bon projet d’IA commence souvent sans aucun modèle : des inventaires, des pipelines, de l’étiquetage et les corrections discrètes qui font qu’un projet pilote vaut la peine d’être lancé. Si vous avez un cas d’usage en tête et voulez un avis clair sur l’état de vos données, nous parcourrons volontiers cette liste avec vous. Apportez votre liste de sources et un échantillon désordonné. Nous partirons de là.',
     ],
   },
 };

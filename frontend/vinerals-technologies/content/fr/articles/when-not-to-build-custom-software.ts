@@ -32,7 +32,7 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'La raison la plus fréquente de notre refus est simple : un logiciel que vous pouvez louer fait déjà bien le travail, et le sur-mesure servirait l’ego plutôt qu’un avantage.',
+            text: 'Voici la raison la plus simple de refuser : un logiciel que vous pouvez louer fait déjà bien le travail, et le sur-mesure servirait l’ego plutôt qu’un avantage.',
           },
           {
             type: 'list',
@@ -213,7 +213,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Les clients qui prennent un non comme une information tendent à dépenser moins dans l’ensemble, qu’ils bâtissent avec nous plus tard ou non.',
+            text: 'Prendre un non comme une information peut vous faire économiser, que vous bâtissiez avec nous plus tard ou non.',
           },
         ],
       },
@@ -240,8 +240,8 @@ const article: ArticleText = {
                 body: 'Des critères d’acceptation, ce qui est exclu, la passation. Des planches d’ambiance ne suffisent pas.',
               },
               {
-                title: 'Il a déjà renvoyé des gens ailleurs.',
-                body: 'Demandez un exemple. Une firme qui n’a aucune histoire à raconter est une firme qui ne dit jamais non.',
+                title: 'Il peut nommer des projets qu’il refuserait.',
+                body: 'Demandez un exemple. Une firme qui ne peut pas en donner ne dit probablement jamais non.',
               },
               {
                 title: 'Il est prêt à perdre le contrat pour garder la confiance.',

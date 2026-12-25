@@ -73,7 +73,7 @@ export const articles: Article[] = [
     slateId: 'custom-software-cost',
     content: {
       intro: [
-        'Most people come to us already flinching. They have gotten one quote for $40,000 and another for $300,000 for what sounds like the same thing, and now they do not trust either number. That reaction is fair. The problem is usually that “custom software” can mean a garden shed or an apartment building. Same two words. Very different builds.',
+        'Asking what custom software costs can make anyone flinch. You get one quote for $40,000 and another for $300,000 for what sounds like the same thing, and now you do not trust either number. That reaction is fair. The problem is usually that “custom software” can mean a garden shed or an apartment building. Same two words. Very different builds.',
         'Price is not a formula we keep in a drawer. It is mostly three things: how much you are asking the software to do, how much can go wrong if it breaks, and who owns the result when the dust settles. Everything below unpacks those three ideas.',
         'A note on the numbers: the ranges here are directional. They reflect what Canadian and North American SMEs typically paid for custom builds in 2025 and 2026, across agencies, boutique studios, and senior freelancers. Your project will land somewhere on the band. It will not land on a magic exact figure.',
       ],
@@ -189,7 +189,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'When one number sits dramatically below the others, it usually means one of a few things. They have quietly cut the scope you will actually need. They are planning to make it up in change requests later. They do not yet understand the integrations. Or you do not own what they build. In our experience, the cheapest quote often gets expensive once the corners start showing. You can find cheap work that is also good. Finding cheap work that is also complete, for genuinely custom builds, is rare.',
+              text: 'When one number sits dramatically below the others, it usually means one of a few things. They have quietly cut the scope you will actually need. They are planning to make it up in change requests later. They do not yet understand the integrations. Or you do not own what they build. The cheapest quote often gets expensive once the corners start showing. You can find cheap work that is also good. Finding cheap work that is also complete, for genuinely custom builds, is rare.',
             },
             {
               type: 'p',
@@ -269,7 +269,7 @@ export const articles: Article[] = [
     slateId: 'build-vs-buy',
     content: {
       intro: [
-        'Every few months a founder tells us they want to build custom software. Usually the reason is real. Sometimes a demo went badly, or a competitor mentioned their in-house tool at a conference, and “we need our own system” became the plan overnight. The first useful move is to slow down and ask what the software is actually for.',
+        'A founder decides the company needs custom software. Usually the reason is real. Sometimes a demo went badly, or a competitor mentioned their in-house tool at a conference, and “we need our own system” became the plan overnight. The first useful move is to slow down and ask what the software is actually for.',
         'Most of the time, some of the work should live in tools you rent, and a small slice deserves something you own. The trick is knowing which slice. This framework will not hand you a single number that ends the debate. It will give you better questions, and a clearer picture of what you are signing up for over five years.',
       ],
       sections: [
@@ -494,7 +494,7 @@ export const articles: Article[] = [
         },
       ],
       closing: [
-        'We build software by hand for small and mid-sized companies. A fair amount of our first conversations end with us telling someone to buy the SaaS product and save their money for the piece that actually matters. That keeps the work honest, and it is usually the right call.',
+        'We build software by hand for small and mid-sized companies. If the SaaS product does the job, we will tell you to buy it and save your money for the piece that actually matters.',
         'If you are staring at this decision and want someone senior to sketch the five-year picture with you, without a sales pitch attached, we are happy to sit down and work through it. Bring the one-sentence description of the job. We will start there.',
       ],
     },
@@ -544,7 +544,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'Here is the frame we find useful. Broad, do-everything AI is still unreliable for anything you would stake real money on. Narrow AI, pointed at one well-defined task, is quietly good and getting better every few months. The wins we actually see at SMEs are almost always narrow.',
+              text: 'Here is the frame we find useful. Broad, do-everything AI is still unreliable for anything you would stake real money on. Narrow AI, pointed at one well-defined task, is quietly good and getting better every few months. The wins at SMEs are almost always narrow.',
             },
             {
               type: 'list',
@@ -578,7 +578,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'A fair chunk of AI requests are another problem in costume. Nobody is being dishonest. AI is the word in the air, so every ache gets that name. A few we hear often.',
+              text: 'A fair chunk of AI requests are another problem in costume. Nobody is being dishonest. AI is the word in the air, so every ache gets that name. A few common ones.',
             },
             {
               type: 'list',
@@ -701,7 +701,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'If you want to start without betting the year, here is a shape that has worked. Thirteen weeks, roughly, in three moves. Bend the weeks to your reality.',
+              text: 'If you want to start without betting the year, here is a shape that holds up. Thirteen weeks, roughly, in three moves. Bend the weeks to your reality.',
             },
             {
               type: 'list',
@@ -732,7 +732,7 @@ export const articles: Article[] = [
         },
       ],
       closing: [
-        'If the honest answer at the end of the quarter is “the workflow was the problem, and now it is fixed,” that is a win, even when no model ships. Plenty of our AI conversations end right there, with a company that spent a little to avoid spending a lot on the wrong thing.',
+        'If the honest answer at the end of the quarter is “the workflow was the problem, and now it is fixed,” that is a win, even when no model ships. You will have spent a little to avoid spending a lot on the wrong thing.',
         'We build software by hand for SMEs, and part of that work is saying so when the thing you need is better software, cleaner data, or a clearer process before any AI enters the picture. If you are under pressure to do AI and you would like a plain read on which parts are real for you, we are glad to sit down and work through it. Bring the task that annoys you most. We will start there.',
       ],
     },
@@ -1053,7 +1053,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'You are not trying to design the software. You are trying to describe the problem clearly enough that someone else can propose a shape for the solution. The best briefs we receive read like a letter from a thoughtful operator, not like a requirements document written by committee.',
+              text: 'You are not trying to design the software. You are trying to describe the problem clearly enough that someone else can propose a shape for the solution. The best briefs read like a letter from a thoughtful operator, not like a requirements document written by committee.',
             },
             {
               type: 'list',
@@ -1353,7 +1353,7 @@ export const articles: Article[] = [
       ],
       closing: [
         'A brief will not get you identical quotes. Projects have unknowns, and good shops price risk differently. What it will get you is proposals that describe the same job, so you can compare craft and honesty instead of comparing guesses.',
-        'We build software by hand for SMEs, and the conversations that start with a clear brief tend to be the ones that end well. If you have a draft and want a plain read on what is missing before you send it out, we are glad to look it over. Bring the one-pager. We will start there.',
+        'We build software by hand for SMEs, and a clear brief makes the first conversation far more useful. If you have a draft and want a plain read on what is missing before you send it out, we are glad to look it over. Bring the one-pager. We will start there.',
       ],
     },
   },
@@ -1649,7 +1649,7 @@ export const articles: Article[] = [
       ],
       closing: [
         'The point of an MVP is not to be small for its own sake. It is to be honest: about what users need first, about what must last, and about what you are willing to defer without fooling yourself.',
-        'We build software by hand for SMEs, and most of our best projects start with a tight first slice that still feels like the real thing. If you are scoping an MVP and want a plain read on what to cut and what to protect, we are glad to walk through it with you. Bring the one-sentence job and the list of what you are tempted to defer. We will start there.',
+        'We build software by hand for SMEs, and the best projects often start with a tight first slice that still feels like the real thing. If you are scoping an MVP and want a plain read on what to cut and what to protect, we are glad to walk through it with you. Bring the one-sentence job and the list of what you are tempted to defer. We will start there.',
       ],
     },
   },
@@ -2314,7 +2314,7 @@ export const articles: Article[] = [
       ],
       closing: [
         'Data readiness is not a one-time certification. Systems change, vendors change fields, and last year’s clean export becomes this year’s mixed-up CSV. The checklist is worth rerunning whenever the use case, the source, or the privacy context shifts.',
-        'We build software by hand for SMEs, and a fair share of our AI work starts with no model at all: inventories, pipelines, labeling, and the quiet fixes that make a pilot worth running. If you have a use case in mind and want a plain pre-flight read on the data side, we are glad to walk through this list with you. Bring your source list and one messy sample. We will start there.',
+        'We build software by hand for SMEs, and good AI work often starts with no model at all: inventories, pipelines, labeling, and the quiet fixes that make a pilot worth running. If you have a use case in mind and want a plain pre-flight read on the data side, we are glad to walk through this list with you. Bring your source list and one messy sample. We will start there.',
       ],
     },
   },
@@ -2563,13 +2563,13 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Five-year total (illustrative).',
-                  body: 'Roughly CAD $320,000 to $480,000, with more variance tied to how much you improve versus merely run.',
+                  body: 'Roughly CAD $320,000 to $660,000, with more variance tied to how much you improve versus merely run.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'In this shape, custom looks higher in year one and often lower by year five. SaaS looks cheaper early and climbs with seats and modules. The crossover is usually somewhere between year three and year four for teams in this size band, assuming the custom build stays focused.',
+              text: 'In this shape, custom looks higher in year one and often lower by year five. SaaS looks cheaper early and climbs with seats and modules. On these numbers the crossover comes around year three, assuming the custom build stays focused. The totals also overlap: custom at the top of its range costs more over five years than SaaS at the bottom of its range.',
             },
             {
               type: 'p',
@@ -2744,7 +2744,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'The most common reason we say no is simple: the job is already well served by software you can rent, and custom would be ego, not advantage.',
+              text: 'The simplest reason for us to say no: the job is already well served by software you can rent, and custom would be ego, not advantage.',
             },
             {
               type: 'list',
@@ -2868,7 +2868,7 @@ export const articles: Article[] = [
                   body: 'SaaS fit, org readiness, budget, data, timeline. No corporate fog.',
                 },
                 {
-                  title: 'We say it before you pay for discovery.',
+                  title: 'We say it before you pay anything.',
                   body: 'First conversations are free for a reason. The no should land there when it is obvious.',
                 },
                 {
@@ -2896,7 +2896,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'The best responses we see are not arguments. They are curiosity.',
+              text: 'The best response to a no is curiosity, not argument.',
             },
             {
               type: 'list',
@@ -2925,7 +2925,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'Clients who treat a no as information tend to spend less overall, whether they build with us later or not.',
+              text: 'Treating a no as information can save you money, whether you build with us later or not.',
             },
           ],
         },
@@ -2952,8 +2952,8 @@ export const articles: Article[] = [
                   body: 'Acceptance criteria, non-goals, handover. Not mood boards.',
                 },
                 {
-                  title: 'They have sent you away before.',
-                  body: 'Ask for an example. Shops with no stories are shops that never say no.',
+                  title: 'They can name work they would turn down.',
+                  body: 'Ask for an example. A shop that cannot give one probably never says no.',
                 },
                 {
                   title: 'They are willing to lose the deal to keep trust.',

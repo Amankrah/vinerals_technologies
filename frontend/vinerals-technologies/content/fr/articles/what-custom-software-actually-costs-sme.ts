@@ -21,7 +21,7 @@ const article: ArticleText = {
   navTitle: 'Ce que coûte un logiciel sur mesure',
   content: {
     intro: [
-      'La plupart des gens arrivent chez nous déjà échaudés. Ils ont reçu une soumission de 40 000 $ et une autre de 300 000 $ pour ce qui semble être la même chose, et ils ne se fient plus à aucun des deux chiffres. Cette réaction est légitime. Le problème, en général, c’est que « logiciel sur mesure » peut désigner un cabanon de jardin ou un immeuble d’appartements. Les mots sont les mêmes, mais les chantiers n’ont rien à voir.',
+      'Demander le prix d’un logiciel sur mesure a de quoi échauder n’importe qui. Vous recevez une soumission de 40 000 $ et une autre de 300 000 $ pour ce qui semble être la même chose, et vous ne vous fiez plus à aucun des deux chiffres. Cette réaction est légitime. Le problème, en général, c’est que « logiciel sur mesure » peut désigner un cabanon de jardin ou un immeuble d’appartements. Les mots sont les mêmes, mais les chantiers n’ont rien à voir.',
       'Le prix n’est pas une formule que nous gardons dans un tiroir. Il dépend surtout de trois choses : tout ce que vous demandez au logiciel de faire, l’ampleur des dégâts possibles s’il tombe en panne, et à qui appartient le résultat une fois le projet terminé. La suite de l’article explique ces trois idées.',
       'Une précision sur les chiffres : les fourchettes données ici sont indicatives. Elles reflètent ce que des PME canadiennes et nord-américaines ont généralement payé pour des projets sur mesure en 2025 et en 2026, auprès d’agences, de petits studios et de pigistes d’expérience. Votre projet se situera quelque part dans la fourchette. Il ne tombera pas sur un chiffre exact, comme par magie.',
     ],
@@ -140,7 +140,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Quand un chiffre est nettement plus bas que les autres, c’est généralement pour l’une des raisons suivantes. Le fournisseur a discrètement réduit la portée dont vous aurez en fait besoin. Il compte se rattraper plus tard avec des demandes de changement. Il ne comprend pas encore les intégrations. Ou bien ce qu’il bâtit ne vous appartient pas. Selon notre expérience, la soumission la moins chère finit souvent par coûter cher, une fois que les raccourcis commencent à paraître. On peut trouver du travail bon marché qui est aussi bien fait. Trouver du travail bon marché qui est aussi complet, pour un projet réellement sur mesure, c’est rare.',
+            text: 'Quand un chiffre est nettement plus bas que les autres, c’est généralement pour l’une des raisons suivantes. Le fournisseur a discrètement réduit la portée dont vous aurez en fait besoin. Il compte se rattraper plus tard avec des demandes de changement. Il ne comprend pas encore les intégrations. Ou bien ce qu’il bâtit ne vous appartient pas. La soumission la moins chère finit souvent par coûter cher, une fois que les raccourcis commencent à paraître. On peut trouver du travail bon marché qui est aussi bien fait. Trouver du travail bon marché qui est aussi complet, pour un projet réellement sur mesure, c’est rare.',
           },
           {
             type: 'p',

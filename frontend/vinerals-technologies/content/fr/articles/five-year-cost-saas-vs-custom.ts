@@ -235,13 +235,13 @@ const article: ArticleText = {
               },
               {
                 title: 'Total sur cinq ans (à titre d’exemple).',
-                body: 'Environ 320 000 $ à 480 000 $ CA, avec une variation plus grande, liée à la part des améliorations par rapport à la simple exploitation.',
+                body: 'Environ 320 000 $ à 660 000 $ CA, avec une variation plus grande, liée à la part des améliorations par rapport à la simple exploitation.',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Dans ce scénario, le sur-mesure paraît plus cher la première année et l’est souvent moins à la cinquième. Le SaaS paraît moins cher au début, puis grimpe avec les licences et les modules. Le croisement se situe généralement entre la troisième et la quatrième année pour les équipes de cette taille, à condition que le projet sur mesure reste ciblé.',
+            text: 'Dans ce scénario, le sur-mesure paraît plus cher la première année et l’est souvent moins à la cinquième. Le SaaS paraît moins cher au début, puis grimpe avec les licences et les modules. Avec ces chiffres, le croisement arrive autour de la troisième année, à condition que le projet sur mesure reste ciblé. Les totaux se chevauchent aussi : un projet sur mesure au haut de sa fourchette coûte plus cher sur cinq ans qu’un SaaS au bas de la sienne.',
           },
           {
             type: 'p',

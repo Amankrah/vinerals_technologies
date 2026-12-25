@@ -69,7 +69,7 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Une bonne partie des demandes d’IA sont un autre problème déguisé. Personne n’est de mauvaise foi. L’IA est le mot du moment, alors chaque irritant porte ce nom. En voici quelques-unes que nous entendons souvent.',
+            text: 'Une bonne partie des demandes d’IA sont un autre problème déguisé. Personne n’est de mauvaise foi. L’IA est le mot du moment, alors chaque irritant porte ce nom. En voici quelques-unes parmi les plus courantes.',
           },
           {
             type: 'list',
@@ -226,7 +226,7 @@ const article: ArticleText = {
       },
     ],
     closing: [
-      'Si la réponse, à la fin du trimestre, est « le problème, c’était le processus, et il est maintenant réglé », c’est une réussite, même si aucun modèle n’est mis en service. Bon nombre de nos conversations sur l’IA se terminent exactement là, avec une entreprise qui a dépensé un peu pour éviter de dépenser beaucoup au mauvais endroit.',
+      'Si la réponse, à la fin du trimestre, est « le problème, c’était le processus, et il est maintenant réglé », c’est une réussite, même si aucun modèle n’est mis en service. Vous aurez dépensé un peu pour éviter de dépenser beaucoup au mauvais endroit.',
       'Nous bâtissons des logiciels à la main pour les PME, et une partie de ce travail consiste à vous dire quand il vous faut un meilleur logiciel, des données plus propres ou un processus plus clair avant que l’IA entre en jeu. Si l’on vous presse de faire de l’IA et que vous aimeriez un avis clair sur ce qui est pertinent pour vous, nous prendrons volontiers le temps d’y travailler avec vous. Apportez la tâche qui vous agace le plus. Nous partirons de là.',
     ],
   },
