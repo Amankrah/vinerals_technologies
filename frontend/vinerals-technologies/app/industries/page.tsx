@@ -18,22 +18,22 @@ const INDUSTRIES_FAQS = [
   {
     question: 'Why does industry expertise matter for software development?',
     answer:
-      'Because we know your regulations, your workflows, and your edge cases from day one. That means less ramp-up, fewer revisions, and software that solves the problem you actually have. A generic shop learns your industry on your dime. We come in with real working experience from clinics, food production sites, environmental research labs, and cooperative organisations.',
+      'Every sector has its own rules, workflows, and edge cases, and software that ignores them misses the point. We map yours before we write code, so the system solves the problem you actually have. Food systems is where our founders’ own background is deepest.',
   },
   {
     question: 'Do you only work with the industries listed on this site?',
     answer:
-      'We specialise in healthcare, food systems, sustainability, and non-profits, but we also work with other mission-driven organisations. If your sector has heavy compliance, complex workflows, or social impact goals, our experience usually carries over. Talk to us about your specifics.',
+      'We specialise in healthcare, food systems, sustainability, and non-profits, but we also work with other mission-driven organisations. If your sector has heavy compliance, complex workflows, or social impact goals, the same approach usually carries over. Talk to us about your specifics.',
   },
   {
     question: 'Can you handle industry-specific compliance and regulations?',
     answer:
-      'Yes. Compliance gets built in on day one, not bolted on the week before audit. HIPAA and PHIPA for healthcare. HACCP and food safety for agriculture. Environmental reporting for cleantech. Grant reporting for non-profits. It’s foundational to the way we work in these sectors.',
+      'We design to the requirements that apply to you and document how, rather than leaving it to the week before an audit. That can mean health privacy law, HACCP and food safety, environmental reporting, or grant reporting. Your own legal or compliance adviser confirms the final position.',
   },
   {
     question: 'What makes your team qualified for these industries?',
     answer:
-      'Our developers have worked inside these industries, not just on software for them. We have team members with healthcare experience, food systems background, sustainability research credentials, and cooperative governance under their belt. That working knowledge shapes every technical call we make.',
+      'Our founders come from food systems and sustainability research. One built food systems platforms at McGill’s SASEL Lab, one ran a food-processing business in Ghana, and one leads data protection and compliance. In sectors where we have less background, such as healthcare, we start by learning your rules and workflows from the people who live with them.',
   },
   {
     question: 'Are there subsidised tracks for industry-specific projects?',
@@ -45,7 +45,7 @@ const INDUSTRIES_FAQS = [
 const CROSS_SECTOR = [
   {
     title: 'Compliance & security',
-    body: 'HIPAA, PHIPA, GDPR, SOC 2, food safety, and environmental reporting — built in from day one.',
+    body: 'Privacy law, food safety, and environmental reporting: the requirements that apply to you, designed for from the start.',
   },
   {
     title: 'Data integration',
@@ -72,9 +72,9 @@ export default function IndustriesPage() {
       <main id="main" tabIndex={-1} className="pt-16">
         <IndustryHero
           badge="Industries We Serve"
-          title="Sector experience that makes the work land."
-          highlightedWord="land."
-          description="We know your regulations, the shape of your data, and the workflows your team actually runs — then we make software by hand for that reality."
+          title="Software shaped to your sector."
+          highlightedWord="sector."
+          description="We learn your regulations, the shape of your data, and the workflows your team actually runs. Then we make software by hand for that reality."
           image="/sector-nonprofits.jpg"
           imageAlt="Hands gathered around a wooden table in a cooperative meeting"
           primaryCTA={{ label: 'Find your sector', href: '#industries-grid' }}
@@ -92,7 +92,7 @@ export default function IndustriesPage() {
             <motion.div variants={fadeInUp} className="md:col-span-4">
               <span className="eyebrow mb-6 block">Pourquoi</span>
               <h2 className="section-headline max-w-[14ch]">
-                Why sector experience <em>matters.</em>
+                Why your sector <em>matters.</em>
               </h2>
             </motion.div>
             <motion.div
@@ -111,10 +111,9 @@ export default function IndustriesPage() {
                 variants={fadeInUp}
                 className="max-w-[52ch] leading-relaxed text-[var(--ink-muted)]"
               >
-                Our team has worked inside clinics, food production sites,
-                environmental research labs, and cooperative organisations. We
-                know the vocabulary, the regulations, and the edge cases before
-                they bite.
+                We start with the vocabulary, the regulations, and the edge cases,
+                learned from the people who work with them. Food systems is
+                where our founders’ own background is deepest.
               </motion.p>
               <motion.p
                 variants={fadeInUp}
@@ -136,7 +135,7 @@ export default function IndustriesPage() {
               <em>Open a file.</em>
             </>
           }
-          description="Each dossier is a sector we’ve already shipped in — regulations, data shapes, and constraints included."
+          description="Each dossier covers what we build for that sector, with its regulations, data shapes, and constraints."
         />
 
         <Section background="gray" paddingY="lg">

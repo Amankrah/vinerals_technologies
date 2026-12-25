@@ -20,7 +20,6 @@ export const SITE_CONFIG = {
 
 export const SOCIAL_LINKS = {
   linkedin: 'https://linkedin.com/company/vinerals-technologies',
-  github: 'https://github.com/vinerals-tech',
   twitter: 'https://twitter.com/vineralstech',
 } as const;
 
@@ -89,7 +88,6 @@ export const NAVIGATION = {
     connect: [
       { name: 'Contact', href: '/contact' },
       { name: 'LinkedIn', href: SOCIAL_LINKS.linkedin, external: true },
-      { name: 'GitHub', href: SOCIAL_LINKS.github, external: true },
     ],
     legal: [
       { name: 'Privacy Policy', href: '/legal/privacy' },
@@ -214,7 +212,7 @@ export const STATS = [
   {
     value: '100%',
     label: 'Code ownership',
-    description: 'Every line, every credential, every doc. Yours from day one.',
+    description: 'Source, credentials, and docs. Yours once the work is paid for.',
   },
   {
     value: 'Senior',
@@ -402,7 +400,7 @@ export const CAPABILITIES = [
   {
     title: 'Compliance',
     description:
-      'HIPAA, PHIPA, GDPR, food safety, environmental reporting. Built in from the start, not bolted on the week before an audit.',
+      'Health privacy, GDPR, food safety, environmental reporting. We design to the rules that apply to you from the start, not the week before an audit.',
   },
 ] as const;
 

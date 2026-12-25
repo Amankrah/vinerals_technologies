@@ -139,7 +139,7 @@ const barriers: { title: string; body: string; link?: { label: string; href: str
   },
   {
     title: 'Good engineering costs real money.',
-    body: 'Custom software runs $50K to $150K CAD, often higher. For most growing businesses, that cheque simply isn’t in the chequebook.',
+    body: 'An internal tool or focused first version typically runs $15K to $50K CAD. A full business application runs $50K to $150K, sometimes higher. For many growing businesses, that is a hard cheque to write.',
     link: { label: 'What it costs, by size of project', href: COST_ARTICLE_HREF },
   },
   {
@@ -159,7 +159,7 @@ const responses = [
   },
   {
     title: 'Premium work, terms you can plan around.',
-    body: 'The same calibre larger firms pay full freight for, structured so a growing business can say yes. No minimum price. Code you own outright.',
+    body: 'The same calibre larger firms pay full freight for, structured so a growing business can say yes. No minimum price. Code you own once it is paid for.',
   },
 ];
 

@@ -531,7 +531,7 @@ export const articles: Article[] = [
     content: {
       intro: [
         'Right now a lot of owners are getting the same message from a board member, a competitor’s LinkedIn post, or a nephew who is very online: you need AI. The pressure is real, and it is not stupid. Some of it will matter. The trouble is that “we need AI” is a wish with a budget attached, arriving before anyone has said what the AI is actually for.',
-        'We have sat through enough of these conversations to notice a pattern. A good share of the time, the thing being described as an AI problem is a workflow that never got fixed, data that lives in six places, or a product nobody has defined clearly. AI does not fix those. It usually just runs them faster, and charges you more for the privilege.',
+        'There is a pattern worth knowing. A good share of the time, the thing being described as an AI problem is a workflow that never got fixed, data that lives in six places, or a product nobody has defined clearly. AI does not fix those. It usually just runs them faster, and charges you more for the privilege.',
         'So this is a piece about slowing down for one afternoon. Where AI genuinely helps a small or mid-sized company today, where it quietly does not, and how to spend a first quarter finding out without lighting money on fire.',
       ],
       sections: [
@@ -769,7 +769,7 @@ export const articles: Article[] = [
     content: {
       intro: [
         '“You own the code” shows up in almost every custom software proposal. It sounds reassuring. It is also vague enough to mean almost nothing until you try to use it.',
-        'We have watched companies discover, two years in, that they own a zip file they cannot deploy, or a GitHub repo they cannot log into, or a system that only runs on a server whose credentials live with the agency. The words were there. The package was not.',
+        'A company can discover, two years in, that it owns a zip file it cannot deploy, or a GitHub repo it cannot log into, or a system that only runs on a server whose credentials live with the agency. The words were there. The package was not.',
         'Ownership is not a single checkbox. It is a bundle: the source, the accounts, the documentation, and a contract that lets you walk away without paying a ransom to keep your own business running. This piece unpacks that bundle so you know what to ask for before you sign, and what to insist on before you pay the final invoice.',
       ],
       sections: [
@@ -823,7 +823,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Domains and DNS.',
-                  body: 'Registered to you. Pointing where you decide. We have seen companies lose a domain because it was registered under an agency email that nobody monitors anymore.',
+                  body: 'Registered to you. Pointing where you decide. A company can lose a domain because it was registered under an agency email that nobody monitors anymore.',
                 },
                 {
                   title: 'Third-party services.',
@@ -1795,7 +1795,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'We see the same patterns in food-sector projects, whether the client came to us or arrived after a failed rollout elsewhere.',
+              text: 'Food-sector projects tend to fail in the same few ways, whoever builds them.',
             },
             {
               type: 'list',
@@ -1901,7 +1901,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'We are a Montréal solidarity cooperative that builds software by hand. We have done work in agrifood and adjacent sectors. We are not a traceability vendor with a single product to fit every chain. We are a shop that listens to how product moves, then builds the smallest honest system that makes that movement legible.',
+              text: 'We are a Montréal solidarity cooperative that builds software by hand. Our founders come from food systems research and food processing. We are not a traceability vendor with a single product to fit every chain. We are a shop that listens to how product moves, then builds the smallest honest system that makes that movement legible.',
             },
             {
               type: 'list',
@@ -2773,7 +2773,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'We have sent people back to off-the-shelf products with a short list of configuration choices and saved them a year. That is a successful meeting.',
+              text: 'Sometimes the right answer is to go back to the off-the-shelf product with a short list of configuration choices. That is a successful meeting.',
             },
           ],
         },

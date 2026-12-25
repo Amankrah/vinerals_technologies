@@ -273,7 +273,7 @@ export default function NonProfitsPage() {
                   We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
-                  <strong>The social sector projects we see most often.</strong> Member portals, cooperative management systems, impact measurement platforms, donor and volunteer CRMs, and the kind of community engagement tools nobody else wants to build.
+                  <strong>Social sector projects we can take on.</strong> Member portals, cooperative management systems, impact measurement platforms, donor and volunteer CRMs, and the kind of community engagement tools nobody else wants to build.
                 </p>
                 <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
                   <strong>Payment that fits your year.</strong> We can structure payment terms around the grant-funded revenue cycles you actually live with. Book a consultation to talk it through.
@@ -299,10 +299,6 @@ export default function NonProfitsPage() {
               and committed to the social economy. Hiring us is a small act of support for the cooperative
               movement, in addition to a software project.
             </motion.p>
-            <motion.div variants={fadeInUp} className="inline-flex items-center gap-2 px-6 py-3 bg-primary-100 text-primary-700 rounded-lg">
-              <Users className="w-5 h-5" />
-              <span className="font-semibold">Member of the Quebec Cooperative Network</span>
-            </motion.div>
           </motion.div>
         </Section>
 

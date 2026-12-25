@@ -2,13 +2,13 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: {
-    default: 'Industry Expertise | Software Made by Hand for Your Sector',
+    default: 'Industries | Software Made by Hand for Your Sector',
     // Without a template here, the root '%s | Vinerals Technologies' stops at this layout
     // and sub-pages render with no brand.
     template: '%s | Vinerals Technologies',
   },
   description:
-    'Custom software made by hand for healthcare, food & agriculture, sustainability, and non-profits. Sector fluency, compliance built in, serving Montréal, Québec, and Canada.',
+    'Custom software made by hand for healthcare, food & agriculture, sustainability, and non-profits. Shaped to your sector and the rules that apply to it, serving Montréal, Québec, and Canada.',
   keywords: [
     'software made by hand',
     'industry software development',
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     'agriculture technology canada',
   ],
   openGraph: {
-    title: 'Industry Expertise | Vinerals Technologies',
+    title: 'Industries | Vinerals Technologies',
     description:
-      'Software made by hand for healthcare, food systems, sustainability, and social impact — by developers who know the sector.',
+      'Software made by hand for healthcare, food systems, sustainability, and social impact, shaped to how your sector works.',
     url: 'https://vineralstechnologies.com/industries',
     type: 'website',
     images: [
@@ -31,13 +31,13 @@ export const metadata: Metadata = {
         url: 'https://vineralstechnologies.com/og-industries.jpg',
         width: 1200,
         height: 630,
-        alt: 'Industry expertise — software made by hand | Vinerals Technologies',
+        alt: 'Industries: software made by hand | Vinerals Technologies',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Industry Expertise | Vinerals Technologies',
+    title: 'Industries | Vinerals Technologies',
     description:
       'Sector software made by hand — healthcare, food systems, sustainability, and social impact.',
     images: ['https://vineralstechnologies.com/og-industries.jpg'],

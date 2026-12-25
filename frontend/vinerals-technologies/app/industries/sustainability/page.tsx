@@ -23,7 +23,7 @@ const SUSTAINABILITY_FAQS = [
   },
   {
     question: 'Do you work with small businesses or only large corporations?',
-    answer: 'We work with organizations of all sizes committed to sustainability. We set no minimum price and can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.',
+    answer: 'We can work with organizations of all sizes committed to sustainability. We set no minimum price and can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.',
   },
   {
     question: 'How do circular economy platforms reduce waste?',
@@ -277,7 +277,7 @@ export default function SustainabilityPage() {
                   We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
-                  <strong>The sustainability projects we see most often.</strong> Carbon tracking dashboards, ESG reporting platforms, circular economy systems, and environmental compliance tools. The work that helps organisations actually measure and reduce impact, not just talk about it.
+                  <strong>Sustainability projects we can take on.</strong> Carbon tracking dashboards, ESG reporting platforms, circular economy systems, and environmental compliance tools. The work that helps organisations actually measure and reduce impact, not just talk about it.
                 </p>
                 <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
                   Book a consultation. We reply within 24 hours, and the first conversation has no fee.

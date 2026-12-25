@@ -404,7 +404,7 @@ export default function CooperativePage() {
               </h2>
               <p className="lead-text max-w-[48ch]">
                 More than 11,000 enterprises that take social and environmental goals as seriously
-                as the P&amp;L. Among the organisations we work with and lean on:
+                as the P&amp;L. Organisations that support cooperatives and social enterprises in Québec:
               </p>
             </motion.div>
 

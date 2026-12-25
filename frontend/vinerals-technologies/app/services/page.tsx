@@ -47,7 +47,7 @@ const SERVICE_FAQS = [
   {
     question: 'Do you work with clients outside Montréal?',
     answer:
-      'Yes. We are based in Montréal and work with clients across Canada and beyond. Remote collaboration is normal for us, and we have the rhythms that make it work.',
+      'Yes. We are based in Montréal and can work with clients across Canada and beyond. Remote collaboration is normal for us, and we have the rhythms that make it work.',
   },
   {
     question: 'What technologies do you use?',
@@ -57,7 +57,7 @@ const SERVICE_FAQS = [
   {
     question: 'Will I own the code you write?',
     answer:
-      'Yes. You own the code, the designs, and the IP we produce for the project. Full source, documentation, and handover. No proprietary platform sitting between you and your system.',
+      'Yes. Once a deliverable is paid for, you own the code, the designs, and the IP we produced for it, with full source, documentation, and handover. Where we use tools or libraries we already had, we keep those and license them to you as part of your system.',
   },
   {
     question: 'Do you have a minimum project size?',

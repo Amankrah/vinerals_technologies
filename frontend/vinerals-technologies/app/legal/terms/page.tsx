@@ -33,8 +33,8 @@ export default function TermsPage() {
                 1. Acceptance
               </h2>
               <p className="leading-relaxed text-[var(--ink-muted)]">
-                By using {SITE_CONFIG.url.replace('https://', '')} or submitting a contact
-                request, you agree to these Terms of Service and our{' '}
+                By using {SITE_CONFIG.url.replace('https://', '')} or contacting us
+                through it, you agree to these Terms of Service and our{' '}
                 <Link
                   href="/legal/privacy"
                   className="text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"

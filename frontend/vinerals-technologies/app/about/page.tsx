@@ -48,7 +48,7 @@ const FACTS = [
   },
   {
     label: 'Location',
-    body: 'Montréal, Québec. Clients across Canada and beyond. Remote collaboration with the same workshop standards.',
+    body: 'Montréal, Québec. We can work with clients across Canada and beyond. Remote collaboration with the same workshop standards.',
   },
   {
     label: 'Focus',
@@ -78,8 +78,8 @@ const PRINCIPLES = [
     body: 'No minimum price, and larger work phased into smaller commitments. Serious work, structured so a growing business can say yes.',
   },
   {
-    title: 'Plugged into the social economy.',
-    body: 'Ties to CDRQ, PME MTL, CESIM, and the Chantier. Québec’s social economy as working context, not decoration.',
+    title: 'Part of the social economy.',
+    body: 'We are a solidarity cooperative ourselves. Québec’s social economy is our working context, not decoration.',
   },
 ] as const;
 
@@ -143,7 +143,7 @@ export default function AboutPage() {
                 engagements so a growing business can say yes.
               </motion.p>
               <motion.p variants={fadeInUp}>
-                We work with organisations in healthcare, food systems, sustainability, and
+                We build for organisations in healthcare, food systems, sustainability, and
                 social enterprise. Senior craft, clear ownership, and honest counsel on
                 whether to build at all.
               </motion.p>

@@ -152,7 +152,7 @@ export default function DataSystemsPage() {
         <Section background="white" paddingY="lg">
           <div className="max-w-3xl mx-auto">
             <h2 className="section-headline mb-6 text-center">
-              Dashboards we build often
+              Dashboards we can build
             </h2>
             <div className="space-y-4">
               <div className="border-t border-gray-400/60 pt-6">

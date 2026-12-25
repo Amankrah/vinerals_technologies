@@ -26,7 +26,7 @@ const IndustriesGrid = ({
       Sectors we know <em>by heart.</em>
     </>
   ),
-  description = "Four sectors where we've already shipped, and learned the regulations, the data shapes, and the constraints unique to each one.",
+  description = "Four sectors we build for, each with its own regulations, data shapes, and constraints.",
 }: IndustriesGridProps) => {
   return (
     <Section background="white" paddingY="lg" id="industries-grid">

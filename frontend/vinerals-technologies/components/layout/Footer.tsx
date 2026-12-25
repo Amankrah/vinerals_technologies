@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { Github, Linkedin, Mail, ArrowUpRight, MapPin } from 'lucide-react';
+import { Linkedin, Mail, ArrowUpRight, MapPin } from 'lucide-react';
 import Logo from '@/components/shared/Logo';
 import Button from '@/components/ui/Button';
 import { NAVIGATION, SITE_CONFIG, SOCIAL_LINKS } from '@/lib/constants';
@@ -118,7 +118,7 @@ const Footer = () => {
                 <li lang="fr" className="text-white/80">Coopérative de solidarité</li>
                 <li>Worker- &amp; community-owned</li>
                 <li>Founded {SITE_CONFIG.foundingYear} · Montréal</li>
-                <li>Working across Canada</li>
+                <li>Available across Canada</li>
               </ul>
             </div>
             <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-white/60 space-y-1 md:text-right">
@@ -180,9 +180,6 @@ const Footer = () => {
             <div className="flex items-center gap-3">
               <SocialLink href={SOCIAL_LINKS.linkedin} label="LinkedIn">
                 <Linkedin className="w-4 h-4" />
-              </SocialLink>
-              <SocialLink href={SOCIAL_LINKS.github} label="GitHub">
-                <Github className="w-4 h-4" />
               </SocialLink>
               <SocialLink href={`mailto:${SITE_CONFIG.email}`} label="Email" external={false}>
                 <Mail className="w-4 h-4" />

@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Healthcare Technology Solutions Montreal | HIPAA/PHIPA Compliant | Patient Portals & Telehealth',
-  description: 'HIPAA and PHIPA compliant healthcare software development serving Montreal, Quebec, and Canadian healthcare providers. Patient portals, telehealth platforms, clinical workflow automation, EMR integration, and health data systems built by developers with real healthcare experience.',
+  title: 'Healthcare Software Montreal | Patient Portals, Clinical Workflow & Integrations',
+  description: 'Healthcare software for Montreal, Quebec, and Canadian providers, designed around the privacy rules that apply to you. Patient portals, telehealth, clinical workflow tools, and EMR integration.',
   keywords: [
     'healthcare software development montreal',
-    'HIPAA compliant software',
-    'PHIPA compliant software',
+    'HIPAA software development',
+    'PHIPA software development',
     'patient portal development',
     'telehealth platform canada',
     'clinical workflow software',
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'Healthcare Technology Solutions | Vinerals Technologies',
-    description: 'Build healthcare technology that clinicians actually want to use. HIPAA/PHIPA compliant from day one. Patient portals, telehealth, clinical workflow automation serving Canadian healthcare providers and clinics.',
+    description: 'Build healthcare technology that clinicians actually want to use. Designed around the privacy rules that apply to you. Patient portals, telehealth, clinical workflow automation serving Canadian healthcare providers and clinics.',
     url: 'https://vineralstechnologies.com/industries/healthcare',
     type: 'website',
     images: [
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Healthcare Technology Solutions | Vinerals Technologies',
-    description: 'HIPAA/PHIPA compliant healthcare software. Patient portals, telehealth platforms, clinical workflow automation.',
+    description: 'Healthcare software designed around the privacy rules that apply to you. Patient portals, telehealth platforms, clinical workflow automation.',
     images: ['https://vineralstechnologies.com/og-healthcare.jpg'],
   },
   alternates: {

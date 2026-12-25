@@ -48,7 +48,6 @@ export const organizationSchema = {
   ],
   sameAs: [
     'https://linkedin.com/company/vinerals-technologies',
-    'https://github.com/vinerals-tech',
   ],
   contactPoint: {
     '@type': 'ContactPoint',
@@ -63,19 +62,13 @@ export const localBusinessSchema = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
   name: 'Vinerals Technologies',
-  image: 'https://vineralstechnologies.com/office.jpg',
+  image: 'https://vineralstechnologies.com/og-image.jpg',
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'Montreal',
     addressLocality: 'Montreal',
     addressRegion: 'QC',
     postalCode: 'H9X 1J1',
     addressCountry: 'CA',
-  },
-  geo: {
-    '@type': 'GeoCoordinates',
-    latitude: 45.5017,
-    longitude: -73.5673,
   },
   url: 'https://vineralstechnologies.com',
   telephone: '+1 (514) 961-9754',

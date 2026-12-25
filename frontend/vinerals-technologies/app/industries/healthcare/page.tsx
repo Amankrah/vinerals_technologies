@@ -14,20 +14,20 @@ import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 
 const HEALTHCARE_FAQS = [
   {
-    question: 'Are your healthcare solutions HIPAA and PHIPA compliant?',
-    answer: 'Yes. All our healthcare systems are designed from day one with HIPAA (US) and PHIPA (Canada) compliance requirements, including encryption at rest and in transit, role-based access controls, comprehensive audit logging, and automated breach notification systems.',
+    question: 'How do you handle health privacy law, such as PHIPA and HIPAA?',
+    answer: 'We design to the requirements that apply to you, such as Québec’s health information law, PHIPA in Ontario, and HIPAA in the US, and we document how. That includes encryption at rest and in transit, role-based access controls, audit logging, and alerts for potential security incidents. Compliance also depends on how your organisation runs the system, so have your legal or privacy adviser confirm the final position.',
   },
   {
     question: 'Can you integrate with existing EMR/EHR systems?',
-    answer: 'Absolutely. We have experience integrating with major EMR/EHR systems using FHIR and HL7 standards. We can connect to your existing healthcare IT infrastructure to ensure seamless data flow and interoperability.',
+    answer: 'We can connect to EMR/EHR systems that support standards such as FHIR and HL7. What is possible depends on the system and the access its vendor allows, so we check that with you before we quote.',
   },
   {
     question: 'Do you work with small clinics or only large healthcare organizations?',
-    answer: 'We work with healthcare organizations of all sizes, from independent clinics to multi-site healthcare networks. We set no minimum price and can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.',
+    answer: 'We can work with healthcare organizations of all sizes, from independent clinics to multi-site healthcare networks. We set no minimum price and can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.',
   },
   {
-    question: 'What is your experience with telehealth platforms?',
-    answer: 'Our team has built telehealth platforms including video consultations, e-prescriptions, remote monitoring, and virtual triage systems. We understand both the technical requirements (WebRTC, secure video) and the clinical workflows needed for effective virtual care.',
+    question: 'Can you build a telehealth platform?',
+    answer: 'It is work we can take on. We would map the visit with your clinicians first, then scope what you need, such as secure video or remote monitoring. If an existing telehealth product would serve you better, we will say so.',
   },
   {
     question: 'How do you ensure patient data security?',
@@ -59,7 +59,7 @@ export default function HealthcarePage() {
       items: [
         'FHIR (Fast Healthcare Interoperability Resources)',
         'HL7 messaging standards',
-        'HIPAA/PHIPA compliant infrastructure',
+        'Infrastructure designed for health privacy requirements',
         'Secure video conferencing (WebRTC)',
         'PostgreSQL with encryption at rest',
         'AWS HIPAA-eligible services',
@@ -83,7 +83,7 @@ export default function HealthcarePage() {
       number: 1,
       title: 'Compliance Assessment',
       subtitle: 'Week 1',
-      description: 'We review your data handling requirements, patient privacy needs, and regulatory obligations (HIPAA, PHIPA, provincial health regulations).',
+      description: 'We review your data handling requirements, patient privacy needs, and regulatory obligations (Québec’s health information law, PHIPA, HIPAA, or whichever apply to you).',
     },
     {
       number: 2,
@@ -114,7 +114,7 @@ export default function HealthcarePage() {
         <IndustryHero
           badge="Healthcare Technology"
           title="Software that actually improves patient care."
-          description="Healthcare technology clinicians want to use, and patients trust. HIPAA and PHIPA compliant from day one, not bolted on at audit."
+          description="Healthcare technology clinicians want to use, and patients trust. Designed around the privacy rules that apply to you from the start, not bolted on at audit."
           icon={<Heart className="w-16 h-16" />}
         />
 
@@ -137,9 +137,9 @@ export default function HealthcarePage() {
                 already running the floor.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
-                We come at it differently. Our team includes developers with healthcare experience.
-                We know the difference between inpatient and outpatient care, why clinical notes
-                matter, and what patient privacy regulations look like in the actual day-to-day.
+                We come at it differently. We start with the people on the floor: how patients move
+                through a visit, how clinical notes get written, and what patient privacy rules look
+                like in the actual day-to-day. Design comes after that.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
                 <strong>We build healthcare software that solves real problems.</strong> Not
@@ -224,8 +224,9 @@ export default function HealthcarePage() {
             <motion.div variants={fadeInUp} className="bg-accent-100 border-l-4 border-accent-600 rounded-lg p-6 mb-6">
               <h3 className="font-bold text-gray-900 mb-2">Compliance, built in.</h3>
               <p className="text-sm text-gray-700">
-                Compliance isn’t bolted on at audit. Our healthcare systems are designed from day one
-                with HIPAA (US) and PHIPA (Canada) requirements, including:
+                Compliance isn’t bolted on at audit. We design to the requirements that
+                apply to you, such as Québec’s health information law, PHIPA in Ontario, and HIPAA in
+                the US, and we document how. That includes:
               </p>
             </motion.div>
             <motion.ul variants={staggerContainer} className="space-y-3 text-gray-700">
@@ -243,7 +244,7 @@ export default function HealthcarePage() {
               </motion.li>
               <motion.li variants={fadeInUp} className="flex items-start">
                 <span className="text-secondary-600 mr-3 mt-1">✓</span>
-                <span><strong>Data Retention:</strong> Configurable retention policies compliant with provincial regulations</span>
+                <span><strong>Data Retention:</strong> Configurable retention periods, set to the rules that apply to you</span>
               </motion.li>
               <motion.li variants={fadeInUp} className="flex items-start">
                 <span className="text-secondary-600 mr-3 mt-1">✓</span>
@@ -274,7 +275,7 @@ export default function HealthcarePage() {
                   We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
-                  <strong>The healthcare projects we see most often.</strong> Patient portals, telehealth platforms, clinical workflow systems, EMR integrations. HIPAA and PHIPA compliance built in, not retrofitted.
+                  <strong>Healthcare projects we can take on.</strong> Patient portals, telehealth platforms, clinical workflow systems, EMR integrations. Privacy requirements designed for from the start, not retrofitted.
                 </p>
                 <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
                   Every project includes compliance documentation, security audits, and staff training. Book a consultation. We reply within 24 hours, and the first conversation has no fee.

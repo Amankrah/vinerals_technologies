@@ -4,7 +4,7 @@ import Section from '@/components/ui/Section';
 import Link from 'next/link';
 import { SITE_CONFIG } from '@/lib/constants';
 
-const LAST_UPDATED = 'July 12, 2026';
+const LAST_UPDATED = 'December 25, 2026';
 
 export default function PrivacyPage() {
   return (
@@ -52,8 +52,9 @@ export default function PrivacyPage() {
                 2. Scope
               </h2>
               <p className="leading-relaxed text-[var(--ink-muted)]">
-                This policy covers personal information collected through our public website,
-                contact forms, email, and phone. Client project work is also governed by the
+                This policy covers personal information collected through our public website, email,
+                and phone. The site has no contact form: you reach us by email or phone.
+                Client project work is also governed by the
                 written service agreement for that engagement. Where a service agreement sets
                 stricter rules, those rules apply to that project.
               </p>
@@ -67,8 +68,7 @@ export default function PrivacyPage() {
                 We collect information you give us when you:
               </p>
               <ul className="mb-6 list-disc space-y-2 pl-6 text-[var(--ink-muted)]">
-                <li>Submit a contact or consultation request</li>
-                <li>Email or call us</li>
+                <li>Email or call us, including to book a consultation</li>
                 <li>Subscribe to updates, if we offer a mailing list and you opt in</li>
                 <li>Browse the site (technical and analytics data, described below)</li>
               </ul>
@@ -154,14 +154,17 @@ export default function PrivacyPage() {
                 7. Cookies and analytics
               </h2>
               <p className="mb-4 leading-relaxed text-[var(--ink-muted)]">
-                The site may use cookies and similar technologies for basic operation and to
-                understand traffic. We use Google Analytics to measure visits, pages viewed, and
-                related usage statistics. Google may process this data under its own terms.
+                We use two services to understand how the site is used: Vercel Web Analytics and Google
+                Analytics. They tell us things like which pages are viewed, the type of device and
+                browser, and the approximate location of visits. Your browser contacts Google when
+                you load a page, so Google receives technical data such as your IP address and may
+                process it under its own terms.
               </p>
               <p className="leading-relaxed text-[var(--ink-muted)]">
-                You can control cookies in your browser. Blocking some cookies may affect how
-                parts of the site work. Where required by law, we will adjust cookie practices to
-                match consent requirements.
+                We have set Google Analytics not to store analytics or advertising cookies, and Vercel
+                Web Analytics works without cookies. If that changes, we will update this policy and
+                ask for your consent where the law requires it. You can also block or delete cookies
+                in your browser.
               </p>
             </section>
 
@@ -176,7 +179,8 @@ export default function PrivacyPage() {
                 remain responsible for the information we entrust to them.
               </p>
               <p className="leading-relaxed text-[var(--ink-muted)]">
-                Typical categories: website hosting, email delivery, and Google Analytics.
+                Typical categories: website hosting and analytics (Vercel), analytics
+                (Google), and email.
               </p>
             </section>
 
@@ -203,7 +207,7 @@ export default function PrivacyPage() {
               </h2>
               <p className="leading-relaxed text-[var(--ink-muted)]">
                 We keep personal information only as long as needed for the purposes above, or
-                longer when the law requires it. Contact form submissions and related
+                longer when the law requires it. Messages you send us and related
                 correspondence are typically kept for up to three years after the last meaningful
                 contact, then deleted or anonymised, unless a longer period is needed for a live
                 project, dispute, or legal obligation.

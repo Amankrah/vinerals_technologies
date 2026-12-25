@@ -24,7 +24,7 @@ const FOOD_SYSTEMS_FAQS = [
   },
   {
     question: 'Do you work with small farms or only large food processors?',
-    answer: 'We work with food system organizations of all sizes - from individual farms and farmer cooperatives to food processors and distributors. We set no minimum price and can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.',
+    answer: 'We can work with food system organizations of all sizes - from individual farms and farmer cooperatives to food processors and distributors. We set no minimum price and can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.',
   },
   {
     question: 'Can you integrate with IoT sensors for temperature and humidity monitoring?',
@@ -138,10 +138,10 @@ export default function FoodSystemsPage() {
                 or trust.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
-                We’re building the software to fix that. Our team has worked with organic farms,
-                food hubs, community kitchens, and sustainable distributors. Seasonality, perishability,
-                and the moving parts of an agricultural supply chain aren’t edge cases for us, they’re
-                the work.
+                We’re building the software to fix that. One of our founders ran a food-processing
+                business in Ghana, and another built food systems platforms at McGill’s SASEL Lab.
+                Seasonality, perishability, and the moving parts of an agricultural supply chain
+                aren’t edge cases for us, they’re the work.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
                 <strong>Technology should help small-scale food producers thrive.</strong> Not just
@@ -317,7 +317,7 @@ export default function FoodSystemsPage() {
                   We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
-                  <strong>The food systems projects we see most often.</strong> Traceability systems, farm management platforms, regional marketplaces, and supply chain coordination tools. Built for the realities of food producers, not for a generic SaaS pitch.
+                  <strong>Food systems projects we can take on.</strong> Traceability systems, farm management platforms, regional marketplaces, and supply chain coordination tools. Built for the realities of food producers, not for a generic SaaS pitch.
                 </p>
                 <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
                   Book a consultation. We reply within 24 hours, and the first conversation has no fee.

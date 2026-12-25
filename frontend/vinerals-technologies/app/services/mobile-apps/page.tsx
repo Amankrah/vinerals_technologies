@@ -180,7 +180,7 @@ export default function MobileAppsPage() {
 
         <Section background="gray" paddingY="lg">
           <div className="max-w-3xl mx-auto">
-            <h2 className="section-headline mb-6 text-center">Features we build often</h2>
+            <h2 className="section-headline mb-6 text-center">Features we can build</h2>
             <div className="bg-white rounded-xl p-8 shadow-md">
               <div className="grid md:grid-cols-2 gap-4 text-sm text-gray-700">
                 <div className="flex items-start gap-2">
