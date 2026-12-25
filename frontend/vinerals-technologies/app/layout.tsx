@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Spectral, DM_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
-import GoogleAnalytics from "@/components/analytics/GoogleAnalytics";
 import MotionPreference from "@/components/ui/MotionPreference";
 import "./globals.css";
 
@@ -110,7 +109,6 @@ export default function RootLayout({
         <a href="#main" className="skip-link">
           Skip to content
         </a>
-        <GoogleAnalytics />
         <MotionPreference>{children}</MotionPreference>
         <Analytics />
       </body>

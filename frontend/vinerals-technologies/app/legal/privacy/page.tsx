@@ -156,17 +156,14 @@ export default function PrivacyPage() {
                 7. Cookies and analytics
               </h2>
               <p className="mb-4 leading-relaxed text-[var(--ink-muted)]">
-                We use two services to understand how the site is used: Vercel Web Analytics and Google
-                Analytics. They tell us things like which pages are viewed, the type of device and
-                browser, and the approximate location of visits. Your browser contacts Google when
-                you load a page, so Google receives technical data such as your IP address and may
-                process it under its own terms.
+                We use one service to understand how the site is used: Vercel Web Analytics. It tells us
+                things like which pages are viewed, the type of device and browser, and the approximate
+                location of visits.
               </p>
               <p className="leading-relaxed text-[var(--ink-muted)]">
-                We have set Google Analytics not to store analytics or advertising cookies, and Vercel
-                Web Analytics works without cookies. If that changes, we will update this policy and
-                ask for your consent where the law requires it. You can also block or delete cookies
-                in your browser.
+                It works without cookies, and we do not set analytics or advertising cookies. If that
+                changes, we will update this policy and ask for your consent where the law requires it.
+                You can also block or delete cookies in your browser.
               </p>
             </section>
 
@@ -181,8 +178,7 @@ export default function PrivacyPage() {
                 remain responsible for the information we entrust to them.
               </p>
               <p className="leading-relaxed text-[var(--ink-muted)]">
-                Typical categories: website hosting and analytics (Vercel), analytics
-                (Google), and email.
+                Typical categories: website hosting and analytics (Vercel), and email.
               </p>
             </section>
 
@@ -274,8 +270,8 @@ export default function PrivacyPage() {
               </p>
               <p className="mt-4 leading-relaxed text-[var(--ink-muted)]">
                 <strong className="text-[var(--ink)]">December 25, 2026:</strong> we named the person
-                responsible for personal information, named both analytics services and how they use
-                cookies, removed references to a contact form the site does not have, and set out
+                responsible for personal information, removed Google Analytics, explained the analytics
+                we still use, removed references to a contact form the site does not have, and set out
                 your rights and our 30-day reply more fully.
               </p>
             </section>
