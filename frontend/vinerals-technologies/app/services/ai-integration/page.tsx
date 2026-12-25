@@ -10,7 +10,7 @@ import StructuredData, { createServiceSchema } from '@/components/shared/Structu
 import { Brain, AlertCircle } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'AI Integration for Small Business | Practical AI Solutions | Vinerals Technologies',
+  title: 'AI Integration for Small Business | Practical AI Solutions',
   description: 'Implement AI in your business without the hype. Automation, analytics, LLM integration, and machine learning pointed at real jobs, with measurable ROI.',
   alternates: {
     canonical: 'https://vineralstechnologies.com/services/ai-integration',

@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   return {
-    title: `${article.title} | Resources | Vinerals Technologies`,
+    title: `${article.title} | Resources`,
     description: article.description,
     openGraph: {
       title: article.title,

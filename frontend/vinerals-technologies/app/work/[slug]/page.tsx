@@ -36,6 +36,15 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: `${project.title} | Work | Vinerals Technologies`,
     description: project.description,
+    openGraph: {
+      title: project.title,
+      description: project.description,
+      type: 'article',
+      url: `https://vineralstechnologies.com/work/${project.slug}`,
+    },
+    alternates: {
+      canonical: `https://vineralstechnologies.com/work/${project.slug}`,
+    },
   };
 }
 

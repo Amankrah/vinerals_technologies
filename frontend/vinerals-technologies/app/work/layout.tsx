@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Our Work | Software Made by Hand | Vinerals Technologies',
+  title: 'Our Work | Software Made by Hand',
   description:
     'Platforms built at McGill’s SASEL Lab by founder and CTO Emmanuel Amankrah Kwofie: EcoDish365, ProteinProcessIO, SoyaFlow, FSFI Rwanda, and more. Partners across Canada, Europe, and Africa.',
   keywords: [

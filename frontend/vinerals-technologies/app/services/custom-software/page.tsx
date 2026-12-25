@@ -10,7 +10,7 @@ import StructuredData, { createServiceSchema, createBreadcrumbSchema } from '@/c
 import { Code2 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Custom Software Development Montreal | Vinerals Technologies',
+  title: 'Custom Software Development Montreal',
   description: 'Bespoke web applications and business software made by hand for your exact needs. Full-stack development, full code ownership. Montréal-based, serving Canada.',
   alternates: {
     canonical: 'https://vineralstechnologies.com/services/custom-software',

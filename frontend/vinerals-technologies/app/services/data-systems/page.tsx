@@ -10,7 +10,7 @@ import StructuredData, { createServiceSchema } from '@/components/shared/Structu
 import { Database } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Data Systems & Analytics | Business Intelligence | Vinerals Technologies',
+  title: 'Data Systems & Analytics | Business Intelligence',
   description: 'Databases, ETL pipelines, and dashboards that turn scattered records into numbers your team can trust. Built for SMEs.',
   alternates: {
     canonical: 'https://vineralstechnologies.com/services/data-systems',

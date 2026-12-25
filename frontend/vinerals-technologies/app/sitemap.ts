@@ -183,12 +183,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // Dynamic project pages
-  const projectPages: MetadataRoute.Sitemap = projects.map((project) => ({
-    url: `${baseUrl}/work/${project.slug}`,
-    lastModified: currentDate,
-    changeFrequency: 'monthly' as const,
-    priority: 0.7,
-  }));
+  // Same filter as generateStaticParams in app/work/[slug]: in-development projects have no case study page.
+  const projectPages: MetadataRoute.Sitemap = projects
+    .filter((project) => project.status !== 'in-development')
+    .map((project) => ({
+      url: `${baseUrl}/work/${project.slug}`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    }));
 
   return [...staticPages, ...blogPages, ...projectPages];
 }

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Partners | Funders, Government & Consortiums | Vinerals Technologies',
+  title: 'Partners | Funders, Government & Consortiums',
   description:
     'Partner with Vinerals Technologies, a Montréal solidarity cooperative. Pages for funders, government agencies, and industry consortiums across Québec and Canada.',
   keywords: [
