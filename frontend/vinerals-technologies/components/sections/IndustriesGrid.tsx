@@ -23,7 +23,7 @@ const IndustriesGrid = ({
   eyebrow = 'III · Les secteurs',
   title = (
     <>
-      Sectors we know <em>by heart.</em>
+      Sectors we <em>build for.</em>
     </>
   ),
   description = "Four sectors we build for, each with its own regulations, data shapes, and constraints.",
