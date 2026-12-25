@@ -143,8 +143,8 @@ const article: ArticleText = {
                 body: 'Noms, courriels, renseignements de santé, dossiers d’employés, inscriptions des enfants de vos clients à un camp. Nommez-les explicitement.',
               },
               {
-                title: 'Avez-vous un fondement légal pour les utiliser à cette fin?',
-                body: 'Consentement, contrat, intérêt légitime. « Nous avons toujours eu ces données » ne veut pas dire « nous pouvons les donner à un modèle pour cette nouvelle tâche ».',
+                title: 'Avez-vous le droit de les utiliser à cette fin?',
+                body: 'Au Québec, vous ne pouvez utiliser un renseignement personnel qu’aux fins pour lesquelles vous l’avez recueilli, à moins que la personne y consente ou qu’une des quelques exceptions prévues par la loi s’applique. « Nous avons toujours eu ces données » ne veut pas dire « nous pouvons les donner à un modèle pour cette nouvelle tâche ».',
               },
               {
                 title: 'Où le traitement aura-t-il lieu?',

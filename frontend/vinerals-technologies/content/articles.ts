@@ -2128,8 +2128,8 @@ export const articles: Article[] = [
                   body: 'Names, emails, health information, employee records, customer children’s camp registrations. Name it explicitly.',
                 },
                 {
-                  title: 'Do you have a lawful basis to use it for this purpose?',
-                  body: 'Consent, contract, legitimate interest. “We always had this data” is not the same as “we can feed it to a model for this new task.”',
+                  title: 'Are you allowed to use it for this purpose?',
+                  body: 'In Québec, you can use personal information only for the purpose you collected it for, unless the person consents or one of the few exceptions in the law applies. “We always had this data” is not the same as “we can feed it to a model for this new task.”',
                 },
                 {
                   title: 'Where will processing happen?',
