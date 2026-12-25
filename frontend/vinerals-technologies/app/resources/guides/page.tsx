@@ -7,7 +7,7 @@ import ServiceHero from '@/components/sections/ServiceHero';
 import Button from '@/components/ui/Button';
 import CTA from '@/components/sections/CTA';
 import { SITE_CONFIG } from '@/lib/constants';
-import { FileText, Mail, ArrowLeft } from 'lucide-react';
+import { Mail, ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
@@ -18,10 +18,8 @@ export default function GuidesPage() {
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
-          badge="Step-by-Step Guides"
-          title="Coming Soon"
-          description="Comprehensive guides walking you through planning, implementing, and maintaining custom software and AI solutions for your organization."
-          icon={<FileText className="w-16 h-16" />}
+          title="Our guides are not ready yet"
+          description="We are planning guides to scoping, building, and maintaining custom software and AI. Until then, our published notes cover much of the same ground."
         />
 
         {/* Coming Soon Content */}
@@ -31,30 +29,25 @@ export default function GuidesPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-4xl mx-auto"
+            className="max-w-4xl"
           >
             <Link
               href="/resources"
-              className="inline-flex items-center gap-2 text-primary-700 hover:text-primary-800 font-semibold mb-8"
+              className="inline-flex items-center gap-2 text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-primary-800 font-semibold mb-8"
             >
               <ArrowLeft className="w-4 h-4" />
               Back to Resources
             </Link>
 
-            <motion.div variants={staggerContainer} className="text-center mb-12">
+            <motion.div variants={staggerContainer} className="mb-10">
               <motion.h2 variants={fadeInUp} className="section-headline mb-6">
-                Guides Coming Soon
+                What the guides will cover
               </motion.h2>
-              <motion.p variants={fadeInUp} className="text-xl text-gray-700 leading-relaxed">
-                We are creating comprehensive, actionable guides to help you successfully plan and
-                implement technology projects in your organization.
-              </motion.p>
+              
             </motion.div>
 
-            <motion.div variants={staggerContainer} className="bg-gray-50 rounded-xl p-8">
-              <motion.h3 variants={fadeInUp} className="text-2xl font-bold text-gray-900 mb-6 text-center">
-                What to Expect
-              </motion.h3>
+            <motion.div variants={staggerContainer} >
+              
               <motion.div variants={staggerContainer} className="space-y-4 text-gray-700">
                 <motion.div variants={fadeInUp} className="flex items-start gap-3">
                   <span className="text-secondary-600 mt-1 text-xl">✓</span>
@@ -103,21 +96,20 @@ export default function GuidesPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-3xl mx-auto text-center"
+            className="max-w-3xl"
           >
-            <motion.h2 variants={fadeInUp} className="text-2xl font-bold text-gray-900 mb-3">
-              Need Help Now?
+            <motion.h2 variants={fadeInUp} className="mb-3 font-display text-3xl leading-tight text-[var(--ink)]">
+              Need help now?
             </motion.h2>
             <motion.p variants={fadeInUp} className="text-gray-700 mb-6">
-              While we're working on these guides, we're available to help you directly with your
-              custom software or AI project.
+              You can ask us about your project directly. The first conversation has no fee.
             </motion.p>
             <motion.div variants={fadeInUp}>
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center px-6 py-3 bg-primary-700 text-white rounded-lg font-semibold hover:bg-primary-800 transition-colors"
+                className="inline-flex items-center justify-center px-6 py-3 bg-primary-700 text-white font-medium hover:bg-primary-800 transition-colors"
               >
-                Talk to an Expert
+                Book a consultation
               </Link>
             </motion.div>
           </motion.div>
@@ -125,7 +117,7 @@ export default function GuidesPage() {
 
         {/* There is no mailing list, so this is an ordinary email. */}
         <Section background="primary" paddingY="md">
-          <div className="mx-auto max-w-3xl text-center">
+          <div className="max-w-3xl">
             <h2 className="mb-4 font-display text-3xl text-white md:text-4xl">
               Read this in the meantime
             </h2>
@@ -133,7 +125,7 @@ export default function GuidesPage() {
               Our published notes cover cost, scoping, AI, and choosing a developer. If you want a
               guide on something else, email us and say what you are stuck on.
             </p>
-            <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center">
               <Button href="/resources" size="lg" variant="accent">
                 Read the notes
               </Button>

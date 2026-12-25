@@ -46,7 +46,7 @@ const TEXT: Record<Locale, PanelText> = {
     },
     booking:
       'Les rendez-vous se prennent par courriel. Envoyez-nous quelques lignes, et nous répondons dans les 24 heures pour fixer un moment.',
-    open: 'Ouvrir dans mon courriel',
+    open: 'Ouvrir dans ma messagerie',
     copy: 'Copier le message',
     webmail:
       'Pas d’application de courriel, ou vous utilisez Gmail ou Outlook dans un navigateur? Copiez le message et collez-le là.',
@@ -65,12 +65,12 @@ const linkClassName =
  * cover people whose browser opens no mail app.
  */
 export default function ContactPanel({ topic }: { topic: ContactTopic }) {
-  const text = TEXT[useLocale()];
   const [copyState, setCopyState] = useState<CopyState>('idle');
+  const text = TEXT[useLocale()];
 
-  const copy = async (content: string, copied: 'message' | 'address') => {
+  const copy = async (value: string, copied: 'message' | 'address') => {
     try {
-      await navigator.clipboard.writeText(content);
+      await navigator.clipboard.writeText(value);
       setCopyState(copied);
     } catch {
       setCopyState('failed');
@@ -80,7 +80,7 @@ export default function ContactPanel({ topic }: { topic: ContactTopic }) {
   const [mailbox, domain] = SITE_CONFIG.email.split('@');
 
   return (
-    <div className="mb-12 border border-gray-400/45 bg-[var(--paper)] p-6 shadow-paper sm:p-8 md:p-12">
+    <div className="mb-12 border border-gray-400/45 bg-[var(--paper)] p-6 sm:p-8 md:p-12">
       <h2 className="mb-4 font-display text-3xl leading-tight text-[var(--ink)]">
         {topic.heading}
       </h2>
@@ -88,10 +88,7 @@ export default function ContactPanel({ topic }: { topic: ContactTopic }) {
 
       <ul className="mb-6 space-y-3 border-y border-gray-400/40 py-6 text-[var(--ink)]">
         {topic.prompts.map((prompt) => (
-          <li key={prompt} className="flex items-start gap-3 leading-relaxed">
-            <span className="text-secondary-600" aria-hidden>
-              ·
-            </span>
+          <li key={prompt} className="ml-5 list-disc pl-1 marker:text-secondary-600 leading-relaxed">
             <span>{prompt.replace(/\s*:$/, '')}</span>
           </li>
         ))}
@@ -104,14 +101,14 @@ export default function ContactPanel({ topic }: { topic: ContactTopic }) {
       <div className="flex flex-col gap-3 sm:flex-row">
         <a
           href={buildMailto(SITE_CONFIG.email, topic)}
-          className="inline-flex items-center justify-center border border-primary-800 bg-primary-700 px-6 py-3 font-mono text-[0.8rem] uppercase tracking-[0.18em] text-[var(--cream)] transition-colors hover:bg-primary-800"
+          className="inline-flex items-center justify-center border border-primary-800 bg-primary-700 px-6 py-3 text-lg font-medium text-[var(--cream)] transition-colors hover:bg-primary-800"
         >
           {text.open}
         </a>
         <button
           type="button"
           onClick={() => copy(buildMessage(topic), 'message')}
-          className="inline-flex items-center justify-center border border-primary-700 px-6 py-3 font-mono text-[0.8rem] uppercase tracking-[0.18em] text-primary-700 transition-colors hover:bg-primary-700 hover:text-[var(--cream)]"
+          className="inline-flex items-center justify-center border border-primary-700 px-6 py-3 text-lg font-medium text-primary-700 transition-colors hover:bg-primary-700 hover:text-[var(--cream)]"
         >
           {text.copy}
         </button>
@@ -135,7 +132,7 @@ export default function ContactPanel({ topic }: { topic: ContactTopic }) {
             <button
               type="button"
               onClick={() => copy(SITE_CONFIG.email, 'address')}
-              className={`py-1 text-sm ${linkClassName}`}
+              className={`py-1 text-[0.95rem] ${linkClassName}`}
             >
               {text.copyAddress}
             </button>

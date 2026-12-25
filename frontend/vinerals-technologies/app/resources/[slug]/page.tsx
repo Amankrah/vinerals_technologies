@@ -9,7 +9,7 @@ import StructuredData, {
   createBreadcrumbSchema,
 } from '@/components/shared/StructuredData';
 import { getArticleBySlug, getPublishedArticles } from '@/content/articles';
-import { ArrowLeft, ArrowUpRight } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -99,18 +99,18 @@ export default async function ResourceArticlePage({ params }: PageProps) {
           <article className="mx-auto max-w-3xl">
             <Link
               href="/resources"
-              className="mb-10 inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 transition-colors hover:text-secondary-600"
+              className="mb-10 inline-flex items-center gap-2 text-[0.95rem] text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 transition-colors hover:text-secondary-600"
             >
               <ArrowLeft className="h-4 w-4" />
               Back to resources
             </Link>
 
-            <div className="mb-6 flex flex-wrap items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-[var(--ink-soft)]">
+            <div className="mb-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-[0.95rem] text-[var(--ink-soft)]">
               <span className="border border-gray-400/50 px-2.5 py-1 text-secondary-600">
                 {article.category}
               </span>
               <span>{article.readTime}</span>
-              <span aria-hidden>·</span>
+              
               <time dateTime={article.publishedDate}>
                 {new Date(article.publishedDate).toLocaleDateString('en-CA', {
                   year: 'numeric',
@@ -126,12 +126,8 @@ export default async function ResourceArticlePage({ params }: PageProps) {
 
             <p className="lead-text mb-4 max-w-[52ch]">{article.excerpt}</p>
 
-            <p className="mb-10 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-[var(--ink-faint)]">
-              {article.author.name}
-              <span className="mx-2" aria-hidden>
-                ·
-              </span>
-              {article.author.role}
+            <p className="mb-10 text-[0.95rem] text-[var(--ink-faint)]">
+              {article.author.name}, {article.author.role}
             </p>
 
             <div className="relative mb-12 aspect-[16/9] overflow-hidden border border-gray-400/40 bg-[var(--cream-deep)]">
@@ -202,10 +198,9 @@ export default async function ResourceArticlePage({ params }: PageProps) {
             <div className="mt-12">
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 hover:text-secondary-600"
+                className="inline-flex items-center gap-2 text-[0.95rem] text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
               >
                 Book a consultation
-                <ArrowUpRight className="h-4 w-4" />
               </Link>
             </div>
           </article>
@@ -214,7 +209,7 @@ export default async function ResourceArticlePage({ params }: PageProps) {
         {others.length > 0 && (
           <Section background="gray" paddingY="lg">
             <div className="mx-auto max-w-3xl">
-              <span className="eyebrow mb-6 block">More notes</span>
+              <h2 className="mb-6 font-display text-3xl text-[var(--ink)]">More notes</h2>
               <ul className="space-y-0 border border-gray-400/40">
                 {others.map((other, index) => (
                   <li
@@ -237,7 +232,7 @@ export default async function ResourceArticlePage({ params }: PageProps) {
                         />
                       </div>
                       <div>
-                        <span className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600">
+                        <span className="text-[0.95rem] text-secondary-600">
                           {other.category}
                         </span>
                         <span className="mt-2 block font-display text-xl text-[var(--ink)] transition-colors group-hover:text-primary-700">

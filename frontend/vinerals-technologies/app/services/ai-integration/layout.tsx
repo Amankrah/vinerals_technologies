@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'AI Integration Services Montreal | Machine Learning for SMEs',
-  description: 'Practical AI and machine learning integration for businesses. Document processing, chatbots, automation, and predictive analytics with real ROI. Serving Montreal, Quebec, and all of Canada.',
+  description: 'Practical AI and machine learning integration for businesses. Document processing, chatbots, automation, and predictive analytics. Serving Montreal, Quebec, and all of Canada.',
   keywords: [
     'ai integration montreal',
     'machine learning services',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'AI Integration Services | Vinerals Technologies',
-    description: 'Practical AI and machine learning integration for businesses. Document processing, chatbots, automation with real ROI.',
+    description: 'Practical AI and machine learning integration for businesses. Document processing, chatbots, automation, and predictive analytics.',
     images: ['https://vineralstechnologies.com/og-ai-integration.jpg'],
   },
   alternates: {

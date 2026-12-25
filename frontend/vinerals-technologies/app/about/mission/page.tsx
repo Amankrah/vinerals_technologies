@@ -3,50 +3,50 @@
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Section from '@/components/ui/Section';
-import MissionHero from '@/components/sections/MissionHero';
+import ServiceHero from '@/components/sections/ServiceHero';
 import CTA from '@/components/sections/CTA';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 
 const WALLS = [
   {
-    title: 'The knowledge gap.',
-    body: 'AI is everywhere. What actually fits your business is a much shorter list. Without someone technical in your corner, with no sales quota, sorting real from hype is nearly impossible.',
+    title: 'Knowledge',
+    body: 'AI is everywhere. What actually fits your business is a much shorter list. Without a technical adviser who has nothing to sell you, it is hard to know what belongs on it.',
   },
   {
-    title: 'The cost reality.',
-    body: 'Quality custom software costs real money. Agencies are not overcharging; that is what good engineering takes. For most growing businesses, the cheque just is not there.',
+    title: 'Cost',
+    body: 'Good custom software is expensive. Agencies are not overcharging, because that is what the work takes. Most growing businesses do not have that budget.',
   },
   {
-    title: 'The expertise gap.',
-    body: 'Senior developers work at funded startups and enterprise shops. SMEs end up with juniors learning on their dime, or offshore teams who never quite get the context. Both leave scar tissue.',
+    title: 'Expertise',
+    body: 'Senior developers work at funded startups and enterprise shops. SMEs end up with juniors who are still learning, or offshore teams who never quite get the context.',
   },
 ] as const;
 
 const VALUES = [
   {
-    title: 'Craft first.',
-    body: 'Senior engineering shaped around how you work. Not a rented platform. Not a template with your logo.',
+    title: 'Quality first',
+    body: 'Senior developers shape each system around how you work, rather than adapting a template or a rented platform.',
   },
   {
-    title: 'Radical transparency.',
-    body: 'No hidden fees, no scope-creep surprises, no vendor lock-in. Plain-language trade-offs. You own what we build for you once it is paid for.',
+    title: 'Transparency',
+    body: 'We explain trade-offs in plain language and charge no hidden fees. You own what we build for you once it is paid for.',
   },
   {
-    title: 'A real partnership.',
-    body: 'Honest counsel even when it costs us revenue. We walk away from bad fits and build relationships, not just tickets.',
+    title: 'Advice before revenue',
+    body: 'We tell you what we think even when it costs us the work, and we walk away from bad fits.',
   },
   {
-    title: 'Always learning.',
-    body: 'We refine the process between projects and bring better tools to the next engagement, without consultant theatre.',
+    title: 'Always learning',
+    body: 'We refine the process between projects and bring better tools to the next one.',
   },
   {
-    title: 'Impact over invoice.',
+    title: 'Impact over invoice',
     body: 'Success is time saved, costs cut, and communities better served. If a project will not move that needle, we say so before you sign.',
   },
   {
-    title: 'Social economy, for real.',
-    body: 'As a solidarity cooperative we prioritise mission-driven clients and contribute back to the ecosystem that makes the craft possible.',
+    title: 'Part of the social economy',
+    body: 'As a solidarity cooperative we prioritise mission-driven clients and contribute back to the ecosystem that supports us.',
   },
 ] as const;
 
@@ -56,11 +56,7 @@ const GOALS = [
     title: 'SMEs unlocked',
     body: 'Small and mid-sized businesses with serious software in their hands by 2027.',
   },
-  {
-    value: 'Craft',
-    title: 'Without dilution',
-    body: 'Senior-shop standards, structured so growing businesses can say yes without cutting the work.',
-  },
+  
   {
     value: '10+',
     title: 'Quality jobs',
@@ -75,23 +71,23 @@ const GOALS = [
 
 const MEASURES = [
   {
-    title: 'Client impact.',
+    title: 'Client impact',
     body: 'Time saved, costs cut, revenue lifted, communities better served by the software we shipped.',
   },
   {
-    title: 'Reach with quality.',
-    body: 'How many SMEs and mission-driven organisations got real, owned software, not a compromise stack.',
+    title: 'Reach with quality',
+    body: 'How many SMEs and mission-driven organisations have software that they own.',
   },
   {
-    title: 'Terms that hold.',
-    body: 'Engagements phased to fit the budget you have, so craft stays intact.',
+    title: 'Terms that hold',
+    body: 'Whether projects were phased to fit the budget the client had.',
   },
   {
-    title: 'Worker wellbeing.',
+    title: 'Worker wellbeing',
     body: 'Fair wages, sustainable workload, room to learn, and democratic governance that shows up in decisions.',
   },
   {
-    title: 'Ecosystem contribution.',
+    title: 'Ecosystem contribution',
     body: 'Partnerships with other co-ops, support for local social economy work, knowledge passed forward.',
   },
 ] as const;
@@ -101,11 +97,9 @@ export default function MissionPage() {
     <>
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
-        <MissionHero
-          badge="Our Mission & Values"
-          title="Craft without compromise."
-          highlightedWord="without compromise"
-          description="Senior engineering for growing businesses. Owned code, honest counsel, terms you can plan around. Quality intact."
+        <ServiceHero
+          title="Senior software development, within reach of smaller businesses"
+          description="We phase projects to fit the budget you have, tell you when not to build, and hand over code that you own once it is paid for."
           image="/mission-atelier.jpg"
           imageAlt="Hands typing on a laptop at a wooden workshop desk"
           primaryCTA={{ label: 'Our values', href: '#core-values' }}
@@ -118,16 +112,9 @@ export default function MissionPage() {
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
-            className="mx-auto max-w-3xl"
+            className="max-w-3xl"
           >
-            <motion.div variants={fadeInUp} className="mb-6">
-              <span className="eyebrow">The point</span>
-            </motion.div>
-            <motion.h2 variants={fadeInUp} className="section-headline mb-8">
-              Closing the gap
-              <br />
-              <em>without cutting corners.</em>
-            </motion.h2>
+            <motion.h2 variants={fadeInUp} className="section-headline mb-8">Why we do this</motion.h2>
             <motion.div
               variants={fadeInUp}
               className="border border-gray-400/45 bg-[var(--paper)] p-8 md:p-10"
@@ -138,24 +125,14 @@ export default function MissionPage() {
                 economy.
               </p>
               <p className="mb-6 leading-relaxed text-[var(--ink-muted)]">
-                <strong className="text-[var(--ink)]">The honest part.</strong> Good software
-                engineering costs what it costs. That is not a markup story; it is skilled
-                people, proper architecture, security, and testing. What is not honest is
-                pretending juniors or templates deliver the same thing.
+                Good software costs what it costs, because it takes skilled people, proper architecture, security, and testing. Juniors and templates do not deliver the same thing.
               </p>
-              <blockquote className="pullquote my-8">
-                We are not undercutting professionals. We are keeping the craft intact.
-              </blockquote>
+              
               <p className="mb-6 leading-relaxed text-[var(--ink-muted)]">
-                As a solidarity cooperative, we phase and structure engagements so growing businesses can say yes without diluting quality or
-                undercutting the people doing the work.
+                As a solidarity cooperative, we phase projects so that a growing business can afford them, without lowering the quality or underpaying the people doing the work.
               </p>
               <p className="leading-relaxed text-[var(--ink-muted)]">
-                The piece that often matters more than the budget?{' '}
-                <strong className="text-[var(--ink)]">
-                  We start by helping you understand what is actually possible
-                </strong>{' '}
-                with AI and modern software, before any code is written.
+                Before any code is written, we help you understand what is possible with AI and software. That often matters more than the budget.
               </p>
             </motion.div>
           </motion.div>
@@ -167,16 +144,9 @@ export default function MissionPage() {
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
-            className="mx-auto max-w-3xl"
+            className="max-w-3xl"
           >
-            <motion.div variants={fadeInUp} className="mb-6">
-              <span className="eyebrow">Vision</span>
-            </motion.div>
-            <motion.h2 variants={fadeInUp} className="section-headline mb-6">
-              The size of your business
-              <br />
-              <em>isn&apos;t the size of your software.</em>
-            </motion.h2>
+            <motion.h2 variants={fadeInUp} className="section-headline mb-6">What we want to make possible</motion.h2>
             <motion.p
               variants={fadeInUp}
               className="max-w-[52ch] leading-relaxed text-[var(--ink-muted)]"
@@ -197,29 +167,21 @@ export default function MissionPage() {
             className="grid items-start gap-x-10 gap-y-10 md:grid-cols-12"
           >
             <motion.div variants={fadeInUp} className="md:col-span-4">
-              <span className="eyebrow mb-6 block">Pourquoi</span>
-              <h2 className="section-headline max-w-[14ch]">
-                Why we
-                <br />
-                <em>exist.</em>
-              </h2>
+              <h2 className="section-headline max-w-[14ch]">What gets in the way</h2>
               <p className="lead-text mt-6 max-w-[32ch]">
-                Three walls SMEs keep hitting, and why off-the-shelf and offshore rarely clear them.
+                Three things stop small businesses, and neither off-the-shelf nor offshore software usually solves them.
               </p>
             </motion.div>
-            <motion.ol
+            <motion.ul
               variants={staggerContainer}
               className="space-y-8 md:col-span-7 md:col-start-6"
             >
-              {WALLS.map((wall, i) => (
+              {WALLS.map((wall) => (
                 <motion.li
                   key={wall.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
+                  className="border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
-                  <span className="numeral text-xl">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
                   <div>
                     <h3 className="mb-2 font-display text-xl text-[var(--ink)]">{wall.title}</h3>
                     <p className="max-w-[48ch] leading-relaxed text-[var(--ink-muted)]">
@@ -228,7 +190,7 @@ export default function MissionPage() {
                   </div>
                 </motion.li>
               ))}
-            </motion.ol>
+            </motion.ul>
           </motion.div>
 
           <motion.div
@@ -236,13 +198,13 @@ export default function MissionPage() {
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
-            className="mx-auto mt-14 max-w-3xl border border-gray-400/45 bg-[var(--paper)] p-8 md:p-10"
+            className="mt-14 max-w-3xl border border-gray-400/45 bg-[var(--paper)] p-8 md:p-10"
           >
             <motion.h3
               variants={fadeInUp}
               className="mb-4 font-display text-2xl text-[var(--ink)]"
             >
-              Our model isn&apos;t a discount shop.
+              Why this is not a discount
             </motion.h3>
             <motion.p
               variants={fadeInUp}
@@ -250,9 +212,7 @@ export default function MissionPage() {
             >
               Established Montréal shops do excellent work at mid-market rates. Offshore trades
               quality and context for a lower invoice. SaaS forces compromises that rarely fit the
-              actual work. We sit in a different place: a solidarity cooperative that keeps craft
-              intact and structures terms so
-              growing businesses can still say yes.
+              actual work. As a solidarity cooperative we keep the quality and change the terms, by phasing the work.
             </motion.p>
             <motion.blockquote variants={fadeInUp} className="pullquote">
               The organisations that need custom software the most can afford it the least.
@@ -267,13 +227,8 @@ export default function MissionPage() {
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
           >
-            <motion.div variants={fadeInUp} className="mx-auto mb-10 max-w-3xl md:mb-14">
-              <span className="eyebrow mb-6 block">Valeurs</span>
-              <h2 className="section-headline">
-                What we won&apos;t
-                <br />
-                <em>compromise.</em>
-              </h2>
+            <motion.div variants={fadeInUp} className="mb-10 max-w-3xl md:mb-14">
+              <h2 className="section-headline">Our values</h2>
             </motion.div>
 
             <motion.div
@@ -288,9 +243,6 @@ export default function MissionPage() {
                     index > 0 ? 'border-t border-gray-400/40' : ''
                   }`}
                 >
-                  <span className="numeral text-xl md:col-span-1">
-                    {String(index + 1).padStart(2, '0')}
-                  </span>
                   <h3 className="font-display text-xl text-[var(--ink)] md:col-span-4">
                     {value.title}
                   </h3>
@@ -311,12 +263,7 @@ export default function MissionPage() {
             variants={staggerContainer}
           >
             <motion.div variants={fadeInUp} className="mb-10 md:mb-14">
-              <span className="eyebrow mb-6 block">Horizon</span>
-              <h2 className="section-headline max-w-[16ch]">
-                Impact
-                <br />
-                <em>we&apos;re aiming for.</em>
-              </h2>
+              <h2 className="section-headline max-w-[16ch]">Our targets for 2027</h2>
             </motion.div>
 
             <motion.div
@@ -325,7 +272,7 @@ export default function MissionPage() {
             >
               {GOALS.map((goal) => (
                 <motion.div key={goal.title} variants={fadeInUp}>
-                  <div className="mb-3 font-display text-4xl italic leading-none text-primary-700 md:text-5xl">
+                  <div className="mb-3 font-display text-4xl leading-none text-primary-700 md:text-5xl">
                     {goal.value}
                   </div>
                   <h3 className="mb-2 font-display text-xl text-[var(--ink)]">{goal.title}</h3>
@@ -347,26 +294,17 @@ export default function MissionPage() {
             className="grid items-start gap-x-10 gap-y-10 md:grid-cols-12"
           >
             <motion.div variants={fadeInUp} className="md:col-span-4">
-              <span className="eyebrow mb-6 block">Mesure</span>
-              <h2 className="section-headline max-w-[12ch]">
-                How we
-                <br />
-                <em>measure.</em>
-              </h2>
+              <h2 className="section-headline max-w-[12ch]">How we measure our work</h2>
             </motion.div>
             <motion.ul
               variants={staggerContainer}
               className="space-y-8 md:col-span-7 md:col-start-6"
             >
-              {MEASURES.map((item, i) => (
+              {MEASURES.map((item) => (
                 <motion.li
                   key={item.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
-                  <span className="numeral text-xl">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
                   <div>
                     <h3 className="mb-2 font-display text-xl text-[var(--ink)]">{item.title}</h3>
                     <p className="max-w-[48ch] leading-relaxed text-[var(--ink-muted)]">

@@ -8,8 +8,8 @@ export type ArticleStatus = 'planned' | 'draft' | 'published';
 
 export type ArticleCluster =
   | 'Decisions'
-  | 'Craft & ownership'
-  | 'AI honesty'
+  | 'Owning your code'
+  | 'Using AI'
   | 'Sector'
   | 'Working together';
 
@@ -77,7 +77,7 @@ export const RESOURCES_SLATE: PlannedArticle[] = [
   {
     id: 'ai-or-better-software',
     number: '03',
-    cluster: 'AI honesty',
+    cluster: 'Using AI',
     title: 'Do you need AI, or better software?',
     workingSlug: 'do-you-need-ai-or-better-software',
     job: 'Kill AI theatre; redirect energy to the real bottleneck.',
@@ -97,7 +97,7 @@ export const RESOURCES_SLATE: PlannedArticle[] = [
   {
     id: 'you-own-the-code',
     number: '04',
-    cluster: 'Craft & ownership',
+    cluster: 'Owning your code',
     title: 'What “you own the code” actually means',
     workingSlug: 'what-you-own-the-code-actually-means',
     job: 'Make IP, credentials, docs, and exit rights concrete — not marketing language.',
@@ -137,7 +137,7 @@ export const RESOURCES_SLATE: PlannedArticle[] = [
   {
     id: 'mvp-without-corner',
     number: '06',
-    cluster: 'Craft & ownership',
+    cluster: 'Owning your code',
     title: 'Scoping an MVP without painting yourself into a corner',
     workingSlug: 'scoping-mvp-without-painting-into-corner',
     job: 'Show how to ship a first useful slice that still leaves room to grow.',
@@ -177,7 +177,7 @@ export const RESOURCES_SLATE: PlannedArticle[] = [
   {
     id: 'data-ready-for-ai',
     number: '08',
-    cluster: 'AI honesty',
+    cluster: 'Using AI',
     title: 'Is your data ready for AI? A pre-flight checklist',
     workingSlug: 'is-your-data-ready-for-ai-checklist',
     job: 'Give a concrete pre-flight before anyone buys models or hype retainers.',
@@ -217,7 +217,7 @@ export const RESOURCES_SLATE: PlannedArticle[] = [
   {
     id: 'when-not-to-build',
     number: '10',
-    cluster: 'Craft & ownership',
+    cluster: 'Owning your code',
     title: 'When we will tell you not to build custom',
     workingSlug: 'when-not-to-build-custom-software',
     job: 'Prove craft includes refusal — builds trust and filters bad fits.',

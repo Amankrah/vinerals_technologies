@@ -1,5 +1,4 @@
 import type { ReactNode } from 'react';
-import { AlertCircle, Brain, Code2, Database, Smartphone } from 'lucide-react';
 import Section from '@/components/ui/Section';
 
 /** French version of the four service pages under app/services. Same order, same facts. */
@@ -9,7 +8,6 @@ export interface FrenchService {
   name: string;
   title: string;
   lead: string;
-  icon: ReactNode;
   intro: ReactNode;
   offer: string[];
   tools: string[];
@@ -18,45 +16,47 @@ export interface FrenchService {
   middle?: ReactNode;
   steps: { title: string; subtitle: string; description: string }[];
   engagement: ReactNode;
-  /** Section after the engagement box. */
+  /** Section after the engagement models. */
   ending?: ReactNode;
 }
 
-const Title = ({ children }: { children: ReactNode }) => (
-  <h2 className="section-headline mb-6 text-center">{children}</h2>
+const blockClassName = 'border-t border-[var(--ink-hairline)] pt-5';
+
+const BlockTitle = ({ children }: { children: ReactNode }) => (
+  <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">{children}</h3>
 );
 
 const Card = ({ title, body, note }: { title: string; body: string; note: string }) => (
-  <div className="bg-white rounded-lg p-6 shadow-md">
-    <h3 className="font-bold text-gray-900 mb-2">{title}</h3>
-    <p className="text-gray-700 text-sm mb-3">{body}</p>
-    <p className="text-sm text-secondary-700 font-medium">{note}</p>
+  <div className={blockClassName}>
+    <BlockTitle>{title}</BlockTitle>
+    <p className="mb-3 leading-relaxed text-[var(--ink-muted)]">{body}</p>
+    <p className="text-[0.95rem] text-secondary-700">{note}</p>
   </div>
 );
 
+const Bullets = ({ items, className }: { items: string[]; className: string }) => (
+  <ul className={className}>
+    {items.map((item) => (
+      <li key={item} className="ml-5 list-disc marker:text-secondary-600">
+        {item}
+      </li>
+    ))}
+  </ul>
+);
+
 const Platform = ({ title, body, fits }: { title: string; body: string; fits: string[] }) => (
-  <div className="bg-white rounded-xl p-6 shadow-md">
-    <h3 className="font-bold text-gray-900 mb-3">{title}</h3>
-    <p className="text-sm text-gray-700 mb-4">{body}</p>
-    <div className="text-sm">
-      <div className="text-secondary-700 font-medium mb-1">Idéal pour :</div>
-      <ul className="text-gray-600 space-y-1 text-xs">
-        {fits.map((fit) => (
-          <li key={fit}>• {fit}</li>
-        ))}
-      </ul>
-    </div>
+  <div className={blockClassName}>
+    <BlockTitle>{title}</BlockTitle>
+    <p className="mb-4 leading-relaxed text-[var(--ink-muted)]">{body}</p>
+    <p className="mb-1 font-medium text-secondary-700">Convient bien pour :</p>
+    <Bullets items={fits} className="space-y-1 text-gray-600" />
   </div>
 );
 
 const Dashboard = ({ title, items }: { title: string; items: string[] }) => (
   <div className="border-t border-gray-400/60 pt-6">
-    <h3 className="font-bold text-gray-900 mb-3">{title}</h3>
-    <ul className="text-sm text-gray-700 space-y-2">
-      {items.map((item) => (
-        <li key={item}>• {item}</li>
-      ))}
-    </ul>
+    <BlockTitle>{title}</BlockTitle>
+    <Bullets items={items} className="space-y-2 leading-relaxed text-[var(--ink-muted)]" />
   </div>
 );
 
@@ -66,7 +66,7 @@ const MOBILE_FEATURES = [
   'Paiements (Stripe, Apple Pay, etc.)',
   'Synchronisation en temps réel et mode hors ligne',
   'Accès à la caméra, à la position et aux capteurs',
-  'Partage social et liens profonds',
+  'Partage sur les réseaux sociaux et liens profonds',
   'Statistiques d’utilisation et rapports de plantage',
   'Tableaux d’administration et gestion du contenu',
 ];
@@ -75,31 +75,30 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
   'custom-software': {
     metaTitle: 'Développement de logiciels sur mesure à Montréal',
     metaDescription:
-      'Applications Web et logiciels d’affaires conçus autour de votre façon de travailler. Le code vous appartient une fois payé. À Montréal, partout au Canada.',
+      'Applications Web et logiciels d’affaires conçus selon votre façon de travailler. Le code vous appartient une fois payé. À Montréal, partout au Canada.',
     name: 'Développement de logiciels sur mesure',
-    title: 'Un logiciel taillé sur votre façon de travailler.',
-    lead: 'Nous bâtissons le système dont votre processus a besoin, puis nous vous remettons les clés : code source, documentation et accès.',
-    icon: <Code2 className="w-16 h-16" />,
+    title: 'Des logiciels sur mesure, selon votre façon de travailler',
+    lead: 'Nous bâtissons le système dont votre processus a besoin, puis nous vous remettons le code source, la documentation et les accès.',
     intro: (
-      <div className="max-w-3xl mx-auto text-center mb-12">
+      <div className="max-w-5xl">
         <h2 className="section-headline mb-6">
           Pourquoi du sur-mesure, plutôt qu’un produit prêt à l’emploi?
         </h2>
-        <div className="space-y-4 text-left">
+        <div className="space-y-4">
           <p className="text-gray-700 leading-relaxed">
             Les outils prêts à l’emploi conviennent quand votre processus est standard. Sinon, vous
-            finissez par payer pour des détours, des licences de plus et des fonctions que vous
-            n’utilisez jamais.
+            finissez par payer pour des solutions de contournement, des licences de plus et des
+            fonctions que vous n’utilisez jamais.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            Le sur-mesure épouse le travail : un GRC qui suit votre façon de vendre, un inventaire
+            Un logiciel sur mesure suit le travail : un système de gestion de la relation client
+            (CRM) qui suit votre façon de vendre, un inventaire
             qui correspond à votre entrepôt, un portail client qui remplace le chiffrier dont votre
             équipe dépend encore.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            <strong>Ce que nous livrons vous appartient une fois payé.</strong> Code source,
-            documentation et accès dans vos propres comptes. Aucune plateforme entre vous et votre
-            système.
+            Le code vous appartient une fois payé. Le code source, la documentation et les accès se
+            trouvent dans vos comptes, sans plateforme à nous entre les deux.
           </p>
         </div>
       </div>
@@ -133,32 +132,31 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
         title: 'Découverte',
         subtitle: 'Sans frais',
         description:
-          'Nous parcourons le processus avec votre équipe, du début à la fin, et dessinons le système qui le règle. Vous y voyez plus clair, que vous reteniez nos services ou non.',
+          'Nous parcourons le processus avec votre équipe, du début à la fin, et décrivons le système qui convient. Vous y voyez plus clair, que vous reteniez nos services ou non.',
       },
       {
         title: 'Conception et planification',
         subtitle: 'Transparentes',
         description:
-          'Des maquettes, un devis technique et un échéancier avec ses jalons. Rien de caché, rien de remis à « on verra plus tard ».',
+          'Des maquettes, un devis technique et un échéancier avec ses jalons.',
       },
       {
         title: 'Développement',
         subtitle: 'Par étapes',
         description:
-          'Des cycles de deux semaines, avec une démonstration fonctionnelle à la fin de chacun. Vous voyez le logiciel, pas des diapositives.',
+          'Des cycles de deux semaines, avec une démonstration fonctionnelle à la fin de chacun.',
       },
       {
         title: 'Déploiement',
         subtitle: 'En continu',
         description:
-          'L’hébergement est en place, le lancement est fait, votre équipe est formée et la documentation est remise. Nous restons joignables pour les questions de la troisième semaine.',
+          'Nous mettons l’hébergement en place, lançons le logiciel, formons votre équipe et remettons la documentation. Nous restons joignables pour les questions des semaines suivantes.',
       },
     ],
     engagement: (
       <p>
-        <strong>Choisissez la formule qui convient.</strong> Un prix fixe avec des jalons, ou un
-        tarif au temps avec un suivi clair. Nous nous adaptons à la façon dont votre équipe achète
-        du logiciel.
+        Nous pouvons travailler à prix fixe avec des jalons, ou selon le temps et les dépenses, avec un
+        suivi clair. Le choix dépend de la façon dont votre équipe achète des logiciels.
       </p>
     ),
   },
@@ -166,49 +164,38 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
   'ai-integration': {
     metaTitle: 'Intégration de l’IA pour les PME à Montréal',
     metaDescription:
-      'Une IA pratique, sans battage : traitement de documents, automatisation, prévisions et modèles de langage appliqués à des tâches concrètes et mesurables.',
+      'Une IA pratique pour votre entreprise : traitement de documents, automatisation, prévisions et modèles de langage appliqués à des tâches concrètes et mesurables.',
     name: 'Intégration de l’IA et de l’apprentissage automatique',
-    title: 'Une IA qui gagne sa place dans votre entreprise.',
-    lead: 'Nous choisissons les quelques tâches où un modèle fait gagner du temps ou de l’argent, nous les réalisons bien, et nous le disons quand l’IA n’est pas le bon outil.',
-    icon: <Brain className="w-16 h-16" />,
+    title: 'L’intégration de l’IA pour les tâches où elle est rentable',
+    lead: 'Nous trouvons les quelques tâches où un modèle vous fait gagner du temps ou de l’argent, nous les réalisons, et nous vous le disons quand l’IA n’est pas le bon outil.',
     intro: (
-      <div className="max-w-3xl mx-auto">
-        <div className="bg-accent-100 border-l-4 border-accent-600 rounded-lg p-6 mb-8">
-          <div className="flex items-start gap-3">
-            <AlertCircle className="w-6 h-6 text-accent-600 flex-shrink-0 mt-0.5" />
-            <div>
-              <h2 className="font-bold text-gray-900 mb-2">Notre point de vue sur l’IA</h2>
-              <p className="text-gray-700">
-                Nous ne faisons pas de l’IA pour faire de l’IA. Chaque projet doit répondre à une
-                question simple : est-ce que cela fera gagner du temps, réduira les coûts ou
-                améliorera des résultats que vous pouvez mesurer? Si la réponse est non, nous le
-                disons dès le départ.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <Title>Les tâches où l’IA est souvent rentable</Title>
+      <div className="max-w-5xl">
+        <h2 className="section-headline mb-6">Les tâches où l’IA est généralement rentable</h2>
+        <p className="lead-text mb-10 max-w-[60ch]">
+          Nous ne faisons pas de l’IA pour elle-même. Chaque projet doit répondre à une question
+          simple : est-ce que cela fera gagner du temps, réduira les coûts ou améliorera des
+          résultats que vous pouvez mesurer? Si la réponse est non, nous le disons dès le départ.
+        </p>
         <div className="grid md:grid-cols-2 gap-6">
           <Card
             title="Traitement de documents"
             body="Extraire les champs des factures, des contrats et des formulaires pour que personne ne les retape ligne par ligne. Une personne vérifie encore les cas incertains."
-            note="Gain typique : des heures récupérées chaque semaine à la saisie"
+            note="L’objectif : récupérer des heures de saisie chaque semaine"
           />
           <Card
             title="Tri des demandes de soutien"
             body="Classer les questions courantes et préparer des réponses, puis passer le relais à une personne quand la réponse est incertaine ou l’enjeu important."
-            note="Gain typique : moins de demandes répétitives pour l’équipe"
+            note="L’objectif : moins de demandes répétitives pour l’équipe"
           />
           <Card
             title="Premiers jets"
             body="Descriptions de produits, brouillons de courriels, résumés de rapports. Le modèle commence, une personne révise avant tout envoi."
-            note="Gain typique : un brouillon utilisable plus rapidement"
+            note="L’objectif : arriver plus vite à un brouillon utilisable"
           />
           <Card
             title="Prévisions et alertes"
             body="Signaux de demande, anomalies et tendances dans les données que vous recueillez déjà, quand l’historique est assez propre pour s’y fier."
-            note="Gain typique : moins de surprises dans l’inventaire et la planification"
+            note="L’objectif : moins de surprises dans l’inventaire et la planification"
           />
         </div>
       </div>
@@ -240,15 +227,15 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
     steps: [
       {
         title: 'Choix des cas d’usage',
-        subtitle: 'L’honnêteté d’abord',
+        subtitle: 'Ce qui en vaut la peine',
         description:
           'Nous cherchons où l’IA peut faire gagner du temps ou de l’argent dans votre travail, et nous nommons les endroits où elle ne le fera pas.',
       },
       {
         title: 'Preuve de concept',
-        subtitle: 'Valider d’abord',
+        subtitle: 'Sur vos données',
         description:
-          'Un petit prototype sur vos vraies données, avant que quiconque s’engage dans un projet complet.',
+          'Un petit prototype sur vos propres données, avant que quiconque s’engage dans un projet complet.',
       },
       {
         title: 'Mise en œuvre',
@@ -260,18 +247,17 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
         title: 'Ajustements',
         subtitle: 'En continu',
         description:
-          'Nous observons comment l’équipe s’en sert, éliminons le gaspillage et améliorons selon ce qui se passe réellement en production.',
+          'Nous observons comment l’équipe s’en sert, éliminons le gaspillage et améliorons l’outil selon ses résultats en production.',
       },
     ],
     engagement: (
       <>
         <p>
-          <strong>Avancez par étapes.</strong> Commencez par une petite preuve de concept sur vos
-          données, puis élargissez seulement si les résultats tiennent. La portée suit le travail,
-          pas l’argumentaire d’une plateforme.
+          Vous pouvez commencer par une petite preuve de concept sur vos données, puis élargir
+          seulement si les résultats tiennent.
         </p>
-        <p className="text-sm text-gray-600">
-          <strong>Une note sur les coûts.</strong> L’utilisation des API de modèles (OpenAI,
+        <p className="text-[0.95rem] text-[var(--ink-muted)]">
+          L’utilisation des API de modèles (OpenAI,
           Anthropic et autres) est facturée selon l’usage et s’ajoute aux honoraires du projet.
         </p>
       </>
@@ -283,16 +269,15 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
     metaDescription:
       'Applications mobiles pour iOS, Android et le Web. Développement multiplateforme, natif ou Web progressif pour les PME, à Montréal et partout au Canada.',
     name: 'Développement d’applications mobiles',
-    title: 'Des applications que vos clients garderont à l’écran d’accueil.',
-    lead: 'Outils de terrain et applications clients pour iOS, Android et le Web. Rapides à charger, claires à utiliser, conçues pour durer après la semaine du lancement.',
-    icon: <Smartphone className="w-16 h-16" />,
+    title: 'Des applications mobiles pour vos équipes de terrain et vos clients',
+    lead: 'Des outils de terrain et des applications clients pour iOS, Android et le Web, conçus pour charger vite et rester utiles après la semaine du lancement.',
     intro: (
-      <div className="max-w-3xl mx-auto text-center mb-12">
+      <div className="max-w-5xl">
         <h2 className="section-headline mb-6">Quelle plateforme vous convient?</h2>
-        <div className="grid md:grid-cols-3 gap-6 text-left">
+        <div className="grid md:grid-cols-3 gap-6">
           <Platform
             title="Multiplateforme"
-            body="Un seul code, deux applications. La façon pratique de livrer sur iOS et Android à partir d’un même projet."
+            body="Un seul code source donne une application iOS et une application Android."
             fits={[
               'Fonctions courantes',
               'La plupart des besoins d’affaires',
@@ -301,7 +286,7 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
           />
           <Platform
             title="Application Web progressive"
-            body="Une application Web qui se comporte comme une application native. Pas d’attente à l’App Store, et souvent rien à installer."
+            body="Une application Web qui se comporte comme une application native, sans examen par l’App Store et, pour bien des gens, sans installation."
             fits={[
               'Applications riches en contenu',
               'Mises à jour fréquentes',
@@ -342,18 +327,18 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
       'Les notifications poussées',
       'Le mode hors ligne',
       'L’intégration des statistiques d’utilisation',
-      'L’entretien et les mises à jour',
+      'Du soutien pour l’entretien et les mises à jour',
     ],
     steps: [
       {
         title: 'Choix de la plateforme',
         subtitle: 'Un choix clair',
         description:
-          'Multiplateforme, native ou Web progressive. Nous choisissons selon vos utilisateurs, votre échéancier et ce que le projet peut porter.',
+          'Multiplateforme, native ou Web progressive : nous choisissons selon vos utilisateurs, votre échéancier et ce que le projet permet.',
       },
       {
         title: 'Conception et prototype',
-        subtitle: 'Sur un vrai téléphone',
+        subtitle: 'Sur votre téléphone',
         description:
           'Des écrans pensés pour le mobile et des prototypes interactifs à essayer avant que le développement commence.',
       },
@@ -367,32 +352,30 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
         title: 'Lancement',
         subtitle: 'Accompagné',
         description:
-          'La soumission aux boutiques, de l’aide avec les notes de révision et une surveillance une fois l’application en ligne.',
+          'La soumission aux boutiques, de l’aide pour répondre aux commentaires des examinateurs et une surveillance une fois l’application en ligne.',
       },
     ],
     engagement: (
       <p>
-        <strong>Le choix de la plateforme vient en premier.</strong> Multiplateforme, Web
-        progressive ou native. Nous vous aidons à choisir selon vos utilisateurs et vos contraintes,
-        et non selon ce qui est le plus facile pour nous.
+        La première décision est le type d’application : multiplateforme, Web progressive ou native.
+        Nous vous aidons à choisir selon vos utilisateurs et vos contraintes, même quand une autre
+        option serait plus facile pour nous.
       </p>
     ),
     ending: (
       <Section background="gray" paddingY="lg">
-        <div className="max-w-3xl mx-auto">
-          <Title>Des fonctions que nous pouvons bâtir</Title>
-          <div className="bg-white rounded-xl p-8 shadow-md">
-            <ul className="grid md:grid-cols-2 gap-4 text-sm text-gray-700">
-              {MOBILE_FEATURES.map((feature) => (
-                <li key={feature} className="flex items-start gap-2">
-                  <span aria-hidden className="text-secondary-600">
-                    ✓
-                  </span>
-                  <span>{feature}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
+        <div className="max-w-3xl">
+          <h2 className="section-headline mb-6">Des fonctions que nous pouvons bâtir</h2>
+          <ul className="grid gap-4 leading-relaxed text-[var(--ink-muted)] md:grid-cols-2">
+            {MOBILE_FEATURES.map((feature) => (
+              <li key={feature} className="flex items-start gap-2">
+                <span aria-hidden className="text-secondary-600">
+                  ✓
+                </span>
+                <span>{feature}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </Section>
     ),
@@ -403,12 +386,11 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
     metaDescription:
       'Bases de données, pipelines ETL et tableaux de bord qui transforment des données éparses en chiffres fiables. Pour les PME de Montréal et de tout le Canada.',
     name: 'Systèmes de données et analytique',
-    title: 'Des données aux décisions que vous pouvez défendre.',
+    title: 'Des systèmes de données qui donnent des chiffres fiables',
     lead: 'Des pipelines en dessous, des tableaux de bord au-dessus, et des rapports qui prennent quelques minutes au lieu d’une demi-journée.',
-    icon: <Database className="w-16 h-16" />,
     intro: (
-      <div className="max-w-3xl mx-auto">
-        <Title>Les problèmes de données les plus courants</Title>
+      <div className="max-w-5xl">
+        <h2 className="section-headline mb-6">Des problèmes de données courants</h2>
         <div className="grid md:grid-cols-2 gap-6">
           <Card
             title="Des données éparpillées"
@@ -417,12 +399,12 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
           />
           <Card
             title="Des rapports faits à la main"
-            body="Quelqu’un perd une demi-journée chaque semaine à copier-coller des chiffres dans un rapport que personne ne relit."
+            body="Quelqu’un passe une demi-journée par semaine à copier des chiffres dans un rapport."
             note="Ce que nous faisons : l’automatiser avec des tableaux de bord à jour."
           />
           <Card
             title="Des questions qui prennent trop de temps"
-            body="« Combien nous coûte l’acquisition d’un client? » La réponse devrait prendre quelques minutes. Aujourd’hui, il faut deux jours et trois excuses."
+            body="« Combien nous coûte l’acquisition d’un client? » La réponse devrait prendre quelques minutes. Aujourd’hui, il faut deux jours."
             note="Ce que nous faisons : bâtir la vue qui y répond sur-le-champ."
           />
           <Card
@@ -459,8 +441,8 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
     ],
     middle: (
       <Section background="white" paddingY="lg">
-        <div className="max-w-3xl mx-auto">
-          <Title>Des tableaux de bord que nous pouvons bâtir</Title>
+        <div className="max-w-3xl">
+          <h2 className="section-headline mb-6">Des tableaux de bord que nous pouvons bâtir</h2>
           <div className="space-y-4">
             <Dashboard
               title="Ventes et revenus"
@@ -485,7 +467,7 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
               items={[
                 'Rendement des campagnes : ROAS, CPA, conversions',
                 'Sources de trafic et attribution',
-                'Engagement envers les courriels',
+                'Taux d’ouverture et de clics des courriels',
                 'Analyse de cohortes de clients',
               ]}
             />
@@ -510,7 +492,7 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
         title: 'Mise en œuvre',
         subtitle: 'Réalisation',
         description:
-          'Les pipelines sont raccordés, les bases de données sont en place et les tableaux de bord affichent de vraies données plutôt que des exemples fictifs.',
+          'Les pipelines sont raccordés, les bases de données sont en place et les tableaux de bord affichent vos propres données.',
       },
       {
         title: 'Ajustements',
@@ -522,13 +504,12 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
     engagement: (
       <>
         <p>
-          <strong>Commencez par un gain clair.</strong> Un tableau de bord ciblé qui prouve sa
-          valeur, puis les pipelines et l’entrepôt de données quand vous serez prêts.
+          Vous pouvez commencer par un tableau de bord ciblé, puis ajouter les pipelines et
+          l’entrepôt de données quand vous serez prêts.
         </p>
         <p>
-          <strong>À la taille du problème.</strong> Un seul rapport ou un système complet
-          d’intelligence d’affaires. Nous ajustons le projet aux questions auxquelles vous devez
-          répondre.
+          Il peut s’agir d’un seul rapport ou d’un système complet d’intelligence d’affaires, selon
+          les questions auxquelles vous devez répondre.
         </p>
       </>
     ),

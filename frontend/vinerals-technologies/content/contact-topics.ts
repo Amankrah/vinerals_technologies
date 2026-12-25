@@ -5,8 +5,7 @@ import { CAHIER_PROTOTYPE_URL } from '@/lib/constants';
  * /contact/partner. Every answer repeats a fact stated elsewhere on the site.
  */
 export interface ContactTopic {
-  /** Page headline. The second part is set in italics. */
-  headline: readonly [string, string];
+  headline: string;
   lead: string;
   heading: string;
   /** What the next step is and what it costs, said before they write. */
@@ -24,9 +23,9 @@ export interface ContactTopic {
 }
 
 export const GENERAL: ContactTopic = {
-  headline: ["Let's talk about", 'your project.'],
-  lead: "A consultation with the people who'll do the work. It starts with an honest read of the problem.",
-  heading: 'Tell us what you are stuck on.',
+  headline: 'Tell us about your project',
+  lead: "You talk to the people who would do the work, and they start with your problem.",
+  heading: 'What to put in your message',
   nextStep:
     'Rough answers are fine, and you can skip any of these. The first conversation has no fee and no obligation.',
   subject: 'Consultation — Vinerals Technologies',
@@ -43,7 +42,7 @@ export const GENERAL: ContactTopic = {
     {
       question: 'What happens after I get in touch?',
       answer:
-        'We reply within 24 hours, ask a few clarifying questions, and book a consultation. No fee for the first conversation. We sit with the problem and tell you honestly whether software is the right move.',
+        'We reply within 24 hours, ask a few clarifying questions, and book a consultation. No fee for the first conversation. We go through the problem with you and tell you whether software is the right move.',
     },
     {
       question: 'Is there funding to help with the cost?',
@@ -64,9 +63,9 @@ export const GENERAL: ContactTopic = {
 };
 
 export const CAHIER: ContactTopic = {
-  headline: ["Let's talk about", 'Cahier.'],
+  headline: 'Ask us about Cahier',
   lead: 'Supply chain intelligence for Canadian food processors. It is still in development, and we are looking for our first clients.',
-  heading: 'Ask about Cahier early access.',
+  heading: 'What to put in your message',
   nextStep:
     'It will be one annual subscription, sized to your company and the modules you use, plus a one-time onboarding fee to connect your data. The first conversation has no fee, and you can ask about price there.',
   subject: 'Cahier early access — Vinerals Technologies',
@@ -106,9 +105,9 @@ export const CAHIER: ContactTopic = {
 };
 
 export const PARTNER: ContactTopic = {
-  headline: ["Let's talk about", 'working together.'],
+  headline: 'Partner with us',
   lead: 'For funders, government programmes, and consortiums. You talk to the people who run the cooperative.',
-  heading: 'Start a partnership conversation.',
+  heading: 'What to put in your message',
   nextStep: 'A few lines about your mandate are enough to begin.',
   subject: 'Partnership — Vinerals Technologies',
   greeting: 'Hello,',

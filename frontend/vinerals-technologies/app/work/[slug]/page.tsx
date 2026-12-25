@@ -68,20 +68,20 @@ export default async function ProjectPage({ params }: PageProps) {
           <div className="mx-auto max-w-5xl">
             <Link
               href="/work"
-              className="mb-8 inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 transition-colors hover:text-secondary-600"
+              className="mb-8 inline-flex items-center gap-2 text-[0.95rem] text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 transition-colors hover:text-secondary-600"
             >
               <ArrowLeft className="h-4 w-4" />
               Back to work
             </Link>
 
-            <div className="mb-6 flex flex-wrap items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-[var(--ink-soft)]">
+            <div className="mb-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-[0.95rem] text-[var(--ink-soft)]">
               {project.status && (
-                <span className="border border-gray-400/50 px-2.5 py-1 text-secondary-600">
+                <span className="border border-gray-400/50 px-2.5 py-1 capitalize text-secondary-600">
                   {project.status}
                 </span>
               )}
               <span>{project.partner || project.client}</span>
-              <span aria-hidden>·</span>
+              
               <span>{project.year}</span>
             </div>
 
@@ -91,21 +91,28 @@ export default async function ProjectPage({ params }: PageProps) {
 
             <p className="lead-text mb-8 max-w-[58ch]">{project.description}</p>
 
-            <div className="mb-10 flex flex-wrap gap-3 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-[var(--ink-faint)]">
-              {project.services.map((service) => (
-                <span key={service}>{service}</span>
-              ))}
-            </div>
+            <dl className="mb-10 space-y-1 text-[0.95rem] text-[var(--ink-muted)]">
+              <div>
+                <dt className="inline">Type of work: </dt>
+                <dd className="inline">{project.services.join(', ')}</dd>
+              </div>
+              {project.tags && project.tags.length > 0 && (
+                <div>
+                  <dt className="inline">Subjects: </dt>
+                  <dd className="inline">{project.tags.join(', ')}</dd>
+                </div>
+              )}
+            </dl>
 
             {project.externalUrl && (
               <a
                 href={project.externalUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group mb-2 inline-flex items-center justify-center gap-2.5 border border-primary-800 bg-primary-700 px-8 py-4 font-mono text-[0.95rem] uppercase tracking-[0.18em] text-[var(--cream)] transition-all duration-300 hover:-translate-x-[2px] hover:-translate-y-[2px] hover:bg-primary-800 hover:shadow-[4px_4px_0_var(--secondary-500)]"
+                className="group mb-2 inline-flex items-center justify-center gap-2.5 border border-primary-800 bg-primary-700 px-8 py-4 text-lg text-[var(--cream)] transition-colors hover:bg-primary-800"
               >
                 View on SASEL Lab
-                <ArrowUpRight className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
+                <ArrowUpRight className="h-5 w-5" />
               </a>
             )}
           </div>
@@ -133,14 +140,12 @@ export default async function ProjectPage({ params }: PageProps) {
             <div className="mx-auto grid max-w-5xl gap-12 md:grid-cols-2">
               {project.challenge && (
                 <div>
-                  <span className="eyebrow mb-4 block">The brief</span>
                   <h2 className="mb-4 font-display text-3xl text-[var(--ink)]">Challenge</h2>
                   <p className="leading-relaxed text-[var(--ink-muted)]">{project.challenge}</p>
                 </div>
               )}
               {project.solution && (
                 <div>
-                  <span className="eyebrow mb-4 block">The build</span>
                   <h2 className="mb-4 font-display text-3xl text-[var(--ink)]">Approach</h2>
                   <p className="leading-relaxed text-[var(--ink-muted)]">{project.solution}</p>
                 </div>
@@ -152,17 +157,13 @@ export default async function ProjectPage({ params }: PageProps) {
         {project.features && project.features.length > 0 && (
           <Section background="white" paddingY="lg">
             <div className="mx-auto max-w-5xl">
-              <span lang="fr" className="eyebrow mb-6 block">Capacités</span>
               <h2 className="section-headline mb-10">What it does</h2>
               <ul className="grid gap-4 md:grid-cols-2">
                 {project.features.map((feature) => (
                   <li
                     key={feature}
-                    className="flex items-start gap-3 border-b border-gray-400/30 pb-4 text-[var(--ink-muted)]"
+                    className="ml-5 list-disc pl-1 marker:text-secondary-600 border-b border-gray-400/30 pb-4 text-[var(--ink-muted)]"
                   >
-                    <span aria-hidden className="mt-2 text-secondary-600">
-                      ·
-                    </span>
                     <span>{feature}</span>
                   </li>
                 ))}
@@ -171,19 +172,8 @@ export default async function ProjectPage({ params }: PageProps) {
           </Section>
         )}
 
-        {project.tags && project.tags.length > 0 && (
-          <Section background="gray" paddingY="md">
-            <div className="mx-auto max-w-5xl">
-              <p className="font-mono text-[0.7rem] uppercase tracking-[0.2em] text-[var(--ink-soft)]">
-                {project.tags.join(' · ')}
-              </p>
-            </div>
-          </Section>
-        )}
-
         <Section background="white" paddingY="lg">
           <div className="mx-auto max-w-5xl">
-            <span className="eyebrow mb-6 block">Attribution</span>
             <h2 className="mb-4 font-display text-3xl text-[var(--ink)]">
               Built by the founder
             </h2>
@@ -213,7 +203,7 @@ export default async function ProjectPage({ params }: PageProps) {
                 href={project.externalUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 hover:text-secondary-600"
+                className="inline-flex items-center gap-2 text-[0.95rem] text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
               >
                 Full technology page at SASEL
                 <ArrowUpRight className="h-4 w-4" />
@@ -233,10 +223,10 @@ export default async function ProjectPage({ params }: PageProps) {
                       href={`/work/${item.slug}`}
                       className="group flex items-baseline justify-between gap-6 py-5"
                     >
-                      <span className="font-display text-xl text-[var(--ink)] transition-colors group-hover:text-primary-700">
+                      <span className="font-display text-xl text-[var(--ink)] underline decoration-[var(--ink-hairline)] underline-offset-4 transition-colors group-hover:text-primary-700">
                         {item.title}
                       </span>
-                      <span className="shrink-0 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-[var(--ink-faint)]">
+                      <span className="shrink-0 text-[0.95rem] capitalize text-[var(--ink-faint)]">
                         {item.status || item.year}
                       </span>
                     </Link>

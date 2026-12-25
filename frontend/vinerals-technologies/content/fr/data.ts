@@ -3,7 +3,6 @@ import {
   INDUSTRIES,
   PROCESS_STEPS,
   SERVICES,
-  STATS,
   WHY_US_FEATURES,
 } from '@/lib/constants';
 
@@ -22,8 +21,8 @@ const SERVICE_TEXT: Record<
     name: 'Développement de logiciels sur mesure',
     shortName: 'Logiciels sur mesure',
     description:
-      'Applications Web, outils internes et portails clients conçus autour de votre façon de travailler. Le code vous appartient une fois le travail payé.',
-    features: ['Applications Web', 'Outils internes', 'Portails clients'],
+      'Applications Web, outils internes et portails clients conçus selon votre façon de travailler. Nous vous remettons le code source et la documentation.',
+    features: ['Applications Web', 'outils internes', 'portails clients'],
     imageAlt: 'Mains tapant sur un ordinateur portable posé sur un établi en bois',
   },
   'ai-integration': {
@@ -31,7 +30,7 @@ const SERVICE_TEXT: Record<
     shortName: 'Intégration de l’IA',
     description:
       'Une IA ciblée sur des tâches concrètes : documents, tri des courriels, prévisions, automatisation. Nous disons non quand un modèle n’est pas la bonne réponse.',
-    features: ['Automatisation', 'Analytique', 'Modèles de langage'],
+    features: ['Automatisation', 'analytique', 'modèles de langage'],
     imageAlt: 'Schémas dans un carnet à côté d’un ordinateur portable',
   },
   'mobile-apps': {
@@ -39,7 +38,7 @@ const SERVICE_TEXT: Record<
     shortName: 'Applications mobiles',
     description:
       'Des applications pour vos équipes sur le terrain et vos clients, sur iOS, Android et le Web. Conçues pour rester utiles après la semaine du lancement.',
-    features: ['iOS', 'Android', 'Applications Web progressives'],
+    features: ['iOS', 'Android', 'applications Web progressives'],
     imageAlt: 'Mains tenant un téléphone près de l’entrée d’une serre',
   },
   'data-systems': {
@@ -47,7 +46,7 @@ const SERVICE_TEXT: Record<
     shortName: 'Systèmes de données',
     description:
       'Des pipelines, des bases de données et des tableaux de bord qui transforment des données éparses en chiffres fiables pour votre équipe.',
-    features: ['Bases de données', 'Tableaux de bord', 'Pipelines ETL'],
+    features: ['Bases de données', 'tableaux de bord', 'pipelines ETL'],
     imageAlt: 'Mains consultant un tableau de bord à l’écran, avec des graphiques imprimés',
   },
 };
@@ -60,28 +59,28 @@ const INDUSTRY_TEXT: Record<
     name: 'Santé',
     description:
       'Portails patients, télésanté et petits systèmes de données pour le quotidien des cliniques.',
-    features: ['Intégration aux DME', 'Plateformes de télésanté', 'Outils pour les cliniques'],
+    features: ['Intégration aux DME et aux DSE', 'plateformes de télésanté', 'outils pour les cliniques'],
     imageAlt: 'Personne soignante consultant une tablette à côté d’un dossier papier',
   },
   'food-systems': {
     name: 'Agroalimentaire',
     description:
       'Chaîne d’approvisionnement, traçabilité et plateformes nutritionnelles pour les producteurs, les coopératives et les transformateurs.',
-    features: ['Systèmes de traçabilité', 'Gestion agricole', 'Marchés en ligne'],
+    features: ['Systèmes de traçabilité', 'gestion agricole', 'marchés en ligne'],
     imageAlt: 'Mains tenant des légumes verts fraîchement récoltés à une table d’emballage',
   },
   sustainability: {
     name: 'Développement durable et technologies propres',
     description:
       'Suivi du carbone, rapports ESG et systèmes qui soutiennent une économie circulaire.',
-    features: ['Comptabilité carbone', 'Tableaux de bord ESG', 'Outils d’économie circulaire'],
+    features: ['Comptabilité carbone', 'tableaux de bord ESG', 'outils d’économie circulaire'],
     imageAlt: 'Mains réglant une tablette de terrain près de panneaux solaires en fin de journée',
   },
   'non-profits': {
     name: 'OBNL et entreprises sociales',
     description:
       'Outils pour les OBNL, gestion de coopératives et mesure d’impact, pour les équipes dont la mission passe en premier.',
-    features: ['Suivi des donateurs et des membres', 'Mesure d’impact', 'Plateformes coopératives'],
+    features: ['Suivi des donateurs et des membres', 'mesure d’impact', 'plateformes coopératives'],
     imageAlt: 'Mains réunies autour d’une table en bois lors d’une rencontre de coopérative',
   },
 };
@@ -93,56 +92,21 @@ export const INDUSTRIES_FR = INDUSTRIES.map((industry) => ({
   ...INDUSTRY_TEXT[industry.id],
 }));
 
-export const STATS_FR = [
-  {
-    value: 'Métier',
-    label: 'Fait à la main',
-    description:
-      'Des développeurs d’expérience façonnent chaque système selon votre façon de travailler. Pas un gabarit avec votre logo collé dessus.',
-  },
-  {
-    value: '100 %',
-    label: 'Propriété du code',
-    description: 'Code source, accès et documentation. À vous une fois le travail payé.',
-  },
-  {
-    value: 'Expérience',
-    label: 'Dans chaque projet',
-    description:
-      'Vous parlez à la personne qui fait le travail, sans chargé de compte entre vous deux.',
-  },
-] satisfies SameLength<typeof STATS, { value: string; label: string; description: string }>;
-
 const WHY_US_TEXT = [
   {
-    title: 'Fait à la main.',
+    title: 'Elle appartient à ses membres',
     description:
-      'Des développeurs d’expérience façonnent chaque système selon votre façon réelle de travailler. Un soin qui se sent dans les détails. Le résultat est à vous.',
+      'Vinerals appartient aux personnes qui font le travail et à la communauté que nous servons. Aucun investisseur externe n’attend que nous vendions.',
   },
   {
-    title: 'Un modèle coopératif.',
+    title: 'Vous parlez à la personne qui développe',
     description:
-      'Nous appartenons aux personnes qui font le travail et à la communauté que nous servons. Votre projet finance la mission, pas le gros lot d’un investisseur.',
+      'La personne qui répond à vos questions est celle qui fait le travail. Quand une idée est mauvaise, elle vous le dit.',
   },
   {
-    title: 'Un vrai partenariat.',
+    title: 'Le code vous appartient une fois payé',
     description:
-      'Vous parlez directement à la personne d’expérience qui fait le travail. Nous vous disons la vérité quand une idée est mauvaise. Et le code que nous écrivons pour vous vous appartient une fois payé.',
-  },
-  {
-    title: 'Expliquer avant de coder.',
-    description:
-      'Avant d’écrire une ligne, nous expliquons ce que les logiciels et l’IA peuvent faire pour votre entreprise, et ce qu’ils ne peuvent pas faire. Souvent, la réponse honnête est « pas tout de suite », et vous l’aurez dans tous les cas.',
-  },
-  {
-    title: 'Des conditions prévisibles.',
-    description:
-      'Aucun prix minimum, et les gros projets se divisent en engagements plus petits. Un travail sérieux reste ainsi à la portée des cliniques, des coopératives alimentaires, des jeunes entreprises du climat et des organismes de bienfaisance. Le soin reste intact.',
-  },
-  {
-    title: 'Ce que nous bâtissons pour vous est à vous.',
-    description:
-      'Une fois le travail payé, il vous appartient. Aucune plateforme propriétaire. Votre code, vos données, votre infrastructure, avec la documentation qui permet à une autre équipe de prendre la relève.',
+      'Le code source, les accès et la documentation que nous avons préparés pour vous sont alors à vous, et une autre équipe peut prendre la relève.',
   },
 ] satisfies SameLength<typeof WHY_US_FEATURES, { title: string; description: string }>;
 
@@ -153,25 +117,25 @@ const PROCESS_TEXT = [
     title: 'Découverte',
     subtitle: 'Sans frais',
     description:
-      'Nous apprenons à connaître votre entreprise, ce qui la ralentit et ce que vous cherchez vraiment à accomplir. Vous repartez avec un portrait réaliste de ce que la technologie peut faire pour vous, ou non. Sans frais, sans obligation.',
+      'Nous apprenons à connaître votre entreprise, ce qui la ralentit et ce que vous voulez accomplir. Vous repartez en sachant ce qu’un logiciel peut faire pour vous et ce qu’il ne peut pas faire, sans obligation.',
   },
   {
     title: 'Proposition',
-    subtitle: 'Transparente',
+    subtitle: 'Portée, échéancier et prix',
     description:
-      'Une portée claire, un échéancier clair, un budget clair. Si un programme externe peut aider, nous vous l’indiquons. Et si nous croyons que vous ne devriez rien bâtir, nous vous le disons aussi.',
+      'Vous recevez une portée, un échéancier et un prix clairs. Si un programme externe peut aider, nous vous l’indiquons, et si nous croyons que vous ne devriez rien bâtir, nous vous le disons.',
   },
   {
     title: 'Réalisation',
     subtitle: 'Par étapes',
     description:
-      'Des cycles de deux semaines, avec une démonstration fonctionnelle à la fin de chacun. Vous voyez le logiciel, pas des diapositives.',
+      'Nous travaillons par cycles de deux semaines, et chacun se termine par une démonstration fonctionnelle.',
   },
   {
     title: 'Lancement et soutien',
     subtitle: 'En continu',
     description:
-      'Nous déployons, formons votre équipe, remettons les clés et restons joignables pour les questions qui arrivent toujours trois semaines plus tard.',
+      'Nous déployons le logiciel, formons votre équipe, remettons le code et les accès, et restons joignables pour les questions qui viennent ensuite.',
   },
 ] satisfies SameLength<typeof PROCESS_STEPS, { title: string; subtitle: string; description: string }>;
 
@@ -180,15 +144,15 @@ export const PROCESS_STEPS_FR = PROCESS_STEPS.map((step, i) => ({ ...step, ...PR
 const ENGAGEMENT_TEXT = [
   {
     name: 'Projets à mission',
-    eligibility: 'OBNL, entreprises sociales, petites PME',
+    eligibility: 'OBNL, entreprises sociales, petites entreprises',
     description:
-      'Réalisés par étapes pour convenir à un plus petit budget, avec des modalités souples. Nous n’avons aucune subvention à offrir en ce moment, mais nous vous indiquerons les programmes externes qui semblent convenir.',
+      'Réalisés par étapes pour convenir à un plus petit budget, avec des modalités souples. Nous n’avons aucune subvention à offrir en ce moment, et nous vous indiquerons les programmes externes qui semblent convenir.',
   },
   {
     name: 'Projets de croissance',
     eligibility: 'PME en croissance',
     description:
-      'Découpés en étapes pour une entreprise qui grandit. Le même soin, à des conditions que vous pouvez défendre devant un conseil d’administration.',
+      'Découpés en étapes pour une entreprise qui grandit, à des conditions que vous pouvez défendre devant un conseil d’administration.',
   },
   {
     name: 'Projets en partenariat',
@@ -205,19 +169,17 @@ export const ENGAGEMENT_MODELS_FR = ENGAGEMENT_MODELS.map((model, i) => ({
 /** French text for the two platforms shown on the home page. */
 export const PROJECT_TEXT_FR: Record<
   string,
-  { description: string; tags: string[]; imageAlt: string }
+  { description: string; imageAlt: string }
 > = {
   ecodish365: {
     description:
       'Une plateforme d’aide à la décision qui évalue les repas selon leur valeur nutritive et leur impact environnemental. Fichier canadien sur les éléments nutritifs, Health Star Rating, Food Compass, HEFI, HENI et ACV ReCiPe 2016 réunis au même endroit.',
-    tags: ['Analyse du cycle de vie', 'Science de la nutrition', 'Impact environnemental'],
     imageAlt:
       'Un repas servi à côté d’une tablette qui affiche ses cotes nutritionnelle et environnementale',
   },
   proteinprocessio: {
     description:
-      'Un simulateur de bureau fondé sur la physique pour le fractionnement à sec des protéines végétales. Prétraitement RF, broyage à marteaux et classification pneumatique, validés avec les données expérimentales du CNRC.',
-    tags: ['Simulation de procédés', 'Protéines végétales', 'Fractionnement à sec'],
+      'Un logiciel de simulation pour ordinateur, fondé sur les lois de la physique, pour le fractionnement à sec des protéines végétales. Prétraitement par radiofréquences, broyage à marteaux et classification pneumatique, validés avec les données expérimentales du CNRC.',
     imageAlt: 'Pois jaunes et fine farine protéique sur un plan de travail de recherche',
   },
 };

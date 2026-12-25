@@ -6,7 +6,7 @@ import { GENERAL } from '@/content/contact-topics';
 export const metadata: Metadata = {
   title: 'Contact | Book a Consultation',
   description:
-    'Book a consultation for custom software made by hand. Montréal cooperative — honest counsel, no deck, no pressure. No fee for the first conversation.',
+    'Book a consultation for custom software made by hand. The first conversation has no fee, and we reply within 24 hours.',
   alternates: languageAlternates('en', '/contact'),
 };
 

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Custom Software Development Montreal | Web Apps & Business Software',
-  description: 'Custom web applications and business software built for how you work. Full-stack development with React, Next.js, Node.js. You own the code. Montréal-based, serving Canada.',
+  description: 'Custom web applications and business software built for how you work. Full-stack development with React, Next.js, Node.js. You own the code once it is paid for. Montréal-based, serving Canada.',
   keywords: [
     'custom software development montreal',
     'bespoke software development',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Custom Software Development | Vinerals Technologies',
-    description: 'Custom web applications and business software for SMEs. Full-stack development, code you own.',
+    description: 'Custom web applications and business software for SMEs. Full-stack development, and you own the code once it is paid for.',
     images: ['https://vineralstechnologies.com/og-custom-software.jpg'],
   },
   alternates: {

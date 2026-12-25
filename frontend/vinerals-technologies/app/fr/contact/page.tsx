@@ -6,7 +6,7 @@ import { frenchMetadata } from '@/lib/french-metadata';
 export const metadata: Metadata = frenchMetadata(
   '/contact',
   'Nous joindre | Prendre rendez-vous',
-  'Prenez rendez-vous pour discuter d’un logiciel sur mesure. Coopérative montréalaise : conseils honnêtes, sans pression. La première conversation est sans frais.'
+  'Prenez rendez-vous pour discuter d’un logiciel sur mesure fait à la main. La première conversation est sans frais, et nous répondons dans les 24 heures.'
 );
 
 export default function FrenchContactPage() {

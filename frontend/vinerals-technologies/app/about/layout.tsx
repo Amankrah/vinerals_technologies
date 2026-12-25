@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     template: '%s | Vinerals Technologies',
   },
   description:
-    'A Montréal solidarity cooperative. Custom software and AI made by hand: senior engineering, owned code, and terms Québec SMEs can plan around. Craft first. Not a discount agency.',
+    'A Montréal solidarity cooperative. We make custom software and AI by hand for SMEs, and clients own the code once it is paid for.',
   keywords: [
     'software made by hand montreal',
     'montreal software cooperative',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'About Vinerals Technologies | Software Made by Hand',
     description:
-      'Senior engineering shaped around how SMEs actually work. Craft, ownership, and honest counsel from a Montréal solidarity cooperative.',
+      'Senior developers building around how SMEs work. A Montréal solidarity cooperative owned by its workers and community.',
     url: 'https://vineralstechnologies.com/about',
     type: 'website',
     images: [
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'About Vinerals Technologies | Software Made by Hand',
     description:
-      'Custom software made by hand in Montréal. Senior engineering for Québec SMEs: craft, ownership, terms you can plan around.',
+      'Custom software made by hand in Montréal. Senior developers for Québec SMEs, and you own the code once it is paid for.',
     images: ['https://vineralstechnologies.com/og-about.jpg'],
   },
   alternates: {

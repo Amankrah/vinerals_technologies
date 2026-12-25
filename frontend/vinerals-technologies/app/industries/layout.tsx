@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Industries | Vinerals Technologies',
     description:
-      'Sector software made by hand — healthcare, food systems, sustainability, and social impact.',
+      'Sector software made by hand for healthcare, food systems, sustainability, and social impact.',
     images: ['https://vineralstechnologies.com/og-industries.jpg'],
   },
   alternates: {

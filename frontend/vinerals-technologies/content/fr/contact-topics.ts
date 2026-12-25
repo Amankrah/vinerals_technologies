@@ -6,9 +6,9 @@ const GREETING = 'Bonjour,';
 const CLOSING = 'Cordialement,';
 
 export const GENERAL_FR: ContactTopic = {
-  headline: ['Parlons de', 'votre projet.'],
-  lead: 'Une consultation avec les personnes qui feront le travail. On commence par un regard honnête sur le problème.',
-  heading: 'Dites-nous où ça bloque.',
+  headline: 'Parlez-nous de votre projet',
+  lead: 'Vous parlez aux personnes qui feraient le travail, et elles commencent par votre problème.',
+  heading: 'Quoi mettre dans votre message',
   nextStep:
     'Des réponses approximatives suffisent, et vous pouvez en sauter. La première conversation est sans frais et sans obligation.',
   subject: 'Consultation – Vinerals Technologies',
@@ -25,7 +25,7 @@ export const GENERAL_FR: ContactTopic = {
     {
       question: 'Que se passe-t-il après mon message?',
       answer:
-        'Nous répondons dans les 24 heures, posons quelques questions et fixons une consultation. La première conversation est sans frais. Nous examinons le problème avec vous et vous disons honnêtement si un logiciel est la bonne solution.',
+        'Nous répondons dans les 24 heures, posons quelques questions et fixons une consultation. La première conversation est sans frais. Nous examinons le problème avec vous et vous disons si un logiciel est la bonne solution.',
     },
     {
       question: 'Y a-t-il de l’aide financière pour couvrir les coûts?',
@@ -40,15 +40,15 @@ export const GENERAL_FR: ContactTopic = {
     {
       question: 'Y a-t-il une taille minimale de projet?',
       answer:
-        'Non. Les petits projets sont les bienvenus, et un gros projet peut se diviser en engagements plus petits. Nous sommes flexibles avec les OBNL et les entreprises sociales. Dites-nous ce que vous pouvez dépenser et nous vous dirons franchement ce qui est possible.',
+        'Non. Les petits projets sont les bienvenus, et un gros projet peut se diviser en engagements plus petits. Nous sommes flexibles avec les OBNL et les entreprises sociales. Dites-nous ce que vous pouvez dépenser et nous vous dirons ce qui est possible.',
     },
   ],
 };
 
 export const CAHIER_FR: ContactTopic = {
-  headline: ['Parlons de', 'Cahier.'],
+  headline: 'Vos questions sur Cahier',
   lead: 'Une vue claire de la chaîne d’approvisionnement pour les transformateurs alimentaires canadiens. Le produit est encore en développement, et nous cherchons nos premiers clients.',
-  heading: 'Demandez un accès anticipé à Cahier.',
+  heading: 'Quoi mettre dans votre message',
   nextStep:
     'Ce sera un abonnement annuel unique, selon la taille de votre entreprise et les modules utilisés, plus des frais de démarrage payables une seule fois pour raccorder vos données. La première conversation est sans frais, et vous pourrez y poser vos questions sur le prix.',
   subject: 'Accès anticipé à Cahier – Vinerals Technologies',
@@ -88,9 +88,9 @@ export const CAHIER_FR: ContactTopic = {
 };
 
 export const PARTNER_FR: ContactTopic = {
-  headline: ['Parlons de', 'collaboration.'],
+  headline: 'Travailler avec nous comme partenaire',
   lead: 'Pour les bailleurs de fonds, les programmes gouvernementaux et les consortiums. Vous parlez aux personnes qui dirigent la coopérative.',
-  heading: 'Lancez la conversation.',
+  heading: 'Quoi mettre dans votre message',
   nextStep: 'Quelques lignes sur votre mandat suffisent pour commencer.',
   subject: 'Partenariat – Vinerals Technologies',
   greeting: GREETING,

@@ -7,6 +7,7 @@ import ServiceDetails from '@/components/sections/ServiceDetails';
 import ProcessSection from '@/components/sections/ProcessSection';
 import Section from '@/components/ui/Section';
 import StructuredData, { createBreadcrumbSchema, createServiceSchema } from '@/components/shared/StructuredData';
+import { SERVICES_FR } from '@/content/fr/data';
 import { SERVICE_PAGES_FR } from '@/content/fr/services';
 import { frenchMetadata } from '@/lib/french-metadata';
 
@@ -31,6 +32,7 @@ export default async function FrenchServicePage({ params }: PageProps) {
   const { slug } = await params;
   const service = SERVICE_PAGES_FR[slug];
   if (!service) notFound();
+  const card = SERVICES_FR.find((item) => item.slug === slug);
 
   return (
     <>
@@ -47,10 +49,10 @@ export default async function FrenchServicePage({ params }: PageProps) {
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
-          badge={service.name}
           title={service.title}
           description={service.lead}
-          icon={service.icon}
+          image={card?.image}
+          imageAlt={card?.imageAlt}
         />
 
         <Section background="gray" paddingY="lg">
@@ -66,27 +68,21 @@ export default async function FrenchServicePage({ params }: PageProps) {
         <ProcessSection steps={service.steps.map((step, i) => ({ number: i + 1, ...step }))} />
 
         <Section background={service.ending ? 'white' : 'gray'} paddingY="lg">
-          <div className="max-w-3xl mx-auto">
-            <h2 className="section-headline mb-6 text-center">Formules de collaboration</h2>
-            <div className="bg-white rounded-xl p-8 shadow-md border border-gray-200">
-              <div className="mb-6">
-                <div className="text-2xl font-bold text-primary-900 mb-2">Aucun prix minimum</div>
-                <div className="text-gray-600">
-                  Selon vos besoins et ce que vous pouvez dépenser.
-                </div>
-              </div>
-              <div className="space-y-4 text-gray-700">
-                <p>
-                  Un gros projet peut se diviser en engagements plus petits. Nous n’avons aucune
-                  subvention à offrir en ce moment. Si un programme externe semble convenir à votre
-                  projet, nous vous l’indiquerons.
-                </p>
-                {service.engagement}
-                <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
-                  Prenez rendez-vous. Nous répondons dans les 24 heures, et la première conversation
-                  est sans frais.
-                </p>
-              </div>
+          <div className="max-w-3xl">
+            <h2 className="section-headline mb-6">Formules de collaboration</h2>
+            <p className="mb-1 font-display text-2xl text-[var(--ink)]">Aucun prix minimum</p>
+            <p className="mb-6 text-gray-600">Selon vos besoins et ce que vous pouvez dépenser.</p>
+            <div className="space-y-4 text-gray-700">
+              <p>
+                Un gros projet peut se diviser en engagements plus petits. Nous n’avons aucune
+                subvention à offrir en ce moment. Si un programme externe semble convenir à votre
+                projet, nous vous l’indiquerons.
+              </p>
+              {service.engagement}
+              <p className="border-t border-gray-200 pt-4 text-[0.95rem] text-[var(--ink-muted)]">
+                Prenez rendez-vous. Nous répondons dans les 24 heures, et la première conversation
+                est sans frais.
+              </p>
             </div>
           </div>
         </Section>

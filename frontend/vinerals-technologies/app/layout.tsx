@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     default: 'Vinerals Technologies | Software Made by Hand for SMEs',
     template: '%s | Vinerals Technologies'
   },
-  description: 'Montréal cooperative crafting custom software and AI by hand for SMEs. Senior engineering, owned code, honest counsel — at terms you can plan around.',
+  description: 'A Montréal solidarity cooperative that makes custom software and AI by hand for SMEs. Senior developers, no minimum price, and you own the code once it is paid for.',
   keywords: [
     'software made by hand',
     'custom software montreal',
@@ -71,13 +71,13 @@ export const metadata: Metadata = {
     url: 'https://vineralstechnologies.com',
     siteName: 'Vinerals Technologies',
     title: 'Vinerals Technologies | Software Made by Hand for SMEs',
-    description: 'Custom software and AI, made by hand in Montréal. Senior engineering for growing businesses — craft, ownership, and terms you can plan around.',
+    description: 'Custom software and AI, made by hand in Montréal. Senior developers, and you own the code once it is paid for.',
     images: [
       {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Vinerals Technologies — Software, made by hand, for SMEs',
+        alt: 'Vinerals Technologies. Software, made by hand, for SMEs',
       },
     ],
   },

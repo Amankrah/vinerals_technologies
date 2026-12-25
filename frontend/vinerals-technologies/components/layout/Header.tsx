@@ -25,9 +25,7 @@ function ariaCurrent(pathname: string, href: string) {
 }
 
 const EnglishNote = ({ text }: { text: string }) => (
-  <span className="ml-2 font-mono text-[0.72rem] normal-case tracking-normal text-[var(--ink-muted)]">
-    {text}
-  </span>
+  <span className="ml-2 whitespace-nowrap font-body text-[0.95rem] text-[var(--ink-muted)]">{text}</span>
 );
 
 interface NavDropdownProps {
@@ -113,7 +111,7 @@ const NavDropdown = ({
           onOpenChange(keepOpen || !open);
         }}
         className={cn(
-          'flex h-8 w-6 items-center justify-center font-mono text-sm leading-none transition-colors',
+          'flex h-8 w-6 items-center justify-center text-base leading-none transition-colors',
           overHero
             ? 'text-white/80 hover:text-secondary-200'
             : 'text-[var(--ink-faint)] hover:text-secondary-600'
@@ -129,11 +127,11 @@ const NavDropdown = ({
           open ? 'visible opacity-100' : 'invisible opacity-0'
         )}
       >
-        <ul className="grain w-72 border border-gray-400/40 bg-[var(--paper)] py-2 shadow-card">
-          {items.map((item, idx) => (
+        <ul className="w-72 border border-gray-400/40 bg-[var(--paper)] py-2 shadow-card">
+          {items.map((item) => (
             <li
               key={item.href}
-              className="above-grain border-b border-gray-400/25 last:border-b-0"
+              className="border-b border-gray-400/25 last:border-b-0"
             >
               <Link
                 href={item.href}
@@ -146,12 +144,6 @@ const NavDropdown = ({
                     : 'text-[var(--ink-soft)] hover:text-primary-700'
                 )}
               >
-                <span
-                  aria-hidden
-                  className="mr-3 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600"
-                >
-                  {String(idx + 1).padStart(2, '0')}
-                </span>
                 {item.name}
               </Link>
             </li>
@@ -163,10 +155,7 @@ const NavDropdown = ({
 };
 
 /**
- * Header — magazine masthead. A double rule sits beneath; the logo
- * occupies the spine; nav items are mono small-caps; dropdowns open
- * as paper plates with hairline rules. On the homepage at rest it
- * goes transparent over the full-bleed hero photograph.
+ * Header. On the home page at rest it is transparent over the photograph.
  *
  * Below 1280px the nav becomes a menu that fills the screen and scrolls.
  */
@@ -229,7 +218,7 @@ const Header = () => {
 
   const linkClassName = (active: boolean) =>
     cn(
-      'inline-flex items-center pb-2 pt-4 font-mono text-[0.72rem] uppercase tracking-[0.18em] transition-colors',
+      'inline-flex items-center pb-2 pt-4 text-base transition-colors',
       overHero
         ? active
           ? 'text-secondary-200 [text-shadow:0_1px_10px_rgba(10,20,16,0.55)]'
@@ -257,27 +246,6 @@ const Header = () => {
             : 'bg-white/95 backdrop-blur-sm'
       )}
     >
-      {/* Editorial dateline strip */}
-      <div
-        className={cn(
-          'hidden md:block border-b transition-colors duration-500',
-          overHero ? 'border-white/25' : 'border-gray-400/40'
-        )}
-      >
-        <div
-          className={cn(
-            'container mx-auto flex items-center justify-between py-2 font-mono text-[0.72rem] uppercase tracking-[0.2em] transition-colors duration-500',
-            overHero ? 'text-white/90' : 'text-[var(--ink-soft)]'
-          )}
-        >
-          <span>Montréal · Québec</span>
-          <span className="flex items-center gap-6">
-            <span lang="fr">Une coopérative de solidarité</span>
-            <LanguageSwitch className="py-1" />
-          </span>
-        </div>
-      </div>
-
       <nav
         className={cn(
           'container relative mx-auto pt-5 md:pt-6',
@@ -328,13 +296,21 @@ const Header = () => {
           </div>
 
           {/* The wrapper hides it: Button sets its own display class. */}
-          <div className="hidden shrink-0 xl:block">
+          <div className="hidden shrink-0 items-center gap-5 xl:flex">
+            <LanguageSwitch
+              className={cn(
+                'py-2 text-base',
+                overHero
+                  ? 'text-white [text-shadow:0_1px_10px_rgba(10,20,16,0.55)]'
+                  : 'text-[var(--ink-soft)] hover:text-primary-700'
+              )}
+            />
             <Button
               href={contact}
               size="sm"
               variant="secondary"
               className={cn(
-                'whitespace-nowrap px-4 text-[0.72rem] tracking-[0.14em]',
+                'whitespace-nowrap',
                 overHero &&
                   'border-white/75 bg-primary-950/35 text-white hover:border-white hover:bg-white hover:text-primary-900'
               )}
@@ -346,10 +322,7 @@ const Header = () => {
           <div className="flex items-center sm:gap-1 xl:hidden">
             <LanguageSwitch
               short
-              className={cn(
-                'px-1.5 py-2.5 font-mono text-[0.8rem] tracking-[0.12em]',
-                overHero ? 'text-white' : 'text-[var(--ink)]'
-              )}
+              className={cn('px-2 py-2.5 text-base', overHero ? 'text-white' : 'text-[var(--ink)]')}
             />
             <button
               ref={menuButtonRef}
@@ -373,7 +346,7 @@ const Header = () => {
           <div
             aria-hidden
             className={cn(
-              'absolute bottom-0 left-5 right-5 md:left-10 md:right-10 xl:left-14 xl:right-14 h-px transition-colors duration-500',
+              'absolute bottom-0 left-5 right-5 md:left-10 md:right-10 lg:left-14 lg:right-14 h-px transition-colors duration-500',
               overHero ? 'bg-white/30' : 'bg-gray-400/40'
             )}
           />
@@ -381,21 +354,18 @@ const Header = () => {
 
         {mobileMenuOpen && (
           <div className="-mx-5 mt-4 min-h-0 flex-1 space-y-1 overflow-y-auto overscroll-contain border-t border-gray-400/40 px-5 pb-10 pt-4 md:-mx-10 md:px-10 xl:hidden">
-            {main.map((item, idx) => {
+            {main.map((item) => {
               const link = (
                 <Link
                   href={item.href}
                   className={cn(
-                    'flex items-baseline gap-3 py-3 font-display text-xl hover:text-primary-700',
+                    'block py-3 font-display text-2xl hover:text-primary-700',
                     isNavActive(pathname, item.href) ? 'text-primary-700' : 'text-[var(--ink)]'
                   )}
                   onClick={closeMobileMenu}
                   aria-current={ariaCurrent(pathname, item.href)}
                 >
-                  <span aria-hidden className="numeral text-base">
-                    {String(idx + 1).padStart(2, '0')}
-                  </span>
-                  <span>{item.name}</span>
+                  {item.name}
                   {item.english && <EnglishNote text={header.otherLanguage} />}
                 </Link>
               );
@@ -405,13 +375,13 @@ const Header = () => {
               return (
                 <div key={item.name}>
                   {link}
-                  <div className="pb-2 pl-9">
+                  <div className="pb-2 pl-5">
                     {item.dropdown.map((subItem) => (
                       <Link
                         key={subItem.href}
                         href={subItem.href}
                         className={cn(
-                          'block py-3 font-mono text-[0.72rem] uppercase tracking-[0.18em] hover:text-primary-700',
+                          'block py-2.5 text-[1.05rem] hover:text-primary-700',
                           isNavActive(pathname, subItem.href)
                             ? 'text-primary-700'
                             : 'text-[var(--ink-muted)]'

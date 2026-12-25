@@ -3,36 +3,29 @@
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Section from '@/components/ui/Section';
-import AboutHero from '@/components/sections/AboutHero';
+import ServiceHero from '@/components/sections/ServiceHero';
 import CTA from '@/components/sections/CTA';
 import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 
 const PAGES = [
   {
-    numeral: '01',
-    eyebrow: 'Mission',
-    title: 'Why we exist.',
+    title: 'Mission and values',
     description:
       'Who we build for, what quality means here, and what we will not do to grow.',
     href: '/about/mission',
   },
   {
-    numeral: '02',
-    eyebrow: 'Team',
-    title: 'The people writing the code.',
+    title: 'Team',
     description:
-      'Worker members on the board: project direction, engineering, and compliance. Senior, named, reachable.',
+      'The three co-founders on the board, and what each one leads: project direction, software and AI, and data protection.',
     href: '/about/team',
   },
   {
-    numeral: '03',
-    eyebrow: 'Cooperative',
-    title: 'How ownership changes the work.',
+    title: 'The cooperative model',
     description:
-      'Governance, surplus, and why a solidarity cooperative shows up in the craft, not only on a letterhead.',
+      'How a solidarity cooperative is governed, where its surplus goes, and what that means for clients.',
     href: '/about/cooperative',
   },
 ] as const;
@@ -43,12 +36,11 @@ const FACTS = [
     body: 'Solidarity cooperative (coopérative de solidarité). Worker, user, and supporting members. One vote each.',
   },
   {
-    label: 'Craft',
-    body: 'Senior engineering, systems shaped around how you already work, code you own.',
+    label: 'Work', body: 'Senior developers building systems around how you already work. You own the code once it is paid for.',
   },
   {
     label: 'Location',
-    body: 'Montréal, Québec. We can work with clients across Canada and beyond. Remote collaboration with the same workshop standards.',
+    body: 'Montréal, Québec. We can work with clients across Canada and beyond. Remote work is normal for us.',
   },
   {
     label: 'Focus',
@@ -58,28 +50,28 @@ const FACTS = [
 
 const PRINCIPLES = [
   {
-    title: 'Craft, not templates.',
-    body: 'Senior developers shape every system around how you operate. Not a rented platform. Not a template with your logo.',
+    title: 'Built around you',
+    body: 'Senior developers shape each system around how you operate, rather than adapting a template or a rented platform.',
   },
   {
-    title: 'Translation before code.',
-    body: 'Before anyone opens an editor, we explain what software and AI can and cannot do. Often the honest answer is don’t build that yet.',
+    title: 'Explained before it is built',
+    body: 'Before any code is written, we explain what software and AI can and cannot do for you. Often our advice is not to build yet.',
   },
   {
-    title: 'You own what we build for you.',
-    body: 'Code, credentials, and docs, once the work is paid for. No vendor lock-in. No proprietary trap when you want to move on.',
+    title: 'You own what we build for you',
+    body: 'The code, credentials, and docs are yours once the work is paid for, so you can move to another team whenever you want.',
   },
   {
-    title: 'The team that starts finishes.',
-    body: 'You talk to the developer doing the work. No juniors learning on your dime. No account manager in the middle.',
+    title: 'One team from start to finish',
+    body: 'You talk to the senior developer doing the work, without an account manager in between.',
   },
   {
-    title: 'Terms you can plan around.',
-    body: 'No minimum price, and larger work phased into smaller commitments. Serious work, structured so a growing business can say yes.',
+    title: 'Terms you can plan around',
+    body: 'We set no minimum price, and we can phase larger work into smaller commitments.',
   },
   {
-    title: 'Part of the social economy.',
-    body: 'We are a solidarity cooperative ourselves. Québec’s social economy is our working context, not decoration.',
+    title: 'Part of the social economy',
+    body: 'We are a solidarity cooperative ourselves, so we know how cooperatives and social enterprises are run.',
   },
 ] as const;
 
@@ -88,11 +80,9 @@ export default function AboutPage() {
     <>
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
-        <AboutHero
-          badge="About Vinerals Technologies"
-          title="Software, made by hand."
-          highlightedWord="made by hand"
-          description="A Montréal solidarity cooperative. Senior engineering shaped around how SMEs actually work. Craft you can feel, code you own, terms you can plan around."
+        <ServiceHero
+          title="A Montréal software cooperative"
+          description="Vinerals is a solidarity cooperative. We make software by hand for small and mid-sized businesses, and you own the code once it is paid for."
           image="/about-vignette.jpg"
           imageAlt="Hands at a wooden workshop desk with a laptop and notebook"
           primaryCTA={{ label: 'Read on', href: '#who-we-are' }}
@@ -105,47 +95,28 @@ export default function AboutPage() {
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
-            className="mx-auto max-w-3xl"
+            className="max-w-3xl"
           >
-            <motion.div variants={fadeInUp} className="mb-6">
-              <span className="eyebrow">Who we are</span>
-            </motion.div>
-            <motion.h2 variants={fadeInUp} className="section-headline mb-8">
-              Craft without the
-              <br />
-              <em>enterprise theatre.</em>
-            </motion.h2>
+            <motion.h2 variants={fadeInUp} className="section-headline mb-8">Who we are</motion.h2>
             <motion.div
               variants={staggerContainer}
               className="space-y-5 leading-relaxed text-[var(--ink-muted)]"
             >
               <motion.p variants={fadeInUp}>
-                Vinerals Technologies is not a typical agency. We are a{' '}
+                Vinerals Technologies is a{' '}
                 <strong className="text-[var(--ink)]">solidarity cooperative</strong>,
-                owned by the people doing the work and the community we serve. What we
-                sell is quality:{' '}
-                <strong className="text-[var(--ink)]">senior engineering</strong>{' '}
-                and systems that fit how your business already runs.
+                owned by the people doing the work and the community we serve. We were founded in Montréal in 2026.
               </motion.p>
               <motion.p variants={fadeInUp}>
-                Founded in Montréal in 2026, we exist because growing businesses deserve
-                serious engineering without the enterprise theatre. Professional builds
-                cost real money. That is honest. What is not honest is bending your
-                operations around someone else&apos;s product, or getting juniors learning
-                on your dime.
+                Professional software is expensive to build. Growing businesses that cannot carry the cost often bend their operations around someone else&apos;s product, or hire juniors who are still learning. We started the cooperative to give them a third choice.
               </motion.p>
-              <motion.blockquote variants={fadeInUp} className="pullquote my-6">
-                Serious work. Owned code. Terms you can plan around.
-              </motion.blockquote>
+              
               <motion.p variants={fadeInUp}>
-                We start by explaining what AI and modern software can (and cannot)
-                realistically do. Then we build carefully, at the bench, and structure
-                engagements so a growing business can say yes.
+                We start by explaining what AI and software can and cannot do for you. Then we build in stages, sized to the budget you have.
               </motion.p>
               <motion.p variants={fadeInUp}>
                 We build for organisations in healthcare, food systems, sustainability, and
-                social enterprise. Senior craft, clear ownership, and honest counsel on
-                whether to build at all.
+                social enterprise. If building is the wrong move, we will say so.
               </motion.p>
             </motion.div>
           </motion.div>
@@ -160,19 +131,13 @@ export default function AboutPage() {
           >
             <div className="mb-10 grid items-end gap-x-10 gap-y-6 md:mb-14 md:grid-cols-12">
               <motion.div variants={fadeInUp} className="md:col-span-7">
-                <span className="eyebrow mb-6 block">Go deeper</span>
-                <h2 className="section-headline max-w-[16ch]">
-                  Three pages
-                  <br />
-                  <em>worth opening.</em>
-                </h2>
+                <h2 className="section-headline max-w-[16ch]">More about us</h2>
               </motion.div>
               <motion.p
                 variants={fadeInUp}
                 className="lead-text max-w-[40ch] md:col-span-5 md:ml-auto"
               >
-                This page is the overview. Mission, people, and the cooperative model each
-                have their own page when you want the detail.
+                Our mission, our people, and the cooperative model each have a page of their own.
               </motion.p>
             </div>
 
@@ -188,22 +153,15 @@ export default function AboutPage() {
                       index > 0 ? 'border-t border-gray-400/40' : ''
                     }`}
                   >
-                    <span className="numeral text-2xl md:col-span-1">{page.numeral}</span>
-                    <div className="md:col-span-3">
-                      <span className="font-mono text-[0.7rem] uppercase tracking-[0.24em] text-secondary-600">
-                        {page.eyebrow}
-                      </span>
-                      <h3 className="mt-2 font-display text-2xl text-[var(--ink)] transition-colors group-hover:text-primary-700 md:text-[1.65rem]">
+                    <div className="md:col-span-4">
+                      
+                      <h3 className="font-display text-2xl text-[var(--ink)] underline decoration-[var(--ink-hairline)] decoration-1 underline-offset-[6px] transition-colors group-hover:text-primary-700 md:text-[1.65rem]">
                         {page.title}
                       </h3>
                     </div>
-                    <p className="max-w-[42ch] leading-relaxed text-[var(--ink-muted)] md:col-span-6">
+                    <p className="max-w-[42ch] leading-relaxed text-[var(--ink-muted)] md:col-span-8">
                       {page.description}
                     </p>
-                    <span className="inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 md:col-span-2 md:justify-end">
-                      Open
-                      <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                    </span>
                   </Link>
                 </motion.div>
               ))}
@@ -220,12 +178,7 @@ export default function AboutPage() {
             className="grid items-start gap-x-10 gap-y-10 md:grid-cols-12"
           >
             <motion.div variants={fadeInUp} className="md:col-span-4">
-              <span className="eyebrow mb-6 block">At a glance</span>
-              <h2 className="section-headline max-w-[12ch]">
-                Quick
-                <br />
-                <em>facts.</em>
-              </h2>
+              <h2 className="section-headline max-w-[12ch]">At a glance</h2>
             </motion.div>
             <motion.dl
               variants={staggerContainer}
@@ -237,7 +190,7 @@ export default function AboutPage() {
                   variants={fadeInUp}
                   className="grid grid-cols-[7rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
-                  <dt className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600">
+                  <dt className="text-[0.95rem] text-secondary-600">
                     {fact.label}
                   </dt>
                   <dd className="leading-relaxed text-[var(--ink-muted)]">{fact.body}</dd>
@@ -256,30 +209,19 @@ export default function AboutPage() {
             className="grid items-start gap-x-10 gap-y-12 md:grid-cols-12"
           >
             <motion.div variants={fadeInUp} className="md:col-span-4 md:sticky md:top-32 md:self-start">
-              <span className="eyebrow mb-6 block">Pourquoi</span>
-              <h2 className="section-headline mb-4 max-w-[14ch]">
-                Built this way
-                <br />
-                <em>on purpose.</em>
-              </h2>
-              <p className="lead-text max-w-[32ch]">
-                Craft first. Ownership next. Terms you can plan around.
-              </p>
+              <h2 className="section-headline mb-4 max-w-[14ch]">How we work with clients</h2>
+              
             </motion.div>
 
-            <motion.ol
+            <motion.ul
               variants={staggerContainer}
               className="space-y-10 md:col-span-7 md:col-start-6"
             >
-              {PRINCIPLES.map((item, i) => (
+              {PRINCIPLES.map((item) => (
                 <motion.li
                   key={item.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6"
                 >
-                  <span className="numeral pt-1 text-2xl">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
                   <div>
                     <h3 className="mb-2 font-display text-xl leading-snug text-[var(--ink)]">
                       {item.title}
@@ -290,7 +232,7 @@ export default function AboutPage() {
                   </div>
                 </motion.li>
               ))}
-            </motion.ol>
+            </motion.ul>
           </motion.div>
         </Section>
 

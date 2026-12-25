@@ -113,7 +113,7 @@ export default function FrenchPrivacyPage() {
         <P>
           Nous utilisons un seul service pour comprendre comment le site est utilisé : Vercel Web
           Analytics. Il nous indique par exemple les pages consultées, le type d’appareil et de
-          navigateur, et la provenance approximative des visites.
+          navigateur, et l’emplacement géographique approximatif des visites.
         </P>
         <P>
           Ce service fonctionne sans témoins (« cookies »), et nous n’installons aucun témoin
@@ -153,8 +153,8 @@ export default function FrenchPrivacyPage() {
 
       <Clause title="10. Conservation">
         <P>
-          Nous conservons les renseignements personnels aussi longtemps que nécessaire aux fins
-          décrites ci-dessus, ou plus longtemps si la loi l’exige. Les messages que vous nous
+          Nous conservons les renseignements personnels seulement aussi longtemps que
+          nécessaire aux fins décrites ci-dessus, ou plus longtemps si la loi l’exige. Les messages que vous nous
           envoyez et la correspondance qui s’y rattache sont généralement conservés jusqu’à trois
           ans après le dernier échange significatif, puis supprimés ou anonymisés, sauf si un projet
           en cours, un différend ou une obligation légale demande une période plus longue.
@@ -189,7 +189,7 @@ export default function FrenchPrivacyPage() {
       <Clause title="12. Enfants">
         <P>
           Ce site et nos services s’adressent aux adultes et aux organisations. Nous ne recueillons
-          pas sciemment de renseignements personnels sur des enfants de moins de 14 ans. Si vous
+          pas sciemment de renseignements personnels auprès d’enfants de moins de 14 ans. Si vous
           croyez que nous en avons recueilli, écrivez-nous et nous les supprimerons.
         </P>
       </Clause>

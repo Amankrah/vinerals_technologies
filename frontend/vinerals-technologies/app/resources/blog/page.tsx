@@ -3,17 +3,14 @@
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Section from '@/components/ui/Section';
-import ResourcesHero from '@/components/sections/ResourcesHero';
+import ServiceHero from '@/components/sections/ServiceHero';
 import CTA from '@/components/sections/CTA';
 import { getPublishedArticles } from '@/content/articles';
-import { RESOURCES_SLATE } from '@/content/resources-slate';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowUpRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { fadeInUp } from '@/hooks/useScrollAnimation';
 
-const slateById = Object.fromEntries(RESOURCES_SLATE.map((s) => [s.id, s]));
 
 const publishedStagger = {
   hidden: {},
@@ -29,17 +26,11 @@ export default function BlogPage() {
     <>
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
-        <ResourcesHero
-          badge="Blog & Insights"
-          title="Workshop notes."
-          highlightedWord="notes."
-          description="Practical writing from the shop. Costs, ownership, build-versus-buy, and the decisions SMEs actually face."
+        <ServiceHero
+          title="Workshop notes"
+          description="For SMEs weighing up costs, ownership, and whether to build or buy."
           image="/resources-atelier.jpg"
           imageAlt="Notebook, pen, and laptop on a wooden workshop desk"
-          stats={[
-            { value: String(published.length), label: 'Published' },
-            { value: 'EN', label: 'Language' },
-          ]}
           primaryCTA={{ label: 'Browse notes', href: '#notes' }}
           secondaryCTA={{ label: 'All resources', href: '/resources' }}
         />
@@ -53,8 +44,7 @@ export default function BlogPage() {
           >
             {published.length === 0 ? (
               <motion.p variants={fadeInUp} className="lead-text max-w-[42ch]">
-                Notes are on the way. Check back soon, or browse the full slate on
-                Resources.
+                Notes are on the way. Check back soon, or browse the full list on Resources.
               </motion.p>
             ) : (
               <motion.div
@@ -63,7 +53,6 @@ export default function BlogPage() {
               >
                 {published.map((article, index) => {
                   const isRight = index % 2 === 1;
-                  const slate = article.slateId ? slateById[article.slateId] : undefined;
 
                   return (
                     <motion.div key={article.slug} variants={fadeInUp}>
@@ -88,25 +77,19 @@ export default function BlogPage() {
                             sizes="(max-width: 768px) 100vw, 50vw"
                             className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
                           />
-                          {slate && (
-                            <span className="absolute left-5 top-5 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-white [text-shadow:0_1px_12px_rgba(10,20,16,0.55)]">
-                              {slate.number}
-                            </span>
-                          )}
                         </div>
                         <div className="flex flex-1 flex-col p-6 md:p-8">
-                          <span className="font-mono text-[0.7rem] uppercase tracking-[0.24em] text-secondary-600">
+                          <span className="text-[0.95rem] text-secondary-600">
                             {article.category}
                           </span>
-                          <h2 className="mt-3 font-display text-2xl text-[var(--ink)] transition-colors group-hover:text-primary-700">
+                          <h2 className="mt-3 font-display text-2xl text-[var(--ink)] underline decoration-[var(--ink-hairline)] decoration-1 underline-offset-[5px] transition-colors group-hover:text-primary-700 group-hover:decoration-primary-700">
                             {article.title}
                           </h2>
                           <p className="mt-3 max-w-[48ch] flex-1 leading-relaxed text-[var(--ink-muted)]">
                             {article.excerpt}
                           </p>
-                          <span className="mt-6 inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700">
+                          <span className="mt-6 text-[0.95rem] text-[var(--ink-faint)]">
                             {article.readTime}
-                            <ArrowUpRight className="h-4 w-4" />
                           </span>
                         </div>
                       </Link>

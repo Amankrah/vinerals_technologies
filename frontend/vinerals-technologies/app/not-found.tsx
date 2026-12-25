@@ -19,11 +19,10 @@ export default function NotFound() {
   return (
     <>
       <Header />
-      <main id="main" tabIndex={-1} className="pt-16 md:pt-28">
-        <Section background="white" paddingY="lg">
+      <main id="main" tabIndex={-1} className="pt-16">
+        <Section background="white" paddingY="lg" className="pt-28 md:pt-36">
           <div className="mx-auto max-w-3xl">
-            <p className="eyebrow mb-6">404</p>
-            <h1 className="section-headline mb-6">We could not find that page.</h1>
+            <h1 className="section-headline mb-6">We could not find that page</h1>
             <p className="lead-text mb-8 max-w-[48ch]">
               The address may have changed, or the link that brought you here may be out of date.
               One of these may be what you wanted.

@@ -3,13 +3,12 @@
 import Link from 'next/link';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
-import IndustryHero from '@/components/sections/IndustryHero';
+import ServiceHero from '@/components/sections/ServiceHero';
 import ServiceDetails from '@/components/sections/ServiceDetails';
 import ProcessSection from '@/components/sections/ProcessSection';
 import CTA from '@/components/sections/CTA';
 import Section from '@/components/ui/Section';
 import StructuredData, { createFAQSchema, createBreadcrumbSchema } from '@/components/shared/StructuredData';
-import { Wheat, ArrowUpRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 
@@ -24,11 +23,11 @@ const FOOD_SYSTEMS_FAQS = [
   },
   {
     question: 'Do you work with small farms or only large food processors?',
-    answer: 'We can work with food system organizations of all sizes - from individual farms and farmer cooperatives to food processors and distributors. We set no minimum price and can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.',
+    answer: 'We can work with food system organizations of all sizes, from individual farms and farmer cooperatives to food processors and distributors. We set no minimum price and can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.',
   },
   {
     question: 'Can you integrate with IoT sensors for temperature and humidity monitoring?',
-    answer: 'Absolutely. We integrate with IoT sensors to provide real-time monitoring of storage conditions, automated alerts for out-of-range readings, and compliance documentation for food safety audits. This is especially important for cold chain management.',
+    answer: 'Yes. We can integrate with IoT sensors to provide real-time monitoring of storage conditions, automated alerts for out-of-range readings, and compliance documentation for food safety audits. This is especially important for cold chain management.',
   },
   {
     question: 'How do you support sustainable agriculture practices?',
@@ -112,11 +111,11 @@ export default function FoodSystemsPage() {
       <StructuredData data={faqSchema} />
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
-        <IndustryHero
-          badge="Food & Agriculture Technology"
-          title="Farm-to-fork visibility, for everyone in the chain."
-          description="Supply chain transparency, traceability, and the tools that let small producers stand on the same ground as the industrial players."
-          icon={<Wheat className="w-16 h-16" />}
+        <ServiceHero
+          title="Food and agriculture software, from farm to fork"
+          description="Traceability and supply chain tools that small producers can use as well as large ones."
+          image="/sector-food.jpg"
+          imageAlt="Hands holding freshly harvested greens at a farm packing table"
         />
 
         <Section background="gray" paddingY="lg">
@@ -125,9 +124,9 @@ export default function FoodSystemsPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-3xl mx-auto"
+            className="max-w-3xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-6">
               The food systems problem
             </motion.h2>
             <div className="space-y-4 text-gray-700">
@@ -138,14 +137,12 @@ export default function FoodSystemsPage() {
                 or trust.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
-                We’re building the software to fix that. One of our founders ran a food-processing
+                One of our founders ran a food-processing
                 business in Ghana, and another built food systems platforms at McGill’s SASEL Lab.
-                Seasonality, perishability, and the moving parts of an agricultural supply chain
-                aren’t edge cases for us, they’re the work.
+                We design for seasonality, perishability, and the moving parts of an agricultural supply chain.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
-                <strong>Technology should help small-scale food producers thrive.</strong> Not just
-                make big agribusiness a little more efficient.
+                We think technology should help small food producers as much as it helps large agribusiness.
               </motion.p>
             </div>
           </motion.div>
@@ -157,52 +154,52 @@ export default function FoodSystemsPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-4xl mx-auto"
+            className="max-w-5xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-8 text-center">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-8">
               Where food systems software helps
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">Supply Chain Traceability</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Supply Chain Traceability</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Track products from farm to consumer with batch codes, origin data, handling
                   records, and recall management for food safety compliance.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: batch tracing for a regional vegetable cooperative
                 </p>
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">Farm Management Software</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Farm Management Software</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Crop planning, planting schedules, harvest tracking, labor management, and
                   field-level data collection for small to mid-size farms.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: shared planning for a multi-farm CSA
                 </p>
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">Farmer Marketplace Platforms</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Farmer Marketplace Platforms</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Online ordering for wholesale buyers, direct-to-consumer sales, payment
                   processing, and logistics coordination for local food networks.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: online ordering for a regional food hub
                 </p>
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">Nutrition & Recipe Platforms</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Nutrition & Recipe Platforms</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Recipe databases, nutritional analysis, meal planning, allergen tracking,
                   and ingredient sourcing for food producers and institutions.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: nutrition tracking for school cafeterias
                 </p>
               </motion.div>
@@ -218,15 +215,15 @@ export default function FoodSystemsPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-3xl mx-auto"
+            className="max-w-3xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-6">
               Food Safety & Compliance
             </motion.h2>
-            <motion.div variants={fadeInUp} className="bg-accent-100 border-l-4 border-accent-600 rounded-lg p-6 mb-6">
-              <h3 className="font-bold text-gray-900 mb-2">Built for HACCP, GAP, and Organic Certification</h3>
-              <p className="text-sm text-gray-700">
-                We understand food safety standards and certification requirements. Our systems help you:
+            <motion.div variants={fadeInUp} className="mb-6">
+              <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">HACCP, GAP, and organic certification</h3>
+              <p className="leading-relaxed text-[var(--ink-muted)]">
+                Systems we build can help you with:
               </p>
             </motion.div>
             <motion.ul variants={staggerContainer} className="space-y-3 text-gray-700">
@@ -263,20 +260,15 @@ export default function FoodSystemsPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="mx-auto max-w-4xl"
+            className="max-w-4xl"
           >
-            <motion.div variants={fadeInUp} className="mb-6">
-              <span className="eyebrow">In development</span>
-            </motion.div>
             <motion.div
               variants={fadeInUp}
               className="border border-gray-400/45 bg-[var(--cream)] p-8 md:p-12"
             >
-              <div className="mb-4 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600">
-                Cahier · Vinerals ateliers
-              </div>
+              
               <h3 className="mb-6 font-display text-3xl leading-tight text-[var(--ink)] md:text-[2.25rem]">
-                Cahier, supply chain intelligence for Canadian food processors.
+                Cahier, our product for food processors
               </h3>
               <p className="mb-4 leading-relaxed text-[var(--ink-muted)]">
                 For processors who sell across borders or provinces without a trade-compliance team. One
@@ -289,10 +281,9 @@ export default function FoodSystemsPage() {
               </p>
               <Link
                 href="/blueprints/cahier"
-                className="inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 transition-colors hover:text-secondary-600"
+                className="inline-flex items-center gap-2 text-[0.95rem] text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 transition-colors hover:text-secondary-600"
               >
-                <span className="squiggle">Meet Cahier</span>
-                <ArrowUpRight className="h-4 w-4" />
+                <span className="underline decoration-[var(--ink-hairline)] underline-offset-4">See what Cahier does</span>
               </Link>
             </motion.div>
           </motion.div>
@@ -304,12 +295,12 @@ export default function FoodSystemsPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-3xl mx-auto"
+            className="max-w-3xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">Engagement models</motion.h2>
-            <motion.div variants={fadeInUp} className="bg-white rounded-xl p-8 shadow-md">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-6">Engagement models</motion.h2>
+            <motion.div variants={fadeInUp}>
               <div className="mb-6">
-                <div className="text-2xl font-bold text-primary-900 mb-2">No minimum price</div>
+                <div className="mb-1 font-display text-2xl text-[var(--ink)]">No minimum price</div>
                 <div className="text-gray-600">Scoped to what you need and what you can spend.</div>
               </div>
               <div className="space-y-4 text-gray-700">
@@ -317,9 +308,9 @@ export default function FoodSystemsPage() {
                   We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
-                  <strong>Food systems projects we can take on.</strong> Traceability systems, farm management platforms, regional marketplaces, and supply chain coordination tools. Built for the realities of food producers, not for a generic SaaS pitch.
+                  <strong>Food systems projects we can take on.</strong> Traceability systems, farm management platforms, regional marketplaces, and supply chain coordination tools. We scope each one with the producers who will use it.
                 </p>
-                <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
+                <p className="text-[0.95rem] text-[var(--ink-muted)] pt-4 border-t border-gray-200">
                   Book a consultation. We reply within 24 hours, and the first conversation has no fee.
                 </p>
               </div>

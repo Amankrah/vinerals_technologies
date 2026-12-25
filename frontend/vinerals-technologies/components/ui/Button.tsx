@@ -34,42 +34,35 @@ const Button = React.forwardRef<HTMLButtonElement | HTMLAnchorElement, ButtonPro
     ref
   ) => {
     const variants = {
-      // Forest ink block — the editorial CTA.
+      // Forest block, the main action.
       primary:
         'bg-primary-700 text-[var(--cream)] border border-primary-800 ' +
-        'hover:bg-primary-800 hover:shadow-[4px_4px_0_var(--secondary-500)] hover:-translate-x-[2px] hover:-translate-y-[2px] ' +
-        'active:translate-x-0 active:translate-y-0 active:shadow-none ' +
-        'focus:ring-primary-500/30',
-      // Hairline outline — magazine secondary action.
+        'hover:bg-primary-800',
+      // Hairline outline, the second action.
       secondary:
         'bg-transparent text-primary-700 border border-primary-700 ' +
-        'hover:bg-primary-700 hover:text-[var(--cream)] ' +
-        'focus:ring-primary-500/30',
+        'hover:bg-primary-700 hover:text-[var(--cream)]',
       // Pure text — the "read more" link button.
       ghost:
         'bg-transparent text-primary-700 border border-transparent ' +
-        'hover:text-secondary-600 ' +
-        'focus:ring-secondary-500/30',
+        'hover:text-secondary-600',
       // Ochre block — high-attention accent (rare use).
       accent:
         'bg-accent-400 text-primary-900 border border-accent-500 ' +
-        'hover:bg-accent-300 hover:shadow-[4px_4px_0_var(--primary-800)] hover:-translate-x-[2px] hover:-translate-y-[2px] ' +
-        'active:translate-x-0 active:translate-y-0 active:shadow-none ' +
-        'font-medium focus:ring-accent-500/30',
+        'hover:bg-accent-300',
     };
 
     const sizes = {
-      sm: 'px-4 py-2 text-[0.78rem]',
-      md: 'px-6 py-3 text-[0.86rem]',
-      lg: 'px-5 py-4 text-[0.86rem] tracking-[0.12em] sm:px-8 sm:text-[0.95rem] sm:tracking-[0.18em]',
+      sm: 'px-4 py-2 text-[0.95rem]',
+      md: 'px-6 py-3 text-base',
+      lg: 'px-6 py-3.5 text-lg sm:px-8',
     };
 
     const baseStyles =
       'inline-flex items-center justify-center gap-2.5 rounded-none ' +
-      'font-mono uppercase tracking-[0.18em] ' +
-      'transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] ' +
-      'focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[var(--cream)] ' +
-      'disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-x-0 disabled:hover:translate-y-0 disabled:hover:shadow-none';
+      'font-body font-medium leading-tight ' +
+      'transition-colors duration-200 ' +
+      'disabled:opacity-50 disabled:cursor-not-allowed';
 
     const buttonClasses = cn(
       baseStyles,
@@ -109,7 +102,7 @@ const Button = React.forwardRef<HTMLButtonElement | HTMLAnchorElement, ButtonPro
           children
         )}
         {icon && iconPosition === 'right' && !loading && (
-          <span className="inline-flex transition-transform duration-300 group-hover:translate-x-1">
+          <span className="inline-flex">
             {icon}
           </span>
         )}

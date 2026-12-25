@@ -3,46 +3,46 @@
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Section from '@/components/ui/Section';
-import CooperativeHero from '@/components/sections/CooperativeHero';
+import ServiceHero from '@/components/sections/ServiceHero';
 import CTA from '@/components/sections/CTA';
-import { ExternalLink } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 import Link from 'next/link';
 
 const PRINCIPLES = [
   {
-    n: '01',
+    n: '1',
     title: 'Voluntary & open membership',
     body: 'Anyone who can use our services and accepts membership responsibilities can join. We do not discriminate.',
   },
   {
-    n: '02',
+    n: '2',
     title: 'Democratic member control',
     body: 'One member, one vote. Major decisions are made collectively through democratic processes.',
   },
   {
-    n: '03',
+    n: '3',
     title: 'Member economic participation',
     body: 'Members contribute equitably and control capital democratically. Surpluses are reinvested or distributed fairly.',
   },
   {
-    n: '04',
+    n: '4',
     title: 'Autonomy & independence',
     body: 'Self-governed by members. No external investors control our direction or take profits out of the mission.',
   },
   {
-    n: '05',
+    n: '5',
     title: 'Education, training & information',
     body: 'We invest in member development and educate the public about the cooperative model.',
   },
   {
-    n: '06',
+    n: '6',
     title: 'Cooperation among cooperatives',
     body: 'We work with other co-ops, share resources, and strengthen the cooperative movement.',
   },
   {
-    n: '07',
+    n: '7',
     title: 'Concern for community',
     body: 'Sustainable community development through member-approved policies, including flexible terms for non-profits and social enterprises.',
   },
@@ -50,42 +50,42 @@ const PRINCIPLES = [
 
 const WHY_STRUCTURE = [
   {
-    title: 'Bound to the mission.',
+    title: 'It binds us to the mission',
     body: 'A corporation answers to shareholders. A cooperative answers to its members and its purpose. We reinvest in quality and capacity instead of paying outside owners.',
   },
   {
-    title: 'Terms without corner-cutting.',
-    body: 'Good engineering costs what it costs. We phase the work to fit your budget, so a growing business can say yes without cutting wages or craft.',
+    title: 'It protects the people doing the work',
+    body: 'Good software costs what it costs. We phase the work to fit your budget, without cutting wages or quality.',
   },
   {
-    title: 'Worker ownership.',
+    title: 'Workers own it',
     body: 'The people writing the code help decide how the company is run. That means clearer decisions, stronger work, and workloads that do not burn out the team shipping your project.',
   },
   {
-    title: 'A longer time horizon.',
+    title: 'It lets us think long term',
     body: 'No investors demanding a quick exit. We focus on client relationships that last and operations we can sustain.',
   },
 ] as const;
 
 const CLIENT_BENEFITS = [
   {
-    title: 'Craft, kept intact.',
-    body: 'The same senior standards you would expect from a serious Montréal shop, with terms a growing business can plan around.',
+    title: 'The same standards, on terms you can plan around',
+    body: 'You get the senior standards you would expect from an established Montréal shop, and we phase the work to fit your budget.',
   },
   {
-    title: 'Translation before code.',
-    body: 'We walk you through what AI and software can and cannot do before anyone writes a line. Mistakes you avoid are worth real money.',
+    title: 'Explained before it is built',
+    body: 'We walk you through what AI and software can and cannot do before anyone writes a line. A mistake you avoid is money saved.',
   },
   {
-    title: 'Aligned incentives.',
+    title: 'Aligned incentives',
     body: 'We succeed when your system works. We do not profit from running up hours or stretching scope.',
   },
   {
-    title: 'The team that starts finishes.',
+    title: 'One team from start to finish',
     body: 'Worker ownership gives the people on your project a reason to see it through.',
   },
   {
-    title: 'You own what we build for you.',
+    title: 'You own what we build for you',
     body: 'Once the work is paid for, the code, credentials, and docs are yours. Tools we already had are licensed to you as part of your system.',
   },
 ] as const;
@@ -137,17 +137,11 @@ export default function CooperativePage() {
     <>
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
-        <CooperativeHero
-          badge="Our Cooperative Model"
-          title="How ownership changes the work."
-          highlightedWord="ownership"
-          description="We are a Québec solidarity cooperative. Workers and community own the shop. You get named people, code you own, and counsel that is not chasing an exit."
+        <ServiceHero
+          title="How ownership changes the work"
+          description="We are a Québec solidarity cooperative, owned by our workers and community. No outside investor is waiting for us to sell."
           image="/cooperative-atelier.jpg"
           imageAlt="Hands gathered around a wooden workshop table"
-          stats={[
-            { value: '1 = 1', label: 'One member, one vote' },
-            { value: '3', label: 'Member types in one room' },
-          ]}
           primaryCTA={{ label: 'How it shows up', href: '#in-the-work' }}
           secondaryCTA={{ label: 'Book a consultation', href: '/contact' }}
         />
@@ -161,30 +155,20 @@ export default function CooperativePage() {
             className="grid items-start gap-x-10 gap-y-10 md:grid-cols-12"
           >
             <motion.div variants={fadeInUp} className="md:col-span-4">
-              <span className="eyebrow mb-6 block">In the work</span>
-              <h2 className="section-headline max-w-[14ch]">
-                What clients
-                <br />
-                <em>actually notice.</em>
-              </h2>
+              <h2 className="section-headline max-w-[14ch]">What it means for clients</h2>
               <p className="lead-text mt-6 max-w-[32ch]">
-                Structure is not a slogan. It changes who you talk to, what you own, and whether
-                quality gets traded away for someone else’s timeline.
+                The structure changes who you talk to, what you own, and who sets the timeline.
               </p>
             </motion.div>
-            <motion.ol
+            <motion.ul
               variants={staggerContainer}
               className="space-y-8 md:col-span-7 md:col-start-6"
             >
-              {CLIENT_BENEFITS.map((item, i) => (
+              {CLIENT_BENEFITS.map((item) => (
                 <motion.li
                   key={item.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
-                  <span className="numeral text-xl">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
                   <div>
                     <h3 className="mb-2 font-display text-xl text-[var(--ink)]">{item.title}</h3>
                     <p className="max-w-[48ch] leading-relaxed text-[var(--ink-muted)]">
@@ -193,7 +177,7 @@ export default function CooperativePage() {
                   </div>
                 </motion.li>
               ))}
-            </motion.ol>
+            </motion.ul>
           </motion.div>
         </Section>
 
@@ -203,29 +187,19 @@ export default function CooperativePage() {
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
-            className="mx-auto max-w-3xl"
+            className="max-w-3xl"
           >
-            <motion.div variants={fadeInUp} className="mb-6">
-              <span className="eyebrow">Définition</span>
-            </motion.div>
-            <motion.h2 variants={fadeInUp} className="section-headline mb-8">
-              So what is a
-              <br />
-              <em>solidarity cooperative?</em>
-            </motion.h2>
+            <motion.h2 variants={fadeInUp} className="section-headline mb-8">What a solidarity cooperative is</motion.h2>
             <motion.div
               variants={fadeInUp}
               className="border border-gray-400/45 bg-[var(--paper)] p-8 md:p-10"
             >
               <p className="mb-6 leading-relaxed text-[var(--ink-muted)]">
                 A solidarity cooperative (<em>coopérative de solidarité</em>) is a Québec business
-                structure that brings three kinds of member into the same room:
+                structure with three kinds of member:
               </p>
               <ul className="mb-6 space-y-3 text-[var(--ink-muted)]">
-                <li className="flex items-start gap-3">
-                  <span className="mt-1 text-secondary-600" aria-hidden>
-                    ·
-                  </span>
+                <li className="ml-5 list-disc pl-1 marker:text-secondary-600">
                   <span>
                     <strong className="text-[var(--ink)]">Worker members.</strong> The people
                     doing the work, including the{' '}
@@ -238,19 +212,13 @@ export default function CooperativePage() {
                     .
                   </span>
                 </li>
-                <li className="flex items-start gap-3">
-                  <span className="mt-1 text-secondary-600" aria-hidden>
-                    ·
-                  </span>
+                <li className="ml-5 list-disc pl-1 marker:text-secondary-600">
                   <span>
                     <strong className="text-[var(--ink)]">User members.</strong> Clients who choose
                     to join (optional).
                   </span>
                 </li>
-                <li className="flex items-start gap-3">
-                  <span className="mt-1 text-secondary-600" aria-hidden>
-                    ·
-                  </span>
+                <li className="ml-5 list-disc pl-1 marker:text-secondary-600">
                   <span>
                     <strong className="text-[var(--ink)]">Supporting members.</strong> Community
                     stakeholders who believe in the mission.
@@ -258,12 +226,11 @@ export default function CooperativePage() {
                 </li>
               </ul>
               <p className="leading-relaxed text-[var(--ink-muted)]">
-                Each member gets one vote, no matter what they put in. Surpluses go back into the
-                mission, to worker members, or to a community fund. Nothing flows out to external
-                shareholders, because there are none.
+                Surpluses go back into the
+                mission, to worker members, or to a community fund. There are no external shareholders to pay.
               </p>
               <blockquote className="pullquote mt-8">
-                Owned by the people doing the work. Built to last past any one engagement.
+                Each member has one vote, whatever they put in.
               </blockquote>
             </motion.div>
           </motion.div>
@@ -276,41 +243,36 @@ export default function CooperativePage() {
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
           >
-            <motion.div variants={fadeInUp} className="mx-auto mb-10 max-w-3xl md:mb-14">
-              <span className="eyebrow mb-6 block">Seven principles</span>
-              <h2 className="section-headline mb-4">
-                How the ICA principles
-                <br />
-                <em>show up daily.</em>
-              </h2>
+            <motion.div variants={fadeInUp} className="mb-10 max-w-3xl md:mb-14">
+              <h2 className="section-headline mb-4">The seven cooperative principles</h2>
               <p className="lead-text max-w-[48ch]">
                 Cooperatives worldwide share seven principles from the International Cooperative
                 Alliance. Here is what each looks like in our work.
               </p>
             </motion.div>
 
-            <motion.div
+            <motion.ol
               variants={staggerContainer}
               className="border border-gray-400/45 bg-[var(--paper)]"
             >
               {PRINCIPLES.map((p, index) => (
-                <motion.div
+                <motion.li
                   key={p.n}
                   variants={fadeInUp}
                   className={`grid gap-3 p-6 md:grid-cols-12 md:items-baseline md:gap-x-8 md:p-8 ${
                     index > 0 ? 'border-t border-gray-400/40' : ''
                   }`}
                 >
-                  <span className="numeral text-xl md:col-span-1">{p.n}</span>
+                  <span aria-hidden className="numeral text-xl md:col-span-1">{p.n}</span>
                   <h3 className="font-display text-xl text-[var(--ink)] md:col-span-4">
                     {p.title}
                   </h3>
                   <p className="max-w-[48ch] leading-relaxed text-[var(--ink-muted)] md:col-span-7">
                     {p.body}
                   </p>
-                </motion.div>
+                </motion.li>
               ))}
-            </motion.div>
+            </motion.ol>
           </motion.div>
         </Section>
 
@@ -323,26 +285,18 @@ export default function CooperativePage() {
             className="grid items-start gap-x-10 gap-y-10 md:grid-cols-12"
           >
             <motion.div variants={fadeInUp} className="md:col-span-4">
-              <span className="eyebrow mb-6 block">Pourquoi</span>
-              <h2 className="section-headline max-w-[12ch]">
-                Why this
-                <br />
-                <em>structure.</em>
-              </h2>
+              <h2 className="section-headline max-w-[12ch]">Why we chose this structure</h2>
             </motion.div>
             <motion.div
               variants={staggerContainer}
               className="space-y-8 md:col-span-7 md:col-start-6"
             >
-              {WHY_STRUCTURE.map((item, i) => (
+              {WHY_STRUCTURE.map((item) => (
                 <motion.div
                   key={item.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
+                  className="border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
-                  <span className="numeral text-xl">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
                   <div>
                     <h3 className="mb-2 font-display text-xl text-[var(--ink)]">{item.title}</h3>
                     <p className="max-w-[48ch] leading-relaxed text-[var(--ink-muted)]">
@@ -361,20 +315,15 @@ export default function CooperativePage() {
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
-            className="mx-auto max-w-3xl"
+            className="max-w-3xl"
           >
-            <motion.div variants={fadeInUp} className="mb-6">
-              <span className="eyebrow">Gouvernance</span>
-            </motion.div>
-            <motion.h2 variants={fadeInUp} className="section-headline mb-8">
-              How we are governed
-            </motion.h2>
+            <motion.h2 variants={fadeInUp} className="section-headline mb-8">How we are governed</motion.h2>
             <motion.div
               variants={fadeInUp}
               className="border border-gray-400/45 bg-[var(--paper)] p-8 md:p-10"
             >
               <p className="mb-8 leading-relaxed text-[var(--ink-muted)]">
-                Democratic, and built to move when the work needs a decision:
+                Members vote on the big decisions, and the people closest to the work make the daily ones.
               </p>
               <dl className="space-y-8">
                 {GOVERNANCE.map((item) => (
@@ -395,13 +344,8 @@ export default function CooperativePage() {
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
           >
-            <motion.div variants={fadeInUp} className="mx-auto mb-10 max-w-3xl md:mb-14">
-              <span lang="fr" className="eyebrow mb-6 block">Écosystème</span>
-              <h2 className="section-headline mb-4">
-                Part of Québec&apos;s
-                <br />
-                <em>social economy.</em>
-              </h2>
+            <motion.div variants={fadeInUp} className="mb-10 max-w-3xl md:mb-14">
+              <h2 className="section-headline mb-4">Québec&apos;s social economy</h2>
               <p className="lead-text max-w-[48ch]">
                 More than 11,000 enterprises that take social and environmental goals as seriously
                 as the P&amp;L. Organisations that support cooperatives and social enterprises in Québec:
@@ -429,9 +373,9 @@ export default function CooperativePage() {
                   <p className="max-w-[40ch] leading-relaxed text-[var(--ink-muted)] md:col-span-5">
                     {org.body}
                   </p>
-                  <span className="inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-primary-700 md:col-span-2 md:justify-end">
+                  <span className="inline-flex items-center gap-2 text-[0.95rem] text-primary-700 md:col-span-2 md:justify-end">
                     Visit
-                    <ExternalLink className="h-3.5 w-3.5" />
+                    <ArrowUpRight className="h-3.5 w-3.5" />
                   </span>
                 </motion.a>
               ))}

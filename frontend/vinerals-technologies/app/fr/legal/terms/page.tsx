@@ -20,7 +20,7 @@ export default function FrenchTermsPage() {
     <LegalDocument
       title="Conditions d’utilisation"
       updated="25 décembre 2026"
-      lead="Ces conditions portent sur l’utilisation de ce site et sur le cadre général de notre travail professionnel. Les projets payants sont régis par une entente écrite distincte, qui a préséance pour ce travail."
+      lead="Ces conditions portent sur l’utilisation de ce site et sur le cadre général de notre travail professionnel. Les projets payants sont régis par une entente écrite distincte, qui l’emporte pour ce travail."
       next={{ label: 'Politique de confidentialité', href: '/fr/legal/privacy' }}
     >
       <Clause title="1. Acceptation">
@@ -110,7 +110,7 @@ export default function FrenchTermsPage() {
         </SubClause>
         <SubClause title="6.2 Travaux réalisés pour les clients">
           <P>
-            Sauf entente écrite à l’effet contraire, une fois payées en entier les sommes dues pour
+            Sauf entente écrite contraire, une fois payées en entier les sommes dues pour
             un livrable, le client est propriétaire des logiciels sur mesure, du code et des autres
             travaux que nous créons expressément pour ce mandat. Cette propriété est au cœur de
             notre façon de travailler.
@@ -118,7 +118,7 @@ export default function FrenchTermsPage() {
         </SubClause>
         <SubClause title="6.3 Éléments préexistants">
           <P>
-            Nous restons propriétaires de nos outils, bibliothèques, cadres, gabarits et méthodes
+            Nous restons propriétaires de nos outils, bibliothèques, cadriciels, gabarits et méthodes
             préexistants. Lorsque ces éléments sont intégrés à un livrable, le client reçoit une
             licence pour les utiliser dans le cadre de ce livrable, selon l’entente de projet.
           </P>
@@ -160,7 +160,7 @@ export default function FrenchTermsPage() {
         <SubClause title="8.2 Site Web">
           <P>
             Ce site et son contenu sont fournis « tels quels ». Nous ne garantissons pas que le site
-            sera accessible sans interruption, sans erreur ou exempt d’éléments nuisibles. Le
+            fonctionnera sans interruption ni erreur, ni qu’il sera exempt d’éléments nuisibles. Le
             contenu du site (y compris les articles et les exemples) est de l’information générale
             et ne constitue pas un avis juridique, financier ou technique sur votre situation.
           </P>
@@ -173,7 +173,8 @@ export default function FrenchTermsPage() {
           n’est pas responsable des dommages indirects, accessoires, particuliers, consécutifs ou
           punitifs découlant de l’utilisation de ce site ou des services, sauf si la loi interdit
           cette limite. Pour les services payants, notre responsabilité totale relative à une
-          réclamation se limite aux honoraires que vous nous avez versés pour les services visés,
+          réclamation se limite aux honoraires que vous nous avez versés pour les services
+          à l’origine de la réclamation,
           sauf si une entente de projet fixe un autre plafond ou si la loi exige autre chose. Rien
           dans ces conditions ne limite la responsabilité pour un préjudice corporel ou moral, ni
           pour une faute intentionnelle ou lourde.
@@ -185,7 +186,7 @@ export default function FrenchTermsPage() {
           Vous acceptez d’indemniser Vinerals Technologies ainsi que ses membres, travailleurs et
           sous-traitants des réclamations, des pertes et des frais juridiques raisonnables découlant
           de votre mauvaise utilisation du site ou de votre manquement à ces conditions, sauf dans
-          la mesure où ils sont causés par notre négligence ou notre inconduite volontaire.
+          la mesure où ils sont causés par notre négligence ou notre faute intentionnelle.
         </P>
       </Clause>
 

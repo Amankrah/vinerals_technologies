@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Our Work | Vinerals Technologies',
     description:
-      'Real platforms built at McGill by our founder. Food systems, sustainability, and research software that ships.',
+      'Platforms built at McGill by our founder. Food systems, sustainability, and research software that ships.',
     type: 'website',
     url: 'https://vineralstechnologies.com/work',
   },

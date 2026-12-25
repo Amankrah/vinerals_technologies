@@ -2,13 +2,12 @@
 
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
-import IndustryHero from '@/components/sections/IndustryHero';
+import ServiceHero from '@/components/sections/ServiceHero';
 import ServiceDetails from '@/components/sections/ServiceDetails';
 import ProcessSection from '@/components/sections/ProcessSection';
 import CTA from '@/components/sections/CTA';
 import Section from '@/components/ui/Section';
 import StructuredData, { createFAQSchema, createBreadcrumbSchema } from '@/components/shared/StructuredData';
-import { Leaf } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 
@@ -31,7 +30,7 @@ const SUSTAINABILITY_FAQS = [
   },
   {
     question: 'Can you integrate with renewable energy systems and IoT sensors?',
-    answer: 'Absolutely. We integrate with solar monitoring systems, smart meters, environmental sensors, and building management systems to provide real-time tracking of energy generation, consumption, emissions, and environmental conditions for comprehensive sustainability monitoring.',
+    answer: 'Yes. We can integrate with solar monitoring systems, smart meters, environmental sensors, and building management systems to provide real-time tracking of energy generation, consumption, emissions, and environmental conditions for comprehensive sustainability monitoring.',
   },
 ];
 
@@ -111,11 +110,11 @@ export default function SustainabilityPage() {
       <StructuredData data={faqSchema} />
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
-        <IndustryHero
-          badge="Sustainability & CleanTech"
-          title="Measure, reduce, report. For real."
-          description="Climate accountability built into the operations. Real-time carbon tracking, ESG reporting, and environmental impact measurement on a system that fits your business."
-          icon={<Leaf className="w-16 h-16" />}
+        <ServiceHero
+          title="Software to measure, reduce, and report your footprint"
+          description="Carbon tracking, ESG reporting, and environmental impact measurement on a system that fits your business."
+          image="/sector-sustainability.jpg"
+          imageAlt="Hands adjusting a field tablet beside solar panels at golden hour"
         />
 
         <Section background="gray" paddingY="lg">
@@ -124,26 +123,20 @@ export default function SustainabilityPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-3xl mx-auto"
+            className="max-w-3xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-6">
               The sustainability data problem
             </motion.h2>
             <div className="space-y-4 text-gray-700">
               <motion.p variants={fadeInUp} className="leading-relaxed">
-                Organisations commit to net-zero targets, then quietly struggle to actually measure
-                the footprint. Data hides in spreadsheets, utility bills, and supplier estimates.
-                The annual sustainability report eats months of manual work.
+                Organisations commit to net-zero targets, then struggle to measure their footprint. The data is spread across spreadsheets, utility bills, and supplier estimates, and the annual report takes months of manual work.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
-                Investors, customers, and regulators want real ESG data, not greenwashing. The
-                existing sustainability software is either too expensive ($50K-plus per year) or
-                too generic to fit how your operations actually run.
+                Investors, customers, and regulators want ESG data they can check. The existing sustainability software is either too expensive ($50K-plus per year) or too generic to fit how your operations run.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
-                <strong>We build custom sustainability systems that match your reality.</strong>
-                Whether that’s a manufacturer tracking Scope 1, 2 and 3 emissions, a real estate
-                portfolio monitoring building energy, or a retailer measuring supply chain impact.
+                We can build a system around your operations, whether you are a manufacturer tracking Scope 1, 2 and 3 emissions, a real estate portfolio monitoring building energy, or a retailer measuring supply chain impact.
               </motion.p>
             </div>
           </motion.div>
@@ -155,52 +148,52 @@ export default function SustainabilityPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-4xl mx-auto"
+            className="max-w-5xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-8 text-center">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-8">
               Where sustainability software helps
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">Carbon Footprint Tracking</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Carbon Footprint Tracking</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Automated carbon accounting across Scope 1, 2, and 3 emissions with energy data
                   imports, supplier emission factors, and GHG Protocol compliance.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: carbon accounting for a manufacturer
                 </p>
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">ESG Reporting Dashboards</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">ESG Reporting Dashboards</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Centralized ESG data collection and reporting aligned with GRI, SASB, TCFD,
                   or B Corp standards for investors and stakeholders.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: ESG data in one place for a B Corp
                 </p>
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">Circular Economy Platforms</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Circular Economy Platforms</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Material flow tracking, waste diversion measurement, product lifecycle
                   management, and reuse/recycling marketplaces.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: lifecycle tracking for refurbished electronics
                 </p>
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">Renewable Energy Monitoring</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Renewable Energy Monitoring</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Real-time solar/wind production monitoring, energy storage optimization,
                   grid integration, and renewable energy credit (REC) tracking.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: monitoring for a community solar farm
                 </p>
               </motion.div>
@@ -216,15 +209,15 @@ export default function SustainabilityPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-3xl mx-auto"
+            className="max-w-3xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-6">
               Standards & Frameworks We Support
             </motion.h2>
-            <motion.div variants={fadeInUp} className="bg-accent-100 border-l-4 border-accent-600 rounded-lg p-6 mb-6">
-              <h3 className="font-bold text-gray-900 mb-2">Built for Climate Accountability</h3>
-              <p className="text-sm text-gray-700">
-                We understand sustainability reporting standards and can build systems aligned with:
+            <motion.div variants={fadeInUp} className="mb-6">
+              <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Reporting standards</h3>
+              <p className="leading-relaxed text-[var(--ink-muted)]">
+                We can build systems aligned with:
               </p>
             </motion.div>
             <motion.ul variants={staggerContainer} className="space-y-3 text-gray-700">
@@ -264,12 +257,12 @@ export default function SustainabilityPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-3xl mx-auto"
+            className="max-w-3xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">Engagement models</motion.h2>
-            <motion.div variants={fadeInUp} className="bg-white rounded-xl p-8 shadow-md">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-6">Engagement models</motion.h2>
+            <motion.div variants={fadeInUp}>
               <div className="mb-6">
-                <div className="text-2xl font-bold text-primary-900 mb-2">No minimum price</div>
+                <div className="mb-1 font-display text-2xl text-[var(--ink)]">No minimum price</div>
                 <div className="text-gray-600">Scoped to what you need and what you can spend.</div>
               </div>
               <div className="space-y-4 text-gray-700">
@@ -277,9 +270,9 @@ export default function SustainabilityPage() {
                   We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
-                  <strong>Sustainability projects we can take on.</strong> Carbon tracking dashboards, ESG reporting platforms, circular economy systems, and environmental compliance tools. The work that helps organisations actually measure and reduce impact, not just talk about it.
+                  <strong>Sustainability projects we can take on.</strong> Carbon tracking dashboards, ESG reporting platforms, circular economy systems, and environmental compliance tools.
                 </p>
-                <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
+                <p className="text-[0.95rem] text-[var(--ink-muted)] pt-4 border-t border-gray-200">
                   Book a consultation. We reply within 24 hours, and the first conversation has no fee.
                 </p>
               </div>

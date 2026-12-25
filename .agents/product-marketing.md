@@ -44,7 +44,8 @@ Healthcare · Food & Agriculture · Sustainability & Cleantech · Non-profits & 
 4. **Cooperative ethics with engineering rigor.** Worker-owned, mission-driven, not investor-pressured.
 
 ## Voice & tone (the Atelier brand)
-- **Editorial, not SaaS.** Magazine-style — French phrasing (*sommaire, dossier, édition*), italic display headlines, mono small-caps labels.
+- **Plain, not styled.** Headlines name the subject in one typeface and one style. No small label above a heading, no numbered sections, no single italic word, no mono small caps (the logo keeps them). Numbers appear only where order matters. Changed 25 December 2026; this line used to ask for a magazine style.
+- **Say the thing.** Avoid "honest", "real", "craft" and "quiet" as praise for ourselves, and avoid strings of two-word sentences.
 - **Confident and plain.** No "innovative," "streamline," "synergy." Don't qualify with "almost," "very," or exclamation points.
 - **Bilingual, not translated.** Weave French phrasings where natural, not as parallel duplicate.
 - **Specific over general.** Name dollar figures, weeks, percentages. Avoid "growing businesses" → name the segment.

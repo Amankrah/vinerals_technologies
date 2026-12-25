@@ -16,7 +16,7 @@ import { frenchMetadata } from '@/lib/french-metadata';
 export const metadata: Metadata = frenchMetadata(
   '/',
   'Logiciels faits à la main pour les PME',
-  'Coopérative montréalaise qui conçoit à la main des logiciels sur mesure et des solutions d’IA pour les PME. Travail d’expérience, code à vous une fois payé, conseils honnêtes.'
+  'Coopérative montréalaise qui conçoit à la main des logiciels sur mesure et des solutions d’IA pour les PME. Le code vous appartient une fois payé.'
 );
 
 const homeProjects = getFeaturedProjects()
@@ -33,21 +33,14 @@ export default function FrenchHome() {
         <Hero />
         <ProblemSolution />
         <Services />
-        <IndustriesGrid />
         <ProjectsGrid
-          eyebrow="Avant Vinerals · McGill"
-          title={
-            <>
-              Vinerals est jeune.
-              <br />
-              <em>Le savoir-faire, lui, ne l’est pas.</em>
-            </>
-          }
-          description="Deux plateformes conçues et développées par notre directeur de la technologie, Emmanuel Amankrah Kwofie, au SASEL Lab de McGill. Ce sont des travaux de recherche antérieurs, et non des projets clients de Vinerals."
+          title="Deux plateformes bâties avant Vinerals"
+          description="Emmanuel Amankrah Kwofie, à la direction de la technologie chez Vinerals, a conçu et développé ces deux plateformes au SASEL Lab de McGill. Ce sont des travaux de recherche antérieurs, et non des projets clients de Vinerals. Leurs fiches sont en anglais."
           projects={homeProjects}
-          moreLink={{ label: 'Voir toutes les plateformes (en anglais)', href: '/work' }}
+          moreLink={{ label: 'Voir les sept plateformes de McGill (en anglais)', href: '/work' }}
         />
         <BlueprintPromo />
+        <IndustriesGrid />
         <WhyUs />
       </main>
       <Footer />

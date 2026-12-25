@@ -10,7 +10,7 @@ export const SITE_CONFIG = {
   shortName: 'Vinerals Tech',
   tagline: 'Software, made by hand, for SMEs.',
   description:
-    'A Montréal solidarity cooperative. Custom software and AI, made by hand. Senior engineering, code you own, at terms growing businesses can plan around.',
+    'A Montréal solidarity cooperative. We make custom software and AI by hand for SMEs, and you own the code once it is paid for.',
   url: 'https://vineralstechnologies.com',
   email: 'contact@vineralstechnologies.com',
   phone: '+1 (514) 961-9754',
@@ -103,8 +103,8 @@ export const SERVICES = [
     slug: 'custom-software',
     shortName: 'Custom Software',
     description:
-      'Web apps, internal tools, and client portals shaped around how you already work. You own the code when we hand it over.',
-    features: ['Web applications', 'Internal tools', 'Client portals'],
+      'Web apps, internal tools, and client portals shaped around how you already work. We hand over the source and the documentation.',
+    features: ['Web applications', 'internal tools', 'client portals'],
     icon: 'Code',
     image: '/service-software.jpg',
     imageAlt: 'Hands typing on a laptop at a wooden workshop desk',
@@ -115,8 +115,8 @@ export const SERVICES = [
     slug: 'ai-integration',
     shortName: 'AI Integration',
     description:
-      'Narrow AI on real jobs: documents, inbox triage, forecasting, automation. We say no when a model is the wrong answer.',
-    features: ['Automation', 'Analytics', 'LLM integration'],
+      'AI for specific jobs: documents, inbox triage, forecasting, automation. We say no when a model is the wrong answer.',
+    features: ['Automation', 'analytics', 'LLM integration'],
     icon: 'Brain',
     image: '/service-ai.jpg',
     imageAlt: 'Notebook diagrams beside a laptop with soft abstract AI nodes',
@@ -128,7 +128,7 @@ export const SERVICES = [
     shortName: 'Mobile Apps',
     description:
       'Apps for field teams and customers on iOS, Android, and the web. Built to stay useful after launch week.',
-    features: ['iOS', 'Android', 'Progressive Web Apps'],
+    features: ['iOS', 'Android', 'progressive web apps'],
     icon: 'Smartphone',
     image: '/service-mobile.jpg',
     imageAlt: 'Hands holding a phone near a greenhouse doorway',
@@ -140,7 +140,7 @@ export const SERVICES = [
     shortName: 'Data Systems',
     description:
       'Pipelines, databases, and dashboards that turn scattered records into numbers your team can trust.',
-    features: ['Databases', 'Dashboards', 'ETL pipelines'],
+    features: ['Databases', 'dashboards', 'ETL pipelines'],
     icon: 'Database',
     image: '/service-data.jpg',
     imageAlt: 'Hands reviewing a dashboard on a laptop with printed charts',
@@ -152,18 +152,18 @@ export const INDUSTRIES = [
     id: 'healthcare',
     name: 'Healthcare',
     slug: 'healthcare',
-    description: 'Patient portals, telehealth, and the small data systems clinics actually run on.',
-    features: ['EMR & EHR integrations', 'Telehealth platforms', 'Clinical workflow tools'],
+    description: 'Patient portals, telehealth, and the small data systems clinics run on.',
+    features: ['EMR & EHR integrations', 'telehealth platforms', 'clinical workflow tools'],
     icon: 'Heart',
     image: '/sector-healthcare.jpg',
-    imageAlt: 'Clinician reviewing a tablet beside a paper chart in a quiet clinic',
+    imageAlt: 'Clinician reviewing a tablet beside a paper chart in a clinic',
   },
   {
     id: 'food-systems',
     name: 'Food & Agriculture',
     slug: 'food-systems',
     description: 'Supply chain, traceability, and nutrition platforms for growers, co-ops, and processors.',
-    features: ['Traceability systems', 'Farm management', 'Online marketplaces'],
+    features: ['Traceability systems', 'farm management', 'online marketplaces'],
     icon: 'Wheat',
     image: '/sector-food.jpg',
     imageAlt: 'Hands holding freshly harvested greens at a farm packing table',
@@ -173,7 +173,7 @@ export const INDUSTRIES = [
     name: 'Sustainability & Cleantech',
     slug: 'sustainability',
     description: 'Carbon tracking, ESG reporting, and the systems behind a circular economy.',
-    features: ['Carbon accounting', 'ESG dashboards', 'Circular economy tools'],
+    features: ['Carbon accounting', 'ESG dashboards', 'circular economy tools'],
     icon: 'Leaf',
     image: '/sector-sustainability.jpg',
     imageAlt: 'Hands adjusting a field tablet beside solar panels at golden hour',
@@ -183,7 +183,7 @@ export const INDUSTRIES = [
     name: 'Non-Profits & Social Enterprise',
     slug: 'non-profits',
     description: 'Non-profit tech, cooperative back-offices, and impact tools built for mission-first teams.',
-    features: ['Donor & member CRMs', 'Impact measurement', 'Cooperative platforms'],
+    features: ['Donor & member CRMs', 'impact measurement', 'cooperative platforms'],
     icon: 'Users',
     image: '/sector-nonprofits.jpg',
     imageAlt: 'Hands gathered around a wooden table in a cooperative meeting',
@@ -199,25 +199,6 @@ export const TRUST_INDICATORS = [
   {
     label: 'Your code, data, infra',
     value: '100%',
-  },
-] as const;
-
-// Stats for Problem/Solution section - no rates, focus on model
-export const STATS = [
-  {
-    value: 'Craft',
-    label: 'Made by hand',
-    description: 'Senior developers shape every system around how you work. No template with your logo slapped on.',
-  },
-  {
-    value: '100%',
-    label: 'Code ownership',
-    description: 'Source, credentials, and docs. Yours once the work is paid for.',
-  },
-  {
-    value: 'Senior',
-    label: 'On every project',
-    description: 'You talk to the developer doing the work, not an account manager standing between you.',
   },
 ] as const;
 
@@ -259,43 +240,22 @@ export const HOW_IT_WORKS = [
   },
 ] as const;
 
-// Why Us section - updated to remove rate comparisons
+// Home page: what the cooperative changes for a client
 export const WHY_US_FEATURES = [
   {
-    title: 'Made by hand.',
+    title: 'It belongs to its members',
     description:
-      'Senior developers shape every system around how you actually work. Craft you can feel in the details. The result belongs to you.',
-    icon: 'Zap',
+      'Vinerals is owned by the people doing the work and the community we serve. There are no outside investors waiting for us to sell.',
   },
   {
-    title: 'Cooperative model.',
+    title: 'You talk to the developer',
     description:
-      "We’re owned by the people doing the work and the community we serve. Your project funds the mission, not someone’s exit payday.",
-    icon: 'Building',
+      'The person who answers your questions is the one doing the work. When something is a bad idea, they will tell you.',
   },
   {
-    title: 'A real partnership.',
+    title: 'You own the code',
     description:
-      'You talk to the senior developer doing the work. You hear the truth when something is a bad idea. And you own the code we write for you once it is paid for.',
-    icon: 'Handshake',
-  },
-  {
-    title: 'Translation before code.',
-    description:
-      'Before anyone opens an editor, we explain what software and AI can do for your business, and what they cannot. Often the honest answer is “don’t build that yet,” and you get it either way.',
-    icon: 'MessageCircle',
-  },
-  {
-    title: 'Terms you can plan around.',
-    description:
-      'No minimum price, and larger work phased into smaller commitments. That keeps serious engineering in reach for clinics, food co-ops, climate startups, and charities. The craft stays intact.',
-    icon: 'Landmark',
-  },
-  {
-    title: 'You own what we build for you.',
-    description:
-      'Once the work is paid for, it is yours. No proprietary platform. Your code, your data, your infrastructure, with the documentation that lets a future team pick it up.',
-    icon: 'Shield',
+      'Once the work is paid for, the source, credentials, and documentation we wrote for you are yours, so another team can pick it up.',
   },
 ] as const;
 
@@ -305,28 +265,28 @@ export const PROCESS_STEPS = [
     title: 'Discovery',
     subtitle: 'No charge',
     description:
-      "We learn your business, your bottlenecks, and what you’re actually trying to make happen. You leave with a realistic read on what tech can and can’t do for you. No charge, no obligation.",
+      "We learn your business, your bottlenecks, and what you want to achieve. You leave knowing what software can and can’t do for you, with no obligation.",
   },
   {
     number: 2,
     title: 'Proposal',
-    subtitle: 'Transparent',
+    subtitle: 'Scope, timeline, and price',
     description:
-      "Clear scope, clear timeline, clear money. If an outside programme might help, we point you to it, and we tell you when we don’t think you should build at all.",
+      "You get a clear scope, a clear timeline, and a clear price. If an outside programme might help, we point you to it, and we tell you when we don’t think you should build at all.",
   },
   {
     number: 3,
     title: 'Build',
     subtitle: 'Iterative',
     description:
-      'Two-week cycles with a working demo at the end of each one. You see software, not slides.',
+      'We work in two-week cycles, and each one ends with a working demo.',
   },
   {
     number: 4,
     title: 'Launch & Support',
     subtitle: 'Ongoing',
     description:
-      'We deploy, train your team, hand over the keys, and stay reachable for the questions that always come three weeks later.',
+      'We deploy, train your team, hand over the code and credentials, and stay reachable for the questions that come up afterwards.',
   },
 ] as const;
 
@@ -343,7 +303,7 @@ export const ENGAGEMENT_MODELS = [
     name: 'Growth-stage Projects',
     eligibility: 'Growth-stage SMEs',
     description:
-      'Scoped in stages for a growing business. Same craft, terms you can defend to a board.',
+      'Scoped in stages for a growing business, on terms you can defend to a board.',
     icon: 'TrendingUp',
   },
   {
@@ -390,7 +350,7 @@ export const CAPABILITIES = [
   {
     title: 'Data systems',
     description:
-      'Dashboards, analytics, ETL pipelines, and the warehouse underneath. Plumbing that turns scattered records into numbers you can trust.',
+      'Dashboards, analytics, ETL pipelines, and the warehouse underneath. They turn scattered records into numbers you can trust.',
   },
   {
     title: 'Integrations',
