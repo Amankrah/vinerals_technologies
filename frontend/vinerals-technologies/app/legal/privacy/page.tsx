@@ -35,8 +35,9 @@ export default function PrivacyPage() {
               <p className="leading-relaxed text-[var(--ink-muted)]">
                 Vinerals Technologies is a Québec solidarity cooperative based in Montréal. We
                 build custom software, practical AI integrations, mobile apps, and data systems
-                for growing businesses and mission-driven organisations. For privacy requests,
-                write to{' '}
+                for growing businesses and mission-driven organisations. Joël Mongeon, Data
+                Protection &amp; Compliance Lead, is the person responsible for the protection of
+                personal information. For privacy requests, write to{' '}
                 <a
                   href={`mailto:${SITE_CONFIG.email}`}
                   className="text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
@@ -69,6 +70,7 @@ export default function PrivacyPage() {
               </p>
               <ul className="mb-6 list-disc space-y-2 pl-6 text-[var(--ink-muted)]">
                 <li>Email or call us, including to book a consultation</li>
+                <li>Write to us about joining the cooperative</li>
                 <li>Subscribe to updates, if we offer a mailing list and you opt in</li>
                 <li>Browse the site (technical and analytics data, described below)</li>
               </ul>
@@ -117,7 +119,7 @@ export default function PrivacyPage() {
                 </li>
                 <li>
                   Québec&apos;s Act respecting the protection of personal information in the
-                  private sector (commonly called Law 25), including rules on consent, purpose
+                  private sector (as amended by Law 25), including rules on consent, purpose
                   limitation, retention, and individual rights
                 </li>
               </ul>
@@ -226,6 +228,12 @@ export default function PrivacyPage() {
                 <li>Correct inaccurate or incomplete information</li>
                 <li>Withdraw consent for optional uses</li>
                 <li>Request deletion, where the law allows</li>
+                <li>Receive computerised information you gave us in a structured, commonly used format, or
+                  have it sent to someone the law allows to collect it
+                </li>
+                <li>Ask us to stop publishing information about you, or to de-index a link to it, where
+                  the law allows
+                </li>
                 <li>Learn how your information has been used and to whom it has been disclosed</li>
                 <li>File a complaint with us, and if needed with the Commission d&apos;accès à
                   l&apos;information du Québec or the Office of the Privacy Commissioner of Canada
@@ -239,7 +247,8 @@ export default function PrivacyPage() {
                 >
                   {SITE_CONFIG.email}
                 </a>
-                . We will respond within the timelines set by applicable law.
+                . We will answer requests to access or correct your information in writing within 30
+                days of receiving them.
               </p>
             </section>
 
@@ -260,9 +269,14 @@ export default function PrivacyPage() {
               </h2>
               <p className="leading-relaxed text-[var(--ink-muted)]">
                 We may update this policy when our practices or the law change. The &quot;Last
-                updated&quot; date at the top shows the latest revision. For material changes, we
-                will post a notice on this page or contact you when we have your email and the
-                change affects you directly.
+                updated&quot; date at the top shows the latest revision. When we change it, we
+                will post a notice on this page saying what changed.
+              </p>
+              <p className="mt-4 leading-relaxed text-[var(--ink-muted)]">
+                <strong className="text-[var(--ink)]">December 25, 2026:</strong> we named the person
+                responsible for personal information, named both analytics services and how they use
+                cookies, removed references to a contact form the site does not have, and set out
+                your rights and our 30-day reply more fully.
               </p>
             </section>
 
@@ -276,6 +290,10 @@ export default function PrivacyPage() {
               <div className="border border-gray-400/40 bg-gray-50/50 p-6">
                 <p className="mb-2 font-display text-xl text-[var(--ink)]">
                   {SITE_CONFIG.name}
+                </p>
+                <p className="mb-1 text-[var(--ink-muted)]">
+                  Attention: Joël Mongeon, Data Protection &amp; Compliance Lead, person responsible
+                  for the protection of personal information
                 </p>
                 <p className="mb-1 text-[var(--ink-muted)]">
                   Email:{' '}

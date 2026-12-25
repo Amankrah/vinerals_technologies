@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'Healthcare Technology Solutions | Vinerals Technologies',
-    description: 'Build healthcare technology that clinicians actually want to use. Designed around the privacy rules that apply to you. Patient portals, telehealth, clinical workflow automation serving Canadian healthcare providers and clinics.',
+    description: 'Healthcare software designed around the privacy rules that apply to you. Patient portals, telehealth, and clinical workflow tools for Canadian clinics and providers.',
     url: 'https://vineralstechnologies.com/industries/healthcare',
     type: 'website',
     images: [

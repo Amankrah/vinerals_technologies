@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     'mission driven software montreal',
     'custom software quebec sme',
     'solidarity cooperative technology',
-    'senior software engineers montreal',
+    'senior software developers montreal',
     'social enterprise software quebec',
     'craft software development',
   ],

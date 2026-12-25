@@ -23,7 +23,7 @@ const INDUSTRIES_FAQS = [
   {
     question: 'Do you only work with the industries listed on this site?',
     answer:
-      'We specialise in healthcare, food systems, sustainability, and non-profits, but we also work with other mission-driven organisations. If your sector has heavy compliance, complex workflows, or social impact goals, the same approach usually carries over. Talk to us about your specifics.',
+      'We focus on healthcare, food systems, sustainability, and non-profits, but we can also work with other mission-driven organisations. If your sector has heavy compliance, complex workflows, or social impact goals, the same approach usually carries over. Talk to us about your specifics.',
   },
   {
     question: 'Can you handle industry-specific compliance and regulations?',

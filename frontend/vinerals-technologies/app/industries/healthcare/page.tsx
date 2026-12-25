@@ -15,7 +15,7 @@ import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 const HEALTHCARE_FAQS = [
   {
     question: 'How do you handle health privacy law, such as PHIPA and HIPAA?',
-    answer: 'We design to the requirements that apply to you, such as Québec’s health information law, PHIPA in Ontario, and HIPAA in the US, and we document how. That includes encryption at rest and in transit, role-based access controls, audit logging, and alerts for potential security incidents. Compliance also depends on how your organisation runs the system, so have your legal or privacy adviser confirm the final position.',
+    answer: 'We design to the requirements that apply to you, such as Québec’s health information law, PHIPA in Ontario, and HIPAA in the US, and we document how. That can include encryption, role-based access, audit logging, and alerts for potential security incidents. We do not certify compliance. Some products used in Québec’s health network also need provincial certification before they are deployed, and we would check that with you first. Compliance also depends on how your organisation runs the system, so have your legal or privacy adviser confirm the final position.',
   },
   {
     question: 'Can you integrate with existing EMR/EHR systems?',
@@ -27,11 +27,11 @@ const HEALTHCARE_FAQS = [
   },
   {
     question: 'Can you build a telehealth platform?',
-    answer: 'It is work we can take on. We would map the visit with your clinicians first, then scope what you need, such as secure video or remote monitoring. If an existing telehealth product would serve you better, we will say so.',
+    answer: 'It is work we can take on. We would map the visit with your clinicians first, then scope what you need, such as secure video or online booking. Software meant to help diagnose, triage, or monitor patients can count as a medical device in Canada, so we would settle that with you and a regulatory adviser first. If an existing telehealth product would serve you better, we will say so.',
   },
   {
     question: 'How do you ensure patient data security?',
-    answer: 'We implement multiple layers of security: TLS 1.3 and AES-256 encryption, multi-factor authentication, role-based permissions, complete audit trails, automated security monitoring, and regular security audits. Patient data security is our highest priority.',
+    answer: 'We plan security with you at the start, based on the data involved and the rules that apply. Typical measures are encryption in transit and at rest, multi-factor authentication, role-based permissions, and access logs. No system is perfectly secure, so we also agree who monitors it and what happens if something goes wrong.',
   },
 ];
 
@@ -66,14 +66,14 @@ export default function HealthcarePage() {
       ],
     },
     deliverables: {
-      title: 'What You Get',
+      title: 'What We Can Include',
       items: [
-        'Compliance documentation',
-        'Security audit reports',
+        'Source code and technical documentation',
+        'Notes on how privacy requirements were addressed',
         'Data privacy controls',
         'User access management',
-        'Clinical staff training',
-        'Ongoing compliance support',
+        'Staff training, scoped with you',
+        'Support after launch, if you want it',
       ],
     },
   };
@@ -81,27 +81,27 @@ export default function HealthcarePage() {
   const processSteps = [
     {
       number: 1,
-      title: 'Compliance Assessment',
+      title: 'Requirements Review',
       subtitle: 'Week 1',
-      description: 'We review your data handling requirements, patient privacy needs, and regulatory obligations (Québec’s health information law, PHIPA, HIPAA, or whichever apply to you).',
+      description: 'We go through your data handling, patient privacy needs, and the rules you work under (Québec’s health information law, PHIPA, HIPAA, or whichever apply to you), with your privacy adviser where you have one.',
     },
     {
       number: 2,
       title: 'Clinical Workflow Mapping',
       subtitle: 'Week 2',
-      description: 'We spend time with your clinical staff to understand current workflows, pain points, and how technology can improve patient care.',
+      description: 'We spend time with your clinical staff to understand current workflows, pain points, and where software could help.',
     },
     {
       number: 3,
       title: 'Secure Development',
       subtitle: 'Weeks 3-8',
-      description: 'Build with security-first architecture: encryption, access controls, audit logging, and regular security testing.',
+      description: 'We build with security in mind throughout: encryption, access controls, audit logging, and testing along the way.',
     },
     {
       number: 4,
       title: 'Training & Handoff',
       subtitle: 'Final Week',
-      description: 'Comprehensive training for clinical and administrative staff, with documentation tailored to different user roles.',
+      description: 'Training for clinical and administrative staff, with documentation for the roles that need it.',
     },
   ] as const;
 
@@ -113,8 +113,8 @@ export default function HealthcarePage() {
       <main id="main" tabIndex={-1} className="pt-16">
         <IndustryHero
           badge="Healthcare Technology"
-          title="Software that actually improves patient care."
-          description="Healthcare technology clinicians want to use, and patients trust. Designed around the privacy rules that apply to you from the start, not bolted on at audit."
+          title="Software shaped around patient care."
+          description="We would build with the clinicians and patients who will use the software, and design around the privacy rules that apply to you from the start."
           icon={<Heart className="w-16 h-16" />}
         />
 
@@ -131,8 +131,7 @@ export default function HealthcarePage() {
             </motion.h2>
             <div className="space-y-4 text-gray-700">
               <motion.p variants={fadeInUp} className="leading-relaxed">
-                Most healthcare software is written by people who’ve never set foot in a clinic.
-                You can feel it. Clunky interfaces that slow down clinicians. Compliance features
+                Too much healthcare software feels like it was designed far from the clinic. Clunky interfaces that slow down clinicians. Compliance features
                 that feel like a tick-box exercise. Systems that don’t integrate with the workflows
                 already running the floor.
               </motion.p>
@@ -142,7 +141,7 @@ export default function HealthcarePage() {
                 like in the actual day-to-day. Design comes after that.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
-                <strong>We build healthcare software that solves real problems.</strong> Not
+                <strong>The aim is healthcare software that solves real problems,</strong> not
                 software that meets a spec sheet and ignores the people using it.
               </motion.p>
             </div>
@@ -175,8 +174,8 @@ export default function HealthcarePage() {
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Telehealth Platforms</h3>
                 <p className="text-sm text-gray-700 mb-4">
-                  Video consultations, e-prescriptions, remote monitoring, and virtual triage
-                  systems for primary and specialty care.
+                  Video consultations, online booking, secure messages, and intake forms for
+                  primary and specialty care.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
                   Could look like: virtual care for a rural health network
@@ -186,8 +185,7 @@ export default function HealthcarePage() {
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Clinical Workflow Tools</h3>
                 <p className="text-sm text-gray-700 mb-4">
-                  Automated patient intake, clinical decision support, referral management,
-                  and care coordination dashboards.
+                  Patient intake, referral management, and care coordination dashboards.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
                   Could look like: one operations dashboard across several clinics
@@ -219,20 +217,21 @@ export default function HealthcarePage() {
             className="max-w-3xl mx-auto"
           >
             <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">
-              Compliance & Security
+              Privacy & Security
             </motion.h2>
             <motion.div variants={fadeInUp} className="bg-accent-100 border-l-4 border-accent-600 rounded-lg p-6 mb-6">
-              <h3 className="font-bold text-gray-900 mb-2">Compliance, built in.</h3>
+              <h3 className="font-bold text-gray-900 mb-2">Privacy, planned from the start.</h3>
               <p className="text-sm text-gray-700">
-                Compliance isn’t bolted on at audit. We design to the requirements that
+                We design to the requirements that
                 apply to you, such as Québec’s health information law, PHIPA in Ontario, and HIPAA in
-                the US, and we document how. That includes:
+                the US, and we document how. We do not certify
+                compliance, so your own adviser confirms the final position. Typical measures:
               </p>
             </motion.div>
             <motion.ul variants={staggerContainer} className="space-y-3 text-gray-700">
               <motion.li variants={fadeInUp} className="flex items-start">
                 <span className="text-secondary-600 mr-3 mt-1">✓</span>
-                <span><strong>Encryption:</strong> Data encrypted at rest and in transit (TLS 1.3, AES-256)</span>
+                <span><strong>Encryption:</strong> Data encrypted at rest and in transit</span>
               </motion.li>
               <motion.li variants={fadeInUp} className="flex items-start">
                 <span className="text-secondary-600 mr-3 mt-1">✓</span>
@@ -240,7 +239,7 @@ export default function HealthcarePage() {
               </motion.li>
               <motion.li variants={fadeInUp} className="flex items-start">
                 <span className="text-secondary-600 mr-3 mt-1">✓</span>
-                <span><strong>Audit Logging:</strong> Complete audit trails of all PHI access and modifications</span>
+                <span><strong>Audit Logging:</strong> Records of who viewed or changed patient information</span>
               </motion.li>
               <motion.li variants={fadeInUp} className="flex items-start">
                 <span className="text-secondary-600 mr-3 mt-1">✓</span>
@@ -248,7 +247,7 @@ export default function HealthcarePage() {
               </motion.li>
               <motion.li variants={fadeInUp} className="flex items-start">
                 <span className="text-secondary-600 mr-3 mt-1">✓</span>
-                <span><strong>Breach Notification:</strong> Automated alerting systems for potential security incidents</span>
+                <span><strong>Incident Alerts:</strong> Alerts for potential security incidents, so your team can respond</span>
               </motion.li>
             </motion.ul>
           </motion.div>
@@ -275,10 +274,10 @@ export default function HealthcarePage() {
                   We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
-                  <strong>Healthcare projects we can take on.</strong> Patient portals, telehealth platforms, clinical workflow systems, EMR integrations. Privacy requirements designed for from the start, not retrofitted.
+                  <strong>Healthcare projects we can take on.</strong> Patient portals, telehealth platforms, clinical workflow systems, EMR integrations. Privacy requirements are part of the scope from the start.
                 </p>
                 <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
-                  Every project includes compliance documentation, security audits, and staff training. Book a consultation. We reply within 24 hours, and the first conversation has no fee.
+                  Documentation, security testing, and staff training are scoped with you and written into the quote. Book a consultation. We reply within 24 hours, and the first conversation has no fee.
                 </p>
               </div>
             </motion.div>

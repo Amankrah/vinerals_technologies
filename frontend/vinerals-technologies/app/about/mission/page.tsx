@@ -30,7 +30,7 @@ const VALUES = [
   },
   {
     title: 'Radical transparency.',
-    body: 'No hidden fees, no scope-creep surprises, no vendor lock-in. Plain-language trade-offs. You own everything we ship.',
+    body: 'No hidden fees, no scope-creep surprises, no vendor lock-in. Plain-language trade-offs. You own what we build for you once it is paid for.',
   },
   {
     title: 'A real partnership.',
@@ -69,7 +69,7 @@ const GOALS = [
   {
     value: '20+',
     title: 'Mission-driven ships',
-    body: 'Completed projects across healthcare, food systems, sustainability, and social enterprise.',
+    body: 'Completed projects by 2027, across healthcare, food systems, sustainability, and social enterprise.',
   },
 ] as const;
 

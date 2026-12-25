@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     'joël mongeon',
     'software cooperative montreal',
     'food systems software team',
-    'senior engineers montreal',
+    'senior developers montreal',
   ],
   openGraph: {
     title: 'Our Team | Vinerals Technologies',

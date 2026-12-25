@@ -207,7 +207,7 @@ export const STATS = [
   {
     value: 'Craft',
     label: 'Made by hand',
-    description: 'Senior engineers shape every system around how you work. No template with your logo slapped on.',
+    description: 'Senior developers shape every system around how you work. No template with your logo slapped on.',
   },
   {
     value: '100%',
@@ -264,7 +264,7 @@ export const WHY_US_FEATURES = [
   {
     title: 'Made by hand.',
     description:
-      'Senior engineers shape every system around how you actually work. Craft you can feel in the details. The result belongs to you.',
+      'Senior developers shape every system around how you actually work. Craft you can feel in the details. The result belongs to you.',
     icon: 'Zap',
   },
   {
@@ -276,7 +276,7 @@ export const WHY_US_FEATURES = [
   {
     title: 'A real partnership.',
     description:
-      'You talk to the senior developer doing the work. You hear the truth when something is a bad idea. And you own every line of code we write.',
+      'You talk to the senior developer doing the work. You hear the truth when something is a bad idea. And you own the code we write for you once it is paid for.',
     icon: 'Handshake',
   },
   {
@@ -292,9 +292,9 @@ export const WHY_US_FEATURES = [
     icon: 'Landmark',
   },
   {
-    title: 'You own everything we ship.',
+    title: 'You own what we build for you.',
     description:
-      'No vendor lock-in. No proprietary platform. Your code, your data, your infrastructure, with the documentation that lets a future team pick it up.',
+      'Once the work is paid for, it is yours. No proprietary platform. Your code, your data, your infrastructure, with the documentation that lets a future team pick it up.',
     icon: 'Shield',
   },
 ] as const;
@@ -449,7 +449,7 @@ export const PRIMARY_KEYWORDS = [
 ] as const;
 
 export const SECONDARY_KEYWORDS = [
-  'senior software engineers montreal',
+  'senior software developers montreal',
   'solidarity cooperative technology',
   'healthcare software development montreal',
   'food supply chain software canada',

@@ -4,7 +4,7 @@ import Section from '@/components/ui/Section';
 import Link from 'next/link';
 import { SITE_CONFIG } from '@/lib/constants';
 
-const LAST_UPDATED = 'July 12, 2026';
+const LAST_UPDATED = 'December 25, 2026';
 
 export default function TermsPage() {
   return (
@@ -170,7 +170,7 @@ export default function TermsPage() {
               <p className="mb-6 leading-relaxed text-[var(--ink-muted)]">
                 Fees and payment schedules are set in the project agreement. Unless that agreement
                 says otherwise, invoices are typically due within 15 to 30 days. Late amounts may
-                accrue interest at 1.5% per month or the maximum rate allowed by law, whichever is
+                accrue interest at 1.5% per month (18% per year) or the maximum rate allowed by law, whichever is
                 lower.
               </p>
               <h3 className="mb-3 font-display text-xl text-[var(--ink)]">
@@ -216,7 +216,8 @@ export default function TermsPage() {
                 damages arising from use of this website or from services, except where the law
                 does not allow that limit. For paid services, our total liability related to a
                 claim is limited to the fees you paid us for the services giving rise to the claim,
-                unless a project agreement sets a different cap or the law requires otherwise.
+                unless a project agreement sets a different cap or the law requires otherwise. Nothing in these terms limits liability for
+                bodily or moral injury, or for intentional or gross fault.
               </p>
             </section>
 

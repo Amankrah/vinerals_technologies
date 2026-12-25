@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     'ai integration sme',
     'custom software quebec',
     'solidarity cooperative software',
-    'senior software engineers montreal',
+    'senior software developers montreal',
   ],
   authors: [{ name: 'Vinerals Technologies' }],
   creator: 'Vinerals Technologies',

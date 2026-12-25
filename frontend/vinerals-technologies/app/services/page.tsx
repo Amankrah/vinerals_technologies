@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     'mobile app development',
     'data systems',
     'software development canada',
-    'senior software engineers montreal',
+    'senior software developers montreal',
   ],
   openGraph: {
     title: 'Software Development Services | Vinerals Technologies',

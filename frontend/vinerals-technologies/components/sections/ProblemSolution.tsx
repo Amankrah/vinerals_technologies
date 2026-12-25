@@ -151,7 +151,7 @@ const barriers: { title: string; body: string; link?: { label: string; href: str
 const responses = [
   {
     title: 'Shaped to fit.',
-    body: 'Senior engineers shape software around how your business runs. Craft in the details. Ownership in the contract. The system fits you, rather than asking you to fit a product.',
+    body: 'Senior developers shape software around how your business runs. Craft in the details. Ownership in the contract. The system fits you, rather than asking you to fit a product.',
   },
   {
     title: 'Translation before development.',

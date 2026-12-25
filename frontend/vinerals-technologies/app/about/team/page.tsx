@@ -19,7 +19,7 @@ const CAPACITY = [
   },
   {
     title: 'Research that ships.',
-    body: 'McGill Bioresource Engineering background, with platforms already live across Canada, Europe, and Africa.',
+    body: 'McGill Bioresource Engineering background. Our CTO’s earlier research platforms were built with partners across Canada, Europe, and Africa.',
   },
   {
     title: 'Compliance in the build.',
@@ -86,8 +86,8 @@ export default function TeamPage() {
             >
               <motion.p variants={fadeInUp}>
                 Vinerals Technologies is a Québec solidarity cooperative. We build custom software
-                and practical AI for growing businesses, with deep experience in food systems and
-                the same craft across healthcare, sustainability, and social enterprise.
+                and practical AI for growing businesses, with deep experience in food systems. We
+                can also take on work in healthcare, sustainability, and social enterprise.
               </motion.p>
               <motion.blockquote variants={fadeInUp} className="pullquote my-6">
                 The team that starts your project is the team that finishes it.

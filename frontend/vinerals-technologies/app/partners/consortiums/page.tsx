@@ -66,7 +66,7 @@ const CONSORTIUMS_FAQS = [
   {
     question: 'Can you join research or innovation projects?',
     answer:
-      'Yes. We contribute implementation capacity and sector experience in food systems, healthcare, sustainability, and social enterprise, alongside academic or industry partners.',
+      'Yes. We contribute implementation capacity and a food systems research background, and can join work in healthcare, sustainability, and social enterprise, alongside academic or industry partners.',
   },
   {
     question: 'How do you handle knowledge sharing?',

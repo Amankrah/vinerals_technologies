@@ -56,7 +56,7 @@ const WHY = [
     body: 'Milestones, owned IP for clients, and reporting that matches your programme, including the KPIs you already use.',
   },
   {
-    title: 'Sector fluency.',
+    title: 'Sector focus.',
     body: 'Healthcare, food systems, sustainability, and social enterprise, where regulation and real workflows matter.',
   },
 ] as const;

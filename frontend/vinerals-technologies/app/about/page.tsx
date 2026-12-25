@@ -59,15 +59,15 @@ const FACTS = [
 const PRINCIPLES = [
   {
     title: 'Craft, not templates.',
-    body: 'Senior engineers shape every system around how you operate. Not a rented platform. Not a template with your logo.',
+    body: 'Senior developers shape every system around how you operate. Not a rented platform. Not a template with your logo.',
   },
   {
     title: 'Translation before code.',
     body: 'Before anyone opens an editor, we explain what software and AI can and cannot do. Often the honest answer is don’t build that yet.',
   },
   {
-    title: 'You own everything we ship.',
-    body: 'Code, credentials, docs, infrastructure. No vendor lock-in. No proprietary trap when you want to move on.',
+    title: 'You own what we build for you.',
+    body: 'Code, credentials, and docs, once the work is paid for. No vendor lock-in. No proprietary trap when you want to move on.',
   },
   {
     title: 'The team that starts finishes.',

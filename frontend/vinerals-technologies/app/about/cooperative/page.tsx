@@ -82,11 +82,11 @@ const CLIENT_BENEFITS = [
   },
   {
     title: 'The team that starts finishes.',
-    body: 'Worker ownership means low turnover. You are not funding juniors learning mid-project.',
+    body: 'Worker ownership gives the people on your project a reason to see it through.',
   },
   {
-    title: 'You own everything.',
-    body: 'No vendor lock-in. The code, credentials, and docs leave with you when you want them.',
+    title: 'You own what we build for you.',
+    body: 'Once the work is paid for, the code, credentials, and docs are yours. Tools we already had are licensed to you as part of your system.',
   },
 ] as const;
 
@@ -97,7 +97,7 @@ const GOVERNANCE = [
   },
   {
     title: 'Board of Directors',
-    body: 'Elected worker and community representatives provide strategic oversight and keep us honest about the mission.',
+    body: 'Elected by the members. Three co-founders, all worker members, sit on it today. They provide strategic oversight and keep us honest about the mission.',
   },
   {
     title: 'Day-to-day operations',
