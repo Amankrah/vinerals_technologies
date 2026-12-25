@@ -137,7 +137,7 @@ export default function CustomSoftwarePage() {
               </div>
               <div className="space-y-4 text-gray-700">
                 <p>
-                  We run several tracks depending on your stage and eligibility. Government programmes, foundations, and donor support fund subsidised engagements when the project fits.
+                  We run several tracks depending on your stage and eligibility. Government programmes, foundations, and donor support can cover part of an engagement when the project fits.
                 </p>
                 <p>
                   <strong>Pick the shape that fits.</strong> Fixed-price work with milestones, or time and materials with clear tracking. We match how your team buys software.

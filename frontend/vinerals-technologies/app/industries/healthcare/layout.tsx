@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Healthcare Technology Solutions Montreal | HIPAA/PHIPA Compliant | Patient Portals & Telehealth',
-  description: 'HIPAA and PHIPA compliant healthcare software development serving Montreal, Quebec, and Canadian healthcare providers. Patient portals, telehealth platforms, clinical workflow automation, EMR integration, and health data systems built by developers with real healthcare experience. Funded by CIHR, ISED Health Innovation, and provincial health ministries.',
+  description: 'HIPAA and PHIPA compliant healthcare software development serving Montreal, Quebec, and Canadian healthcare providers. Patient portals, telehealth platforms, clinical workflow automation, EMR integration, and health data systems built by developers with real healthcare experience. Outside funding may cover part of qualifying projects.',
   keywords: [
     'healthcare software development montreal',
     'HIPAA compliant software',

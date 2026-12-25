@@ -9,7 +9,6 @@ export const metadata: Metadata = {
     'foundation technology partner canada',
     'solidarity cooperative funding',
     'social innovation software grants',
-    'CIHR ISED SDTC MAPAQ partners',
     'impact funding craft software',
     'montreal cooperative funders',
   ],

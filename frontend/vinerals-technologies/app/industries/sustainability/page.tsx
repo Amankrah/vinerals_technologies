@@ -23,7 +23,7 @@ const SUSTAINABILITY_FAQS = [
   },
   {
     question: 'Do you work with small businesses or only large corporations?',
-    answer: 'We work with organizations of all sizes committed to sustainability. Through programs funded by Sustainable Development Technology Canada (SDTC) and Environment Canada, SMEs, startups, and social enterprises get cleantech systems sized to real operations.',
+    answer: 'We work with organizations of all sizes committed to sustainability. Funding can sometimes cover part of a qualifying build. It depends on your organisation, the project, and which programmes are open at the time. We tell you within a week whether one realistically fits, or that none does.',
   },
   {
     question: 'How do circular economy platforms reduce waste?',
@@ -158,7 +158,7 @@ export default function SustainabilityPage() {
             className="max-w-4xl mx-auto"
           >
             <motion.h2 variants={fadeInUp} className="section-headline mb-8 text-center">
-              Real-World Sustainability Use Cases
+              Where sustainability software helps
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
               <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
@@ -168,7 +168,7 @@ export default function SustainabilityPage() {
                   imports, supplier emission factors, and GHG Protocol compliance.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: Manufacturing company carbon accounting system
+                  Could look like: carbon accounting for a manufacturer
                 </p>
               </motion.div>
 
@@ -179,7 +179,7 @@ export default function SustainabilityPage() {
                   or B Corp standards for investors and stakeholders.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: B Corp ESG data management platform
+                  Could look like: ESG data in one place for a B Corp
                 </p>
               </motion.div>
 
@@ -190,7 +190,7 @@ export default function SustainabilityPage() {
                   management, and reuse/recycling marketplaces.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: Electronics refurbishment lifecycle tracker
+                  Could look like: lifecycle tracking for refurbished electronics
                 </p>
               </motion.div>
 
@@ -201,7 +201,7 @@ export default function SustainabilityPage() {
                   grid integration, and renewable energy credit (REC) tracking.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: Community solar farm monitoring dashboard
+                  Could look like: monitoring for a community solar farm
                 </p>
               </motion.div>
             </motion.div>
@@ -274,7 +274,7 @@ export default function SustainabilityPage() {
               </div>
               <div className="space-y-4 text-gray-700">
                 <p>
-                  We run several tracks depending on your stage and eligibility. Government programmes and impact funding cover part of qualifying sustainability technology builds.
+                  We run several tracks depending on your stage and eligibility. Government programmes and impact funding can cover part of qualifying sustainability technology builds.
                 </p>
                 <p>
                   <strong>The sustainability projects we see most often.</strong> Carbon tracking dashboards, ESG reporting platforms, circular economy systems, and environmental compliance tools. The work that helps organisations actually measure and reduce impact, not just talk about it.

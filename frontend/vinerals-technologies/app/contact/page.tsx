@@ -2,7 +2,9 @@ import type { Metadata } from 'next';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Section from '@/components/ui/Section';
-import { Mail } from 'lucide-react';
+import { Suspense } from 'react';
+import ContactPanel, { ContactPanelView } from '@/components/sections/ContactPanel';
+import { getContactTopic } from '@/content/contact-topics';
 
 export const metadata: Metadata = {
   title: 'Contact | Book a Consultation',
@@ -35,32 +37,9 @@ export default function ContactPage() {
 
         <Section background="gray" paddingY="lg">
           <div className="mx-auto max-w-2xl">
-            <div className="mb-12 border border-[var(--ink-hairline)]/45 bg-[var(--paper)] p-10 text-center shadow-paper md:p-12">
-              <div className="mb-6 inline-flex h-16 w-16 items-center justify-center border border-[var(--ink-hairline)]/40 text-primary-700">
-                <Mail className="h-8 w-8" />
-              </div>
-
-              <h2 className="mb-4 font-display text-3xl text-[var(--ink)]">Email</h2>
-
-              <a
-                href={`mailto:contact@vineralstechnologies.com?subject=${encodeURIComponent('Consultation — Vinerals Technologies')}&body=${encodeURIComponent(`Hello,
-
-I'd like to book a consultation about a potential project.
-
-Name:
-Company:
-Email:
-
-What you're building (or trying to decide):
-
-Timeline / constraints:
-
-Best regards`)}`}
-                className="font-display text-2xl text-primary-700 transition-colors hover:text-secondary-600"
-              >
-                contact@vineralstechnologies.com
-              </a>
-            </div>
+            <Suspense fallback={<ContactPanelView topic={getContactTopic(null)} />}>
+              <ContactPanel />
+            </Suspense>
 
             <div className="border border-[var(--ink-hairline)]/45 bg-[var(--paper)] p-8 shadow-paper md:p-10">
               <h3 className="mb-8 text-center font-display text-2xl text-[var(--ink)]">
@@ -80,12 +59,24 @@ Best regards`)}`}
                 </div>
                 <div>
                   <h4 className="mb-2 font-display text-lg text-[var(--ink)]">
+                    Will I qualify for funding?
+                  </h4>
+                  <p className="leading-relaxed text-[var(--ink-muted)]">
+                    Maybe, and it is never automatic. Our subsidised track is
+                    meant for non-profits, social enterprises, and underserved
+                    SMEs. Growth-stage SMEs may get part of a project covered.
+                    Established organisations pay market rate. It also depends
+                    on which programmes are open, so we tell you within a week
+                    whether one realistically fits, or that none does.
+                  </p>
+                </div>
+                <div>
+                  <h4 className="mb-2 font-display text-lg text-[var(--ink)]">
                     Do you work with clients outside Montréal?
                   </h4>
                   <p className="leading-relaxed text-[var(--ink-muted)]">
-                    Yes. Most of our work is with clients across Canada and
-                    beyond, conducted remotely. We&apos;ve built the rhythms that
-                    make that work well.
+                    Yes. We are based in Montréal and can work with clients
+                    anywhere in Canada and beyond. Remote collaboration is normal for us.
                   </p>
                 </div>
                 <div>

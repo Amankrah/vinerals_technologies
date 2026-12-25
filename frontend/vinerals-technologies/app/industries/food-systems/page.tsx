@@ -24,7 +24,7 @@ const FOOD_SYSTEMS_FAQS = [
   },
   {
     question: 'Do you work with small farms or only large food processors?',
-    answer: 'We work with food system organizations of all sizes - from individual farms and farmer cooperatives to food processors and distributors. Through subsidized programs funded by ISED and MAPAQ, smaller producers get professional agtech sized to how they actually operate.',
+    answer: 'We work with food system organizations of all sizes - from individual farms and farmer cooperatives to food processors and distributors. Funding can sometimes cover part of a qualifying build. It depends on your organisation, the project, and which programmes are open at the time. We tell you within a week whether one realistically fits, or that none does.',
   },
   {
     question: 'Can you integrate with IoT sensors for temperature and humidity monitoring?',
@@ -160,7 +160,7 @@ export default function FoodSystemsPage() {
             className="max-w-4xl mx-auto"
           >
             <motion.h2 variants={fadeInUp} className="section-headline mb-8 text-center">
-              Real-World Food Systems Use Cases
+              Where food systems software helps
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
               <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
@@ -170,7 +170,7 @@ export default function FoodSystemsPage() {
                   records, and recall management for food safety compliance.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: Regional organic vegetable cooperative traceability system
+                  Could look like: batch tracing for a regional vegetable cooperative
                 </p>
               </motion.div>
 
@@ -181,7 +181,7 @@ export default function FoodSystemsPage() {
                   field-level data collection for small to mid-size farms.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: Multi-farm CSA management platform
+                  Could look like: shared planning for a multi-farm CSA
                 </p>
               </motion.div>
 
@@ -192,7 +192,7 @@ export default function FoodSystemsPage() {
                   processing, and logistics coordination for local food networks.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: Regional food hub online marketplace
+                  Could look like: online ordering for a regional food hub
                 </p>
               </motion.div>
 
@@ -203,7 +203,7 @@ export default function FoodSystemsPage() {
                   and ingredient sourcing for food producers and institutions.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: School cafeteria nutrition tracking system
+                  Could look like: nutrition tracking for school cafeterias
                 </p>
               </motion.div>
             </motion.div>
@@ -283,11 +283,11 @@ export default function FoodSystemsPage() {
                 export customers are starting to ask sharper questions. One place to write down
                 what you buy, make, and ship, so a retailer&rsquo;s questionnaire, a CFIA trace
                 request, or an FSMA 204 batch record all come out of the same records. Rollout
-                mapped to the funding programmes that are actually open, ESSOR Component 1C and
-                Fonds Écoleader among them.
+                designed to fit funding programmes such as ESSOR Component 1C and Fonds
+                Écoleader. We confirm what is open before you plan around it.
               </p>
               <p className="mb-8 leading-relaxed text-[var(--ink-muted)]">
-                In development through mid-2026. Early access is open now for processors, co-ops,
+                Still in development. Early access is open now for processors, co-ops,
                 and agri-food producers with a buyer or inspector deadline on the calendar.
               </p>
               <Link
@@ -317,7 +317,7 @@ export default function FoodSystemsPage() {
               </div>
               <div className="space-y-4 text-gray-700">
                 <p>
-                  We run several tracks depending on your stage and eligibility. Government programmes and impact funding cover part of qualifying food systems builds.
+                  We run several tracks depending on your stage and eligibility. Government programmes and impact funding can cover part of qualifying food systems builds.
                 </p>
                 <p>
                   <strong>The food systems projects we see most often.</strong> Traceability systems, farm management platforms, regional marketplaces, and supply chain coordination tools. Built for the realities of food producers, not for a generic SaaS pitch.

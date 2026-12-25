@@ -84,7 +84,7 @@ const FUNDERS_FAQS = [
   {
     question: 'Which programmes do you work with?',
     answer:
-      'We pursue and deliver under programmes that fit craft work for SMEs, including health, innovation, cleantech, agtech, and social-enterprise streams (for example CIHR, ISED, SDTC, MAPAQ, Community Futures, foundations). Fit depends on the project. We do not claim a blanket list of active awards.',
+      'We look for programmes that fit craft work for SMEs, including health, innovation, cleantech, agtech, and social-enterprise streams (for example CIHR, ISED, NRC IRAP, MAPAQ, Community Futures, foundations). Fit depends on the project. We do not claim a blanket list of active awards.',
   },
   {
     question: 'How do you measure impact?',
@@ -124,7 +124,7 @@ export default function FundersPage() {
             { value: 'Co-op', label: 'Governance' },
           ]}
           primaryCTA={{ label: 'Read the thesis', href: '#thesis' }}
-          secondaryCTA={{ label: 'Contact us', href: '/contact' }}
+          secondaryCTA={{ label: 'Contact us', href: '/contact?topic=partner' }}
         />
 
         <Section background="gray" paddingY="lg" id="thesis">
@@ -268,7 +268,7 @@ export default function FundersPage() {
             </motion.ul>
             <motion.div variants={fadeInUp}>
               <Link
-                href="/contact"
+                href="/contact?topic=partner"
                 className="inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 hover:text-secondary-600"
               >
                 Start a funding conversation

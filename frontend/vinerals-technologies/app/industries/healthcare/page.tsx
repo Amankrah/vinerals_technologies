@@ -23,7 +23,7 @@ const HEALTHCARE_FAQS = [
   },
   {
     question: 'Do you work with small clinics or only large healthcare organizations?',
-    answer: 'We work with healthcare organizations of all sizes, from independent clinics to multi-site healthcare networks. Through subsidized programs and mission-aligned funding, smaller providers get senior-shop healthcare technology without enterprise procurement theatre.',
+    answer: 'We work with healthcare organizations of all sizes, from independent clinics to multi-site healthcare networks. Funding can sometimes cover part of a qualifying build. It depends on your organisation, the project, and which programmes are open at the time. We tell you within a week whether one realistically fits, or that none does.',
   },
   {
     question: 'What is your experience with telehealth platforms?',
@@ -158,7 +158,7 @@ export default function HealthcarePage() {
             className="max-w-4xl mx-auto"
           >
             <motion.h2 variants={fadeInUp} className="section-headline mb-8 text-center">
-              Real-World Healthcare Use Cases
+              Where healthcare software helps
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
               <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
@@ -168,7 +168,7 @@ export default function HealthcarePage() {
                   and secure messaging with providers.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: Community clinic portal with 5,000+ patients
+                  Could look like: a patient portal for a community clinic
                 </p>
               </motion.div>
 
@@ -179,7 +179,7 @@ export default function HealthcarePage() {
                   systems for primary and specialty care.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: Rural health network virtual care system
+                  Could look like: virtual care for a rural health network
                 </p>
               </motion.div>
 
@@ -190,7 +190,7 @@ export default function HealthcarePage() {
                   and care coordination dashboards.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: Multi-site clinic operations dashboard
+                  Could look like: one operations dashboard across several clinics
                 </p>
               </motion.div>
 
@@ -201,7 +201,7 @@ export default function HealthcarePage() {
                   metrics, and public health reporting.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: Provincial health data aggregation system
+                  Could look like: reporting that brings regional health data together
                 </p>
               </motion.div>
             </motion.div>
@@ -271,7 +271,7 @@ export default function HealthcarePage() {
               </div>
               <div className="space-y-4 text-gray-700">
                 <p>
-                  We run several tracks depending on your stage and eligibility. Government programmes and impact funding cover part of qualifying healthcare technology builds.
+                  We run several tracks depending on your stage and eligibility. Government programmes and impact funding can cover part of qualifying healthcare technology builds.
                 </p>
                 <p>
                   <strong>The healthcare projects we see most often.</strong> Patient portals, telehealth platforms, clinical workflow systems, EMR integrations. HIPAA and PHIPA compliance built in, not retrofitted.

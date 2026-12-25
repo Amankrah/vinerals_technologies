@@ -157,7 +157,7 @@ const blueprintFaqs = [
   {
     question: 'When can we start?',
     answer:
-      'Cahier is in development through mid-2026, with early-access engagements running in parallel. If a buyer, an inspector, a lender, or an auditor is already asking you something you cannot answer quickly, book a first conversation and we will tell you honestly whether starting now fits your timeline.',
+      'Cahier is still in development, with early-access engagements running in parallel. If a buyer, an inspector, a lender, or an auditor is already asking you something you cannot answer quickly, book a first conversation and we will tell you honestly whether starting now fits your timeline.',
   },
 ];
 
@@ -171,8 +171,8 @@ const quebecUnlocks = [
     body: 'Provincial buyers, hospitals, and school boards increasingly ask for traceability and origin. Cahier answers those questions the same way it answers export ones: once, from the same records.',
   },
   {
-    title: 'A funded rollout, mapped to what is actually open.',
-    body: 'ESSOR Component 1C, Fonds Écoleader, PME MTL’s social economy fund, and MAPAQ Innov’Action all cover line items Cahier is designed to fit. We re-check the list every quarter, because programmes close. Structured properly, year-one cash outlay drops materially.',
+    title: 'A rollout designed to fit funding programmes.',
+    body: 'ESSOR Component 1C, Fonds Écoleader, PME MTL’s social economy fund, and MAPAQ Innov’Action all cover line items Cahier is designed to fit. We last checked this list in July 2026. Programmes close, so we confirm what is open before you plan around it. Structured properly, year-one cash outlay drops materially.',
   },
   {
     title: 'A Québec social economy fit.',
@@ -230,7 +230,7 @@ export default function CahierBlueprintPage() {
               Status
             </div>
             <p className="font-display text-lg leading-relaxed text-[var(--ink)] md:text-xl">
-              Cahier is in development at Vinerals through mid-2026. Early-access engagements run
+              Cahier is still in development at Vinerals. Early-access engagements run
               in parallel. What we are building first is the record book, the answers, and the
               recall drill. Everything else on this page is built when a customer needs it, and we
               will tell you which is which.

@@ -110,7 +110,7 @@ export default function GovernmentPage() {
             { value: 'Co-op', label: 'Social procurement fit' },
           ]}
           primaryCTA={{ label: 'See the ask', href: '#ask' }}
-          secondaryCTA={{ label: 'Contact us', href: '/contact' }}
+          secondaryCTA={{ label: 'Contact us', href: '/contact?topic=partner' }}
         />
 
         <Section background="gray" paddingY="lg">
@@ -187,7 +187,7 @@ export default function GovernmentPage() {
             </motion.div>
             <motion.div variants={fadeInUp} className="mt-10">
               <Link
-                href="/contact"
+                href="/contact?topic=partner"
                 className="inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 hover:text-secondary-600"
               >
                 Start a government conversation

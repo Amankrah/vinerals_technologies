@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Non-Profit & Social Enterprise Technology Montreal | Cooperative & Impact-Driven Software',
-  description: 'Technology solutions for non-profits, cooperatives, social enterprises, and mission-driven organizations in Montreal, Quebec, and Canada. Donor management systems, volunteer platforms, impact tracking, member management for cooperatives, grant reporting tools, and community engagement technology. Funded by foundations, Community Futures, and social innovation programs.',
+  description: 'Technology solutions for non-profits, cooperatives, social enterprises, and mission-driven organizations in Montreal, Quebec, and Canada. Donor management systems, volunteer platforms, impact tracking, member management for cooperatives, grant reporting tools, and community engagement technology. Outside funding may cover part of qualifying projects.',
   keywords: [
     'non-profit software montreal',
     'social enterprise technology',

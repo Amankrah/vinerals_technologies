@@ -15,6 +15,7 @@ interface ProjectsGridProps {
   description?: string;
   eyebrow?: string;
   projects: readonly Project[];
+  moreLink?: { label: string; href: string };
 }
 
 /**
@@ -26,6 +27,7 @@ const ProjectsGrid: React.FC<ProjectsGridProps> = ({
   description = 'Platforms built at McGill’s SASEL Lab by our founder. Food systems, sustainability, and research software that ships, with partners across Canada, Europe, and Africa.',
   eyebrow = 'Platforms',
   projects,
+  moreLink,
 }) => {
   return (
     <Section background="white" paddingY="lg" id="projects">
@@ -115,6 +117,18 @@ const ProjectsGrid: React.FC<ProjectsGridProps> = ({
             );
           })}
         </motion.div>
+
+        {moreLink && (
+          <motion.div variants={fadeInUp} className="mt-10">
+            <Link
+              href={moreLink.href}
+              className="group inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 transition-colors hover:text-secondary-600"
+            >
+              <span className="squiggle">{moreLink.label}</span>
+              <ArrowUpRight className="h-4 w-4" />
+            </Link>
+          </motion.div>
+        )}
       </motion.div>
     </Section>
   );

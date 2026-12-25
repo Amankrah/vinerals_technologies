@@ -38,7 +38,7 @@ const INDUSTRIES_FAQS = [
   {
     question: 'Are there subsidised tracks for industry-specific projects?',
     answer:
-      'Yes. Through government programmes (CIHR, ISED, SDTC, MAPAQ), foundation funding, and social innovation grants, we offer subsidised builds for qualifying organisations in our focus sectors. The track depends on your stage, mission alignment, and project scope.',
+      'Funding can sometimes cover part of a qualifying build. It depends on your organisation, the project, and which programmes are open at the time. We tell you within a week whether one realistically fits, or that none does.',
   },
 ];
 

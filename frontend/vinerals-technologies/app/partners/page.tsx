@@ -109,7 +109,7 @@ export default function PartnersPage() {
             { value: 'Co-op', label: 'Governance' },
           ]}
           primaryCTA={{ label: 'Choose a path', href: '#doors' }}
-          secondaryCTA={{ label: 'Contact us', href: '/contact' }}
+          secondaryCTA={{ label: 'Contact us', href: '/contact?topic=partner' }}
         />
 
         <Section background="gray" paddingY="lg" id="doors">

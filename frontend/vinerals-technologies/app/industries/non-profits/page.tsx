@@ -27,7 +27,7 @@ const NON_PROFITS_FAQS = [
   },
   {
     question: 'Do you offer discounted rates for non-profits?',
-    answer: 'Yes. Through subsidized programs funded by foundations, Community Futures, and social innovation grants, we bring professional technology development to non-profits, cooperatives, and social enterprises. We offer different program tracks based on your stage and mission alignment.',
+    answer: 'Our subsidised track is meant for non-profits, cooperatives, and social enterprises, but it is not automatic. Funding can sometimes cover part of a qualifying build. It depends on your organisation, the project, and which programmes are open at the time. We tell you within a week whether one realistically fits, or that none does.',
   },
   {
     question: 'Can you integrate with existing donor management and CRM systems?',
@@ -157,7 +157,7 @@ export default function NonProfitsPage() {
             className="max-w-4xl mx-auto"
           >
             <motion.h2 variants={fadeInUp} className="section-headline mb-8 text-center">
-              Real-World Social Sector Use Cases
+              Where social sector software helps
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
               <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
@@ -167,7 +167,7 @@ export default function NonProfitsPage() {
                   documentation, and meeting management for worker and multi-stakeholder co-ops.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: Worker cooperative governance and member portal
+                  Could look like: a member and voting portal for a worker co-op
                 </p>
               </motion.div>
 
@@ -178,7 +178,7 @@ export default function NonProfitsPage() {
                   social return on investment (SROI) calculations, and funder reporting.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: Social enterprise impact dashboard for investors
+                  Could look like: an impact dashboard a social enterprise shares with funders
                 </p>
               </motion.div>
 
@@ -189,7 +189,7 @@ export default function NonProfitsPage() {
                   hour tracking, and communications for community-based organizations.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: Community center volunteer and donor CRM
+                  Could look like: one volunteer and donor CRM for a community centre
                 </p>
               </motion.div>
 
@@ -200,7 +200,7 @@ export default function NonProfitsPage() {
                   milestone reporting, and multi-funder compliance for non-profits.
                 </p>
                 <p className="text-xs text-secondary-700 font-medium">
-                  Example: Non-profit grant portfolio management system
+                  Could look like: grant deadlines and reports tracked in one place
                 </p>
               </motion.div>
             </motion.div>
@@ -270,7 +270,7 @@ export default function NonProfitsPage() {
               </div>
               <div className="space-y-4 text-gray-700">
                 <p>
-                  We run several tracks depending on your stage and eligibility. Government programmes and impact funding cover a meaningful share of qualifying builds for non-profits, cooperatives, and social enterprises.
+                  We run several tracks depending on your stage and eligibility. Government programmes and impact funding can cover part of qualifying builds for non-profits, cooperatives, and social enterprises.
                 </p>
                 <p>
                   <strong>The social sector projects we see most often.</strong> Member portals, cooperative management systems, impact measurement platforms, donor and volunteer CRMs, and the kind of community engagement tools nobody else wants to build.

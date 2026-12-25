@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Food & Agriculture Technology Montreal | Supply Chain, Traceability & Farm Tech',
-  description: 'Food systems and agriculture technology solutions serving Montreal, Quebec, and Canadian farmers, food processors, and distributors. Supply chain traceability, farm management software, food safety compliance, nutrition platforms, and sustainable agriculture technology. Funded by ISED, MAPAQ, and agriculture innovation programs.',
+  description: 'Food systems and agriculture technology solutions serving Montreal, Quebec, and Canadian farmers, food processors, and distributors. Supply chain traceability, farm management software, food safety compliance, nutrition platforms, and sustainable agriculture technology. Outside funding may cover part of qualifying projects.',
   keywords: [
     'food technology montreal',
     'agriculture software canada',

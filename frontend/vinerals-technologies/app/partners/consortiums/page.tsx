@@ -106,7 +106,7 @@ export default function ConsortiumsPage() {
             { value: 'Owned', label: 'By the network' },
           ]}
           primaryCTA={{ label: 'See engagement models', href: '#models' }}
-          secondaryCTA={{ label: 'Contact us', href: '/contact' }}
+          secondaryCTA={{ label: 'Contact us', href: '/contact?topic=partner' }}
         />
 
         <Section background="gray" paddingY="lg">
@@ -179,7 +179,7 @@ export default function ConsortiumsPage() {
             </motion.div>
             <motion.div variants={fadeInUp} className="mt-10">
               <Link
-                href="/contact"
+                href="/contact?topic=partner"
                 className="inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 hover:text-secondary-600"
               >
                 Start a consortium conversation
