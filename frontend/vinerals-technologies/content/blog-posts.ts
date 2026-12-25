@@ -43,7 +43,7 @@ export const blogPosts: BlogPost[] = [
           content: 'If a quote is 50% below market rates, ask why. It might mean offshore teams with communication challenges, junior developers, or hidden costs. Conversely, quotes 3x above market might indicate agency overhead rather than better quality. Ask for detailed breakdowns, reference projects, and clarification on what is included vs. additional costs.'
         }
       ],
-      conclusion: 'Custom software is a serious investment for SMEs. By understanding what drives costs, starting with focused scope, and working with mission-aligned partners like cooperatives, you can get quality custom software with terms you can plan around. At Vinerals, subsidized programs backed by mission-aligned funding can change the math for small businesses and non-profits when the project is right.'
+      conclusion: 'Custom software is a serious investment for SMEs. By understanding what drives costs, starting with focused scope, and working with mission-aligned partners like cooperatives, you can get quality custom software with terms you can plan around.'
     },
     featured: true
   },

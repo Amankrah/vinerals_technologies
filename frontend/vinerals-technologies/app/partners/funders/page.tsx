@@ -37,7 +37,7 @@ const MODEL = [
   },
   {
     title: 'Hybrid by design.',
-    body: 'Market-rate projects fund the house. Mission-aligned tracks keep craft in reach for clinics, co-ops, climate startups, and charities when programmes apply.',
+    body: 'Market-rate projects fund the house. We have no subsidised track running today. Partner funding is what would open one for clinics, co-ops, climate startups, and charities.',
   },
   {
     title: 'Transparent use of funds.',

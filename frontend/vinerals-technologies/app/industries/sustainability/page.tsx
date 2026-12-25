@@ -23,7 +23,7 @@ const SUSTAINABILITY_FAQS = [
   },
   {
     question: 'Do you work with small businesses or only large corporations?',
-    answer: 'We work with organizations of all sizes committed to sustainability. Funding can sometimes cover part of a qualifying build. It depends on your organisation, the project, and which programmes are open at the time. We tell you within a week whether one realistically fits, or that none does.',
+    answer: 'We work with organizations of all sizes committed to sustainability. We set no minimum price and can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.',
   },
   {
     question: 'How do circular economy platforms reduce waste?',
@@ -269,18 +269,18 @@ export default function SustainabilityPage() {
             <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">Engagement models</motion.h2>
             <motion.div variants={fadeInUp} className="bg-white rounded-xl p-8 shadow-md">
               <div className="mb-6">
-                <div className="text-2xl font-bold text-primary-900 mb-2">Subsidised tracks available</div>
-                <div className="text-gray-600">Mission-aligned funding for sustainability and ESG work.</div>
+                <div className="text-2xl font-bold text-primary-900 mb-2">No minimum price</div>
+                <div className="text-gray-600">Scoped to what you need and what you can spend.</div>
               </div>
               <div className="space-y-4 text-gray-700">
                 <p>
-                  We run several tracks depending on your stage and eligibility. Government programmes and impact funding can cover part of qualifying sustainability technology builds.
+                  We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
                   <strong>The sustainability projects we see most often.</strong> Carbon tracking dashboards, ESG reporting platforms, circular economy systems, and environmental compliance tools. The work that helps organisations actually measure and reduce impact, not just talk about it.
                 </p>
                 <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
-                  B Corps, certified social enterprises, and climate-focused non-profits get extra eligibility consideration. Book a consultation and we&apos;ll tell you within a week if a programme fits.
+                  Book a consultation. We reply within 24 hours, and the first conversation has no fee.
                 </p>
               </div>
             </motion.div>

@@ -132,18 +132,18 @@ export default function CustomSoftwarePage() {
             <h2 className="section-headline mb-6 text-center">Engagement models</h2>
             <div className="bg-white rounded-xl p-8 shadow-md">
               <div className="mb-6">
-                <div className="text-2xl font-bold text-primary-900 mb-2">Subsidised tracks available</div>
-                <div className="text-gray-600">Mission-aligned funding can apply for qualifying organisations.</div>
+                <div className="text-2xl font-bold text-primary-900 mb-2">No minimum price</div>
+                <div className="text-gray-600">Scoped to what you need and what you can spend.</div>
               </div>
               <div className="space-y-4 text-gray-700">
                 <p>
-                  We run several tracks depending on your stage and eligibility. Government programmes, foundations, and donor support can cover part of an engagement when the project fits.
+                  We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
                   <strong>Pick the shape that fits.</strong> Fixed-price work with milestones, or time and materials with clear tracking. We match how your team buys software.
                 </p>
                 <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
-                  Book a consultation. We will tell you within a week which track applies, or that none does.
+                  Book a consultation. We reply within 24 hours, and the first conversation has no fee.
                 </p>
               </div>
             </div>

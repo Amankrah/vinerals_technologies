@@ -44,7 +44,7 @@ const PRINCIPLES = [
   {
     n: '07',
     title: 'Concern for community',
-    body: 'Sustainable community development through member-approved policies, including engagement tracks for non-profits and social enterprises when they fit.',
+    body: 'Sustainable community development through member-approved policies, including flexible terms for non-profits and social enterprises.',
   },
 ] as const;
 
@@ -55,7 +55,7 @@ const WHY_STRUCTURE = [
   },
   {
     title: 'Terms without corner-cutting.',
-    body: 'Good engineering costs what it costs. When mission-aligned funding applies, it can cover part of a qualifying budget so a growing business can say yes without cutting wages or craft.',
+    body: 'Good engineering costs what it costs. We phase the work to fit your budget, so a growing business can say yes without cutting wages or craft.',
   },
   {
     title: 'Worker ownership.',

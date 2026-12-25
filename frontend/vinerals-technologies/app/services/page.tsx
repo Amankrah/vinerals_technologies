@@ -60,9 +60,9 @@ const SERVICE_FAQS = [
       'Yes. You own the code, the designs, and the IP we produce for the project. Full source, documentation, and handover. No proprietary platform sitting between you and your system.',
   },
   {
-    question: 'What is your minimum project size?',
+    question: 'Do you have a minimum project size?',
     answer:
-      'Projects usually start around CAD $5,000. We can also phase larger work into smaller commitments. Tell us the scope and we will say plainly whether it fits.',
+      'No. Small projects are welcome, and we can phase larger work into smaller commitments. Tell us the scope and what you can spend, and we will say plainly what fits.',
   },
   {
     question: 'Do you provide ongoing support?',
@@ -105,7 +105,7 @@ export default function ServicesPage() {
         />
         <PricingSection
           title="Engagement models"
-          description="A few tracks, so the shape of the work matches your stage and how you buy."
+          description="Three ways to work, so the shape matches your stage and how you buy. No minimum price."
           tiers={ENGAGEMENT_MODELS}
         />
         <FaqAccordion

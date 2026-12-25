@@ -9,7 +9,7 @@ import CapabilitiesSection from '@/components/sections/CapabilitiesSection';
 import ProcessSection from '@/components/sections/ProcessSection';
 import CTA from '@/components/sections/CTA';
 import Section from '@/components/ui/Section';
-import { CAPABILITIES, PROCESS_STEPS } from '@/lib/constants';
+import { CAHIER_PROTOTYPE_URL, CAPABILITIES, PROCESS_STEPS } from '@/lib/constants';
 import { projects } from '@/content/projects';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
@@ -129,8 +129,17 @@ export default function WorkPage() {
                   <em>right now.</em>
                 </h2>
                 <p className="lead-text">
-                  What Vinerals is building now. Not finished yet, but far enough along that we
-                  are already using it with our first early-access clients.
+                  What Vinerals is building now. Not finished yet. You can{' '}
+                  <a
+                    href={CAHIER_PROTOTYPE_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary-700 underline underline-offset-4 hover:text-secondary-600"
+                  >
+                    try the prototype
+                  </a>
+                  , which runs on a fictional cheese plant, and we are looking for our first
+                  clients.
                 </p>
               </motion.div>
 

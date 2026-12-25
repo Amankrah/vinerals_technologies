@@ -27,7 +27,7 @@ const NON_PROFITS_FAQS = [
   },
   {
     question: 'Do you offer discounted rates for non-profits?',
-    answer: 'Our subsidised track is meant for non-profits, cooperatives, and social enterprises, but it is not automatic. Funding can sometimes cover part of a qualifying build. It depends on your organisation, the project, and which programmes are open at the time. We tell you within a week whether one realistically fits, or that none does.',
+    answer: 'We are flexible with non-profits and social enterprises, and we will say plainly what your budget can cover. We set no minimum price and can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.',
   },
   {
     question: 'Can you integrate with existing donor management and CRM systems?',
@@ -265,18 +265,18 @@ export default function NonProfitsPage() {
             <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">Engagement models</motion.h2>
             <motion.div variants={fadeInUp} className="bg-white rounded-xl p-8 shadow-md">
               <div className="mb-6">
-                <div className="text-2xl font-bold text-primary-900 mb-2">Subsidised tracks available</div>
-                <div className="text-gray-600">Mission-aligned funding for non-profits and social enterprises.</div>
+                <div className="text-2xl font-bold text-primary-900 mb-2">No minimum price</div>
+                <div className="text-gray-600">Scoped to what you need and what you can spend.</div>
               </div>
               <div className="space-y-4 text-gray-700">
                 <p>
-                  We run several tracks depending on your stage and eligibility. Government programmes and impact funding can cover part of qualifying builds for non-profits, cooperatives, and social enterprises.
+                  We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
                   <strong>The social sector projects we see most often.</strong> Member portals, cooperative management systems, impact measurement platforms, donor and volunteer CRMs, and the kind of community engagement tools nobody else wants to build.
                 </p>
                 <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
-                  <strong>Priority eligibility.</strong> Non-profits, certified cooperatives, and social enterprises get first call on our most subsidised tracks. We can also structure payment terms around the grant-funded revenue cycles you actually live with. Book a consultation to talk it through.
+                  <strong>Payment that fits your year.</strong> We can structure payment terms around the grant-funded revenue cycles you actually live with. Book a consultation to talk it through.
                 </p>
               </div>
             </motion.div>

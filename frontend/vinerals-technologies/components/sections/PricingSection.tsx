@@ -49,7 +49,7 @@ const PricingSection = ({ title, description, tiers }: PricingSectionProps) => {
               <div className="flex items-baseline justify-between mb-6">
                 <span className="numeral text-3xl">{String(index + 1).padStart(2, '0')}</span>
                 <span className="font-mono text-[0.6rem] uppercase tracking-[0.22em] text-secondary-500">
-                  Track {String.fromCharCode(65 + index)}
+                  Option {String.fromCharCode(65 + index)}
                 </span>
               </div>
               <h3 className="font-display text-2xl text-[var(--ink)] mb-3 leading-tight">
@@ -68,7 +68,7 @@ const PricingSection = ({ title, description, tiers }: PricingSectionProps) => {
 
         <motion.div variants={fadeInUp} className="mt-12 pt-8 border-t border-[var(--ink-hairline)]/40">
           <p className="font-display italic text-lg md:text-xl text-[var(--ink-muted)] max-w-[58ch]">
-            We&apos;ll help you find the right track. Fixed-price commissions,
+            We&apos;ll help you find the right fit. Fixed-price commissions,
             monthly retainers, and hybrid engagements all on the table.
           </p>
         </motion.div>

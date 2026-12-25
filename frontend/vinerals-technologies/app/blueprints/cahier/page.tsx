@@ -9,6 +9,7 @@ import ProcessSection from '@/components/sections/ProcessSection';
 import FaqAccordion from '@/components/sections/FaqAccordion';
 import Section from '@/components/ui/Section';
 import Button from '@/components/ui/Button';
+import { CAHIER_PROTOTYPE_URL } from '@/lib/constants';
 import { ArrowUpRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
@@ -130,7 +131,7 @@ const blueprintFaqs = [
       'Builds are scoped in three sizes: starter, shared with a group, and export-ready. The shared version is priced per member at a fraction of going it alone. We start with a fixed-fee discovery engagement, credited against year one if you go ahead. We do not publish a price list while the product is still in development, but the target for a starter build is within reach for a business between roughly two and fifteen million in revenue.',
   },
   {
-    question: 'Which subsidies apply?',
+    question: 'Which outside funding programmes might apply?',
     answer:
       'The honest answer is that this list changes constantly, and several programmes named in earlier versions of this page have since closed. As of July 2026 the ones that fit are Investissement Québec ESSOR Component 1C, Fonds Écoleader, PME MTL\u2019s social economy fund, MAPAQ Innov\u2019Action, AgriMarketing SME for export work, and the Sustainable Canadian Agricultural Partnership sub-streams. Combined government aid usually caps at half the project cost, so matching capital is the real constraint, and Farm Credit Canada\u2019s agri-food facility is often the answer for that half. We tell you within a week which programmes are realistic for you, and we help you scope the dossier. We do not write the grant.',
   },
@@ -157,7 +158,7 @@ const blueprintFaqs = [
   {
     question: 'When can we start?',
     answer:
-      'Cahier is still in development, with early-access engagements running in parallel. If a buyer, an inspector, a lender, or an auditor is already asking you something you cannot answer quickly, book a first conversation and we will tell you honestly whether starting now fits your timeline.',
+      'Cahier is still in development, and we are looking for our first clients. If a buyer, an inspector, a lender, or an auditor is already asking you something you cannot answer quickly, book a first conversation and we will tell you honestly whether starting now fits your timeline.',
   },
 ];
 
@@ -172,7 +173,7 @@ const quebecUnlocks = [
   },
   {
     title: 'A rollout designed to fit funding programmes.',
-    body: 'ESSOR Component 1C, Fonds Écoleader, PME MTL’s social economy fund, and MAPAQ Innov’Action all cover line items Cahier is designed to fit. We last checked this list in July 2026. Programmes close, so we confirm what is open before you plan around it. Structured properly, year-one cash outlay drops materially.',
+    body: 'ESSOR Component 1C, Fonds Écoleader, PME MTL’s social economy fund, and MAPAQ Innov’Action all cover line items Cahier is designed to fit. We last checked this list in July 2026. Programmes close, so we confirm what is open before you plan around it.',
   },
   {
     title: 'A Québec social economy fit.',
@@ -213,8 +214,8 @@ export default function CahierBlueprintPage() {
           imageAlt="Wooden packing table with a paper shipping notebook, clipboard, and laptop in a food warehouse loading bay"
           primaryCTA={{ label: 'Join early access', href: '/contact?topic=cahier' }}
           secondaryCTA={{
-            label: 'Read the traceability article',
-            href: '/resources/food-systems-traceability-software-sme',
+            label: 'Try the prototype',
+            href: CAHIER_PROTOTYPE_URL,
           }}
         />
 
@@ -230,10 +231,23 @@ export default function CahierBlueprintPage() {
               Status
             </div>
             <p className="font-display text-lg leading-relaxed text-[var(--ink)] md:text-xl">
-              Cahier is still in development at Vinerals. Early-access engagements run
-              in parallel. What we are building first is the record book, the answers, and the
+              Cahier is still in development at Vinerals. We are looking for our
+              first clients. What we are building first is the record book, the answers, and the
               recall drill. Everything else on this page is built when a customer needs it, and we
               will tell you which is which.
+            </p>
+            <p className="mt-4 leading-relaxed text-[var(--ink-muted)]">
+              You can{' '}
+              <a
+              href={CAHIER_PROTOTYPE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary-700 underline underline-offset-4 hover:text-secondary-600"
+            >
+                try the prototype
+              </a>{' '}
+              now, without an account. It runs on a fictional cheese plant and shows a wider
+              version of the idea than the first build described here.
             </p>
           </motion.div>
         </Section>

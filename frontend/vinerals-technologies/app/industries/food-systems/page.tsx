@@ -24,7 +24,7 @@ const FOOD_SYSTEMS_FAQS = [
   },
   {
     question: 'Do you work with small farms or only large food processors?',
-    answer: 'We work with food system organizations of all sizes - from individual farms and farmer cooperatives to food processors and distributors. Funding can sometimes cover part of a qualifying build. It depends on your organisation, the project, and which programmes are open at the time. We tell you within a week whether one realistically fits, or that none does.',
+    answer: 'We work with food system organizations of all sizes - from individual farms and farmer cooperatives to food processors and distributors. We set no minimum price and can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.',
   },
   {
     question: 'Can you integrate with IoT sensors for temperature and humidity monitoring?',
@@ -312,18 +312,18 @@ export default function FoodSystemsPage() {
             <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">Engagement models</motion.h2>
             <motion.div variants={fadeInUp} className="bg-white rounded-xl p-8 shadow-md">
               <div className="mb-6">
-                <div className="text-2xl font-bold text-primary-900 mb-2">Subsidised tracks available</div>
-                <div className="text-gray-600">Mission-aligned funding for food systems work.</div>
+                <div className="text-2xl font-bold text-primary-900 mb-2">No minimum price</div>
+                <div className="text-gray-600">Scoped to what you need and what you can spend.</div>
               </div>
               <div className="space-y-4 text-gray-700">
                 <p>
-                  We run several tracks depending on your stage and eligibility. Government programmes and impact funding can cover part of qualifying food systems builds.
+                  We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
                   <strong>The food systems projects we see most often.</strong> Traceability systems, farm management platforms, regional marketplaces, and supply chain coordination tools. Built for the realities of food producers, not for a generic SaaS pitch.
                 </p>
                 <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
-                  Cooperatives, non-profits, and small family farms get extra eligibility consideration. Book a consultation and we&apos;ll tell you within a week if a programme fits.
+                  Book a consultation. We reply within 24 hours, and the first conversation has no fee.
                 </p>
               </div>
             </motion.div>

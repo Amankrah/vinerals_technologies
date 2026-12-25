@@ -84,7 +84,7 @@ const MEASURES = [
   },
   {
     title: 'Terms that hold.',
-    body: 'Engagements structured so craft stays intact when funding helps close the gap.',
+    body: 'Engagements phased to fit the budget you have, so craft stays intact.',
   },
   {
     title: 'Worker wellbeing.',
@@ -147,8 +147,7 @@ export default function MissionPage() {
                 We are not undercutting professionals. We are keeping the craft intact.
               </blockquote>
               <p className="mb-6 leading-relaxed text-[var(--ink-muted)]">
-                As a solidarity cooperative, we structure engagements, and mission-aligned funding
-                when you qualify, so growing businesses can say yes without diluting quality or
+                As a solidarity cooperative, we phase and structure engagements so growing businesses can say yes without diluting quality or
                 undercutting the people doing the work.
               </p>
               <p className="leading-relaxed text-[var(--ink-muted)]">
@@ -252,7 +251,7 @@ export default function MissionPage() {
               Established Montréal shops do excellent work at mid-market rates. Offshore trades
               quality and context for a lower invoice. SaaS forces compromises that rarely fit the
               actual work. We sit in a different place: a solidarity cooperative that keeps craft
-              intact and structures terms, including mission-aligned funding when you qualify, so
+              intact and structures terms so
               growing businesses can still say yes.
             </motion.p>
             <motion.blockquote variants={fadeInUp} className="pullquote">

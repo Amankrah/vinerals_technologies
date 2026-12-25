@@ -2,6 +2,12 @@
 
 > Single source of truth for positioning, audience, and voice. All marketing skills (copywriting, ads, emails, etc.) should read this before writing.
 
+## Current facts (confirmed 25 December 2026, these override anything below)
+- **No subsidy is available right now.** Do not say or imply that Vinerals has funded, subsidised or partly covered work. We may point people to outside programmes.
+- **No minimum price.** Do not publish a minimum project amount. Small projects are welcome, larger ones can be phased.
+- **Cahier has no clients yet.** We are looking for the first ones. The prototype (https://prototype-nine-ivory.vercel.app/) runs on a fictional cheese plant.
+- **We reply within 24 hours.**
+
 ## Product
 **Vinerals Technologies** is a Montréal-based solidarity cooperative that builds custom software and AI systems for small and medium businesses. Founded 2025. Bilingual EN/FR. Worker- and community-owned, not investor-owned.
 

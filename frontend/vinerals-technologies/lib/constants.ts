@@ -1,5 +1,8 @@
 // Site-wide constants for Vinerals Technologies
 
+// Clickable prototype. Runs on a fictional cheese plant, not a client.
+export const CAHIER_PROTOTYPE_URL = 'https://prototype-nine-ivory.vercel.app/';
+
 export const SITE_CONFIG = {
   name: 'Vinerals Technologies',
   shortName: 'Vinerals Tech',
@@ -190,10 +193,6 @@ export const INDUSTRIES = [
 // Trust indicators - focus on value, not price
 export const TRUST_INDICATORS = [
   {
-    label: 'Tracks for qualifying SMEs',
-    value: 'Funded',
-  },
-  {
     label: 'Contract to kickoff',
     value: '3 weeks',
   },
@@ -244,14 +243,8 @@ export const BARRIERS = [
   },
 ] as const;
 
-// How the subsidy model works
+// How we work with SMEs
 export const HOW_IT_WORKS = [
-  {
-    title: 'Backed by mission-aligned funding.',
-    description:
-      "Government programmes, foundations, and impact funders already invest in Canada’s digital economy. We channel those resources toward the businesses that need the work most.",
-    icon: 'Building',
-  },
   {
     title: 'We start with what you actually need to know.',
     description:
@@ -261,7 +254,7 @@ export const HOW_IT_WORKS = [
   {
     title: 'Senior-shop calibre, terms you can plan around.',
     description:
-      "Through mission-aligned programmes, you get work sized for how you operate, with scope, ownership, and honest counsel spelled out upfront.",
+      "You get work sized for how you operate, with scope, ownership, and honest counsel spelled out upfront.",
     icon: 'Sparkles',
   },
 ] as const;
@@ -295,7 +288,7 @@ export const WHY_US_FEATURES = [
   {
     title: 'Terms you can plan around.',
     description:
-      'Mission-aligned funding and clear engagement tracks bring serious engineering into reach for clinics, food co-ops, climate startups, and charities. The craft stays intact.',
+      'No minimum price, and larger work phased into smaller commitments. That keeps serious engineering in reach for clinics, food co-ops, climate startups, and charities. The craft stays intact.',
     icon: 'Landmark',
   },
   {
@@ -319,7 +312,7 @@ export const PROCESS_STEPS = [
     title: 'Proposal',
     subtitle: 'Transparent',
     description:
-      "Clear scope, clear timeline, clear money. We flag which subsidy or programme might apply, and we tell you when we don’t think you should build at all.",
+      "Clear scope, clear timeline, clear money. If an outside programme might help, we point you to it, and we tell you when we don’t think you should build at all.",
   },
   {
     number: 3,
@@ -340,24 +333,24 @@ export const PROCESS_STEPS = [
 // Engagement models - not pricing tiers (removed specific rates)
 export const ENGAGEMENT_MODELS = [
   {
-    name: 'Subsidised Track',
-    eligibility: 'Non-profits, social enterprises, underserved SMEs',
+    name: 'Mission-driven Projects',
+    eligibility: 'Non-profits, social enterprises, small SMEs',
     description:
-      'Funded through grants and donor support. For qualifying organisations, that funding can be what makes a serious build possible.',
+      'Phased to fit a smaller budget, with flexible terms. We have no subsidy to offer right now, and we will point you to outside programmes that look like a fit.',
     icon: 'Heart',
   },
   {
-    name: 'Growth-stage Track',
+    name: 'Growth-stage Projects',
     eligibility: 'Growth-stage SMEs',
     description:
-      'Partial subsidy where it applies, with the rest scoped for a growing business. Same craft, terms you can defend to a board.',
+      'Scoped in stages for a growing business. Same craft, terms you can defend to a board.',
     icon: 'TrendingUp',
   },
   {
     name: 'Partnership Projects',
     eligibility: 'Established organisations, government',
     description:
-      'Market-rate engagements with clear scope and ownership. These projects help fund the subsidised side of the house.',
+      'Market-rate engagements with clear scope and ownership.',
     icon: 'Building2',
   },
 ] as const;
@@ -375,10 +368,6 @@ export const WORK_STATS = [
   {
     value: 'Direct',
     label: 'Developer Access',
-  },
-  {
-    value: 'Funded',
-    label: 'Programs Available',
   },
 ] as const;
 

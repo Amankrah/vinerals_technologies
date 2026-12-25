@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Sustainability & Cleantech Software Montreal | ESG, Carbon Tracking & Circular Economy',
-  description: 'Cleantech and sustainability technology solutions for environmental organizations, green businesses, and sustainable enterprises in Montreal, Quebec, and Canada. Carbon tracking systems, ESG reporting platforms, circular economy software, renewable energy monitoring, and climate action technology. Outside funding may cover part of qualifying projects.',
+  description: 'Cleantech and sustainability technology solutions for environmental organizations, green businesses, and sustainable enterprises in Montreal, Quebec, and Canada. Carbon tracking systems, ESG reporting platforms, circular economy software, renewable energy monitoring, and climate action technology.',
   keywords: [
     'cleantech software montreal',
     'sustainability technology canada',

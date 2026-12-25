@@ -22,14 +22,13 @@ const GENERAL: ContactTopic = {
     "What you're building (or trying to decide):",
     'Timeline or constraints:',
     'Budget range, if you have one:',
-    'Would you need outside funding to go ahead? (yes / no / not sure)',
   ],
 };
 
 const CAHIER: ContactTopic = {
   heading: 'Ask about Cahier early access.',
   nextStep:
-    'Cahier is still in development. The first conversation has no fee. If you go ahead, the next step is a paid, fixed-fee discovery engagement, credited against year one. Ask us for the amount in that first conversation.',
+    'Cahier is still in development, and we are looking for our first clients. The first conversation has no fee. If you go ahead, the next step is a paid, fixed-fee discovery engagement, credited against year one. Ask us for the amount in that first conversation.',
   subject: 'Cahier early access — Vinerals Technologies',
   opening: "I'd like to talk about early access to Cahier.",
   prompts: [

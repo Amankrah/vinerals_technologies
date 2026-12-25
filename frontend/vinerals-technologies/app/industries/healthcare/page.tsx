@@ -23,7 +23,7 @@ const HEALTHCARE_FAQS = [
   },
   {
     question: 'Do you work with small clinics or only large healthcare organizations?',
-    answer: 'We work with healthcare organizations of all sizes, from independent clinics to multi-site healthcare networks. Funding can sometimes cover part of a qualifying build. It depends on your organisation, the project, and which programmes are open at the time. We tell you within a week whether one realistically fits, or that none does.',
+    answer: 'We work with healthcare organizations of all sizes, from independent clinics to multi-site healthcare networks. We set no minimum price and can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.',
   },
   {
     question: 'What is your experience with telehealth platforms?',
@@ -266,18 +266,18 @@ export default function HealthcarePage() {
             <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">Engagement models</motion.h2>
             <motion.div variants={fadeInUp} className="bg-white rounded-xl p-8 shadow-md">
               <div className="mb-6">
-                <div className="text-2xl font-bold text-primary-900 mb-2">Subsidised tracks available</div>
-                <div className="text-gray-600">Mission-aligned funding for healthcare innovation.</div>
+                <div className="text-2xl font-bold text-primary-900 mb-2">No minimum price</div>
+                <div className="text-gray-600">Scoped to what you need and what you can spend.</div>
               </div>
               <div className="space-y-4 text-gray-700">
                 <p>
-                  We run several tracks depending on your stage and eligibility. Government programmes and impact funding can cover part of qualifying healthcare technology builds.
+                  We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
                   <strong>The healthcare projects we see most often.</strong> Patient portals, telehealth platforms, clinical workflow systems, EMR integrations. HIPAA and PHIPA compliance built in, not retrofitted.
                 </p>
                 <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
-                  Every project includes compliance documentation, security audits, and staff training. Book a consultation and we&apos;ll tell you within a week if a programme fits.
+                  Every project includes compliance documentation, security audits, and staff training. Book a consultation. We reply within 24 hours, and the first conversation has no fee.
                 </p>
               </div>
             </motion.div>

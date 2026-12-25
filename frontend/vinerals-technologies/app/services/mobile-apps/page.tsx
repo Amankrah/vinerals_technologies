@@ -160,18 +160,18 @@ export default function MobileAppsPage() {
             <h2 className="section-headline mb-6 text-center">Engagement models</h2>
             <div className="bg-white rounded-xl p-8 shadow-md border border-gray-200">
               <div className="mb-6">
-                <div className="text-2xl font-bold text-primary-900 mb-2">Subsidised tracks available</div>
-                <div className="text-gray-600">Mission-aligned funding can apply for qualifying mobile builds.</div>
+                <div className="text-2xl font-bold text-primary-900 mb-2">No minimum price</div>
+                <div className="text-gray-600">Scoped to what you need and what you can spend.</div>
               </div>
               <div className="space-y-4 text-gray-700">
                 <p>
-                  We run several tracks depending on your stage and eligibility. Government programmes and impact funding can cover part of qualifying work.
+                  We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
                   <strong>Platform choice comes first.</strong> Cross-platform, PWA, or native. We help you pick for your users and your constraints, instead of pushing whatever is easiest for us.
                 </p>
                 <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
-                  Book a consultation. We will tell you within a week if a programme fits.
+                  Book a consultation. We reply within 24 hours, and the first conversation has no fee.
                 </p>
               </div>
             </div>

@@ -75,7 +75,7 @@ const PRINCIPLES = [
   },
   {
     title: 'Terms you can plan around.',
-    body: 'Mission-aligned funding when you qualify, without diluting the craft. Serious work, structured so a growing business can say yes.',
+    body: 'No minimum price, and larger work phased into smaller commitments. Serious work, structured so a growing business can say yes.',
   },
   {
     title: 'Plugged into the social economy.',
@@ -140,8 +140,7 @@ export default function AboutPage() {
               <motion.p variants={fadeInUp}>
                 We start by explaining what AI and modern software can (and cannot)
                 realistically do. Then we build carefully, at the bench, and structure
-                engagements so a growing business can say yes, including mission-aligned
-                funding when you qualify.
+                engagements so a growing business can say yes.
               </motion.p>
               <motion.p variants={fadeInUp}>
                 We work with organisations in healthcare, food systems, sustainability, and
@@ -264,8 +263,7 @@ export default function AboutPage() {
                 <em>on purpose.</em>
               </h2>
               <p className="lead-text max-w-[32ch]">
-                Craft first. Ownership next. Funding helps when you qualify. It does not
-                define the brand.
+                Craft first. Ownership next. Terms you can plan around.
               </p>
             </motion.div>
 

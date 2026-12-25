@@ -59,15 +59,12 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h4 className="mb-2 font-display text-lg text-[var(--ink)]">
-                    Will I qualify for funding?
+                    Is there funding to help with the cost?
                   </h4>
                   <p className="leading-relaxed text-[var(--ink-muted)]">
-                    Maybe, and it is never automatic. Our subsidised track is
-                    meant for non-profits, social enterprises, and underserved
-                    SMEs. Growth-stage SMEs may get part of a project covered.
-                    Established organisations pay market rate. It also depends
-                    on which programmes are open, so we tell you within a week
-                    whether one realistically fits, or that none does.
+                    Not from us at the moment. We have no subsidy to offer right
+                    now. If an outside programme looks like a fit for your
+                    project, we will point you to it.
                   </p>
                 </div>
                 <div>
@@ -81,12 +78,13 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h4 className="mb-2 font-display text-lg text-[var(--ink)]">
-                    What&apos;s your minimum project size?
+                    Do you have a minimum project size?
                   </h4>
                   <p className="leading-relaxed text-[var(--ink-muted)]">
-                    Projects usually start around $10K. We&apos;re flexible with
-                    non-profits and social enterprises, and we&apos;ll be straight
-                    about whether a smaller scope makes sense.
+                    No. Small projects are welcome, and we can phase larger work
+                    into smaller commitments. We&apos;re flexible with
+                    non-profits and social enterprises. Tell us what you can
+                    spend and we&apos;ll be straight about what fits.
                   </p>
                 </div>
               </div>

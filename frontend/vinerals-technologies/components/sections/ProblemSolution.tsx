@@ -145,7 +145,7 @@ const responses = [
   },
   {
     title: 'Premium work, terms you can plan around.',
-    body: 'The same calibre larger firms pay full freight for, structured so a growing business can say yes. Mission-aligned funding when you qualify. Code you own outright.',
+    body: 'The same calibre larger firms pay full freight for, structured so a growing business can say yes. No minimum price. Code you own outright.',
   },
 ];
 
