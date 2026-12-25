@@ -38,7 +38,7 @@ const BlueprintPromo = () => {
 
       <div
         aria-hidden
-        className="absolute inset-0 bg-gradient-to-r from-primary-950/95 via-primary-950/78 to-primary-950/35 md:via-primary-950/70 md:to-transparent"
+        className="absolute inset-0 bg-gradient-to-r from-primary-950/95 via-primary-950/80 to-primary-950/60 md:via-primary-950/80 md:to-primary-950/40 lg:via-primary-950/70 lg:to-transparent"
       />
       <div
         aria-hidden
@@ -54,7 +54,7 @@ const BlueprintPromo = () => {
           className="max-w-xl lg:max-w-2xl"
         >
           <motion.div variants={fadeInUp} className="mb-5">
-            <span className="font-mono text-[0.65rem] uppercase tracking-[0.24em] text-secondary-200">
+            <span className="font-mono text-[0.7rem] uppercase tracking-[0.24em] text-secondary-200">
               Cahier · Supply chain intelligence · In development
             </span>
           </motion.div>
@@ -94,7 +94,7 @@ const BlueprintPromo = () => {
               Meet Cahier
             </Button>
             <Button
-              href="/contact?topic=cahier"
+              href="/contact/cahier"
               size="lg"
               variant="secondary"
               className="border-white/75 bg-primary-950/35 text-white backdrop-blur-sm hover:border-white hover:bg-white hover:text-primary-900 focus:ring-offset-primary-950"

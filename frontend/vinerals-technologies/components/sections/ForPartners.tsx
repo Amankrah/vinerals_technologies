@@ -91,7 +91,7 @@ const ForPartners = () => {
                     {partner.title}
                   </h3>
 
-                  <div className="font-mono text-[0.65rem] uppercase tracking-[0.22em] text-secondary-300 mb-5">
+                  <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-300 mb-5">
                     {partner.kicker}
                   </div>
 

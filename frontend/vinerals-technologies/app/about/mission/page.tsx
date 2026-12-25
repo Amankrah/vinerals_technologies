@@ -100,7 +100,7 @@ export default function MissionPage() {
   return (
     <>
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <MissionHero
           badge="Our Mission & Values"
           title="Craft without compromise."
@@ -130,7 +130,7 @@ export default function MissionPage() {
             </motion.h2>
             <motion.div
               variants={fadeInUp}
-              className="border border-[var(--ink-hairline)]/45 bg-[var(--paper)] p-8 md:p-10"
+              className="border border-gray-400/45 bg-[var(--paper)] p-8 md:p-10"
             >
               <p className="mb-6 font-display text-xl leading-relaxed text-[var(--ink)] md:text-[1.35rem]">
                 We exist to put senior engineering in reach of small and
@@ -215,7 +215,7 @@ export default function MissionPage() {
                 <motion.li
                   key={wall.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-[var(--ink-hairline)]/35 pb-8 last:border-0 last:pb-0"
+                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
                   <span className="numeral text-xl">
                     {String(i + 1).padStart(2, '0')}
@@ -236,7 +236,7 @@ export default function MissionPage() {
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
-            className="mx-auto mt-14 max-w-3xl border border-[var(--ink-hairline)]/45 bg-[var(--paper)] p-8 md:p-10"
+            className="mx-auto mt-14 max-w-3xl border border-gray-400/45 bg-[var(--paper)] p-8 md:p-10"
           >
             <motion.h3
               variants={fadeInUp}
@@ -278,14 +278,14 @@ export default function MissionPage() {
 
             <motion.div
               variants={staggerContainer}
-              className="border border-[var(--ink-hairline)]/45"
+              className="border border-gray-400/45"
             >
               {VALUES.map((value, index) => (
                 <motion.div
                   key={value.title}
                   variants={fadeInUp}
                   className={`grid gap-3 p-6 md:grid-cols-12 md:items-baseline md:gap-x-8 md:p-8 ${
-                    index > 0 ? 'border-t border-[var(--ink-hairline)]/40' : ''
+                    index > 0 ? 'border-t border-gray-400/40' : ''
                   }`}
                 >
                   <span className="numeral text-xl md:col-span-1">
@@ -321,7 +321,7 @@ export default function MissionPage() {
 
             <motion.div
               variants={staggerContainer}
-              className="grid gap-x-10 gap-y-12 border-t border-[var(--ink-hairline)]/40 pt-10 md:grid-cols-2"
+              className="grid gap-x-10 gap-y-12 border-t border-gray-400/40 pt-10 md:grid-cols-2"
             >
               {GOALS.map((goal) => (
                 <motion.div key={goal.title} variants={fadeInUp}>
@@ -362,7 +362,7 @@ export default function MissionPage() {
                 <motion.li
                   key={item.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-[var(--ink-hairline)]/35 pb-8 last:border-0 last:pb-0"
+                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
                   <span className="numeral text-xl">
                     {String(i + 1).padStart(2, '0')}

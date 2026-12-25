@@ -47,7 +47,7 @@ const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
             )}
           >
             {label}
-            {required && <span className="text-secondary-500 ml-1">*</span>}
+            {required && <span className="text-secondary-600 ml-1">*</span>}
           </label>
         )}
 
@@ -91,7 +91,7 @@ const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
 
         {error && (
           <p className="mt-2 text-sm text-secondary-600 italic font-display flex items-center gap-1.5">
-            <span aria-hidden className="text-secondary-500">·</span>
+            <span aria-hidden className="text-secondary-600">·</span>
             {error}
           </p>
         )}

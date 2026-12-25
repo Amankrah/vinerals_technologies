@@ -13,6 +13,15 @@ const nextConfig: NextConfig = {
     optimizePackageImports: ['framer-motion'],
     optimizeCss: true, // Inline critical CSS to eliminate render-blocking
   },
+  async redirects() {
+    // Contact topics used to be read from the address in the browser.
+    return ['cahier', 'partner'].map((topic) => ({
+      source: '/contact',
+      has: [{ type: 'query' as const, key: 'topic', value: topic }],
+      destination: `/contact/${topic}`,
+      permanent: true,
+    }));
+  },
   async headers() {
     const securityHeaders = [
       { key: 'X-DNS-Prefetch-Control', value: 'on' },

@@ -136,7 +136,7 @@ export default function CooperativePage() {
   return (
     <>
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <CooperativeHero
           badge="Our Cooperative Model"
           title="How ownership changes the work."
@@ -180,7 +180,7 @@ export default function CooperativePage() {
                 <motion.li
                   key={item.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-[var(--ink-hairline)]/35 pb-8 last:border-0 last:pb-0"
+                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
                   <span className="numeral text-xl">
                     {String(i + 1).padStart(2, '0')}
@@ -215,7 +215,7 @@ export default function CooperativePage() {
             </motion.h2>
             <motion.div
               variants={fadeInUp}
-              className="border border-[var(--ink-hairline)]/45 bg-[var(--paper)] p-8 md:p-10"
+              className="border border-gray-400/45 bg-[var(--paper)] p-8 md:p-10"
             >
               <p className="mb-6 leading-relaxed text-[var(--ink-muted)]">
                 A solidarity cooperative (<em>coopérative de solidarité</em>) is a Québec business
@@ -291,14 +291,14 @@ export default function CooperativePage() {
 
             <motion.div
               variants={staggerContainer}
-              className="border border-[var(--ink-hairline)]/45 bg-[var(--paper)]"
+              className="border border-gray-400/45 bg-[var(--paper)]"
             >
               {PRINCIPLES.map((p, index) => (
                 <motion.div
                   key={p.n}
                   variants={fadeInUp}
                   className={`grid gap-3 p-6 md:grid-cols-12 md:items-baseline md:gap-x-8 md:p-8 ${
-                    index > 0 ? 'border-t border-[var(--ink-hairline)]/40' : ''
+                    index > 0 ? 'border-t border-gray-400/40' : ''
                   }`}
                 >
                   <span className="numeral text-xl md:col-span-1">{p.n}</span>
@@ -338,7 +338,7 @@ export default function CooperativePage() {
                 <motion.div
                   key={item.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-[var(--ink-hairline)]/35 pb-8 last:border-0 last:pb-0"
+                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
                   <span className="numeral text-xl">
                     {String(i + 1).padStart(2, '0')}
@@ -371,7 +371,7 @@ export default function CooperativePage() {
             </motion.h2>
             <motion.div
               variants={fadeInUp}
-              className="border border-[var(--ink-hairline)]/45 bg-[var(--paper)] p-8 md:p-10"
+              className="border border-gray-400/45 bg-[var(--paper)] p-8 md:p-10"
             >
               <p className="mb-8 leading-relaxed text-[var(--ink-muted)]">
                 Democratic, and built to move when the work needs a decision:
@@ -396,7 +396,7 @@ export default function CooperativePage() {
             variants={staggerContainer}
           >
             <motion.div variants={fadeInUp} className="mx-auto mb-10 max-w-3xl md:mb-14">
-              <span className="eyebrow mb-6 block">Écosystème</span>
+              <span lang="fr" className="eyebrow mb-6 block">Écosystème</span>
               <h2 className="section-headline mb-4">
                 Part of Québec&apos;s
                 <br />
@@ -410,7 +410,7 @@ export default function CooperativePage() {
 
             <motion.div
               variants={staggerContainer}
-              className="border border-[var(--ink-hairline)]/45"
+              className="border border-gray-400/45"
             >
               {ECOSYSTEM.map((org, index) => (
                 <motion.a
@@ -419,8 +419,8 @@ export default function CooperativePage() {
                   href={org.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`group grid gap-3 p-6 transition-colors hover:bg-[var(--cream-deep)]/60 md:grid-cols-12 md:items-baseline md:gap-x-8 md:p-8 ${
-                    index > 0 ? 'border-t border-[var(--ink-hairline)]/40' : ''
+                  className={`group grid gap-3 p-6 transition-colors hover:bg-gray-100/60 md:grid-cols-12 md:items-baseline md:gap-x-8 md:p-8 ${
+                    index > 0 ? 'border-t border-gray-400/40' : ''
                   }`}
                 >
                   <h3 className="font-display text-xl text-[var(--ink)] transition-colors group-hover:text-primary-700 md:col-span-5">
@@ -429,7 +429,7 @@ export default function CooperativePage() {
                   <p className="max-w-[40ch] leading-relaxed text-[var(--ink-muted)] md:col-span-5">
                     {org.body}
                   </p>
-                  <span className="inline-flex items-center gap-2 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-primary-700 md:col-span-2 md:justify-end">
+                  <span className="inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-primary-700 md:col-span-2 md:justify-end">
                     Visit
                     <ExternalLink className="h-3.5 w-3.5" />
                   </span>

@@ -50,7 +50,7 @@ export default function TeamPage() {
   return (
     <>
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <TeamHero
           badge="Meet the Team"
           title="Named people. Hand-made work."
@@ -128,12 +128,12 @@ export default function TeamPage() {
                 <motion.article
                   key={member.name}
                   variants={fadeInUp}
-                  className="border border-[var(--ink-hairline)]/45 bg-[var(--paper)] p-8 md:flex md:gap-10 md:p-10"
+                  className="border border-gray-400/45 bg-[var(--paper)] p-8 md:flex md:gap-10 md:p-10"
                 >
                   <div className="mb-6 flex-shrink-0 md:mb-0">
-                    <div className="flex h-28 w-28 flex-col items-center justify-center border border-[var(--ink-hairline)]/50 bg-primary-900 text-[var(--cream)]">
+                    <div className="flex h-28 w-28 flex-col items-center justify-center border border-gray-400/50 bg-primary-900 text-[var(--cream)]">
                       <span className="font-display text-3xl">{member.initials}</span>
-                      <span className="mt-2 font-mono text-[0.55rem] uppercase tracking-[0.2em] text-white/55">
+                      <span className="mt-2 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-white/55">
                         {String(index + 1).padStart(2, '0')}
                       </span>
                     </div>
@@ -149,7 +149,7 @@ export default function TeamPage() {
                       {member.expertise.map((skill) => (
                         <li
                           key={skill}
-                          className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-[var(--ink-muted)]"
+                          className="font-mono text-[0.7rem] uppercase tracking-[0.18em] text-[var(--ink-muted)]"
                         >
                           {skill}
                         </li>
@@ -157,7 +157,7 @@ export default function TeamPage() {
                     </ul>
 
                     {member.languages && member.languages.length > 0 && (
-                      <p className="mt-3 font-mono text-[0.6rem] uppercase tracking-[0.2em] text-[var(--ink-muted)]">
+                      <p className="mt-3 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-[var(--ink-muted)]">
                         Languages · {member.languages.join(' · ')}
                       </p>
                     )}
@@ -167,7 +167,7 @@ export default function TeamPage() {
                     </p>
 
                     <aside className="mt-6 border-l-2 border-secondary-500 pl-5">
-                      <p className="font-mono text-[0.6rem] uppercase tracking-[0.22em] text-secondary-600">
+                      <p className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600">
                         On your project
                       </p>
                       <p className="mt-2 max-w-[54ch] leading-relaxed text-[var(--ink)]">
@@ -179,13 +179,13 @@ export default function TeamPage() {
                       member.email ||
                       member.linkedin ||
                       member.github) && (
-                      <div className="mt-8 flex flex-wrap gap-6">
+                      <div className="mt-6 flex flex-wrap gap-x-6 gap-y-1">
                         {member.site && (
                           <a
                             href={member.site}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-primary-700 hover:text-secondary-600"
+                            className="inline-flex items-center gap-2 py-2 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-primary-700 hover:text-secondary-600"
                           >
                             Site <ArrowUpRight className="h-3.5 w-3.5" />
                           </a>
@@ -193,7 +193,7 @@ export default function TeamPage() {
                         {member.email && (
                           <a
                             href={`mailto:${member.email}`}
-                            className="inline-flex items-center gap-2 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-primary-700 hover:text-secondary-600"
+                            className="inline-flex items-center gap-2 py-2 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-primary-700 hover:text-secondary-600"
                           >
                             <Mail className="h-3.5 w-3.5" /> Email
                           </a>
@@ -203,7 +203,7 @@ export default function TeamPage() {
                             href={member.linkedin}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-primary-700 hover:text-secondary-600"
+                            className="inline-flex items-center gap-2 py-2 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-primary-700 hover:text-secondary-600"
                           >
                             <Linkedin className="h-3.5 w-3.5" /> LinkedIn
                           </a>
@@ -213,7 +213,7 @@ export default function TeamPage() {
                             href={member.github}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-primary-700 hover:text-secondary-600"
+                            className="inline-flex items-center gap-2 py-2 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-primary-700 hover:text-secondary-600"
                           >
                             <Github className="h-3.5 w-3.5" /> GitHub
                           </a>
@@ -251,7 +251,7 @@ export default function TeamPage() {
                 <motion.div
                   key={item.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-[var(--ink-hairline)]/35 pb-8 last:border-0 last:pb-0"
+                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
                   <span className="numeral text-xl">
                     {String(i + 1).padStart(2, '0')}
@@ -292,7 +292,7 @@ export default function TeamPage() {
                 <motion.div
                   key={item.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-[var(--ink-hairline)]/35 pb-8 last:border-0 last:pb-0"
+                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
                   <span className="numeral text-xl">
                     {String(i + 1).padStart(2, '0')}
@@ -342,10 +342,10 @@ export default function TeamPage() {
               </Button>
               <a
                 href="mailto:contact@vineralstechnologies.com?subject=Consultation%20-%20Vinerals%20Technologies"
-                className="inline-flex items-center gap-2 font-mono text-[0.72rem] uppercase tracking-[0.22em] text-primary-700 transition-colors hover:text-secondary-600"
+                className="inline-flex max-w-full items-center gap-2 py-2 font-mono text-[0.72rem] uppercase tracking-[0.12em] sm:tracking-[0.22em] text-primary-700 transition-colors hover:text-secondary-600"
               >
-                <Mail className="h-4 w-4" />
-                contact@vineralstechnologies.com
+                <Mail className="h-4 w-4 shrink-0" />
+                <span className="min-w-0 break-all">contact@vineralstechnologies.com</span>
               </a>
             </motion.div>
           </motion.div>
@@ -374,7 +374,7 @@ export default function TeamPage() {
             </motion.p>
             <motion.div
               variants={fadeInUp}
-              className="border border-[var(--ink-hairline)]/45 bg-[var(--cream-deep)] p-8 md:p-10"
+              className="border border-gray-400/45 bg-[var(--cream-deep)] p-8 md:p-10"
             >
               <h3 className="mb-6 font-display text-2xl text-[var(--ink)]">What we look for</h3>
               <ul className="mb-8 space-y-3 text-[var(--ink-muted)]">
@@ -395,11 +395,11 @@ export default function TeamPage() {
               </ul>
               <Link
                 href="mailto:contact@vineralstechnologies.com?subject=Joining%20Vinerals"
-                className="inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 transition-colors hover:text-secondary-600"
+                className="inline-flex max-w-full items-center gap-2 py-2 font-mono text-[0.7rem] uppercase tracking-[0.12em] sm:tracking-[0.22em] text-primary-700 transition-colors hover:text-secondary-600"
               >
-                <Mail className="h-4 w-4" />
-                contact@vineralstechnologies.com
-                <ArrowUpRight className="h-4 w-4" />
+                <Mail className="h-4 w-4 shrink-0" />
+                <span className="min-w-0 break-all">contact@vineralstechnologies.com</span>
+                <ArrowUpRight className="h-4 w-4 shrink-0" />
               </Link>
             </motion.div>
           </motion.div>

@@ -96,7 +96,7 @@ export default function PartnersPage() {
       <StructuredData data={breadcrumbSchema} />
       <StructuredData data={faqSchema} />
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <PartnersHero
           badge="For Partners"
           title="Partners who fund work that lasts."
@@ -109,7 +109,7 @@ export default function PartnersPage() {
             { value: 'Co-op', label: 'Governance' },
           ]}
           primaryCTA={{ label: 'Choose a path', href: '#doors' }}
-          secondaryCTA={{ label: 'Contact us', href: '/contact?topic=partner' }}
+          secondaryCTA={{ label: 'Contact us', href: '/contact/partner' }}
         />
 
         <Section background="gray" paddingY="lg" id="doors">
@@ -139,19 +139,19 @@ export default function PartnersPage() {
 
             <motion.div
               variants={staggerContainer}
-              className="border border-[var(--ink-hairline)]/45"
+              className="border border-gray-400/45"
             >
               {DOORS.map((door, index) => (
                 <motion.div key={door.href} variants={fadeInUp}>
                   <Link
                     href={door.href}
-                    className={`group grid gap-4 p-6 transition-colors hover:bg-[var(--cream-deep)]/60 md:grid-cols-12 md:items-baseline md:gap-x-8 md:p-8 ${
-                      index > 0 ? 'border-t border-[var(--ink-hairline)]/40' : ''
+                    className={`group grid gap-4 p-6 transition-colors hover:bg-gray-100/60 md:grid-cols-12 md:items-baseline md:gap-x-8 md:p-8 ${
+                      index > 0 ? 'border-t border-gray-400/40' : ''
                     }`}
                   >
                     <span className="numeral text-2xl md:col-span-1">{door.numeral}</span>
                     <div className="md:col-span-3">
-                      <span className="font-mono text-[0.65rem] uppercase tracking-[0.24em] text-secondary-600">
+                      <span className="font-mono text-[0.7rem] uppercase tracking-[0.24em] text-secondary-600">
                         {door.eyebrow}
                       </span>
                       <h3 className="mt-2 font-display text-2xl text-[var(--ink)] transition-colors group-hover:text-primary-700 md:text-[1.65rem]">
@@ -161,7 +161,7 @@ export default function PartnersPage() {
                     <p className="max-w-[42ch] leading-relaxed text-[var(--ink-muted)] md:col-span-6">
                       {door.description}
                     </p>
-                    <span className="inline-flex items-center gap-2 font-mono text-[0.65rem] uppercase tracking-[0.22em] text-primary-700 md:col-span-2 md:justify-end">
+                    <span className="inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 md:col-span-2 md:justify-end">
                       Open
                       <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </span>
@@ -196,7 +196,7 @@ export default function PartnersPage() {
                 <motion.li
                   key={item.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-[var(--ink-hairline)]/35 pb-8 last:border-0 last:pb-0"
+                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
                   <span className="numeral text-xl">
                     {String(i + 1).padStart(2, '0')}

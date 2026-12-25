@@ -111,7 +111,7 @@ export default function FundersPage() {
       <StructuredData data={breadcrumbSchema} />
       <StructuredData data={faqSchema} />
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <PartnersHero
           badge="For Funders & Foundations"
           title="Patient capital for hand-made software."
@@ -124,7 +124,7 @@ export default function FundersPage() {
             { value: 'Co-op', label: 'Governance' },
           ]}
           primaryCTA={{ label: 'Read the thesis', href: '#thesis' }}
-          secondaryCTA={{ label: 'Contact us', href: '/contact?topic=partner' }}
+          secondaryCTA={{ label: 'Contact us', href: '/contact/partner' }}
         />
 
         <Section background="gray" paddingY="lg" id="thesis">
@@ -151,7 +151,7 @@ export default function FundersPage() {
                 <motion.li
                   key={item.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-[var(--ink-hairline)]/35 pb-8 last:border-0 last:pb-0"
+                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
                   <span className="numeral text-xl">
                     {String(i + 1).padStart(2, '0')}
@@ -186,7 +186,7 @@ export default function FundersPage() {
             </motion.h2>
             <motion.div
               variants={staggerContainer}
-              className="space-y-8 border border-[var(--ink-hairline)]/45 bg-[var(--paper)] p-8 md:p-10"
+              className="space-y-8 border border-gray-400/45 bg-[var(--paper)] p-8 md:p-10"
             >
               {MODEL.map((item) => (
                 <motion.div key={item.title} variants={fadeInUp}>
@@ -219,7 +219,7 @@ export default function FundersPage() {
             </motion.div>
             <motion.div
               variants={staggerContainer}
-              className="grid gap-x-10 gap-y-12 border-t border-[var(--ink-hairline)]/40 pt-10 md:grid-cols-2"
+              className="grid gap-x-10 gap-y-12 border-t border-gray-400/40 pt-10 md:grid-cols-2"
             >
               {TARGETS.map((goal) => (
                 <motion.div key={goal.title} variants={fadeInUp}>
@@ -268,7 +268,7 @@ export default function FundersPage() {
             </motion.ul>
             <motion.div variants={fadeInUp}>
               <Link
-                href="/contact?topic=partner"
+                href="/contact/partner"
                 className="inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 hover:text-secondary-600"
               >
                 Start a funding conversation

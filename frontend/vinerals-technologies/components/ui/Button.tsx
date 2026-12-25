@@ -48,7 +48,7 @@ const Button = React.forwardRef<HTMLButtonElement | HTMLAnchorElement, ButtonPro
       // Pure text — the "read more" link button.
       ghost:
         'bg-transparent text-primary-700 border border-transparent ' +
-        'hover:text-secondary-500 ' +
+        'hover:text-secondary-600 ' +
         'focus:ring-secondary-500/30',
       // Ochre block — high-attention accent (rare use).
       accent:
@@ -61,7 +61,7 @@ const Button = React.forwardRef<HTMLButtonElement | HTMLAnchorElement, ButtonPro
     const sizes = {
       sm: 'px-4 py-2 text-[0.78rem]',
       md: 'px-6 py-3 text-[0.86rem]',
-      lg: 'px-8 py-4 text-[0.95rem]',
+      lg: 'px-5 py-4 text-[0.86rem] tracking-[0.12em] sm:px-8 sm:text-[0.95rem] sm:tracking-[0.18em]',
     };
 
     const baseStyles =
@@ -116,9 +116,25 @@ const Button = React.forwardRef<HTMLButtonElement | HTMLAnchorElement, ButtonPro
       </>
     );
 
+    if (href && !disabled && /^https?:/.test(href)) {
+      return (
+        <a
+          href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={onClick}
+          className={cn('group', buttonClasses)}
+          ref={ref as never}
+        >
+          {content}
+          <span className="sr-only"> (opens in a new tab)</span>
+        </a>
+      );
+    }
+
     if (href && !disabled) {
       return (
-        <Link href={href} className={cn('group', buttonClasses)} ref={ref as never}>
+        <Link href={href} onClick={onClick} className={cn('group', buttonClasses)} ref={ref as never}>
           {content}
         </Link>
       );

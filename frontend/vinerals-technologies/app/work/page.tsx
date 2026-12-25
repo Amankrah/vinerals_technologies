@@ -22,12 +22,12 @@ export default function WorkPage() {
   return (
     <>
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <WorkHero
           badge="Portfolio & Collaborations"
           title="Work that already ships."
           highlightedWord="ships."
-          description="Vinerals is young. Our founder is not. These platforms were built by hand at McGill’s SASEL Lab by Emmanuel Amankrah Kwofie, with academic and industry partners across Canada, Europe, and Africa."
+          description="Vinerals is young. Our founder is not. These platforms were built by hand at McGill’s SASEL Lab by Emmanuel Amankrah Kwofie, with academic and industry partners across Canada, Europe, and Africa. They are earlier research work, not Vinerals client projects."
           image="/sector-food.jpg"
           imageAlt="Hands holding freshly harvested greens at a farm packing table"
           primaryCTA={{ label: 'Book a consultation', href: '/contact' }}
@@ -145,7 +145,7 @@ export default function WorkPage() {
 
               <motion.div
                 variants={staggerContainer}
-                className="grid grid-cols-1 border border-[var(--ink-hairline)]/45 bg-[var(--paper)]"
+                className="grid grid-cols-1 border border-gray-400/45 bg-[var(--paper)]"
               >
                 {inDevelopmentProjects.map((project) => {
                   const href = project.externalUrl || `/work/${project.slug}`;
@@ -169,8 +169,8 @@ export default function WorkPage() {
                   return (
                     <motion.div key={project.slug} variants={fadeInUp}>
                       <CardWrapper>
-                        <div className="mb-4 flex flex-wrap items-center gap-3 font-mono text-[0.65rem] uppercase tracking-[0.22em] text-[var(--ink-soft)]">
-                          <span className="border border-[var(--ink-hairline)]/60 px-2.5 py-1 text-secondary-600">
+                        <div className="mb-4 flex flex-wrap items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-[var(--ink-soft)]">
+                          <span className="border border-gray-400/60 px-2.5 py-1 text-secondary-600">
                             In development
                           </span>
                           <span>{project.year}</span>
@@ -183,7 +183,7 @@ export default function WorkPage() {
                           {project.description}
                         </p>
                         {project.tags && project.tags.length > 0 && (
-                          <p className="mb-6 font-mono text-[0.65rem] uppercase tracking-[0.16em] text-[var(--ink-faint)]">
+                          <p className="mb-6 font-mono text-[0.7rem] uppercase tracking-[0.16em] text-[var(--ink-faint)]">
                             {project.tags.join(' · ')}
                           </p>
                         )}

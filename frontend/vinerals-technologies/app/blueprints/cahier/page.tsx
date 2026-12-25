@@ -146,7 +146,7 @@ export default function CahierBlueprintPage() {
   return (
     <>
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
           badge="Cahier · Supply Chain Intelligence · In Development"
           title="Cahier."
@@ -155,18 +155,15 @@ export default function CahierBlueprintPage() {
           image="/work-supply-chain.jpg"
           imageAlt="Wooden packing table with a paper shipping notebook, clipboard, and laptop in a food warehouse loading bay"
           primaryCTA={{ label: 'Try the prototype', href: CAHIER_PROTOTYPE_URL }}
-          secondaryCTA={{ label: 'Join early access', href: '/contact?topic=cahier' }}
+          secondaryCTA={{ label: 'Join early access', href: '/contact/cahier' }}
         />
 
         <Section background="white" paddingY="sm">
           <motion.div
-            initial={{ opacity: 0, y: 8 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            className="mx-auto max-w-3xl border border-[var(--ink-hairline)]/45 bg-[var(--cream)] p-6 md:p-8"
+            initial={false}
+            className="mx-auto max-w-3xl border border-gray-400/45 bg-[var(--cream)] p-6 md:p-8"
           >
-            <div className="mb-3 font-mono text-[0.65rem] uppercase tracking-[0.22em] text-secondary-500">
+            <div className="mb-3 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600">
               Status
             </div>
             <p className="font-display text-lg leading-relaxed text-[var(--ink)] md:text-xl">
@@ -245,9 +242,9 @@ export default function CahierBlueprintPage() {
                 <motion.div
                   key={item.name}
                   variants={fadeInUp}
-                  className="border-t border-[var(--ink-hairline)]/45 pt-6"
+                  className="border-t border-gray-400/45 pt-6"
                 >
-                  <div className="mb-3 font-mono text-[0.65rem] uppercase tracking-[0.22em] text-secondary-500">
+                  <div className="mb-3 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600">
                     {item.name}
                   </div>
                   <h3 className="mb-3 font-display text-2xl leading-tight text-[var(--ink)]">
@@ -304,7 +301,7 @@ export default function CahierBlueprintPage() {
               >
                 Try the prototype
               </Button>
-              <Button href="/contact?topic=cahier" size="lg" variant="secondary">
+              <Button href="/contact/cahier" size="lg" variant="secondary">
                 Join early access
               </Button>
             </motion.div>

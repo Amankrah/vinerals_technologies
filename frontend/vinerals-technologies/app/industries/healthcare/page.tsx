@@ -110,7 +110,7 @@ export default function HealthcarePage() {
       <StructuredData data={breadcrumbSchema} />
       <StructuredData data={faqSchema} />
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <IndustryHero
           badge="Healthcare Technology"
           title="Software that actually improves patient care."
@@ -161,7 +161,7 @@ export default function HealthcarePage() {
               Where healthcare software helps
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Patient Portals</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Secure patient access to health records, test results, appointment booking,
@@ -172,7 +172,7 @@ export default function HealthcarePage() {
                 </p>
               </motion.div>
 
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Telehealth Platforms</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Video consultations, e-prescriptions, remote monitoring, and virtual triage
@@ -183,7 +183,7 @@ export default function HealthcarePage() {
                 </p>
               </motion.div>
 
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Clinical Workflow Tools</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Automated patient intake, clinical decision support, referral management,
@@ -194,7 +194,7 @@ export default function HealthcarePage() {
                 </p>
               </motion.div>
 
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Health Data Analytics</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Population health dashboards, clinical outcomes tracking, quality improvement

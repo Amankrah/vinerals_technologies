@@ -48,7 +48,7 @@ const Section: React.FC<SectionProps> = ({
           'absolute left-5 right-5 md:left-10 md:right-10 lg:left-14 lg:right-14 top-0 h-px',
           background === 'primary' || background === 'dark'
             ? 'bg-white/15'
-            : 'bg-[var(--ink-hairline)]/45'
+            : 'bg-gray-400/45'
         )}
       />
       <div className="relative max-w-[1320px] mx-auto">{children}</div>

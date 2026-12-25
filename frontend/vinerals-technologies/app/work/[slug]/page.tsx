@@ -63,7 +63,7 @@ export default async function ProjectPage({ params }: PageProps) {
   return (
     <>
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <Section background="white" paddingY="lg">
           <div className="mx-auto max-w-5xl">
             <Link
@@ -74,9 +74,9 @@ export default async function ProjectPage({ params }: PageProps) {
               Back to work
             </Link>
 
-            <div className="mb-6 flex flex-wrap items-center gap-3 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-[var(--ink-soft)]">
+            <div className="mb-6 flex flex-wrap items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-[var(--ink-soft)]">
               {project.status && (
-                <span className="border border-[var(--ink-hairline)]/50 px-2.5 py-1 text-secondary-600">
+                <span className="border border-gray-400/50 px-2.5 py-1 text-secondary-600">
                   {project.status}
                 </span>
               )}
@@ -152,15 +152,15 @@ export default async function ProjectPage({ params }: PageProps) {
         {project.features && project.features.length > 0 && (
           <Section background="white" paddingY="lg">
             <div className="mx-auto max-w-5xl">
-              <span className="eyebrow mb-6 block">Capacités</span>
+              <span lang="fr" className="eyebrow mb-6 block">Capacités</span>
               <h2 className="section-headline mb-10">What it does</h2>
               <ul className="grid gap-4 md:grid-cols-2">
                 {project.features.map((feature) => (
                   <li
                     key={feature}
-                    className="flex items-start gap-3 border-b border-[var(--ink-hairline)]/30 pb-4 text-[var(--ink-muted)]"
+                    className="flex items-start gap-3 border-b border-gray-400/30 pb-4 text-[var(--ink-muted)]"
                   >
-                    <span aria-hidden className="mt-2 text-secondary-500">
+                    <span aria-hidden className="mt-2 text-secondary-600">
                       ·
                     </span>
                     <span>{feature}</span>
@@ -226,7 +226,7 @@ export default async function ProjectPage({ params }: PageProps) {
           <Section background="gray" paddingY="lg">
             <div className="mx-auto max-w-5xl">
               <h2 className="section-headline mb-8">More platforms</h2>
-              <ul className="divide-y divide-[var(--ink-hairline)]/35 border-y border-[var(--ink-hairline)]/35">
+              <ul className="divide-y divide-gray-400/35 border-y border-gray-400/35">
                 {related.map((item) => (
                   <li key={item.slug}>
                     <Link
@@ -236,7 +236,7 @@ export default async function ProjectPage({ params }: PageProps) {
                       <span className="font-display text-xl text-[var(--ink)] transition-colors group-hover:text-primary-700">
                         {item.title}
                       </span>
-                      <span className="shrink-0 font-mono text-[0.65rem] uppercase tracking-[0.18em] text-[var(--ink-faint)]">
+                      <span className="shrink-0 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-[var(--ink-faint)]">
                         {item.status || item.year}
                       </span>
                     </Link>

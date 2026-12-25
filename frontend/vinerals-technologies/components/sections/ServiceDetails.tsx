@@ -40,9 +40,9 @@ const ServiceDetails: React.FC<ServiceDetailsProps> = ({
           <motion.div
             key={colIdx}
             variants={fadeInUp}
-            className="md:pl-6 md:border-l border-[var(--ink-hairline)]/40 first:border-0 first:pl-0"
+            className="md:pl-6 md:border-l border-gray-400/40 first:border-0 first:pl-0"
           >
-            <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-500 mb-5">
+            <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600 mb-5">
               {col.kicker}
             </div>
             <h3 className="font-display text-2xl text-[var(--ink)] mb-6 leading-tight">
@@ -51,7 +51,7 @@ const ServiceDetails: React.FC<ServiceDetailsProps> = ({
             <ul className="space-y-4">
               {col.items.map((item, index) => (
                 <li key={index} className="grid grid-cols-[2.25rem_1fr] gap-x-3 items-baseline">
-                  <span className="font-mono text-[0.7rem] uppercase tracking-[0.18em] text-secondary-500 pt-0.5">
+                  <span className="font-mono text-[0.7rem] uppercase tracking-[0.18em] text-secondary-600 pt-0.5">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <span className="text-[var(--ink-soft)] leading-relaxed">{item}</span>

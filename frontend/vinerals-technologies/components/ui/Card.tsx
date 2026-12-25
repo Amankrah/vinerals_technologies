@@ -37,7 +37,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
     <article
       className={cn(
         'group relative bg-[var(--paper)] p-8 md:p-10',
-        'border border-[var(--ink-hairline)]/40',
+        'border border-gray-400/40',
         'shadow-paper',
         'transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]',
         'hover:shadow-deckle hover:border-[var(--secondary-500)]',
@@ -79,7 +79,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
               key={i}
               className="text-sm text-[var(--ink-muted)] flex items-start gap-3"
             >
-              <span aria-hidden className="text-secondary-500 mt-[0.35em] w-2 shrink-0 leading-none text-base">·</span>
+              <span aria-hidden className="text-secondary-600 mt-[0.35em] w-2 shrink-0 leading-none text-base">·</span>
               <span>{feature}</span>
             </li>
           ))}
@@ -88,7 +88,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
 
       <Link
         href={href}
-        className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.18em] text-primary-700 hover:text-secondary-500 transition-colors"
+        className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.18em] text-primary-700 hover:text-secondary-600 transition-colors"
         title={`Learn more about ${title}`}
       >
         <span className="squiggle">Read the dossier</span>
@@ -123,12 +123,12 @@ export const StatCard: React.FC<StatCardProps> = ({
   return (
     <div className={cn('text-left', className)}>
       {index !== undefined && (
-        <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-500 mb-4">
+        <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600 mb-4">
           N°{String(index + 1).padStart(2, '0')}
         </div>
       )}
       {icon && (
-        <div className="mb-3 text-secondary-500 [&_svg]:w-6 [&_svg]:h-6">{icon}</div>
+        <div className="mb-3 text-secondary-600 [&_svg]:w-6 [&_svg]:h-6">{icon}</div>
       )}
       <div className="font-display italic text-6xl md:text-7xl leading-none text-primary-700 mb-3 tracking-tight">
         {value}
@@ -173,7 +173,7 @@ export const TestimonialCard: React.FC<TestimonialCardProps> = ({
     <figure
       className={cn(
         'bg-[var(--paper)] p-10 md:p-12',
-        'border border-[var(--ink-hairline)]/40',
+        'border border-gray-400/40',
         'shadow-paper relative',
         className
       )}
@@ -181,7 +181,7 @@ export const TestimonialCard: React.FC<TestimonialCardProps> = ({
       {/* Opening fleuron ornament — clay, sits on the top edge as a section mark. */}
       <span
         aria-hidden
-        className="absolute -top-4 left-8 px-3 bg-[var(--paper)] font-display italic text-3xl leading-none text-secondary-500 select-none"
+        className="absolute -top-4 left-8 px-3 bg-[var(--paper)] font-display italic text-3xl leading-none text-secondary-600 select-none"
       >
         &#10086;
       </span>
@@ -199,7 +199,7 @@ export const TestimonialCard: React.FC<TestimonialCardProps> = ({
         </div>
       )}
 
-      <figcaption className="flex items-center gap-4 pt-6 border-t border-[var(--ink-hairline)]/40">
+      <figcaption className="flex items-center gap-4 pt-6 border-t border-gray-400/40">
         {author.avatar ? (
           <Image
             src={author.avatar}

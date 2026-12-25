@@ -46,7 +46,7 @@ export default function ResourcesPage() {
   return (
     <>
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <ResourcesHero
           badge="Resources & Learning"
           title="Notes from the shop floor."
@@ -96,7 +96,7 @@ export default function ResourcesPage() {
 
               <motion.div
                 variants={publishedStagger}
-                className="grid gap-0 border border-[var(--ink-hairline)]/45 md:grid-cols-2"
+                className="grid gap-0 border border-gray-400/45 md:grid-cols-2"
               >
                 {published.map((article, index) => {
                   const isRight = index % 2 === 1;
@@ -107,10 +107,10 @@ export default function ResourcesPage() {
                     <Link
                       href={`/resources/${article.slug}`}
                       className={`group flex h-full flex-col bg-[var(--paper)] transition-colors hover:bg-[var(--cream)] ${
-                        !isRight ? 'md:border-r md:border-[var(--ink-hairline)]/45' : ''
+                        !isRight ? 'md:border-r md:border-gray-400/45' : ''
                       } ${
                         index < published.length - 1
-                          ? 'border-b border-[var(--ink-hairline)]/45'
+                          ? 'border-b border-gray-400/45'
                           : ''
                       }`}
                     >
@@ -130,7 +130,7 @@ export default function ResourcesPage() {
                         )}
                       </div>
                       <div className="flex flex-1 flex-col p-6 md:p-8">
-                        <span className="font-mono text-[0.65rem] uppercase tracking-[0.24em] text-secondary-600">
+                        <span className="font-mono text-[0.7rem] uppercase tracking-[0.24em] text-secondary-600">
                           {article.category}
                         </span>
                         <h3 className="mt-3 font-display text-2xl text-[var(--ink)] transition-colors group-hover:text-primary-700 md:text-[1.65rem]">
@@ -139,7 +139,7 @@ export default function ResourcesPage() {
                         <p className="mt-3 max-w-[48ch] flex-1 leading-relaxed text-[var(--ink-muted)]">
                           {article.excerpt}
                         </p>
-                        <span className="mt-6 inline-flex items-center gap-2 font-mono text-[0.65rem] uppercase tracking-[0.22em] text-primary-700">
+                        <span className="mt-6 inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700">
                           {article.readTime}
                           <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                         </span>
@@ -227,21 +227,21 @@ export default function ResourcesPage() {
 
             <motion.ol
               variants={staggerContainer}
-              className="border border-[var(--ink-hairline)]/45"
+              className="border border-gray-400/45"
             >
               {planned.map((article, index) => (
                 <motion.li
                   key={article.id}
                   variants={fadeInUp}
                   className={`grid gap-3 p-6 md:grid-cols-12 md:items-baseline md:gap-x-8 md:p-8 ${
-                    index > 0 ? 'border-t border-[var(--ink-hairline)]/40' : ''
+                    index > 0 ? 'border-t border-gray-400/40' : ''
                   }`}
                 >
                   <span className="numeral text-2xl md:col-span-1">
                     {article.number}
                   </span>
                   <div className="md:col-span-3">
-                    <span className="font-mono text-[0.65rem] uppercase tracking-[0.24em] text-secondary-600">
+                    <span className="font-mono text-[0.7rem] uppercase tracking-[0.24em] text-secondary-600">
                       {article.cluster}
                     </span>
                     <h3 className="mt-2 font-display text-xl text-[var(--ink)] md:text-[1.35rem]">
@@ -251,7 +251,7 @@ export default function ResourcesPage() {
                   <p className="max-w-[44ch] leading-relaxed text-[var(--ink-muted)] md:col-span-6">
                     {article.job}
                   </p>
-                  <span className="font-mono text-[0.65rem] uppercase tracking-[0.22em] text-[var(--ink-faint)] md:col-span-2 md:text-right">
+                  <span className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-[var(--ink-faint)] md:col-span-2 md:text-right">
                     Planned
                   </span>
                 </motion.li>
@@ -285,7 +285,7 @@ export default function ResourcesPage() {
                 <motion.div
                   key={group.cluster}
                   variants={fadeInUp}
-                  className="border-t border-[var(--ink-hairline)]/40 pt-6"
+                  className="border-t border-gray-400/40 pt-6"
                 >
                   <h3 className="mb-4 font-display text-2xl text-[var(--ink)]">
                     {group.cluster}

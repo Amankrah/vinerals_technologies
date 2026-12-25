@@ -24,7 +24,7 @@ const ServicesGrid = () => {
       >
         <div className="mb-10 grid items-end gap-x-10 gap-y-6 md:mb-14 md:grid-cols-12">
           <motion.div variants={fadeInUp} className="md:col-span-7">
-            <span className="eyebrow mb-6 block">Le catalogue</span>
+            <span lang="fr" className="eyebrow mb-6 block">Le catalogue</span>
             <h2 className="section-headline max-w-[16ch]">
               Four practices,
               <br />
@@ -42,7 +42,7 @@ const ServicesGrid = () => {
 
         <motion.div
           variants={staggerContainer}
-          className="grid grid-cols-1 border border-[var(--ink-hairline)]/45 md:grid-cols-2"
+          className="grid grid-cols-1 border border-gray-400/45 md:grid-cols-2"
         >
           {SERVICES.map((service, index) => {
             const isRight = index % 2 === 1;
@@ -53,9 +53,9 @@ const ServicesGrid = () => {
                 <Link
                   href={`/services/${service.slug}`}
                   className={`group relative flex h-full flex-col bg-[var(--paper)] transition-colors duration-500 hover:bg-[var(--cream-deep)] ${
-                    !isRight ? 'border-[var(--ink-hairline)]/45 md:border-r' : ''
+                    !isRight ? 'border-gray-400/45 md:border-r' : ''
                   } ${
-                    !isBottom ? 'border-b border-[var(--ink-hairline)]/45' : ''
+                    !isBottom ? 'border-b border-gray-400/45' : ''
                   }`}
                 >
                   <div className="relative aspect-[4/3] overflow-hidden bg-primary-950">
@@ -84,7 +84,7 @@ const ServicesGrid = () => {
                       {service.description}
                     </p>
 
-                    <p className="mb-8 font-mono text-[0.65rem] uppercase tracking-[0.16em] text-[var(--ink-faint)]">
+                    <p className="mb-8 font-mono text-[0.7rem] uppercase tracking-[0.16em] text-[var(--ink-faint)]">
                       {service.features.join(' · ')}
                     </p>
 

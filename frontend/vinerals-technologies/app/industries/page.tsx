@@ -69,7 +69,7 @@ export default function IndustriesPage() {
       <StructuredData data={breadcrumbSchema} />
       <StructuredData data={faqSchema} />
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <IndustryHero
           badge="Industries We Serve"
           title="Sector experience that makes the work land."
@@ -78,7 +78,7 @@ export default function IndustriesPage() {
           image="/sector-nonprofits.jpg"
           imageAlt="Hands gathered around a wooden table in a cooperative meeting"
           primaryCTA={{ label: 'Find your sector', href: '#industries-grid' }}
-          secondaryCTA={{ label: 'See case studies', href: '/work' }}
+          secondaryCTA={{ label: 'See our work', href: '/work' }}
         />
 
         <Section background="gray" paddingY="lg">
@@ -158,7 +158,7 @@ export default function IndustriesPage() {
 
             <motion.div
               variants={staggerContainer}
-              className="grid grid-cols-1 border border-[var(--ink-hairline)]/45 md:grid-cols-3"
+              className="grid grid-cols-1 border border-gray-400/45 md:grid-cols-3"
             >
               {CROSS_SECTOR.map((item, index) => (
                 <motion.article
@@ -166,7 +166,7 @@ export default function IndustriesPage() {
                   variants={fadeInUp}
                   className={`bg-[var(--paper)] p-8 md:p-10 ${
                     index < CROSS_SECTOR.length - 1
-                      ? 'border-b border-[var(--ink-hairline)]/45 md:border-b-0 md:border-r'
+                      ? 'border-b border-gray-400/45 md:border-b-0 md:border-r'
                       : ''
                   }`}
                 >

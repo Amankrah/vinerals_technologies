@@ -57,7 +57,7 @@ const IndustriesGrid = ({
 
         <motion.div
           variants={staggerContainer}
-          className="grid grid-cols-1 border border-[var(--ink-hairline)]/45 md:grid-cols-2"
+          className="grid grid-cols-1 border border-gray-400/45 md:grid-cols-2"
         >
           {INDUSTRIES.map((industry, index) => {
             const isRight = index % 2 === 1;
@@ -68,9 +68,9 @@ const IndustriesGrid = ({
                 <Link
                   href={`/industries/${industry.slug}`}
                   className={`group relative flex h-full flex-col bg-[var(--paper)] transition-colors duration-500 hover:bg-[var(--cream-deep)] ${
-                    !isRight ? 'border-[var(--ink-hairline)]/45 md:border-r' : ''
+                    !isRight ? 'border-gray-400/45 md:border-r' : ''
                   } ${
-                    !isBottom ? 'border-b border-[var(--ink-hairline)]/45' : ''
+                    !isBottom ? 'border-b border-gray-400/45' : ''
                   }`}
                 >
                   <div className="relative aspect-[4/3] overflow-hidden bg-primary-950">
@@ -100,7 +100,7 @@ const IndustriesGrid = ({
                     </p>
 
                     {industry.features.length > 0 && (
-                      <p className="mb-8 font-mono text-[0.65rem] uppercase tracking-[0.16em] text-[var(--ink-faint)]">
+                      <p className="mb-8 font-mono text-[0.7rem] uppercase tracking-[0.16em] text-[var(--ink-faint)]">
                         {industry.features.join(' · ')}
                       </p>
                     )}

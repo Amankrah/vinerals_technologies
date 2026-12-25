@@ -49,14 +49,14 @@ function Surface({
       className={
         isForest
           ? 'border border-primary-800 bg-primary-900 p-6 md:p-8'
-          : 'border border-[var(--ink-hairline)]/45 bg-[var(--cream)] p-6 md:p-8'
+          : 'border border-gray-400/45 bg-[var(--cream)] p-6 md:p-8'
       }
     >
       <div
         className={
           isForest
-            ? 'mb-4 font-mono text-[0.65rem] uppercase tracking-[0.24em] text-white/55'
-            : 'mb-4 font-mono text-[0.65rem] uppercase tracking-[0.24em] text-[var(--ink-muted)]'
+            ? 'mb-4 font-mono text-[0.7rem] uppercase tracking-[0.24em] text-white/55'
+            : 'mb-4 font-mono text-[0.7rem] uppercase tracking-[0.24em] text-[var(--ink-muted)]'
         }
       >
         {isForest ? 'Forest / photo' : 'Cream paper'}
@@ -68,9 +68,9 @@ function Surface({
 
 export default function DesignLogoPage() {
   return (
-    <main className="min-h-screen bg-[var(--cream-deep)] text-[var(--ink)]">
+    <main id="main" tabIndex={-1} className="min-h-screen bg-[var(--cream-deep)] text-[var(--ink)]">
       <div className="container mx-auto max-w-6xl px-4 py-12 md:py-16">
-        <header className="mb-12 max-w-2xl border-b border-[var(--ink-hairline)]/40 pb-8">
+        <header className="mb-12 max-w-2xl border-b border-gray-400/40 pb-8">
           <p className="eyebrow mb-4">Design · Internal · noindex</p>
           <h1 className="section-headline mb-4">
             Logo concepts —
@@ -94,9 +94,9 @@ export default function DesignLogoPage() {
             {CONCEPTS.map(({ id, letter, name, Monogram }) => (
               <div
                 key={id}
-                className="flex flex-col items-start gap-4 border border-[var(--ink-hairline)]/45 bg-[var(--paper)] p-5"
+                className="flex flex-col items-start gap-4 border border-gray-400/45 bg-[var(--paper)] p-5"
               >
-                <div className="font-mono text-[0.65rem] uppercase tracking-[0.24em] text-[var(--ink-muted)]">
+                <div className="font-mono text-[0.7rem] uppercase tracking-[0.24em] text-[var(--ink-muted)]">
                   {letter} · {name}
                 </div>
                 <div className="flex items-end gap-4">
@@ -104,7 +104,7 @@ export default function DesignLogoPage() {
                   <Monogram size="md" className="text-primary-800" />
                   <Monogram size="lg" className="text-primary-800" />
                 </div>
-                <div className="flex w-full items-center justify-center gap-6 border-t border-[var(--ink-hairline)]/35 bg-primary-900 px-4 py-5">
+                <div className="flex w-full items-center justify-center gap-6 border-t border-gray-400/35 bg-primary-900 px-4 py-5">
                   <Monogram size="sm" className="text-white" />
                   <Monogram size="md" className="text-white" />
                   <Monogram size="lg" className="text-white" />
@@ -131,19 +131,19 @@ export default function DesignLogoPage() {
                 <Surface tone="cream">
                   <div className="space-y-8">
                     <div>
-                      <p className="mb-3 font-mono text-[0.6rem] uppercase tracking-[0.22em] text-[var(--ink-muted)]">
+                      <p className="mb-3 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-[var(--ink-muted)]">
                         Size sm · header-ish
                       </p>
                       <ConceptLogo concept={id} size="sm" variant="default" />
                     </div>
                     <div>
-                      <p className="mb-3 font-mono text-[0.6rem] uppercase tracking-[0.22em] text-[var(--ink-muted)]">
+                      <p className="mb-3 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-[var(--ink-muted)]">
                         Size md
                       </p>
                       <ConceptLogo concept={id} size="md" variant="default" />
                     </div>
                     <div>
-                      <p className="mb-3 font-mono text-[0.6rem] uppercase tracking-[0.22em] text-[var(--ink-muted)]">
+                      <p className="mb-3 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-[var(--ink-muted)]">
                         Size lg · footer-ish
                       </p>
                       <ConceptLogo concept={id} size="lg" variant="default" />
@@ -154,19 +154,19 @@ export default function DesignLogoPage() {
                 <Surface tone="forest">
                   <div className="space-y-8">
                     <div>
-                      <p className="mb-3 font-mono text-[0.6rem] uppercase tracking-[0.22em] text-white/55">
+                      <p className="mb-3 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-white/55">
                         Size sm · header-ish
                       </p>
                       <ConceptLogo concept={id} size="sm" variant="light" />
                     </div>
                     <div>
-                      <p className="mb-3 font-mono text-[0.6rem] uppercase tracking-[0.22em] text-white/55">
+                      <p className="mb-3 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-white/55">
                         Size md
                       </p>
                       <ConceptLogo concept={id} size="md" variant="light" />
                     </div>
                     <div>
-                      <p className="mb-3 font-mono text-[0.6rem] uppercase tracking-[0.22em] text-white/55">
+                      <p className="mb-3 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-white/55">
                         Size lg · footer-ish
                       </p>
                       <ConceptLogo concept={id} size="lg" variant="light" />
@@ -178,7 +178,7 @@ export default function DesignLogoPage() {
           ))}
         </section>
 
-        <footer className="mt-16 border-t border-[var(--ink-hairline)]/40 pt-8">
+        <footer className="mt-16 border-t border-gray-400/40 pt-8">
           <p className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-[var(--ink-muted)]">
             Shipped · Concept C (Grain join) is live in Logo, Header, Footer, and
             favicons.

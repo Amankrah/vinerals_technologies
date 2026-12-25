@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Menu, X } from 'lucide-react';
@@ -9,21 +9,165 @@ import Button from '@/components/ui/Button';
 import Logo from '@/components/shared/Logo';
 import { NAVIGATION } from '@/lib/constants';
 
+// Matches Tailwind's `xl`. Below this width the full nav does not fit on one line.
+const DESKTOP_QUERY = '(min-width: 1280px)';
+
 function isNavActive(pathname: string, href: string) {
   if (href === '/') return pathname === '/';
   return pathname === href || pathname.startsWith(`${href}/`);
 }
+
+/** 'page' on the page itself, 'true' on the section that contains it. */
+function ariaCurrent(pathname: string, href: string) {
+  if (pathname === href) return 'page' as const;
+  return isNavActive(pathname, href) ? ('true' as const) : undefined;
+}
+
+interface NavDropdownProps {
+  name: string;
+  href: string;
+  items: readonly { name: string; href: string }[];
+  pathname: string;
+  linkClassName: string;
+  overHero: boolean;
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+}
+
+/**
+ * A link to the section's own page, plus a button that shows its sub-pages.
+ * Hover opens it for a mouse. Focus alone does not, so tabbing past stays short.
+ */
+const NavDropdown = ({
+  name,
+  href,
+  items,
+  pathname,
+  linkClassName,
+  overHero,
+  open,
+  onOpenChange,
+}: NavDropdownProps) => {
+  const openedByHover = useRef(false);
+  const wrapperRef = useRef<HTMLDivElement>(null);
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const panelId = `nav-${name.toLowerCase()}`;
+
+  useEffect(() => {
+    if (!open) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return;
+      if (wrapperRef.current?.contains(document.activeElement)) buttonRef.current?.focus();
+      onOpenChange(false);
+    };
+    // Safari does not focus a tapped button, so blur alone would miss a tap elsewhere.
+    const onPointerDown = (event: PointerEvent) => {
+      if (!wrapperRef.current?.contains(event.target as Node)) onOpenChange(false);
+    };
+    document.addEventListener('keydown', onKeyDown);
+    document.addEventListener('pointerdown', onPointerDown);
+    return () => {
+      document.removeEventListener('keydown', onKeyDown);
+      document.removeEventListener('pointerdown', onPointerDown);
+    };
+  }, [open, onOpenChange]);
+
+  return (
+    <div
+      ref={wrapperRef}
+      className="relative flex items-center"
+      onPointerEnter={(event) => {
+        if (event.pointerType !== 'mouse' || open) return;
+        openedByHover.current = true;
+        onOpenChange(true);
+      }}
+      onPointerLeave={(event) => {
+        if (event.pointerType === 'mouse') onOpenChange(false);
+      }}
+      onBlur={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) onOpenChange(false);
+      }}
+    >
+      <Link href={href} className={linkClassName} aria-current={ariaCurrent(pathname, href)}>
+        <span className="squiggle">{name}</span>
+      </Link>
+      <button
+        ref={buttonRef}
+        type="button"
+        aria-expanded={open}
+        aria-controls={panelId}
+        aria-label={`${name} menu`}
+        onClick={() => {
+          // Hover already opened it, so the first click keeps it open.
+          const keepOpen = open && openedByHover.current;
+          openedByHover.current = false;
+          onOpenChange(keepOpen || !open);
+        }}
+        className={cn(
+          'flex h-8 w-6 items-center justify-center font-mono text-sm leading-none transition-colors',
+          overHero
+            ? 'text-white/80 hover:text-secondary-200'
+            : 'text-[var(--ink-faint)] hover:text-secondary-600'
+        )}
+      >
+        <span aria-hidden>{open ? '−' : '+'}</span>
+      </button>
+
+      <div
+        id={panelId}
+        className={cn(
+          'absolute left-0 top-full z-50 pt-3 transition-opacity duration-200',
+          open ? 'visible opacity-100' : 'invisible opacity-0'
+        )}
+      >
+        <ul className="grain w-72 border border-gray-400/40 bg-[var(--paper)] py-2 shadow-card">
+          {items.map((item, idx) => (
+            <li
+              key={item.href}
+              className="above-grain border-b border-gray-400/25 last:border-b-0"
+            >
+              <Link
+                href={item.href}
+                onClick={() => onOpenChange(false)}
+                aria-current={ariaCurrent(pathname, item.href)}
+                className={cn(
+                  'block px-5 py-3 font-display text-base transition-colors hover:bg-[var(--cream)]',
+                  isNavActive(pathname, item.href)
+                    ? 'text-primary-700'
+                    : 'text-[var(--ink-soft)] hover:text-primary-700'
+                )}
+              >
+                <span
+                  aria-hidden
+                  className="mr-3 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600"
+                >
+                  {String(idx + 1).padStart(2, '0')}
+                </span>
+                {item.name}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  );
+};
 
 /**
  * Header — magazine masthead. A double rule sits beneath; the logo
  * occupies the spine; nav items are mono small-caps; dropdowns open
  * as paper plates with hairline rules. On the homepage at rest it
  * goes transparent over the full-bleed hero photograph.
+ *
+ * Below 1280px the nav becomes a menu that fills the screen and scrolls.
  */
 const Header = () => {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
+  // Held here so that opening one list closes another.
+  const [openList, setOpenList] = useState<string | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
   const overHero = pathname === '/' && !scrolled && !mobileMenuOpen;
 
   useEffect(() => {
@@ -33,18 +177,35 @@ const Header = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const handleNavKeyDown = useCallback((event: React.KeyboardEvent<HTMLDivElement>) => {
-    if (event.key !== 'Escape') return;
-    const target = event.currentTarget;
-    const active = document.activeElement;
-    if (active instanceof HTMLElement && target.contains(active)) {
-      active.blur();
-    }
-  }, []);
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    const root = document.documentElement;
+    const previousOverflow = root.style.overflow;
+    root.style.overflow = 'hidden';
 
-  const linkTone = (active: boolean) =>
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return;
+      setMobileMenuOpen(false);
+      menuButtonRef.current?.focus();
+    };
+    // Turning a tablet can reveal the desktop nav, which must not leave the page locked.
+    const desktop = window.matchMedia(DESKTOP_QUERY);
+    const onWidthChange = () => desktop.matches && setMobileMenuOpen(false);
+
+    document.addEventListener('keydown', onKeyDown);
+    desktop.addEventListener('change', onWidthChange);
+    return () => {
+      root.style.overflow = previousOverflow;
+      document.removeEventListener('keydown', onKeyDown);
+      desktop.removeEventListener('change', onWidthChange);
+    };
+  }, [mobileMenuOpen]);
+
+  const closeMobileMenu = () => setMobileMenuOpen(false);
+
+  const linkClassName = (active: boolean) =>
     cn(
-      'font-mono text-[0.7rem] uppercase tracking-[0.22em] transition-colors',
+      'inline-flex items-center pb-2 pt-4 font-mono text-[0.72rem] uppercase tracking-[0.18em] transition-colors',
       overHero
         ? active
           ? 'text-secondary-200 [text-shadow:0_1px_10px_rgba(10,20,16,0.55)]'
@@ -56,8 +217,15 @@ const Header = () => {
 
   return (
     <header
+      onBlur={(event) => {
+        // Tabbing out of the open menu would move focus to the page hidden behind it.
+        if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) {
+          closeMobileMenu();
+        }
+      }}
       className={cn(
-        'fixed top-0 w-full z-50 transition-all duration-500',
+        'fixed top-0 z-50 w-full transition-[background-color,box-shadow] duration-500',
+        mobileMenuOpen && 'bottom-0 flex flex-col',
         scrolled || mobileMenuOpen
           ? 'bg-[var(--cream)] shadow-paper'
           : overHero
@@ -69,7 +237,7 @@ const Header = () => {
       <div
         className={cn(
           'hidden md:block border-b transition-colors duration-500',
-          overHero ? 'border-white/25' : 'border-[var(--ink-hairline)]/40'
+          overHero ? 'border-white/25' : 'border-gray-400/40'
         )}
       >
         <div
@@ -79,76 +247,42 @@ const Header = () => {
           )}
         >
           <span>Montréal · Québec</span>
-          <span>Une coopérative de solidarité</span>
+          <span lang="fr">Une coopérative de solidarité</span>
         </div>
       </div>
 
-      <nav className="container mx-auto py-5 md:py-6 relative" aria-label="Primary">
-        <div className="flex items-center justify-between">
-          <Logo size="md" variant={overHero ? 'light' : 'default'} />
+      <nav
+        className={cn(
+          'container relative mx-auto pt-5 md:pt-6',
+          mobileMenuOpen ? 'flex min-h-0 flex-1 flex-col' : 'pb-5 md:pb-6'
+        )}
+        aria-label="Primary"
+      >
+        <div className="flex shrink-0 items-center justify-between gap-6">
+          <Logo size="md" variant={overHero ? 'light' : 'default'} className="shrink-0" />
 
           {/* Desktop nav */}
-          <div className="hidden lg:flex items-center gap-10">
+          <div className="hidden items-center gap-5 xl:flex 2xl:gap-8">
             {NAVIGATION.main.map((item) => {
-              const active = isNavActive(pathname, item.href);
+              const className = linkClassName(isNavActive(pathname, item.href));
 
               if ('dropdown' in item) {
                 return (
-                  <div
+                  <NavDropdown
                     key={item.name}
-                    className="relative group"
-                    onKeyDown={handleNavKeyDown}
-                  >
-                    <Link
-                      href={item.href}
-                      aria-haspopup="true"
-                      className={cn(
-                        linkTone(active),
-                        'py-2 inline-flex items-baseline gap-1.5'
-                      )}
-                    >
-                      <span className="squiggle">{item.name}</span>
-                      <span
-                        aria-hidden
-                        className={cn(
-                          'text-[0.6em]',
-                          overHero
-                            ? 'text-white/70 group-hover:text-secondary-200 group-focus-within:text-secondary-200'
-                            : 'text-[var(--ink-faint)] group-hover:text-secondary-500 group-focus-within:text-secondary-500'
-                        )}
-                      >
-                        +
-                      </span>
-                    </Link>
-                    <div className="absolute top-full left-0 pt-3 opacity-0 invisible pointer-events-none group-hover:opacity-100 group-hover:visible group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:visible group-focus-within:pointer-events-auto transition-all duration-300 z-50">
-                      <div
-                        className="w-72 bg-[var(--paper)] border border-[var(--ink-hairline)]/40 shadow-card py-2 grain"
-                        role="menu"
-                      >
-                        {item.dropdown.map((subItem, idx) => {
-                          const subActive = isNavActive(pathname, subItem.href);
-                          return (
-                            <Link
-                              key={subItem.href}
-                              href={subItem.href}
-                              role="menuitem"
-                              className={cn(
-                                'above-grain block px-5 py-3 hover:bg-[var(--cream)] transition-colors font-display text-base border-b last:border-b-0 border-[var(--ink-hairline)]/25',
-                                subActive
-                                  ? 'text-primary-700'
-                                  : 'text-[var(--ink-soft)] hover:text-primary-700'
-                              )}
-                            >
-                              <span className="font-mono text-[0.6rem] uppercase tracking-[0.22em] text-secondary-500 mr-3">
-                                {String(idx + 1).padStart(2, '0')}
-                              </span>
-                              {subItem.name}
-                            </Link>
-                          );
-                        })}
-                      </div>
-                    </div>
-                  </div>
+                    name={item.name}
+                    href={item.href}
+                    items={item.dropdown}
+                    pathname={pathname}
+                    linkClassName={className}
+                    overHero={overHero}
+                    open={openList === item.name}
+                    onOpenChange={(open) =>
+                      setOpenList((current) =>
+                        open ? item.name : current === item.name ? null : current
+                      )
+                    }
+                  />
                 );
               }
 
@@ -156,8 +290,8 @@ const Header = () => {
                 <Link
                   key={item.name}
                   href={item.href}
-                  className={linkTone(active)}
-                  aria-current={active ? 'page' : undefined}
+                  className={className}
+                  aria-current={ariaCurrent(pathname, item.href)}
                 >
                   <span className="squiggle">{item.name}</span>
                 </Link>
@@ -165,118 +299,93 @@ const Header = () => {
             })}
           </div>
 
-          <Link
-            href="/contact"
-            className={cn(
-              'hidden lg:inline-flex items-center gap-2 group font-mono text-[0.7rem] uppercase tracking-[0.22em] transition-colors',
-              overHero
-                ? 'text-white hover:text-secondary-200 [text-shadow:0_1px_10px_rgba(10,20,16,0.55)]'
-                : 'text-primary-700 hover:text-secondary-500'
-            )}
-          >
-            <span className={overHero ? undefined : 'squiggle-forest'}>
-              Book a consultation
-            </span>
-            <span aria-hidden>→</span>
-          </Link>
-
-          {mobileMenuOpen ? (
-            <button
-              type="button"
-              className="lg:hidden text-[var(--ink)] p-2 -mr-2 hover:text-primary-700 transition-colors"
-              onClick={() => setMobileMenuOpen(false)}
-              aria-label="Close menu"
-              aria-expanded="true"
-            >
-              <X className="w-6 h-6" />
-            </button>
-          ) : (
-            <button
-              type="button"
+          {/* The wrapper hides it: Button sets its own display class. */}
+          <div className="hidden shrink-0 xl:block">
+            <Button
+              href="/contact"
+              size="sm"
+              variant="secondary"
               className={cn(
-                'lg:hidden p-2 -mr-2 transition-colors',
-                overHero
-                  ? 'text-white hover:text-secondary-200'
-                  : 'text-[var(--ink)] hover:text-primary-700'
+                'whitespace-nowrap px-4 text-[0.72rem] tracking-[0.14em]',
+                overHero &&
+                  'border-white/75 bg-primary-950/35 text-white hover:border-white hover:bg-white hover:text-primary-900'
               )}
-              onClick={() => setMobileMenuOpen(true)}
-              aria-label="Open menu"
-              aria-expanded="false"
             >
-              <Menu className="w-6 h-6" />
-            </button>
-          )}
+              Book a consultation
+            </Button>
+          </div>
+
+          <button
+            ref={menuButtonRef}
+            type="button"
+            className={cn(
+              '-mr-2.5 p-2.5 transition-colors xl:hidden',
+              overHero
+                ? 'text-white hover:text-secondary-200'
+                : 'text-[var(--ink)] hover:text-primary-700'
+            )}
+            onClick={() => setMobileMenuOpen((open) => !open)}
+            aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={mobileMenuOpen}
+          >
+            {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+          </button>
         </div>
 
-        <div
-          aria-hidden
-          className={cn(
-            'absolute bottom-0 left-5 right-5 md:left-10 md:right-10 lg:left-14 lg:right-14 h-px transition-colors duration-500',
-            overHero ? 'bg-white/30' : 'bg-[var(--ink-hairline)]/40'
-          )}
-        />
+        {!mobileMenuOpen && (
+          <div
+            aria-hidden
+            className={cn(
+              'absolute bottom-0 left-5 right-5 md:left-10 md:right-10 xl:left-14 xl:right-14 h-px transition-colors duration-500',
+              overHero ? 'bg-white/30' : 'bg-gray-400/40'
+            )}
+          />
+        )}
 
         {mobileMenuOpen && (
-          <div className="lg:hidden mt-6 pb-6 space-y-1 animate-fade-in-down">
+          <div className="-mx-5 mt-4 min-h-0 flex-1 space-y-1 overflow-y-auto overscroll-contain border-t border-gray-400/40 px-5 pb-10 pt-4 md:-mx-10 md:px-10 xl:hidden">
             {NAVIGATION.main.map((item, idx) => {
-              const active = isNavActive(pathname, item.href);
-
-              if ('dropdown' in item) {
-                return (
-                  <div key={item.name} className="py-1 space-y-1">
-                    <Link
-                      href={item.href}
-                      className={cn(
-                        'flex items-baseline gap-3 py-3 font-display text-xl',
-                        active ? 'text-primary-700' : 'text-[var(--ink)]'
-                      )}
-                      onClick={() => setMobileMenuOpen(false)}
-                      aria-current={active ? 'page' : undefined}
-                    >
-                      <span className="numeral text-base">
-                        {String(idx + 1).padStart(2, '0')}
-                      </span>
-                      <span>{item.name}</span>
-                    </Link>
-                    <div className="pl-9 space-y-1 pb-2">
-                      {item.dropdown.map((subItem) => {
-                        const subActive = isNavActive(pathname, subItem.href);
-                        return (
-                          <Link
-                            key={subItem.href}
-                            href={subItem.href}
-                            className={cn(
-                              'block py-2 font-mono text-[0.72rem] uppercase tracking-[0.18em] hover:text-primary-700',
-                              subActive ? 'text-primary-700' : 'text-[var(--ink-muted)]'
-                            )}
-                            onClick={() => setMobileMenuOpen(false)}
-                            aria-current={subActive ? 'page' : undefined}
-                          >
-                            {subItem.name}
-                          </Link>
-                        );
-                      })}
-                    </div>
-                  </div>
-                );
-              }
-
-              return (
+              const link = (
                 <Link
-                  key={item.name}
                   href={item.href}
                   className={cn(
                     'flex items-baseline gap-3 py-3 font-display text-xl hover:text-primary-700',
-                    active ? 'text-primary-700' : 'text-[var(--ink)]'
+                    isNavActive(pathname, item.href) ? 'text-primary-700' : 'text-[var(--ink)]'
                   )}
-                  onClick={() => setMobileMenuOpen(false)}
-                  aria-current={active ? 'page' : undefined}
+                  onClick={closeMobileMenu}
+                  aria-current={ariaCurrent(pathname, item.href)}
                 >
-                  <span className="numeral text-base">
+                  <span aria-hidden className="numeral text-base">
                     {String(idx + 1).padStart(2, '0')}
                   </span>
                   <span>{item.name}</span>
                 </Link>
+              );
+
+              if (!('dropdown' in item)) return <div key={item.name}>{link}</div>;
+
+              return (
+                <div key={item.name}>
+                  {link}
+                  <div className="pb-2 pl-9">
+                    {item.dropdown.map((subItem) => (
+                      <Link
+                        key={subItem.href}
+                        href={subItem.href}
+                        className={cn(
+                          'block py-3 font-mono text-[0.72rem] uppercase tracking-[0.18em] hover:text-primary-700',
+                          isNavActive(pathname, subItem.href)
+                            ? 'text-primary-700'
+                            : 'text-[var(--ink-muted)]'
+                        )}
+                        onClick={closeMobileMenu}
+                        aria-current={ariaCurrent(pathname, subItem.href)}
+                      >
+                        {subItem.name}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
               );
             })}
             <div className="pt-6">
@@ -285,7 +394,7 @@ const Header = () => {
                 size="md"
                 variant="primary"
                 className="w-full"
-                onClick={() => setMobileMenuOpen(false)}
+                onClick={closeMobileMenu}
               >
                 Book a consultation
               </Button>

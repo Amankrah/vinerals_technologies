@@ -86,7 +86,7 @@ export default function ServicesPage() {
       <StructuredData data={breadcrumbSchema} />
       <StructuredData data={faqSchema} />
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
           badge="Our Services"
           title="Software you can plan around."

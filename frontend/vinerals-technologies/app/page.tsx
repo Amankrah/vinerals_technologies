@@ -19,7 +19,7 @@ export default function Home() {
       <StructuredData data={organizationSchema} />
       <StructuredData data={localBusinessSchema} />
       <Header />
-      <main>
+      <main id="main" tabIndex={-1}>
         <Hero />
         <ProblemSolution />
         <Services />

@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Building2, DollarSign, Handshake, Zap, Heart, Shield } from 'lucide-react';
+import { Building2, Handshake, Landmark, MessageCircle, Shield, Zap } from 'lucide-react';
 import Section from '@/components/ui/Section';
 import { FeatureCard } from '@/components/ui/Card';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
@@ -9,11 +9,10 @@ import { WHY_US_FEATURES } from '@/lib/constants';
 
 const iconMap = {
   Building:   Building2,
-  DollarSign: DollarSign,
-  Landmark:   Building2,
+  Landmark:   Landmark,
+  MessageCircle: MessageCircle,
   Handshake:  Handshake,
   Zap:        Zap,
-  Heart:      Heart,
   Shield:     Shield,
 };
 

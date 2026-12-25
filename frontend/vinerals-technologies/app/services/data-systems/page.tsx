@@ -90,7 +90,7 @@ export default function DataSystemsPage() {
     <>
       <StructuredData data={serviceSchema} />
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
           badge="Data Systems & Analytics"
           title="Turn your data into decisions you can defend."
@@ -155,7 +155,7 @@ export default function DataSystemsPage() {
               Dashboards we build often
             </h2>
             <div className="space-y-4">
-              <div className="bg-gray-50 rounded-lg p-6">
+              <div className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Sales & revenue</h3>
                 <ul className="text-sm text-gray-700 space-y-2">
                   <li>• Revenue trends, day, week, month</li>
@@ -165,7 +165,7 @@ export default function DataSystemsPage() {
                 </ul>
               </div>
 
-              <div className="bg-gray-50 rounded-lg p-6">
+              <div className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Operations</h3>
                 <ul className="text-sm text-gray-700 space-y-2">
                   <li>• Inventory levels with reorder alerts</li>
@@ -175,7 +175,7 @@ export default function DataSystemsPage() {
                 </ul>
               </div>
 
-              <div className="bg-gray-50 rounded-lg p-6">
+              <div className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Marketing</h3>
                 <ul className="text-sm text-gray-700 space-y-2">
                   <li>• Campaign performance: ROAS, CPA, conversions</li>

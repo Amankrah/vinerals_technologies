@@ -29,7 +29,7 @@ const StatsSection: React.FC<StatsSectionProps> = ({ stats }) => {
       >
         <motion.div
           variants={staggerContainer}
-          className={`grid grid-cols-2 md:grid-cols-${Math.min(stats.length, 4)} divide-y md:divide-y-0 md:divide-x divide-[var(--ink-hairline)]/40`}
+          className={`grid grid-cols-2 md:grid-cols-${Math.min(stats.length, 4)} divide-y md:divide-y-0 md:divide-x divide-gray-400/40`}
         >
           {stats.map((stat, index) => (
             <motion.div
@@ -37,13 +37,13 @@ const StatsSection: React.FC<StatsSectionProps> = ({ stats }) => {
               variants={fadeInUp}
               className="px-6 py-8 first:pl-0 last:pr-0"
             >
-              <div className="numeral text-xs mb-3 text-secondary-500">
+              <div className="numeral text-xs mb-3 text-secondary-600">
                 {String(index + 1).padStart(2, '0')}
               </div>
               <div className="font-display italic text-5xl md:text-6xl text-primary-700 leading-none mb-3 tracking-tight">
                 {stat.value}
               </div>
-              <div className="font-mono text-[0.65rem] uppercase tracking-[0.22em] text-[var(--ink-muted)]">
+              <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-[var(--ink-muted)]">
                 {stat.label}
               </div>
             </motion.div>

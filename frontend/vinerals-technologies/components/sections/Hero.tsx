@@ -131,11 +131,10 @@ const Hero = () => {
       <motion.div
         aria-hidden
         className="pointer-events-none absolute bottom-5 left-1/2 hidden -translate-x-1/2 md:block"
-        initial={{ opacity: 0 }}
+        initial={false}
         animate={{ opacity: 0.55 }}
-        transition={{ delay: 1.2, duration: 0.8 }}
       >
-        <span className="block h-8 w-px bg-[var(--cream)]/50" />
+        <span className="block h-8 w-px bg-gray-50/50" />
       </motion.div>
     </section>
   );

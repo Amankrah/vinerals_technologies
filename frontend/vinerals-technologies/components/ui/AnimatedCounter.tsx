@@ -104,12 +104,12 @@ export function AnimatedStatCard({
       className="text-left"
     >
       {index !== undefined && (
-        <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-500 mb-4">
+        <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600 mb-4">
           N°{String(index + 1).padStart(2, '0')}
         </div>
       )}
       {icon && (
-        <div className="mb-4 text-secondary-500 [&_svg]:w-6 [&_svg]:h-6">{icon}</div>
+        <div className="mb-4 text-secondary-600 [&_svg]:w-6 [&_svg]:h-6">{icon}</div>
       )}
       <div className="font-display italic text-6xl md:text-7xl text-primary-700 leading-[0.95] mb-3 tracking-tight">
         <CounterComponent

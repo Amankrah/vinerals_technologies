@@ -90,7 +90,7 @@ export default function AIIntegrationPage() {
     <>
       <StructuredData data={serviceSchema} />
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
           badge="AI & Machine Learning Integration"
           title="AI that earns its keep in your business."
@@ -104,7 +104,7 @@ export default function AIIntegrationPage() {
               <div className="flex items-start gap-3">
                 <AlertCircle className="w-6 h-6 text-accent-600 flex-shrink-0 mt-0.5" />
                 <div>
-                  <h3 className="font-bold text-gray-900 mb-2">Our take on AI</h3>
+                  <h2 className="font-bold text-gray-900 mb-2">Our take on AI</h2>
                   <p className="text-gray-700">
                     We do not build AI for its own sake. Every project has to answer a plain question: will this save time, cut costs, or improve outcomes you can measure? If the answer is no, we say so upfront.
                   </p>

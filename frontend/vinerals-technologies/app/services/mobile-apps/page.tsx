@@ -90,7 +90,7 @@ export default function MobileAppsPage() {
     <>
       <StructuredData data={serviceSchema} />
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
           badge="Mobile Application Development"
           title="Apps your customers will actually keep on the home screen."

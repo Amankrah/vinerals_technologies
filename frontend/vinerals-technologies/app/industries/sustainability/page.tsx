@@ -110,7 +110,7 @@ export default function SustainabilityPage() {
       <StructuredData data={breadcrumbSchema} />
       <StructuredData data={faqSchema} />
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <IndustryHero
           badge="Sustainability & CleanTech"
           title="Measure, reduce, report. For real."
@@ -161,7 +161,7 @@ export default function SustainabilityPage() {
               Where sustainability software helps
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Carbon Footprint Tracking</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Automated carbon accounting across Scope 1, 2, and 3 emissions with energy data
@@ -172,7 +172,7 @@ export default function SustainabilityPage() {
                 </p>
               </motion.div>
 
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">ESG Reporting Dashboards</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Centralized ESG data collection and reporting aligned with GRI, SASB, TCFD,
@@ -183,7 +183,7 @@ export default function SustainabilityPage() {
                 </p>
               </motion.div>
 
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Circular Economy Platforms</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Material flow tracking, waste diversion measurement, product lifecycle
@@ -194,7 +194,7 @@ export default function SustainabilityPage() {
                 </p>
               </motion.div>
 
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Renewable Energy Monitoring</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Real-time solar/wind production monitoring, energy storage optimization,

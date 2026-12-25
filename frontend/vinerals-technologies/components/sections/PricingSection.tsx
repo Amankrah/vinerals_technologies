@@ -1,8 +1,10 @@
 'use client';
 
+import Link from 'next/link';
 import { motion } from 'framer-motion';
 import Section from '@/components/ui/Section';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
+import { COST_ARTICLE_HREF } from '@/lib/constants';
 
 interface EngagementModel {
   readonly name: string;
@@ -31,7 +33,7 @@ const PricingSection = ({ title, description, tiers }: PricingSectionProps) => {
         variants={staggerContainer}
       >
         <motion.div variants={fadeInUp} className="mb-14 max-w-3xl">
-          <span className="eyebrow mb-6 block">Modèles d&apos;engagement</span>
+          <span lang="fr" className="eyebrow mb-6 block">Modèles d&apos;engagement</span>
           <h2 className="section-headline mb-6">{title}</h2>
           <p className="lead-text">{description}</p>
         </motion.div>
@@ -44,18 +46,18 @@ const PricingSection = ({ title, description, tiers }: PricingSectionProps) => {
             <motion.article
               key={index}
               variants={fadeInUp}
-              className="bg-[var(--paper)] p-8 md:p-10 border border-[var(--ink-hairline)]/45 shadow-paper hover:shadow-deckle hover:border-secondary-500 hover:-translate-y-1 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
+              className="bg-[var(--paper)] p-8 md:p-10 border border-gray-400/45 shadow-paper"
             >
               <div className="flex items-baseline justify-between mb-6">
                 <span className="numeral text-3xl">{String(index + 1).padStart(2, '0')}</span>
-                <span className="font-mono text-[0.6rem] uppercase tracking-[0.22em] text-secondary-500">
+                <span className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600">
                   Option {String.fromCharCode(65 + index)}
                 </span>
               </div>
               <h3 className="font-display text-2xl text-[var(--ink)] mb-3 leading-tight">
                 {tier.name}
               </h3>
-              <div className="font-mono text-[0.65rem] uppercase tracking-[0.22em] text-primary-700 mb-5">
+              <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 mb-5">
                 {tier.eligibility}
               </div>
               <hr className="rule-soft mb-5" />
@@ -66,10 +68,18 @@ const PricingSection = ({ title, description, tiers }: PricingSectionProps) => {
           ))}
         </motion.div>
 
-        <motion.div variants={fadeInUp} className="mt-12 pt-8 border-t border-[var(--ink-hairline)]/40">
+        <motion.div variants={fadeInUp} className="mt-12 pt-8 border-t border-gray-400/40">
           <p className="font-display italic text-lg md:text-xl text-[var(--ink-muted)] max-w-[58ch]">
             We&apos;ll help you find the right fit. Fixed-price commissions,
             monthly retainers, and hybrid engagements all on the table.
+          </p>
+          <p className="mt-4">
+            <Link
+              href={COST_ARTICLE_HREF}
+              className="text-primary-700 underline underline-offset-4 hover:text-secondary-600"
+            >
+              What custom software costs, by size of project
+            </Link>
           </p>
         </motion.div>
       </motion.div>

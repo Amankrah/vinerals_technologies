@@ -3,6 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { usePathname } from 'next/navigation';
 import { Github, Linkedin, Mail, ArrowUpRight, MapPin } from 'lucide-react';
 import Logo from '@/components/shared/Logo';
 import Button from '@/components/ui/Button';
@@ -13,7 +14,17 @@ import { NAVIGATION, SITE_CONFIG, SOCIAL_LINKS } from '@/lib/constants';
  * ink-deep masthead reprise with sitemap columns and a magazine
  * imprint line at the foot.
  */
+/** Partner and Cahier pages lead to the contact page that asks the right questions. */
+function contactHref(pathname: string) {
+  if (pathname.startsWith('/partners')) return '/contact/partner';
+  if (pathname.startsWith('/blueprints/cahier')) return '/contact/cahier';
+  return '/contact';
+}
+
 const Footer = () => {
+  const pathname = usePathname();
+  // The invitation leads to the contact page, so it has nothing to offer there.
+  const showInvitation = !pathname.startsWith('/contact');
   const currentYear = new Date().getFullYear();
 
   return (
@@ -21,6 +32,7 @@ const Footer = () => {
       {/* ============================================================
           DERNIÈRE PAGE — invitation block
           ============================================================ */}
+      {showInvitation && (
       <section className="relative overflow-hidden bg-primary-950 text-[var(--cream)]">
         <Image
           src="/footer-cta.jpg"
@@ -32,7 +44,7 @@ const Footer = () => {
         />
         <div
           aria-hidden
-          className="absolute inset-0 bg-gradient-to-r from-primary-950/92 via-primary-950/78 to-primary-950/55"
+          className="absolute inset-0 bg-gradient-to-r from-primary-950/95 via-primary-950/85 to-primary-950/75 md:via-primary-950/80 md:to-primary-950/50"
         />
         <div
           aria-hidden
@@ -46,7 +58,7 @@ const Footer = () => {
               Fin · Begin again
             </div>
 
-            <h2 className="mb-4 font-display text-5xl leading-[0.95] tracking-tight text-white [text-shadow:0_2px_24px_rgba(10,20,16,0.45)] md:text-7xl lg:text-[5.5rem]">
+            <h2 lang="fr" className="mb-4 font-display text-5xl leading-[0.95] tracking-tight text-white [text-shadow:0_2px_24px_rgba(10,20,16,0.45)] md:text-7xl lg:text-[5.5rem]">
               <em className="text-secondary-200">Et si</em> votre logiciel
               <br />
               était fait <em className="text-secondary-200">à la main?</em>
@@ -63,7 +75,7 @@ const Footer = () => {
 
             <div className="flex flex-col items-start gap-5 sm:flex-row">
               <Button
-                href="/contact"
+                href={contactHref(pathname)}
                 size="lg"
                 variant="accent"
                 icon={<ArrowUpRight className="h-5 w-5" />}
@@ -72,7 +84,7 @@ const Footer = () => {
               </Button>
               <Link
                 href="/work"
-                className="inline-flex items-center gap-2 pt-4 font-mono text-[0.72rem] uppercase tracking-[0.22em] text-white/90 transition-colors hover:text-white"
+                className="inline-flex items-center gap-2 py-4 font-mono text-[0.72rem] uppercase tracking-[0.22em] text-white/90 transition-colors hover:text-white"
               >
                 <span>See our work</span>
                 <ArrowUpRight className="h-4 w-4" />
@@ -84,6 +96,7 @@ const Footer = () => {
         {/* Hairline separator into the imprint */}
         <div aria-hidden className="absolute bottom-0 left-0 right-0 h-px bg-white/15" />
       </section>
+      )}
 
       {/* ============================================================
           IMPRINT — sitemap colophon
@@ -102,13 +115,13 @@ const Footer = () => {
             <div>
               <Logo variant="light" size="lg" />
               <ul className="mt-5 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-white/60 space-y-2 leading-relaxed">
-                <li className="text-white/80">Coopérative de solidarité</li>
+                <li lang="fr" className="text-white/80">Coopérative de solidarité</li>
                 <li>Worker- &amp; community-owned</li>
                 <li>Founded {SITE_CONFIG.foundingYear} · Montréal</li>
                 <li>Working across Canada</li>
               </ul>
             </div>
-            <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-white/60 space-y-3 md:text-right">
+            <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-white/60 space-y-1 md:text-right">
               <div className="inline-flex items-center gap-2">
                 <MapPin className="w-3.5 h-3.5 text-secondary-400" />
                 {SITE_CONFIG.location}
@@ -116,7 +129,7 @@ const Footer = () => {
               <div>
                 <a
                   href={`mailto:${SITE_CONFIG.email}`}
-                  className="hover:text-[var(--cream)] transition-colors"
+                  className="inline-block break-all py-1.5 hover:text-[var(--cream)] transition-colors"
                 >
                   {SITE_CONFIG.email}
                 </a>
@@ -124,7 +137,7 @@ const Footer = () => {
               <div>
                 <a
                   href={`tel:${SITE_CONFIG.phone.replace(/[^\d+]/g, '')}`}
-                  className="hover:text-[var(--cream)] transition-colors"
+                  className="inline-block break-all py-1.5 hover:text-[var(--cream)] transition-colors"
                 >
                   {SITE_CONFIG.phone}
                 </a>
@@ -158,9 +171,9 @@ const Footer = () => {
 
           {/* Colophon — magazine imprint line */}
           <div className="pt-10 border-t border-white/15 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-            <div className="font-mono text-[0.65rem] uppercase tracking-[0.22em] text-white/60 leading-relaxed">
+            <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-white/60 leading-relaxed">
               © {currentYear} {SITE_CONFIG.name} ·{' '}
-              <span className="text-white/90">Coopérative de solidarité</span>{' '}
+              <span lang="fr" className="text-white/90">Coopérative de solidarité</span>{' '}
               · Set in Cormorant, Spectral &amp; DM Mono · Made in Tio&apos;tia:ke / Montréal
             </div>
 
@@ -176,12 +189,12 @@ const Footer = () => {
               </SocialLink>
             </div>
 
-            <div className="flex items-center gap-6 font-mono text-[0.65rem] uppercase tracking-[0.22em]">
+            <div className="flex items-center gap-6 font-mono text-[0.7rem] uppercase tracking-[0.22em]">
               {NAVIGATION.footer.legal.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-white/60 hover:text-[var(--cream)] transition-colors"
+                  className="inline-block whitespace-nowrap py-1.5 text-white/60 hover:text-[var(--cream)] transition-colors"
                 >
                   {link.name}
                 </Link>
@@ -202,13 +215,13 @@ const FooterColumn: React.FC<{
   links: readonly LinkItem[];
 }> = ({ eyebrow, title, links }) => (
   <div>
-    <div className="font-mono text-[0.65rem] uppercase tracking-[0.22em] text-secondary-400 mb-3">
+    <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-400 mb-3">
       {eyebrow}
     </div>
     <h3 className="font-display italic text-2xl text-[var(--cream)] mb-6 leading-tight">
       {title}
     </h3>
-    <ul className="space-y-3">
+    <ul className="space-y-1">
       {links.map((link) => (
         <li key={link.href}>
           {'external' in link && link.external ? (
@@ -216,7 +229,7 @@ const FooterColumn: React.FC<{
               href={link.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-white/70 hover:text-[var(--cream)] transition-colors text-[0.95rem] font-display inline-flex items-center gap-1.5"
+              className="text-white/70 hover:text-[var(--cream)] transition-colors text-[0.95rem] font-display inline-flex items-center gap-1.5 py-1"
             >
               {link.name}
               <ArrowUpRight className="w-3 h-3 opacity-60" />
@@ -224,7 +237,7 @@ const FooterColumn: React.FC<{
           ) : (
             <Link
               href={link.href}
-              className="text-white/70 hover:text-[var(--cream)] transition-colors text-[0.95rem] font-display"
+              className="text-white/70 hover:text-[var(--cream)] transition-colors text-[0.95rem] font-display inline-block py-1"
             >
               {link.name}
             </Link>

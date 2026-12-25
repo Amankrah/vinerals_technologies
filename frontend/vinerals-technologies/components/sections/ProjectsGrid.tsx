@@ -45,7 +45,7 @@ const ProjectsGrid: React.FC<ProjectsGridProps> = ({
 
         <motion.div
           variants={staggerContainer}
-          className="grid grid-cols-1 border border-[var(--ink-hairline)]/45 md:grid-cols-2"
+          className="grid grid-cols-1 border border-gray-400/45 md:grid-cols-2"
         >
           {projects.map((project, index) => {
             const isRight = index % 2 === 1;
@@ -57,9 +57,9 @@ const ProjectsGrid: React.FC<ProjectsGridProps> = ({
                 <Link
                   href={`/work/${project.slug}`}
                   className={`group relative flex h-full flex-col bg-[var(--paper)] transition-colors duration-500 hover:bg-[var(--cream-deep)] ${
-                    !isRight ? 'border-[var(--ink-hairline)]/45 md:border-r' : ''
+                    !isRight ? 'border-gray-400/45 md:border-r' : ''
                   } ${
-                    !isLastRow ? 'border-b border-[var(--ink-hairline)]/45' : ''
+                    !isLastRow ? 'border-b border-gray-400/45' : ''
                   } ${
                     projects.length % 2 === 1 && index === projects.length - 1
                       ? 'md:col-span-2'
@@ -85,7 +85,7 @@ const ProjectsGrid: React.FC<ProjectsGridProps> = ({
                         {String(index + 1).padStart(2, '0')}
                       </span>
                       {project.status && (
-                        <span className="border border-white/35 bg-primary-950/40 px-2.5 py-1 font-mono text-[0.6rem] uppercase tracking-[0.18em] text-white backdrop-blur-sm">
+                        <span className="border border-white/35 bg-primary-950/40 px-2.5 py-1 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-white backdrop-blur-sm">
                           {project.status}
                         </span>
                       )}
@@ -93,7 +93,7 @@ const ProjectsGrid: React.FC<ProjectsGridProps> = ({
                   </div>
 
                   <div className="flex flex-1 flex-col p-7 md:p-9">
-                    <p className="mb-2 font-mono text-[0.65rem] uppercase tracking-[0.18em] text-secondary-600">
+                    <p className="mb-2 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-secondary-600">
                       {project.partner || project.client}
                     </p>
                     <h3 className="mb-3 font-display text-3xl leading-tight text-[var(--ink)] transition-colors group-hover:text-primary-700 md:text-[2.1rem]">
@@ -103,7 +103,7 @@ const ProjectsGrid: React.FC<ProjectsGridProps> = ({
                       {project.description}
                     </p>
                     {project.tags && project.tags.length > 0 && (
-                      <p className="mb-8 font-mono text-[0.65rem] uppercase tracking-[0.16em] text-[var(--ink-faint)]">
+                      <p className="mb-8 font-mono text-[0.7rem] uppercase tracking-[0.16em] text-[var(--ink-faint)]">
                         {project.tags.join(' · ')}
                       </p>
                     )}

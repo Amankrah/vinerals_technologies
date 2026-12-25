@@ -97,7 +97,7 @@ export default function CustomSoftwarePage() {
       <StructuredData data={serviceSchema} />
       <StructuredData data={breadcrumbSchema} />
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
           badge="Custom Software Development"
           title="Software shaped around how you actually work."

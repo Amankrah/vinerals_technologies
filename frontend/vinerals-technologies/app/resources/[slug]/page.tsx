@@ -94,7 +94,7 @@ export default async function ResourceArticlePage({ params }: PageProps) {
       <StructuredData data={articleSchema} />
       <StructuredData data={breadcrumbSchema} />
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <Section background="white" paddingY="lg">
           <article className="mx-auto max-w-3xl">
             <Link
@@ -105,8 +105,8 @@ export default async function ResourceArticlePage({ params }: PageProps) {
               Back to resources
             </Link>
 
-            <div className="mb-6 flex flex-wrap items-center gap-3 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-[var(--ink-soft)]">
-              <span className="border border-[var(--ink-hairline)]/50 px-2.5 py-1 text-secondary-600">
+            <div className="mb-6 flex flex-wrap items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-[var(--ink-soft)]">
+              <span className="border border-gray-400/50 px-2.5 py-1 text-secondary-600">
                 {article.category}
               </span>
               <span>{article.readTime}</span>
@@ -134,7 +134,7 @@ export default async function ResourceArticlePage({ params }: PageProps) {
               {article.author.role}
             </p>
 
-            <div className="relative mb-12 aspect-[16/9] overflow-hidden border border-[var(--ink-hairline)]/40 bg-[var(--cream-deep)]">
+            <div className="relative mb-12 aspect-[16/9] overflow-hidden border border-gray-400/40 bg-[var(--cream-deep)]">
               <Image
                 src={article.image}
                 alt={article.imageAlt}
@@ -145,7 +145,7 @@ export default async function ResourceArticlePage({ params }: PageProps) {
               />
             </div>
 
-            <div className="space-y-6 border-t border-[var(--ink-hairline)]/40 pt-10 text-[1.05rem] leading-[1.75] text-[var(--ink-muted)]">
+            <div className="space-y-6 border-t border-gray-400/40 pt-10 text-[1.05rem] leading-[1.75] text-[var(--ink-muted)]">
               {article.content.intro.map((paragraph) => (
                 <p key={paragraph.slice(0, 48)}>{paragraph}</p>
               ))}
@@ -193,7 +193,7 @@ export default async function ResourceArticlePage({ params }: PageProps) {
               </section>
             ))}
 
-            <div className="mt-14 space-y-5 border-t border-[var(--ink-hairline)]/40 pt-10 text-[1.05rem] leading-[1.75] text-[var(--ink-muted)]">
+            <div className="mt-14 space-y-5 border-t border-gray-400/40 pt-10 text-[1.05rem] leading-[1.75] text-[var(--ink-muted)]">
               {article.content.closing.map((paragraph) => (
                 <p key={paragraph.slice(0, 48)}>{paragraph}</p>
               ))}
@@ -215,17 +215,17 @@ export default async function ResourceArticlePage({ params }: PageProps) {
           <Section background="gray" paddingY="lg">
             <div className="mx-auto max-w-3xl">
               <span className="eyebrow mb-6 block">More notes</span>
-              <ul className="space-y-0 border border-[var(--ink-hairline)]/40">
+              <ul className="space-y-0 border border-gray-400/40">
                 {others.map((other, index) => (
                   <li
                     key={other.slug}
                     className={
-                      index > 0 ? 'border-t border-[var(--ink-hairline)]/40' : ''
+                      index > 0 ? 'border-t border-gray-400/40' : ''
                     }
                   >
                     <Link
                       href={`/resources/${other.slug}`}
-                      className="group grid gap-5 p-5 transition-colors hover:bg-[var(--cream-deep)]/50 sm:grid-cols-[9rem_1fr] sm:items-center md:p-6"
+                      className="group grid gap-5 p-5 transition-colors hover:bg-gray-100/50 sm:grid-cols-[9rem_1fr] sm:items-center md:p-6"
                     >
                       <div className="relative aspect-[16/10] overflow-hidden bg-[var(--cream-deep)] sm:aspect-square">
                         <Image
@@ -237,7 +237,7 @@ export default async function ResourceArticlePage({ params }: PageProps) {
                         />
                       </div>
                       <div>
-                        <span className="font-mono text-[0.65rem] uppercase tracking-[0.22em] text-secondary-600">
+                        <span className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600">
                           {other.category}
                         </span>
                         <span className="mt-2 block font-display text-xl text-[var(--ink)] transition-colors group-hover:text-primary-700">

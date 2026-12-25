@@ -93,7 +93,7 @@ export default function ConsortiumsPage() {
       <StructuredData data={breadcrumbSchema} />
       <StructuredData data={faqSchema} />
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <PartnersHero
           badge="For Consortiums & Networks"
           title="Shared platforms. Shared delivery."
@@ -106,7 +106,7 @@ export default function ConsortiumsPage() {
             { value: 'Owned', label: 'By the network' },
           ]}
           primaryCTA={{ label: 'See engagement models', href: '#models' }}
-          secondaryCTA={{ label: 'Contact us', href: '/contact?topic=partner' }}
+          secondaryCTA={{ label: 'Contact us', href: '/contact/partner' }}
         />
 
         <Section background="gray" paddingY="lg">
@@ -133,7 +133,7 @@ export default function ConsortiumsPage() {
                 <motion.li
                   key={item.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-[var(--ink-hairline)]/35 pb-8 last:border-0 last:pb-0"
+                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
                   <span className="numeral text-xl">
                     {String(i + 1).padStart(2, '0')}
@@ -168,7 +168,7 @@ export default function ConsortiumsPage() {
             </motion.h2>
             <motion.div
               variants={staggerContainer}
-              className="space-y-8 border border-[var(--ink-hairline)]/45 bg-[var(--paper)] p-8 md:p-10"
+              className="space-y-8 border border-gray-400/45 bg-[var(--paper)] p-8 md:p-10"
             >
               {MODELS.map((item) => (
                 <motion.div key={item.title} variants={fadeInUp}>
@@ -179,7 +179,7 @@ export default function ConsortiumsPage() {
             </motion.div>
             <motion.div variants={fadeInUp} className="mt-10">
               <Link
-                href="/contact?topic=partner"
+                href="/contact/partner"
                 className="inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 hover:text-secondary-600"
               >
                 Start a consortium conversation

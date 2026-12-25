@@ -1,10 +1,11 @@
 'use client';
 
+import Link from 'next/link';
 import { motion } from 'framer-motion';
 import Section from '@/components/ui/Section';
 import { StatCard } from '@/components/ui/Card';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
-import { STATS } from '@/lib/constants';
+import { COST_ARTICLE_HREF, STATS } from '@/lib/constants';
 
 /**
  * ProblemSolution — feature spread. Left column lists three barriers
@@ -22,7 +23,11 @@ const ProblemSolution = () => {
         variants={staggerContainer}
       >
         <motion.div variants={fadeInUp} className="mb-4">
-          <span className="eyebrow">Le dossier · Canada&apos;s digital divide</span>
+          <span className="eyebrow">
+            <span>
+              <span lang="fr">Le dossier</span>{' '}· Canada&apos;s digital divide
+            </span>
+          </span>
         </motion.div>
 
         <motion.h2
@@ -37,9 +42,9 @@ const ProblemSolution = () => {
         <div className="grid md:grid-cols-12 gap-x-10 gap-y-10 md:gap-y-14 mb-16 md:mb-24 items-start">
           {/* Barriers — left column, 7/12. md:pt-6 keeps the eyebrow roughly aligned with the panel's eyebrow without opening a void. */}
           <motion.div variants={fadeInUp} className="md:col-span-7 md:pt-4 lg:pt-6">
-            <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-500 mb-6 flex items-center gap-3">
+            <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600 mb-6 flex items-center gap-3">
               <span className="w-7 h-px bg-secondary-500" />
-              Trois obstacles
+              <span lang="fr">Trois obstacles</span>
             </div>
 
             <h3 className="font-display text-3xl md:text-4xl text-[var(--ink)] mb-8 md:mb-10 leading-tight">
@@ -59,6 +64,14 @@ const ProblemSolution = () => {
                     <p className="text-[var(--ink-muted)] leading-relaxed max-w-[52ch]">
                       {b.body}
                     </p>
+                    {b.link && (
+                      <Link
+                        href={b.link.href}
+                        className="mt-2 inline-block py-1 text-primary-700 underline underline-offset-4 hover:text-secondary-600"
+                      >
+                        {b.link.label}
+                      </Link>
+                    )}
                   </div>
                 </li>
               ))}
@@ -68,12 +81,12 @@ const ProblemSolution = () => {
           {/* Response — right column, 5/12, pulled aside on cream-deep panel */}
           <motion.aside
             variants={fadeInUp}
-            className="md:col-span-5 bg-[var(--cream-deep)] p-8 md:p-10 border border-[var(--ink-hairline)]/40 relative grain"
+            className="md:col-span-5 bg-[var(--cream-deep)] p-8 md:p-10 border border-gray-400/40 relative grain"
           >
             <div className="above-grain">
               <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 mb-6 flex items-center gap-3">
                 <span className="w-7 h-px bg-primary-700" />
-                La réponse
+                <span lang="fr">La réponse</span>
               </div>
 
               <h3 className="font-display text-3xl md:text-4xl text-[var(--ink)] mb-8 leading-tight">
@@ -119,7 +132,7 @@ const ProblemSolution = () => {
   );
 };
 
-const barriers = [
+const barriers: { title: string; body: string; link?: { label: string; href: string } }[] = [
   {
     title: "You can’t tell hype from signal.",
     body: "AI is everywhere. What actually fits your business is a much shorter list. Most agencies assume you already know which is which. We start by walking through it with you.",
@@ -127,6 +140,7 @@ const barriers = [
   {
     title: 'Good engineering costs real money.',
     body: 'Custom software runs $50K to $150K CAD, often higher. For most growing businesses, that cheque simply isn’t in the chequebook.',
+    link: { label: 'What it costs, by size of project', href: COST_ARTICLE_HREF },
   },
   {
     title: 'Senior developers are gated behind funded payrolls.',

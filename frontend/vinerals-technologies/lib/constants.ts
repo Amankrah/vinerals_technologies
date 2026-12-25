@@ -3,6 +3,8 @@
 // Clickable prototype. Runs on a fictional cheese plant, not a client.
 export const CAHIER_PROTOTYPE_URL = 'https://prototype-nine-ivory.vercel.app/';
 
+export const COST_ARTICLE_HREF = '/resources/what-custom-software-actually-costs-sme';
+
 export const SITE_CONFIG = {
   name: 'Vinerals Technologies',
   shortName: 'Vinerals Tech',
@@ -82,7 +84,7 @@ export const NAVIGATION = {
     resources: [
       { name: 'All notes', href: '/resources' },
       { name: 'Blog', href: '/resources/blog' },
-      { name: 'Case Studies', href: '/work' },
+      { name: 'Work', href: '/work' },
     ],
     connect: [
       { name: 'Contact', href: '/contact' },

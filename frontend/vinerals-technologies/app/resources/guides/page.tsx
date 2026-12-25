@@ -4,7 +4,9 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Section from '@/components/ui/Section';
 import ServiceHero from '@/components/sections/ServiceHero';
+import Button from '@/components/ui/Button';
 import CTA from '@/components/sections/CTA';
+import { SITE_CONFIG } from '@/lib/constants';
 import { FileText, Mail, ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
@@ -14,7 +16,7 @@ export default function GuidesPage() {
   return (
     <>
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
           badge="Step-by-Step Guides"
           title="Coming Soon"
@@ -121,44 +123,29 @@ export default function GuidesPage() {
           </motion.div>
         </Section>
 
-        {/* Newsletter Sign-up */}
+        {/* There is no mailing list, so this is an ordinary email. */}
         <Section background="primary" paddingY="md">
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-100px" }}
-            variants={staggerContainer}
-            className="max-w-3xl mx-auto text-center"
-          >
-            <motion.h2 variants={fadeInUp} className="text-3xl md:text-4xl font-bold text-white mb-4">
-              Get Notified When We Launch
-            </motion.h2>
-            <motion.p variants={fadeInUp} className="text-lg text-primary-100 mb-8 leading-relaxed">
-              Be the first to access new guides and resources. No spam, unsubscribe anytime.
-            </motion.p>
-            <motion.form variants={fadeInUp} className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto mb-4">
-              <input
-                type="email"
-                placeholder="your.email@example.com"
-                className="flex-1 px-4 py-3 rounded-lg border-2 border-white/20 bg-white/10 text-white placeholder:text-white/60 focus:outline-none focus:border-white transition-colors"
-                required
-              />
-              <button
-                type="submit"
-                className="px-6 py-3 bg-accent-500 text-gray-900 rounded-lg font-semibold hover:bg-accent-400 transition-colors inline-flex items-center justify-center gap-2 whitespace-nowrap"
+          <div className="mx-auto max-w-3xl text-center">
+            <h2 className="mb-4 font-display text-3xl text-white md:text-4xl">
+              Read this in the meantime
+            </h2>
+            <p className="mb-8 text-lg leading-relaxed text-primary-100">
+              Our published notes cover cost, scoping, AI, and choosing a developer. If you want a
+              guide on something else, email us and say what you are stuck on.
+            </p>
+            <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
+              <Button href="/resources" size="lg" variant="accent">
+                Read the notes
+              </Button>
+              <a
+                href={`mailto:${SITE_CONFIG.email}?subject=${encodeURIComponent('A guide I would like to read')}`}
+                className="inline-flex items-center gap-2 py-3 text-white underline underline-offset-4 hover:text-secondary-200"
               >
-                <Mail className="w-5 h-5" />
-                Notify Me
-              </button>
-            </motion.form>
-            <motion.p variants={fadeInUp} className="text-xs text-primary-100">
-              We respect your privacy. Read our{' '}
-              <a href="/legal/privacy" className="underline hover:text-white transition-colors">
-                privacy policy
+                <Mail className="h-5 w-5" aria-hidden />
+                Email us a topic
               </a>
-              .
-            </motion.p>
-          </motion.div>
+            </div>
+          </div>
         </Section>
 
         <CTA />

@@ -28,7 +28,7 @@ export default function BlogPage() {
   return (
     <>
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <ResourcesHero
           badge="Blog & Insights"
           title="Workshop notes."
@@ -59,7 +59,7 @@ export default function BlogPage() {
             ) : (
               <motion.div
                 variants={publishedStagger}
-                className="grid gap-0 border border-[var(--ink-hairline)]/45 md:grid-cols-2"
+                className="grid gap-0 border border-gray-400/45 md:grid-cols-2"
               >
                 {published.map((article, index) => {
                   const isRight = index % 2 === 1;
@@ -71,11 +71,11 @@ export default function BlogPage() {
                         href={`/resources/${article.slug}`}
                         className={`group flex h-full flex-col bg-[var(--paper)] transition-colors hover:bg-[var(--cream)] ${
                           !isRight
-                            ? 'md:border-r md:border-[var(--ink-hairline)]/45'
+                            ? 'md:border-r md:border-gray-400/45'
                             : ''
                         } ${
                           index < published.length - 1
-                            ? 'border-b border-[var(--ink-hairline)]/45'
+                            ? 'border-b border-gray-400/45'
                             : ''
                         }`}
                       >
@@ -95,7 +95,7 @@ export default function BlogPage() {
                           )}
                         </div>
                         <div className="flex flex-1 flex-col p-6 md:p-8">
-                          <span className="font-mono text-[0.65rem] uppercase tracking-[0.24em] text-secondary-600">
+                          <span className="font-mono text-[0.7rem] uppercase tracking-[0.24em] text-secondary-600">
                             {article.category}
                           </span>
                           <h2 className="mt-3 font-display text-2xl text-[var(--ink)] transition-colors group-hover:text-primary-700">
@@ -104,7 +104,7 @@ export default function BlogPage() {
                           <p className="mt-3 max-w-[48ch] flex-1 leading-relaxed text-[var(--ink-muted)]">
                             {article.excerpt}
                           </p>
-                          <span className="mt-6 inline-flex items-center gap-2 font-mono text-[0.65rem] uppercase tracking-[0.22em] text-primary-700">
+                          <span className="mt-6 inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700">
                             {article.readTime}
                             <ArrowUpRight className="h-4 w-4" />
                           </span>

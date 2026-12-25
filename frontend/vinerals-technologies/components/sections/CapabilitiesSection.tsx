@@ -33,7 +33,7 @@ const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
         variants={staggerContainer}
       >
         <motion.div variants={fadeInUp} className="mb-12 max-w-3xl">
-          <span className="eyebrow mb-6 block">Le métier</span>
+          <span lang="fr" className="eyebrow mb-6 block">Le métier</span>
           <h2 className="section-headline">{title}</h2>
         </motion.div>
 
@@ -42,7 +42,7 @@ const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
           className="grid md:grid-cols-3 gap-x-8 gap-y-12"
         >
           {capabilities.map((capability, index) => (
-            <motion.div key={index} variants={fadeInUp} className="md:pl-6 md:border-l border-[var(--ink-hairline)]/40 first:border-0 first:pl-0">
+            <motion.div key={index} variants={fadeInUp} className="md:pl-6 md:border-l border-gray-400/40 first:border-0 first:pl-0">
               <div className="numeral text-xl mb-4">{String(index + 1).padStart(2, '0')}</div>
               <h3 className="font-display text-xl text-[var(--ink)] mb-3 leading-snug">
                 {capability.title}

@@ -1,94 +1,17 @@
 import type { Variants } from 'framer-motion';
 
-export const fadeInUp: Variants = {
-  hidden: {
-    opacity: 0,
-    y: 20
-  },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: {
-      duration: 0.5,
-      ease: [0.25, 0.1, 0.25, 1]
-    }
-  }
+/**
+ * Text used to start at opacity 0 and fade in on scroll. The server sent every page
+ * blank: about five seconds on a slow phone, and for good without JavaScript or in
+ * print. Content now shows from the first paint, so both states are the same.
+ * The names stay because most pages pass them to motion elements.
+ */
+const visibleFromTheStart: Variants = {
+  hidden: { opacity: 1 },
+  visible: { opacity: 1 },
 };
 
-export const staggerContainer: Variants = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: {
-      staggerChildren: 0.1,
-      delayChildren: 0.2
-    }
-  }
-};
-
-export const heroVariants: Variants = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: {
-      staggerChildren: 0.15,
-      delayChildren: 0.3
-    }
-  }
-};
-
-export const heroItemVariants: Variants = {
-  hidden: { opacity: 0, y: 30 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: {
-      duration: 0.6,
-      ease: [0.4, 0, 0.2, 1]
-    }
-  }
-};
-
-export const fadeIn: Variants = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: { duration: 0.5 }
-  }
-};
-
-export const fadeInDown: Variants = {
-  hidden: { opacity: 0, y: -20 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.5, ease: [0.25, 0.1, 0.25, 1] }
-  }
-};
-
-export const scaleIn: Variants = {
-  hidden: { opacity: 0, scale: 0.95 },
-  visible: {
-    opacity: 1,
-    scale: 1,
-    transition: { duration: 0.3, ease: [0.25, 0.1, 0.25, 1] }
-  }
-};
-
-export const slideInLeft: Variants = {
-  hidden: { opacity: 0, x: -50 },
-  visible: {
-    opacity: 1,
-    x: 0,
-    transition: { duration: 0.5, ease: [0.25, 0.1, 0.25, 1] }
-  }
-};
-
-export const slideInRight: Variants = {
-  hidden: { opacity: 0, x: 50 },
-  visible: {
-    opacity: 1,
-    x: 0,
-    transition: { duration: 0.5, ease: [0.25, 0.1, 0.25, 1] }
-  }
-};
+export const fadeInUp = visibleFromTheStart;
+export const staggerContainer = visibleFromTheStart;
+export const heroVariants = visibleFromTheStart;
+export const heroItemVariants = visibleFromTheStart;

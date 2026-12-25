@@ -105,9 +105,9 @@ export function LogoSeal({
 }: Omit<LogoProps, 'size'> & { framed?: boolean }) {
   const isLight = variant === 'light';
   const colorClasses = {
-    default: 'text-[var(--ink)] border-[var(--ink-hairline)]/60',
+    default: 'text-[var(--ink)] border-gray-400/60',
     light: 'text-[var(--cream)] border-white/30',
-    dark: 'text-[var(--ink)] border-[var(--ink-hairline)]/60',
+    dark: 'text-[var(--ink)] border-gray-400/60',
   };
   const mutedTone = isLight ? 'text-white/60' : 'text-[var(--ink-muted)]';
 

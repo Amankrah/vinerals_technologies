@@ -10,7 +10,7 @@ export default function PrivacyPage() {
   return (
     <>
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <Section background="white" paddingY="lg">
           <div className="mx-auto max-w-3xl">
             <span className="eyebrow mb-6 block">Legal</span>
@@ -27,7 +27,7 @@ export default function PrivacyPage() {
         </Section>
 
         <Section background="gray" paddingY="lg">
-          <article className="mx-auto max-w-3xl space-y-12 border border-[var(--ink-hairline)]/45 bg-[var(--paper)] p-8 md:p-10">
+          <article className="mx-auto max-w-3xl space-y-12 border border-gray-400/45 bg-[var(--paper)] p-8 md:p-10">
             <section>
               <h2 className="mb-4 font-display text-2xl text-[var(--ink)]">
                 1. Who we are
@@ -269,7 +269,7 @@ export default function PrivacyPage() {
               <p className="mb-4 leading-relaxed text-[var(--ink-muted)]">
                 Privacy questions and requests:
               </p>
-              <div className="border border-[var(--ink-hairline)]/40 bg-[var(--cream)]/50 p-6">
+              <div className="border border-gray-400/40 bg-gray-50/50 p-6">
                 <p className="mb-2 font-display text-xl text-[var(--ink)]">
                   {SITE_CONFIG.name}
                 </p>

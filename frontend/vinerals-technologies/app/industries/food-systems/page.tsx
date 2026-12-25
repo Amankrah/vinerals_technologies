@@ -111,7 +111,7 @@ export default function FoodSystemsPage() {
       <StructuredData data={breadcrumbSchema} />
       <StructuredData data={faqSchema} />
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <IndustryHero
           badge="Food & Agriculture Technology"
           title="Farm-to-fork visibility, for everyone in the chain."
@@ -163,7 +163,7 @@ export default function FoodSystemsPage() {
               Where food systems software helps
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Supply Chain Traceability</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Track products from farm to consumer with batch codes, origin data, handling
@@ -174,7 +174,7 @@ export default function FoodSystemsPage() {
                 </p>
               </motion.div>
 
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Farm Management Software</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Crop planning, planting schedules, harvest tracking, labor management, and
@@ -185,7 +185,7 @@ export default function FoodSystemsPage() {
                 </p>
               </motion.div>
 
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Farmer Marketplace Platforms</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Online ordering for wholesale buyers, direct-to-consumer sales, payment
@@ -196,7 +196,7 @@ export default function FoodSystemsPage() {
                 </p>
               </motion.div>
 
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Nutrition & Recipe Platforms</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Recipe databases, nutritional analysis, meal planning, allergen tracking,
@@ -270,9 +270,9 @@ export default function FoodSystemsPage() {
             </motion.div>
             <motion.div
               variants={fadeInUp}
-              className="border border-[var(--ink-hairline)]/45 bg-[var(--cream)] p-8 md:p-12"
+              className="border border-gray-400/45 bg-[var(--cream)] p-8 md:p-12"
             >
-              <div className="mb-4 font-mono text-[0.65rem] uppercase tracking-[0.22em] text-secondary-500">
+              <div className="mb-4 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600">
                 Cahier · Vinerals ateliers
               </div>
               <h3 className="mb-6 font-display text-3xl leading-tight text-[var(--ink)] md:text-[2.25rem]">

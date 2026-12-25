@@ -110,7 +110,7 @@ export default function NonProfitsPage() {
       <StructuredData data={breadcrumbSchema} />
       <StructuredData data={faqSchema} />
       <Header />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16">
         <IndustryHero
           badge="Non-Profit & Social Enterprise"
           title="Software for mission-driven organisations."
@@ -160,7 +160,7 @@ export default function NonProfitsPage() {
               Where social sector software helps
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Cooperative Management Systems</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Member portals, democratic voting, profit-sharing calculations, governance
@@ -171,7 +171,7 @@ export default function NonProfitsPage() {
                 </p>
               </motion.div>
 
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Impact Measurement Tools</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Theory of change tracking, outcome measurement, stakeholder surveys,
@@ -182,7 +182,7 @@ export default function NonProfitsPage() {
                 </p>
               </motion.div>
 
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Donor & Volunteer Management</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Donation processing, recurring giving, tax receipts, volunteer scheduling,
@@ -193,7 +193,7 @@ export default function NonProfitsPage() {
                 </p>
               </motion.div>
 
-              <motion.div variants={fadeInUp} className="bg-gray-50 rounded-lg p-6">
+              <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
                 <h3 className="font-bold text-gray-900 mb-3">Grant Management Systems</h3>
                 <p className="text-sm text-gray-700 mb-4">
                   Grant opportunity tracking, application workflows, budget management,
