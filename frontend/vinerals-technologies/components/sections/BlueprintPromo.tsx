@@ -32,7 +32,7 @@ const BlueprintPromo = () => {
           </div>
           <div className="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-4">
             <Button
-              href="/blueprints/cahier"
+              href={localHref(locale, '/blueprints/cahier')}
               size="lg"
               variant="accent"
               className="focus:ring-offset-primary-900"

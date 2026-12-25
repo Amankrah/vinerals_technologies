@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Food & Agriculture Technology Montreal | Supply Chain, Traceability & Farm Tech',
@@ -37,9 +38,7 @@ export const metadata: Metadata = {
     description: 'Supply chain traceability, farm management, food safety compliance, and sustainable agriculture technology for Canadian food systems.',
     images: ['https://vineralstechnologies.com/og-food-systems.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/industries/food-systems',
-  },
+  alternates: languageAlternates('en', '/industries/food-systems'),
   robots: {
     index: true,
     follow: true,

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Cooperative Model | How Ownership Shapes the Work',
@@ -35,9 +36,7 @@ export const metadata: Metadata = {
       'Worker ownership. One member, one vote. Surpluses stay in the mission.',
     images: ['https://vineralstechnologies.com/og-cooperative.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/about/cooperative',
-  },
+  alternates: languageAlternates('en', '/about/cooperative'),
   robots: {
     index: true,
     follow: true,

@@ -165,21 +165,3 @@ export const ENGAGEMENT_MODELS_FR = ENGAGEMENT_MODELS.map((model, i) => ({
   ...model,
   ...ENGAGEMENT_TEXT[i],
 }));
-
-/** French text for the two platforms shown on the home page. */
-export const PROJECT_TEXT_FR: Record<
-  string,
-  { description: string; imageAlt: string }
-> = {
-  ecodish365: {
-    description:
-      'Une plateforme d’aide à la décision qui évalue les repas selon leur valeur nutritive et leur impact environnemental. Fichier canadien sur les éléments nutritifs, Health Star Rating, Food Compass, HEFI, HENI et ACV ReCiPe 2016 réunis au même endroit.',
-    imageAlt:
-      'Un repas servi à côté d’une tablette qui affiche ses cotes nutritionnelle et environnementale',
-  },
-  proteinprocessio: {
-    description:
-      'Un logiciel de simulation pour ordinateur, fondé sur les lois de la physique, pour le fractionnement à sec des protéines végétales. Prétraitement par radiofréquences, broyage à marteaux et classification pneumatique, validés avec les données expérimentales du CNRC.',
-    imageAlt: 'Pois jaunes et fine farine protéique sur un plan de travail de recherche',
-  },
-};

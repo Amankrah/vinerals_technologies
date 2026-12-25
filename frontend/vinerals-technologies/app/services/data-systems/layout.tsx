@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Data Systems & Analytics Montreal | Dashboards, ETL & Data Infrastructure',
@@ -35,9 +36,7 @@ export const metadata: Metadata = {
     description: 'Modern data infrastructure and analytics for SMEs. Databases, dashboards, ETL pipelines.',
     images: ['https://vineralstechnologies.com/og-data-systems.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/services/data-systems',
-  },
+  alternates: languageAlternates('en', '/services/data-systems'),
   robots: {
     index: true,
     follow: true,

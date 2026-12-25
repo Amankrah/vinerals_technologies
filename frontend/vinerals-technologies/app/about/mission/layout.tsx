@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Mission & Values | Software Made by Hand',
@@ -35,9 +36,7 @@ export const metadata: Metadata = {
       'Senior software development within reach of smaller businesses.',
     images: ['https://vineralstechnologies.com/og-mission.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/about/mission',
-  },
+  alternates: languageAlternates('en', '/about/mission'),
   robots: {
     index: true,
     follow: true,

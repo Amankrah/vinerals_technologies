@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Our Work | Software Made by Hand',
@@ -26,9 +27,7 @@ export const metadata: Metadata = {
     description:
       'Software made by hand. McGill SASEL platforms by Vinerals founder Emmanuel Amankrah Kwofie.',
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/work',
-  },
+  alternates: languageAlternates('en', '/work'),
 };
 
 export default function WorkLayout({

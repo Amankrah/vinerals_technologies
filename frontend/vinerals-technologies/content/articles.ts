@@ -739,7 +739,7 @@ export const articles: Article[] = [
   },
   {
     slug: 'what-you-own-the-code-actually-means',
-    title: 'What "you own the code" actually means',
+    title: 'What “you own the code” actually means',
     description:
       'What software ownership really includes for SMEs: source code, credentials, documentation, contracts, and a clean handover path without hostage fees.',
     excerpt:
@@ -1594,7 +1594,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Success metrics only exist for the full vision.',
-                  body: 'If you cannot measure whether phase one worked, you will not get a honest yes for phase two.',
+                  body: 'If you cannot measure whether phase one worked, you will not get an honest yes for phase two.',
                 },
               ],
             },
@@ -2801,7 +2801,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Data nobody will maintain.',
-                  body: 'Custom systems need someone who cares about master data. Without that, you get a expensive empty database.',
+                  body: 'Custom systems need someone who cares about master data. Without that, you get an expensive empty database.',
                 },
                 {
                   title: 'Politics dressed as requirements.',
@@ -2877,7 +2877,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'We offer a narrower yes when it exists.',
-                  body: 'Sometimes the answer is not “no custom” but “not that custom.” A brief audit, a prototype, a integration fix, a data cleanup sprint.',
+                  body: 'Sometimes the answer is not “no custom” but “not that custom.” A brief audit, a prototype, an integration fix, a data cleanup sprint.',
                 },
                 {
                   title: 'We stay willing to revisit.',
@@ -2972,7 +2972,7 @@ export const articles: Article[] = [
   },
 ];
 
-import { RESOURCES_SLATE } from './resources-slate';
+import { RESOURCES_SLATE, type ArticleCluster } from './resources-slate';
 
 const slatePriority = new Map(
   RESOURCES_SLATE.flatMap((s) => [
@@ -3003,4 +3003,25 @@ export function getArticleBySlug(slug: string): Article | undefined {
 
 export function getFeaturedArticles(): Article[] {
   return getPublishedArticles().filter((a) => a.featured);
+}
+
+const TOPIC_ORDER: readonly ArticleCluster[] = [
+  'Decisions',
+  'Owning your code',
+  'Using AI',
+  'Sector',
+  'Working together',
+];
+
+function topicOf(article: Article): ArticleCluster | undefined {
+  return RESOURCES_SLATE.find(
+    (note) => note.id === article.slateId || note.workingSlug === article.slug
+  )?.cluster;
+}
+
+/** Articles grouped by topic. The name comes from the articles, so it is in their language. */
+export function groupByTopic(list: readonly Article[]) {
+  return TOPIC_ORDER.map((topic) => list.filter((article) => topicOf(article) === topic))
+    .filter((group) => group.length > 0)
+    .map((group) => ({ name: group[0].category, articles: group }));
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Sustainability & Cleantech Software Montreal | ESG, Carbon Tracking & Circular Economy',
@@ -37,9 +38,7 @@ export const metadata: Metadata = {
     description: 'Carbon tracking, ESG reporting, circular economy platforms, and climate action technology for Canadian sustainability organizations.',
     images: ['https://vineralstechnologies.com/og-sustainability.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/industries/sustainability',
-  },
+  alternates: languageAlternates('en', '/industries/sustainability'),
   robots: {
     index: true,
     follow: true,

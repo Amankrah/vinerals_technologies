@@ -44,7 +44,7 @@ const ServiceHero: React.FC<ServiceHeroProps> = ({
   const locale = useLocale();
   const { book, seeWork } = COPY[locale];
   const primary = primaryCTA ?? { label: book, href: localHref(locale, '/contact') };
-  const secondary = secondaryCTA ?? { label: seeWork, href: '/work' };
+  const secondary = secondaryCTA ?? { label: seeWork, href: localHref(locale, '/work') };
 
   return (
     <section className="bg-[var(--cream)] pt-20 md:pt-24">

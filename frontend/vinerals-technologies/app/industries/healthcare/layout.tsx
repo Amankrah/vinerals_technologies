@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Healthcare Software Montreal | Patient Portals, Clinical Workflow & Integrations',
@@ -37,9 +38,7 @@ export const metadata: Metadata = {
     description: 'Healthcare software designed around the privacy rules that apply to you. Patient portals, telehealth platforms, clinical workflow automation.',
     images: ['https://vineralstechnologies.com/og-healthcare.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/industries/healthcare',
-  },
+  alternates: languageAlternates('en', '/industries/healthcare'),
   robots: {
     index: true,
     follow: true,

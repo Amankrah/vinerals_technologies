@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: {
@@ -40,9 +41,7 @@ export const metadata: Metadata = {
       'Funders, government, and consortiums: software partnerships with a Montréal solidarity cooperative.',
     images: ['https://vineralstechnologies.com/og-partners.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/partners',
-  },
+  alternates: languageAlternates('en', '/partners'),
   robots: {
     index: true,
     follow: true,

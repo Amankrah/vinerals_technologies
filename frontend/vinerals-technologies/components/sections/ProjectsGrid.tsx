@@ -5,6 +5,7 @@ import Section from '@/components/ui/Section';
 import PhotoCardGrid from '@/components/ui/PhotoCardGrid';
 import { COPY } from '@/content/copy';
 import { useLocale } from '@/hooks/useLocale';
+import { localHref } from '@/lib/i18n';
 import type { Project } from '@/types/project';
 
 interface ProjectsGridProps {
@@ -16,7 +17,8 @@ interface ProjectsGridProps {
 
 /** Platforms built at McGill's SASEL Lab. Each card opens a brief on this site. */
 const ProjectsGrid = ({ title, description, projects, moreLink }: ProjectsGridProps) => {
-  const { projectStatus } = COPY[useLocale()];
+  const locale = useLocale();
+  const { projectStatus } = COPY[locale];
 
   return (
     <Section background="white" paddingY="lg" id="projects">
@@ -27,7 +29,7 @@ const ProjectsGrid = ({ title, description, projects, moreLink }: ProjectsGridPr
 
       <PhotoCardGrid
         cards={projects.map((project) => ({
-          href: `/work/${project.slug}`,
+          href: localHref(locale, `/work/${project.slug}`),
           title: project.title,
           description: project.description,
           image: project.image,

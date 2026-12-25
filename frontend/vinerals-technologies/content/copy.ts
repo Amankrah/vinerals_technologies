@@ -104,8 +104,6 @@ interface SiteCopy {
     submenu: (name: string) => string;
     open: string;
     close: string;
-    /** After a link that leads to a page in the other language. */
-    otherLanguage: string;
   };
   footer: {
     imageAlt: string;
@@ -179,7 +177,6 @@ const EN: SiteCopy = {
     submenu: (name) => `${name} menu`,
     open: 'Open menu',
     close: 'Close menu',
-    otherLanguage: '(in French)',
   },
   footer: {
     imageAlt: 'A consultation at a wooden table with notebooks, laptop, and coffee',
@@ -270,13 +267,12 @@ const EN: SiteCopy = {
 const FR: SiteCopy = {
   navigation: NAVIGATION_FR,
   book: 'Prendre rendez-vous',
-  seeWork: 'Voir nos travaux (en anglais)',
+  seeWork: 'Voir nos travaux',
   header: {
     primary: 'Menu principal',
     submenu: (name) => `Sous-menu ${name}`,
     open: 'Ouvrir le menu',
     close: 'Fermer le menu',
-    otherLanguage: '(en anglais)',
   },
   footer: {
     imageAlt: 'Une consultation autour d’une table en bois, avec carnets, ordinateur et café',
@@ -316,7 +312,7 @@ const FR: SiteCopy = {
         detail:
           'Un outil interne ou une première version ciblée coûte généralement de 15 000 $ à 50 000 $ CA. Une application d’affaires complète coûte de 50 000 $ à 150 000 $, parfois plus.',
         link: {
-          label: 'Ce que ça coûte, selon la taille du projet (en anglais)',
+          label: 'Ce que ça coûte, selon la taille du projet',
           href: COST_ARTICLE_HREF,
         },
         answer:
@@ -343,7 +339,7 @@ const FR: SiteCopy = {
   },
   industries: {
     title: 'Les secteurs auxquels nous nous adressons',
-    body: 'Chacun a sa réglementation, ses données et ses contraintes. C’est en agroalimentaire que nos fondateurs ont le plus d’expérience. Les pages de ces secteurs sont en anglais.',
+    body: 'Chacun a sa réglementation, ses données et ses contraintes. C’est en agroalimentaire que nos fondateurs ont le plus d’expérience.',
     list: INDUSTRIES_FR,
   },
   projectStatus: { live: 'en service', beta: 'bêta', 'in-development': 'en développement' },
@@ -353,7 +349,7 @@ const FR: SiteCopy = {
       'Quand un acheteur, un inspecteur ou la douane demande d’où vient un lot, il faut trouver la réponse vite. Cahier cartographie vos fournisseurs, vos lots et vos clients, puis les compare aux rappels, aux droits de douane et aux nouvelles règles.',
       'Il est conçu pour les transformateurs alimentaires canadiens et encore en développement. Vous pouvez essayer le prototype.',
     ],
-    see: 'Voir ce que fait Cahier (en anglais)',
+    see: 'Voir ce que fait Cahier',
     join: 'Demander un accès anticipé',
     imageAlt:
       'La vue du matin dans Cahier : montant à risque, jours avant la prochaine échéance, carte des fournisseurs et des clients autour des Grands Lacs, et deux éléments à traiter',
@@ -365,7 +361,7 @@ const FR: SiteCopy = {
   pricing: {
     closing:
       'Nous pouvons travailler à prix fixe, avec un forfait mensuel ou avec un mélange des deux, et nous vous aiderons à trouver la bonne formule.',
-    cost: 'Ce que coûte un logiciel sur mesure, selon la taille du projet (en anglais)',
+    cost: 'Ce que coûte un logiciel sur mesure, selon la taille du projet',
   },
 };
 

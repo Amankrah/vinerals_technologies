@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'AI Integration Services Montreal | Machine Learning for SMEs',
@@ -35,9 +36,7 @@ export const metadata: Metadata = {
     description: 'Practical AI and machine learning integration for businesses. Document processing, chatbots, automation, and predictive analytics.',
     images: ['https://vineralstechnologies.com/og-ai-integration.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/services/ai-integration',
-  },
+  alternates: languageAlternates('en', '/services/ai-integration'),
   robots: {
     index: true,
     follow: true,

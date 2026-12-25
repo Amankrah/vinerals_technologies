@@ -13,12 +13,33 @@ const TRANSLATED: ReadonlySet<string> = new Set([
   '/services/ai-integration',
   '/services/mobile-apps',
   '/services/data-systems',
+  '/industries',
+  '/industries/healthcare',
+  '/industries/food-systems',
+  '/industries/sustainability',
+  '/industries/non-profits',
+  '/work',
+  '/about',
+  '/about/mission',
+  '/about/team',
+  '/about/cooperative',
+  '/partners',
+  '/partners/funders',
+  '/partners/government',
+  '/partners/consortiums',
+  '/resources',
+  '/resources/blog',
+  '/resources/guides',
+  '/blueprints/cahier',
   '/contact',
   '/contact/cahier',
   '/contact/partner',
   '/legal/privacy',
   '/legal/terms',
 ]);
+
+/** One project brief or article. The build fails if a published one has no French text. */
+const TRANSLATED_ENTRY = /^\/(work|resources)\/[a-z0-9-]+$/;
 
 export function localeOf(pathname: string): Locale {
   return pathname === '/fr' || pathname.startsWith('/fr/') ? 'fr' : 'en';
@@ -30,10 +51,10 @@ export function basePath(pathname: string): string {
 }
 
 export function hasFrench(path: string): boolean {
-  return TRANSLATED.has(path);
+  return TRANSLATED.has(path) || TRANSLATED_ENTRY.test(path);
 }
 
-function frenchPath(path: string): string {
+export function frenchPath(path: string): string {
   return path === '/' ? '/fr' : `/fr${path}`;
 }
 

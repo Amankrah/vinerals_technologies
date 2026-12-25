@@ -4,10 +4,12 @@ import Link from 'next/link';
 import Section from '@/components/ui/Section';
 import { COPY } from '@/content/copy';
 import { useLocale } from '@/hooks/useLocale';
+import { localHref } from '@/lib/i18n';
 
 /** Each problem sits beside our answer to it, so the two are read together. */
 const ProblemSolution = () => {
-  const { problem } = COPY[useLocale()];
+  const locale = useLocale();
+  const { problem } = COPY[locale];
 
   return (
     <Section background="white" paddingY="lg">
@@ -32,7 +34,7 @@ const ProblemSolution = () => {
               <p className="max-w-[52ch] leading-relaxed text-[var(--ink-muted)]">{pair.detail}</p>
               {pair.link && (
                 <Link
-                  href={pair.link.href}
+                  href={localHref(locale, pair.link.href)}
                   className="mt-2 inline-block py-1 text-primary-700 underline underline-offset-4 hover:text-secondary-600"
                 >
                   {pair.link.label}

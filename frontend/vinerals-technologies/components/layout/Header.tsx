@@ -8,7 +8,7 @@ import { cn } from '@/lib/utils';
 import Button from '@/components/ui/Button';
 import Logo from '@/components/shared/Logo';
 import LanguageSwitch from '@/components/layout/LanguageSwitch';
-import { basePath, hasFrench, localeOf, localHref } from '@/lib/i18n';
+import { basePath, localeOf, localHref } from '@/lib/i18n';
 import { COPY } from '@/content/copy';
 
 // Matches Tailwind's `xl`. Below this width the full nav does not fit on one line.
@@ -23,10 +23,6 @@ function ariaCurrent(pathname: string, href: string) {
   if (pathname === href) return 'page' as const;
   return isNavActive(pathname, href) ? ('true' as const) : undefined;
 }
-
-const EnglishNote = ({ text }: { text: string }) => (
-  <span className="ml-2 whitespace-nowrap font-body text-[0.95rem] text-[var(--ink-muted)]">{text}</span>
-);
 
 interface NavDropdownProps {
   name: string;
@@ -169,16 +165,12 @@ const Header = () => {
   const locale = localeOf(pathname);
   const { navigation, header, book } = COPY[locale];
   const contact = localHref(locale, '/contact');
-  // Until every page is translated, some links in the French menu lead to English pages.
-  const inOtherLanguage = (href: string) => locale === 'fr' && !hasFrench(href);
   const main = navigation.main.map((item) => ({
     ...item,
     href: localHref(locale, item.href),
-    english: inOtherLanguage(item.href),
     dropdown: item.dropdown?.map((sub) => ({
       ...sub,
       href: localHref(locale, sub.href),
-      english: inOtherLanguage(sub.href),
     })),
   }));
   const overHero = basePath(pathname) === '/' && !scrolled && !mobileMenuOpen;
@@ -366,7 +358,6 @@ const Header = () => {
                   aria-current={ariaCurrent(pathname, item.href)}
                 >
                   {item.name}
-                  {item.english && <EnglishNote text={header.otherLanguage} />}
                 </Link>
               );
 
@@ -390,7 +381,6 @@ const Header = () => {
                         aria-current={ariaCurrent(pathname, subItem.href)}
                       >
                         {subItem.name}
-                        {subItem.english && <EnglishNote text={header.otherLanguage} />}
                       </Link>
                     ))}
                   </div>

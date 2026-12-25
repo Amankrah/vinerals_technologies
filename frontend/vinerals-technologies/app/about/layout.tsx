@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: {
@@ -42,9 +43,7 @@ export const metadata: Metadata = {
       'Custom software made by hand in Montréal. Senior developers for Québec SMEs, and you own the code once it is paid for.',
     images: ['https://vineralstechnologies.com/og-about.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/about',
-  },
+  alternates: languageAlternates('en', '/about'),
   robots: {
     index: true,
     follow: true,

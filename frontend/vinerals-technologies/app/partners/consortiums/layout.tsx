@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'For Consortiums & Networks | Shared Platforms & Delivery Capacity',
@@ -34,9 +35,7 @@ export const metadata: Metadata = {
       'A technical partner for associations and sector networks that need a shared platform.',
     images: ['https://vineralstechnologies.com/og-partners-consortiums.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/partners/consortiums',
-  },
+  alternates: languageAlternates('en', '/partners/consortiums'),
   robots: {
     index: true,
     follow: true,

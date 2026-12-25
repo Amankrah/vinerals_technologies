@@ -8,7 +8,7 @@ import { Linkedin, Mail, ArrowUpRight, MapPin } from 'lucide-react';
 import Logo from '@/components/shared/Logo';
 import Button from '@/components/ui/Button';
 import { SITE_CONFIG, SOCIAL_LINKS } from '@/lib/constants';
-import { basePath, hasFrench, localeOf, localHref, type Locale } from '@/lib/i18n';
+import { basePath, localeOf, localHref, type Locale } from '@/lib/i18n';
 import { COPY } from '@/content/copy';
 
 /** Partner and Cahier pages lead to the contact page that asks the right questions. */
@@ -71,7 +71,7 @@ const Footer = () => {
                 {book}
               </Button>
               <Link
-                href="/work"
+                href={localHref(locale, '/work')}
                 className="inline-block py-3.5 text-lg text-white underline decoration-white/50 underline-offset-4 transition-colors hover:decoration-white"
               >
                 {seeWork}
@@ -211,7 +211,6 @@ const FooterColumn: React.FC<{
               className="text-white/70 hover:text-[var(--cream)] transition-colors text-base inline-block py-1"
             >
               {link.name}
-              {locale === 'fr' && !hasFrench(link.href) && ` ${COPY.fr.header.otherLanguage}`}
             </Link>
           )}
         </li>

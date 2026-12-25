@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Cahier | Supply Chain Intelligence for Food Processors',
@@ -19,9 +20,7 @@ export const metadata: Metadata = {
     'CFIA SFCR traceability',
     'food export market access canada',
   ],
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/blueprints/cahier',
-  },
+  alternates: languageAlternates('en', '/blueprints/cahier'),
   openGraph: {
     title: 'Cahier | Vinerals Technologies',
     description:

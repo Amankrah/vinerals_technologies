@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Mobile App Development Montreal | iOS, Android & PWA Development',
@@ -35,9 +36,7 @@ export const metadata: Metadata = {
     description: 'Cross-platform mobile development for iOS, Android, and Progressive Web Apps. Built for SMEs.',
     images: ['https://vineralstechnologies.com/og-mobile-apps.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/services/mobile-apps',
-  },
+  alternates: languageAlternates('en', '/services/mobile-apps'),
   robots: {
     index: true,
     follow: true,

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Non-Profit & Social Enterprise Technology Montreal | Cooperative & Impact-Driven Software',
@@ -37,9 +38,7 @@ export const metadata: Metadata = {
     description: 'Donor management, volunteer platforms, impact tracking, and cooperative software for Canadian non-profits and social enterprises.',
     images: ['https://vineralstechnologies.com/og-non-profits.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/industries/non-profits',
-  },
+  alternates: languageAlternates('en', '/industries/non-profits'),
   robots: {
     index: true,
     follow: true,

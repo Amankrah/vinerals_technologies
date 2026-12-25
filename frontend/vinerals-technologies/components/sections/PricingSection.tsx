@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Section from '@/components/ui/Section';
 import { COPY } from '@/content/copy';
 import { useLocale } from '@/hooks/useLocale';
+import { localHref } from '@/lib/i18n';
 import { COST_ARTICLE_HREF } from '@/lib/constants';
 
 interface EngagementModel {
@@ -21,7 +22,8 @@ interface PricingSectionProps {
 
 /** Ways to work with us, side by side so they can be compared. */
 const PricingSection = ({ title, description, tiers }: PricingSectionProps) => {
-  const { pricing } = COPY[useLocale()];
+  const locale = useLocale();
+  const { pricing } = COPY[locale];
 
   return (
     <Section background="white" paddingY="lg">
@@ -45,7 +47,7 @@ const PricingSection = ({ title, description, tiers }: PricingSectionProps) => {
       <p className="mt-12 max-w-[62ch] leading-relaxed text-[var(--ink-muted)]">
         {pricing.closing}{' '}
         <Link
-          href={COST_ARTICLE_HREF}
+          href={localHref(locale, COST_ARTICLE_HREF)}
           className="text-primary-700 underline underline-offset-4 hover:text-secondary-600"
         >
           {pricing.cost}

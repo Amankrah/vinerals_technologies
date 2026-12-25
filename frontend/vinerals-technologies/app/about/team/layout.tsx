@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Our Team | Co-Founders You Will Actually Meet',
@@ -36,9 +37,7 @@ export const metadata: Metadata = {
       'Etornam Celestine Tsyawo, Emmanuel Amankrah Kwofie, and Joël Mongeon. Co-founders you will actually meet.',
     images: ['https://vineralstechnologies.com/og-team.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/about/team',
-  },
+  alternates: languageAlternates('en', '/about/team'),
   robots: {
     index: true,
     follow: true,

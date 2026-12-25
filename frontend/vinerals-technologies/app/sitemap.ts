@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 import { getPublishedArticles } from '@/content/articles';
 import { projects } from '@/content/projects';
-import { FRENCH_PATHS } from '@/lib/i18n';
+import { FRENCH_PATHS, frenchPath } from '@/lib/i18n';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://vineralstechnologies.com';
@@ -213,5 +213,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: path === '/fr' ? 1.0 : 0.7,
   }));
 
-  return [...staticPages, ...frenchPages, ...blogPages, ...projectPages];
+  const frenchEntries: MetadataRoute.Sitemap = [...blogPages, ...projectPages].map((page) => ({
+    ...page,
+    url: `${baseUrl}${frenchPath(page.url.slice(baseUrl.length))}`,
+  }));
+
+  return [...staticPages, ...frenchPages, ...blogPages, ...projectPages, ...frenchEntries];
 }

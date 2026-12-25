@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Custom Software Development Montreal | Web Apps & Business Software',
@@ -35,9 +36,7 @@ export const metadata: Metadata = {
     description: 'Custom web applications and business software for SMEs. Full-stack development, and you own the code once it is paid for.',
     images: ['https://vineralstechnologies.com/og-custom-software.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/services/custom-software',
-  },
+  alternates: languageAlternates('en', '/services/custom-software'),
   robots: {
     index: true,
     follow: true,

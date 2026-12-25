@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'For Government | Delivery for Digital & SME Mandates',
@@ -34,9 +35,7 @@ export const metadata: Metadata = {
       'Delivery partner for digital-economy and SME mandates. Québec solidarity cooperative.',
     images: ['https://vineralstechnologies.com/og-partners-government.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/partners/government',
-  },
+  alternates: languageAlternates('en', '/partners/government'),
   robots: {
     index: true,
     follow: true,

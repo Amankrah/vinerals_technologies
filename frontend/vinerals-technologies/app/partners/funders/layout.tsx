@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'For Funders & Foundations | Patient Capital for Software Made by Hand',
@@ -34,9 +35,7 @@ export const metadata: Metadata = {
       'Patient capital for software made by hand. Solidarity cooperative governance, transparent reporting.',
     images: ['https://vineralstechnologies.com/og-partners-funders.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/partners/funders',
-  },
+  alternates: languageAlternates('en', '/partners/funders'),
   robots: {
     index: true,
     follow: true,

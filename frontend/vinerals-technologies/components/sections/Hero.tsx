@@ -58,7 +58,7 @@ const Hero = () => {
               {book}
             </Button>
             <Button
-              href="/work"
+              href={localHref(locale, '/work')}
               size="lg"
               variant="secondary"
               className="border-white/75 bg-primary-950/35 text-white hover:border-white hover:bg-white hover:text-primary-900 focus:ring-offset-primary-950"

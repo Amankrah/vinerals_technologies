@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: {
@@ -42,9 +43,7 @@ export const metadata: Metadata = {
       'Sector software made by hand for healthcare, food systems, sustainability, and social impact.',
     images: ['https://vineralstechnologies.com/og-industries.jpg'],
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/industries',
-  },
+  alternates: languageAlternates('en', '/industries'),
   robots: {
     index: true,
     follow: true,

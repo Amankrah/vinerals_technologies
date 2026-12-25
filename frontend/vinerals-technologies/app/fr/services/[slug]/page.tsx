@@ -15,7 +15,6 @@ interface PageProps {
   params: Promise<{ slug: string }>;
 }
 
-export const dynamicParams = false;
 
 export function generateStaticParams() {
   return Object.keys(SERVICE_PAGES_FR).map((slug) => ({ slug }));
