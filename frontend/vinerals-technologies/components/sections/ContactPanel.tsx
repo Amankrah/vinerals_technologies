@@ -2,15 +2,58 @@
 
 import { useState } from 'react';
 import { SITE_CONFIG } from '@/lib/constants';
+import { useLocale } from '@/hooks/useLocale';
+import type { Locale } from '@/lib/i18n';
 import { buildMailto, buildMessage, type ContactTopic } from '@/content/contact-topics';
 
 type CopyState = 'idle' | 'message' | 'address' | 'failed';
 
-const STATUS: Record<CopyState, string> = {
-  idle: 'Nothing reaches us until you send the email yourself.',
-  message: 'Message copied. Paste it into an email to the address below, then send it.',
-  address: 'Address copied.',
-  failed: 'Your browser blocked the copy. Write to the address below in your own words.',
+interface PanelText {
+  status: Record<CopyState, string>;
+  booking: string;
+  open: string;
+  copy: string;
+  webmail: string;
+  email: string;
+  copyAddress: string;
+  phone: string;
+}
+
+const TEXT: Record<Locale, PanelText> = {
+  en: {
+    status: {
+      idle: 'Nothing reaches us until you send the email yourself.',
+      message: 'Message copied. Paste it into an email to the address below, then send it.',
+      address: 'Address copied.',
+      failed: 'Your browser blocked the copy. Write to the address below in your own words.',
+    },
+    booking:
+      'Booking happens by email. Send us a few lines, and we reply within 24 hours to agree a time to talk.',
+    open: 'Open in my email',
+    copy: 'Copy the message',
+    webmail:
+      'No mail app, or you use Gmail or Outlook in a browser? Copy the message and paste it there.',
+    email: 'Email',
+    copyAddress: 'Copy the address',
+    phone: 'Phone',
+  },
+  fr: {
+    status: {
+      idle: 'Rien ne nous parvient tant que vous n’avez pas envoyé le courriel vous-même.',
+      message: 'Message copié. Collez-le dans un courriel à l’adresse ci-dessous, puis envoyez-le.',
+      address: 'Adresse copiée.',
+      failed: 'Votre navigateur a bloqué la copie. Écrivez à l’adresse ci-dessous, dans vos mots.',
+    },
+    booking:
+      'Les rendez-vous se prennent par courriel. Envoyez-nous quelques lignes, et nous répondons dans les 24 heures pour fixer un moment.',
+    open: 'Ouvrir dans mon courriel',
+    copy: 'Copier le message',
+    webmail:
+      'Pas d’application de courriel, ou vous utilisez Gmail ou Outlook dans un navigateur? Copiez le message et collez-le là.',
+    email: 'Courriel',
+    copyAddress: 'Copier l’adresse',
+    phone: 'Téléphone',
+  },
 };
 
 const linkClassName =
@@ -22,11 +65,12 @@ const linkClassName =
  * cover people whose browser opens no mail app.
  */
 export default function ContactPanel({ topic }: { topic: ContactTopic }) {
+  const text = TEXT[useLocale()];
   const [copyState, setCopyState] = useState<CopyState>('idle');
 
-  const copy = async (text: string, copied: 'message' | 'address') => {
+  const copy = async (content: string, copied: 'message' | 'address') => {
     try {
-      await navigator.clipboard.writeText(text);
+      await navigator.clipboard.writeText(content);
       setCopyState(copied);
     } catch {
       setCopyState('failed');
@@ -48,14 +92,13 @@ export default function ContactPanel({ topic }: { topic: ContactTopic }) {
             <span className="text-secondary-600" aria-hidden>
               ·
             </span>
-            <span>{prompt.replace(/:$/, '')}</span>
+            <span>{prompt.replace(/\s*:$/, '')}</span>
           </li>
         ))}
       </ul>
 
       <p className="mb-6 leading-relaxed text-[var(--ink)]">
-        Booking happens by email. Send us a few lines, and we reply within 24 hours to agree a time
-        to talk.
+        {text.booking}
       </p>
 
       <div className="flex flex-col gap-3 sm:flex-row">
@@ -63,27 +106,27 @@ export default function ContactPanel({ topic }: { topic: ContactTopic }) {
           href={buildMailto(SITE_CONFIG.email, topic)}
           className="inline-flex items-center justify-center border border-primary-800 bg-primary-700 px-6 py-3 font-mono text-[0.8rem] uppercase tracking-[0.18em] text-[var(--cream)] transition-colors hover:bg-primary-800"
         >
-          Open in my email
+          {text.open}
         </a>
         <button
           type="button"
           onClick={() => copy(buildMessage(topic), 'message')}
           className="inline-flex items-center justify-center border border-primary-700 px-6 py-3 font-mono text-[0.8rem] uppercase tracking-[0.18em] text-primary-700 transition-colors hover:bg-primary-700 hover:text-[var(--cream)]"
         >
-          Copy the message
+          {text.copy}
         </button>
       </div>
 
       <p className="mt-4 text-sm leading-relaxed text-[var(--ink-muted)]">
-        No mail app, or you use Gmail or Outlook in a browser? Copy the message and paste it there.
+        {text.webmail}
       </p>
       <p role="status" className="mt-2 min-h-[1.5rem] text-sm text-[var(--ink)]">
-        {STATUS[copyState]}
+        {text.status[copyState]}
       </p>
 
       <dl className="mt-6 space-y-4 border-t border-gray-400/40 pt-6 leading-relaxed text-[var(--ink-muted)]">
         <div>
-          <dt className="text-sm">Email</dt>
+          <dt className="text-sm">{text.email}</dt>
           <dd className="flex flex-wrap items-center gap-x-5 gap-y-1">
             <a href={`mailto:${SITE_CONFIG.email}`} className={linkClassName}>
               {mailbox}@<wbr />
@@ -94,12 +137,12 @@ export default function ContactPanel({ topic }: { topic: ContactTopic }) {
               onClick={() => copy(SITE_CONFIG.email, 'address')}
               className={`py-1 text-sm ${linkClassName}`}
             >
-              Copy the address
+              {text.copyAddress}
             </button>
           </dd>
         </div>
         <div>
-          <dt className="text-sm">Phone</dt>
+          <dt className="text-sm">{text.phone}</dt>
           <dd>
             <a
               href={`tel:${SITE_CONFIG.phone.replace(/[^\d+]/g, '')}`}

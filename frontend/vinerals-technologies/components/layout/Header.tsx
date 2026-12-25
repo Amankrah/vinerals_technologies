@@ -7,13 +7,14 @@ import { Menu, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import Button from '@/components/ui/Button';
 import Logo from '@/components/shared/Logo';
-import { NAVIGATION } from '@/lib/constants';
+import LanguageSwitch from '@/components/layout/LanguageSwitch';
+import { basePath, hasFrench, localeOf, localHref } from '@/lib/i18n';
+import { COPY } from '@/content/copy';
 
 // Matches Tailwind's `xl`. Below this width the full nav does not fit on one line.
 const DESKTOP_QUERY = '(min-width: 1280px)';
 
 function isNavActive(pathname: string, href: string) {
-  if (href === '/') return pathname === '/';
   return pathname === href || pathname.startsWith(`${href}/`);
 }
 
@@ -23,8 +24,15 @@ function ariaCurrent(pathname: string, href: string) {
   return isNavActive(pathname, href) ? ('true' as const) : undefined;
 }
 
+const EnglishNote = ({ text }: { text: string }) => (
+  <span className="ml-2 font-mono text-[0.72rem] normal-case tracking-normal text-[var(--ink-muted)]">
+    {text}
+  </span>
+);
+
 interface NavDropdownProps {
   name: string;
+  label: string;
   href: string;
   items: readonly { name: string; href: string }[];
   pathname: string;
@@ -40,6 +48,7 @@ interface NavDropdownProps {
  */
 const NavDropdown = ({
   name,
+  label,
   href,
   items,
   pathname,
@@ -51,7 +60,7 @@ const NavDropdown = ({
   const openedByHover = useRef(false);
   const wrapperRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
-  const panelId = `nav-${name.toLowerCase()}`;
+  const panelId = `nav${href.replace(/\//g, '-')}`;
 
   useEffect(() => {
     if (!open) return;
@@ -96,7 +105,7 @@ const NavDropdown = ({
         type="button"
         aria-expanded={open}
         aria-controls={panelId}
-        aria-label={`${name} menu`}
+        aria-label={label}
         onClick={() => {
           // Hover already opened it, so the first click keeps it open.
           const keepOpen = open && openedByHover.current;
@@ -168,7 +177,22 @@ const Header = () => {
   const [openList, setOpenList] = useState<string | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
-  const overHero = pathname === '/' && !scrolled && !mobileMenuOpen;
+  const locale = localeOf(pathname);
+  const { navigation, header, book } = COPY[locale];
+  const contact = localHref(locale, '/contact');
+  // Until every page is translated, some links in the French menu lead to English pages.
+  const inOtherLanguage = (href: string) => locale === 'fr' && !hasFrench(href);
+  const main = navigation.main.map((item) => ({
+    ...item,
+    href: localHref(locale, item.href),
+    english: inOtherLanguage(item.href),
+    dropdown: item.dropdown?.map((sub) => ({
+      ...sub,
+      href: localHref(locale, sub.href),
+      english: inOtherLanguage(sub.href),
+    })),
+  }));
+  const overHero = basePath(pathname) === '/' && !scrolled && !mobileMenuOpen;
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 10);
@@ -247,7 +271,10 @@ const Header = () => {
           )}
         >
           <span>Montréal · Québec</span>
-          <span lang="fr">Une coopérative de solidarité</span>
+          <span className="flex items-center gap-6">
+            <span lang="fr">Une coopérative de solidarité</span>
+            <LanguageSwitch className="py-1" />
+          </span>
         </div>
       </div>
 
@@ -256,21 +283,22 @@ const Header = () => {
           'container relative mx-auto pt-5 md:pt-6',
           mobileMenuOpen ? 'flex min-h-0 flex-1 flex-col' : 'pb-5 md:pb-6'
         )}
-        aria-label="Primary"
+        aria-label={header.primary}
       >
-        <div className="flex shrink-0 items-center justify-between gap-6">
+        <div className="flex shrink-0 items-center justify-between gap-2 sm:gap-6">
           <Logo size="md" variant={overHero ? 'light' : 'default'} className="shrink-0" />
 
           {/* Desktop nav */}
           <div className="hidden items-center gap-5 xl:flex 2xl:gap-8">
-            {NAVIGATION.main.map((item) => {
+            {main.map((item) => {
               const className = linkClassName(isNavActive(pathname, item.href));
 
-              if ('dropdown' in item) {
+              if (item.dropdown) {
                 return (
                   <NavDropdown
                     key={item.name}
                     name={item.name}
+                    label={header.submenu(item.name)}
                     href={item.href}
                     items={item.dropdown}
                     pathname={pathname}
@@ -302,7 +330,7 @@ const Header = () => {
           {/* The wrapper hides it: Button sets its own display class. */}
           <div className="hidden shrink-0 xl:block">
             <Button
-              href="/contact"
+              href={contact}
               size="sm"
               variant="secondary"
               className={cn(
@@ -311,25 +339,34 @@ const Header = () => {
                   'border-white/75 bg-primary-950/35 text-white hover:border-white hover:bg-white hover:text-primary-900'
               )}
             >
-              Book a consultation
+              {book}
             </Button>
           </div>
 
-          <button
-            ref={menuButtonRef}
-            type="button"
-            className={cn(
-              '-mr-2.5 p-2.5 transition-colors xl:hidden',
-              overHero
-                ? 'text-white hover:text-secondary-200'
-                : 'text-[var(--ink)] hover:text-primary-700'
-            )}
-            onClick={() => setMobileMenuOpen((open) => !open)}
-            aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
-            aria-expanded={mobileMenuOpen}
-          >
-            {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </button>
+          <div className="flex items-center sm:gap-1 xl:hidden">
+            <LanguageSwitch
+              short
+              className={cn(
+                'px-1.5 py-2.5 font-mono text-[0.8rem] tracking-[0.12em]',
+                overHero ? 'text-white' : 'text-[var(--ink)]'
+              )}
+            />
+            <button
+              ref={menuButtonRef}
+              type="button"
+              className={cn(
+                '-mr-2.5 p-2.5 transition-colors',
+                overHero
+                  ? 'text-white hover:text-secondary-200'
+                  : 'text-[var(--ink)] hover:text-primary-700'
+              )}
+              onClick={() => setMobileMenuOpen((open) => !open)}
+              aria-label={mobileMenuOpen ? header.close : header.open}
+              aria-expanded={mobileMenuOpen}
+            >
+              {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+            </button>
+          </div>
         </div>
 
         {!mobileMenuOpen && (
@@ -344,7 +381,7 @@ const Header = () => {
 
         {mobileMenuOpen && (
           <div className="-mx-5 mt-4 min-h-0 flex-1 space-y-1 overflow-y-auto overscroll-contain border-t border-gray-400/40 px-5 pb-10 pt-4 md:-mx-10 md:px-10 xl:hidden">
-            {NAVIGATION.main.map((item, idx) => {
+            {main.map((item, idx) => {
               const link = (
                 <Link
                   href={item.href}
@@ -359,10 +396,11 @@ const Header = () => {
                     {String(idx + 1).padStart(2, '0')}
                   </span>
                   <span>{item.name}</span>
+                  {item.english && <EnglishNote text={header.otherLanguage} />}
                 </Link>
               );
 
-              if (!('dropdown' in item)) return <div key={item.name}>{link}</div>;
+              if (!item.dropdown) return <div key={item.name}>{link}</div>;
 
               return (
                 <div key={item.name}>
@@ -382,6 +420,7 @@ const Header = () => {
                         aria-current={ariaCurrent(pathname, subItem.href)}
                       >
                         {subItem.name}
+                        {subItem.english && <EnglishNote text={header.otherLanguage} />}
                       </Link>
                     ))}
                   </div>
@@ -390,13 +429,13 @@ const Header = () => {
             })}
             <div className="pt-6">
               <Button
-                href="/contact"
+                href={contact}
                 size="md"
                 variant="primary"
                 className="w-full"
                 onClick={closeMobileMenu}
               >
-                Book a consultation
+                {book}
               </Button>
             </div>
           </div>

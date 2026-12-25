@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import ServiceHero from '@/components/sections/ServiceHero';
@@ -12,9 +13,7 @@ import { Smartphone } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Mobile App Development Montreal | iOS & Android',
   description: 'Cross-platform mobile applications for iOS and Android. React Native, Progressive Web Apps, and native development. Montreal-based mobile app developers.',
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/services/mobile-apps',
-  },
+  alternates: languageAlternates('en', '/services/mobile-apps'),
 };
 
 const serviceSchema = createServiceSchema({

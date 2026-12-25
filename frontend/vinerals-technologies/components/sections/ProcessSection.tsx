@@ -4,6 +4,8 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import Section from '@/components/ui/Section';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
+import { useLocale } from '@/hooks/useLocale';
+import { COPY } from '@/content/copy';
 
 interface ProcessStep {
   readonly number: number;
@@ -24,10 +26,12 @@ interface ProcessSectionProps {
  * how-it's-made spread.
  */
 const ProcessSection: React.FC<ProcessSectionProps> = ({
-  title = 'How we work',
-  description = 'A transparent, collaborative process. Built like an editorial calendar, not a Gantt chart.',
+  title,
+  description,
   steps,
 }) => {
+  const { process } = COPY[useLocale()];
+
   return (
     <Section background="gray" paddingY="lg">
       <motion.div
@@ -38,8 +42,8 @@ const ProcessSection: React.FC<ProcessSectionProps> = ({
       >
         <motion.div variants={fadeInUp} className="max-w-3xl mb-16">
           <span lang="fr" className="eyebrow mb-6 block">Le procédé</span>
-          <h2 className="section-headline mb-6">{title}</h2>
-          <p className="lead-text">{description}</p>
+          <h2 className="section-headline mb-6">{title ?? process.title}</h2>
+          <p className="lead-text">{description ?? process.body}</p>
         </motion.div>
 
         <motion.div

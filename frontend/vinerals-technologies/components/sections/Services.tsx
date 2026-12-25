@@ -8,7 +8,9 @@ import { ArrowUpRight } from 'lucide-react';
 import Section from '@/components/ui/Section';
 import Button from '@/components/ui/Button';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
-import { SERVICES } from '@/lib/constants';
+import { useLocale } from '@/hooks/useLocale';
+import { localHref } from '@/lib/i18n';
+import { COPY } from '@/content/copy';
 
 /**
  * Services — four photographic trades under one workshop. Image leads;
@@ -16,6 +18,9 @@ import { SERVICES } from '@/lib/constants';
  * industries dossier rhythm further down the page.
  */
 const Services = () => {
+  const locale = useLocale();
+  const { services } = COPY[locale];
+
   return (
     <Section background="gray" paddingY="lg" id="services">
       <motion.div
@@ -28,18 +33,14 @@ const Services = () => {
           <motion.div variants={fadeInUp} className="md:col-span-7">
             <span className="eyebrow mb-6 block"><span>II · <span lang="fr">Le métier</span></span></span>
             <h2 className="section-headline max-w-[18ch]">
-              Four trades,
-              <br />
-              <em>one workshop.</em>
+              {services.title}
             </h2>
           </motion.div>
           <motion.p
             variants={fadeInUp}
             className="lead-text max-w-[42ch] md:col-span-5 md:ml-auto md:pl-12"
           >
-            One set of hands, four disciplines. Your database, AI model,
-            mobile app, and dashboards come off the same bench, instead of
-            arriving stitched together from four different vendors.
+            {services.body}
           </motion.p>
         </div>
 
@@ -47,14 +48,14 @@ const Services = () => {
           variants={staggerContainer}
           className="mb-10 grid grid-cols-1 border border-gray-400/45 md:mb-14 md:grid-cols-2"
         >
-          {SERVICES.map((service, index) => {
+          {services.list.map((service, index) => {
             const isRight = index % 2 === 1;
             const isBottom = index >= 2;
 
             return (
               <motion.div key={service.id} variants={fadeInUp}>
                 <Link
-                  href={`/services/${service.slug}`}
+                  href={localHref(locale, `/services/${service.slug}`)}
                   className={`group relative flex h-full flex-col bg-[var(--paper)] transition-colors duration-500 hover:bg-[var(--cream)] ${
                     !isRight ? 'border-gray-400/45 md:border-r' : ''
                   } ${
@@ -93,7 +94,7 @@ const Services = () => {
                     </p>
 
                     <div className="mt-auto inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700">
-                      <span className="squiggle">Read the dossier</span>
+                      <span className="squiggle">{services.read}</span>
                       <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
                     </div>
                   </div>
@@ -108,16 +109,15 @@ const Services = () => {
           className="flex flex-wrap items-center justify-between gap-6 border-t border-gray-400/40 pt-10"
         >
           <p className="max-w-[40ch] font-display text-xl italic text-[var(--ink-muted)]">
-            All four disciplines in one cooperative, so the seams between them
-            disappear.
+            {services.closing}
           </p>
           <Button
-            href="/services"
+            href={localHref(locale, '/services')}
             variant="primary"
             size="lg"
             icon={<ArrowUpRight className="h-5 w-5" />}
           >
-            See all four services
+            {services.all}
           </Button>
         </motion.div>
       </motion.div>

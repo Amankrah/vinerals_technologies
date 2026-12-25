@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import ServiceHero from '@/components/sections/ServiceHero';
@@ -12,9 +13,7 @@ import { Database } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Data Systems & Analytics | Business Intelligence',
   description: 'Databases, ETL pipelines, and dashboards that turn scattered records into numbers your team can trust. Built for SMEs.',
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/services/data-systems',
-  },
+  alternates: languageAlternates('en', '/services/data-systems'),
 };
 
 const serviceSchema = createServiceSchema({

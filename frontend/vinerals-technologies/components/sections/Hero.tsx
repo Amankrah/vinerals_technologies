@@ -6,6 +6,9 @@ import { motion } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
 import Button from '@/components/ui/Button';
 import { heroVariants, heroItemVariants } from '@/hooks/useScrollAnimation';
+import { useLocale } from '@/hooks/useLocale';
+import { localHref } from '@/lib/i18n';
+import { COPY } from '@/content/copy';
 
 /**
  * Hero — full-bleed visual plane. Workshop photograph carries the
@@ -14,13 +17,16 @@ import { heroVariants, heroItemVariants } from '@/hooks/useScrollAnimation';
  * metadata strip — the image does the communicating.
  */
 const Hero = () => {
+  const locale = useLocale();
+  const { hero, book, seeWork } = COPY[locale];
+
   return (
     <section className="relative min-h-[100svh] overflow-hidden bg-primary-950">
       {/* Full-bleed craft photograph — no transform on the Image tree so it can win LCP */}
       <div className="absolute inset-0">
         <Image
           src="/hero-workshop.jpg"
-          alt="Hands and a laptop on a wooden workbench, software built by hand"
+          alt={hero.imageAlt}
           fill
           priority
           fetchPriority="high"
@@ -86,21 +92,20 @@ const Hero = () => {
             variants={heroItemVariants}
             className="mb-5 font-display text-[clamp(2.5rem,7.2vw,5.5rem)] font-medium leading-[0.94] tracking-[-0.025em] text-white [text-shadow:0_2px_24px_rgba(10,20,16,0.55)] md:mb-6"
           >
-            Software,
+            {hero.title[0]}
             <br />
             <em className="font-medium not-italic text-secondary-100 md:italic [text-shadow:0_2px_20px_rgba(10,20,16,0.5)]">
-              made by hand,
+              {hero.title[1]}
             </em>
             <br />
-            for SMEs.
+            {hero.title[2]}
           </motion.h1>
 
           <motion.p
             variants={heroItemVariants}
             className="mb-8 max-w-[36ch] font-body text-lg font-medium leading-relaxed text-white [text-shadow:0_1px_16px_rgba(10,20,16,0.7)] md:mb-10 md:text-[1.35rem] md:leading-snug"
           >
-            Custom software and AI, shaped around how your business actually runs.
-            Senior work, at terms you can plan around.
+            {hero.body}
           </motion.p>
 
           <motion.div
@@ -108,20 +113,20 @@ const Hero = () => {
             className="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-4"
           >
             <Button
-              href="/contact"
+              href={localHref(locale, '/contact')}
               size="lg"
               variant="accent"
               icon={<ArrowUpRight className="h-5 w-5" />}
             >
-              Book a consultation
+              {book}
             </Button>
             <Button
-              href="/work"
+              href={localHref(locale, '/work')}
               size="lg"
               variant="secondary"
               className="border-white/75 bg-primary-950/35 text-white backdrop-blur-sm hover:border-white hover:bg-white hover:text-primary-900 focus:ring-offset-primary-950"
             >
-              See our work
+              {seeWork}
             </Button>
           </motion.div>
         </motion.div>

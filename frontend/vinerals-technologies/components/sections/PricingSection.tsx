@@ -5,6 +5,9 @@ import { motion } from 'framer-motion';
 import Section from '@/components/ui/Section';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 import { COST_ARTICLE_HREF } from '@/lib/constants';
+import { useLocale } from '@/hooks/useLocale';
+import { localHref } from '@/lib/i18n';
+import { COPY } from '@/content/copy';
 
 interface EngagementModel {
   readonly name: string;
@@ -24,6 +27,9 @@ interface PricingSectionProps {
  * an oversized numeral, italic name, and mono eligibility line.
  */
 const PricingSection = ({ title, description, tiers }: PricingSectionProps) => {
+  const locale = useLocale();
+  const { pricing } = COPY[locale];
+
   return (
     <Section background="white" paddingY="lg">
       <motion.div
@@ -70,15 +76,14 @@ const PricingSection = ({ title, description, tiers }: PricingSectionProps) => {
 
         <motion.div variants={fadeInUp} className="mt-12 pt-8 border-t border-gray-400/40">
           <p className="font-display italic text-lg md:text-xl text-[var(--ink-muted)] max-w-[58ch]">
-            We&apos;ll help you find the right fit. Fixed-price commissions,
-            monthly retainers, and hybrid engagements all on the table.
+            {pricing.closing}
           </p>
           <p className="mt-4">
             <Link
-              href={COST_ARTICLE_HREF}
+              href={localHref(locale, COST_ARTICLE_HREF)}
               className="text-primary-700 underline underline-offset-4 hover:text-secondary-600"
             >
-              What custom software costs, by size of project
+              {pricing.cost}
             </Link>
           </p>
         </motion.div>

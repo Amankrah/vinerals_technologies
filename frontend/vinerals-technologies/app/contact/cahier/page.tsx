@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 import ContactView from '@/components/sections/ContactView';
 import { CAHIER } from '@/content/contact-topics';
 
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: ['/og-image.jpg'],
   },
-  alternates: { canonical: 'https://vineralstechnologies.com/contact/cahier' },
+  alternates: languageAlternates('en', '/contact/cahier'),
 };
 
 export default function CahierContactPage() {

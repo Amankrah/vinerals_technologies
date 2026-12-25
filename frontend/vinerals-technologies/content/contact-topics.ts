@@ -12,8 +12,10 @@ export interface ContactTopic {
   /** What the next step is and what it costs, said before they write. */
   nextStep: string;
   subject: string;
+  greeting: string;
   opening: string;
   prompts: readonly string[];
+  closing: string;
   faqs: readonly {
     question: string;
     answer: string;
@@ -28,6 +30,7 @@ export const GENERAL: ContactTopic = {
   nextStep:
     'Rough answers are fine, and you can skip any of these. The first conversation has no fee and no obligation.',
   subject: 'Consultation — Vinerals Technologies',
+  greeting: 'Hello,',
   opening: "I'd like to book a consultation about a potential project.",
   prompts: [
     'Name and company:',
@@ -35,6 +38,7 @@ export const GENERAL: ContactTopic = {
     'Timeline or constraints:',
     'Budget range, if you have one:',
   ],
+  closing: 'Best regards',
   faqs: [
     {
       question: 'What happens after I get in touch?',
@@ -66,6 +70,7 @@ export const CAHIER: ContactTopic = {
   nextStep:
     'It will be one annual subscription, sized to your company and the modules you use, plus a one-time onboarding fee to connect your data. The first conversation has no fee, and you can ask about price there.',
   subject: 'Cahier early access — Vinerals Technologies',
+  greeting: 'Hello,',
   opening: "I'd like to talk about early access to Cahier.",
   prompts: [
     'Name and company:',
@@ -74,6 +79,7 @@ export const CAHIER: ContactTopic = {
     'What you keep records in today (ERP, spreadsheets):',
     'What you would want Cahier to help with first:',
   ],
+  closing: 'Best regards',
   faqs: [
     {
       question: 'What happens after I get in touch?',
@@ -105,6 +111,7 @@ export const PARTNER: ContactTopic = {
   heading: 'Start a partnership conversation.',
   nextStep: 'A few lines about your mandate are enough to begin.',
   subject: 'Partnership — Vinerals Technologies',
+  greeting: 'Hello,',
   opening: "I'd like to talk about working together.",
   prompts: [
     'Name and organisation:',
@@ -112,6 +119,7 @@ export const PARTNER: ContactTopic = {
     'What you would want to fund, refer, or build together:',
     'Constraints or reporting requirements:',
   ],
+  closing: 'Best regards',
   faqs: [
     {
       question: 'What happens after I get in touch?',
@@ -131,9 +139,12 @@ export const PARTNER: ContactTopic = {
 };
 
 export function buildMessage(topic: ContactTopic): string {
-  return ['Hello,', topic.opening, ...topic.prompts.map((p) => `${p}\n`), 'Best regards'].join(
-    '\n\n'
-  );
+  return [
+    topic.greeting,
+    topic.opening,
+    ...topic.prompts.map((p) => `${p}\n`),
+    topic.closing,
+  ].join('\n\n');
 }
 
 export function buildMailto(email: string, topic: ContactTopic): string {

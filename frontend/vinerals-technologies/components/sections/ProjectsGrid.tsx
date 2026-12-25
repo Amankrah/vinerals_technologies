@@ -9,6 +9,9 @@ import type { ReactNode } from 'react';
 import Section from '@/components/ui/Section';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 import type { Project } from '@/types/project';
+import { useLocale } from '@/hooks/useLocale';
+import { localHref } from '@/lib/i18n';
+import { COPY } from '@/content/copy';
 
 interface ProjectsGridProps {
   title?: ReactNode;
@@ -29,6 +32,9 @@ const ProjectsGrid: React.FC<ProjectsGridProps> = ({
   projects,
   moreLink,
 }) => {
+  const locale = useLocale();
+  const copy = COPY[locale].projects;
+
   return (
     <Section background="white" paddingY="lg" id="projects">
       <motion.div
@@ -55,7 +61,7 @@ const ProjectsGrid: React.FC<ProjectsGridProps> = ({
             return (
               <motion.div key={project.slug} variants={fadeInUp}>
                 <Link
-                  href={`/work/${project.slug}`}
+                  href={localHref(locale, `/work/${project.slug}`)}
                   className={`group relative flex h-full flex-col bg-[var(--paper)] transition-colors duration-500 hover:bg-[var(--cream-deep)] ${
                     !isRight ? 'border-gray-400/45 md:border-r' : ''
                   } ${
@@ -86,7 +92,7 @@ const ProjectsGrid: React.FC<ProjectsGridProps> = ({
                       </span>
                       {project.status && (
                         <span className="border border-white/35 bg-primary-950/40 px-2.5 py-1 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-white backdrop-blur-sm">
-                          {project.status}
+                          {copy.status[project.status]}
                         </span>
                       )}
                     </div>
@@ -108,7 +114,7 @@ const ProjectsGrid: React.FC<ProjectsGridProps> = ({
                       </p>
                     )}
                     <div className="mt-auto inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700">
-                      <span className="squiggle">Read the brief</span>
+                      <span className="squiggle">{copy.read}</span>
                       <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
                     </div>
                   </div>

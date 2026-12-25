@@ -6,6 +6,9 @@ import { motion, useInView } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
 import Button from '@/components/ui/Button';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
+import { useLocale } from '@/hooks/useLocale';
+import { localHref } from '@/lib/i18n';
+import { COPY } from '@/content/copy';
 
 /**
  * Homepage promo for Cahier (supply chain intelligence for food processors).
@@ -13,6 +16,8 @@ import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
  * Background Image mounts only when near viewport so it cannot steal LCP from the hero.
  */
 const BlueprintPromo = () => {
+  const locale = useLocale();
+  const { cahier } = COPY[locale];
   const sectionRef = useRef<HTMLElement>(null);
   const nearViewport = useInView(sectionRef, { once: true, margin: '200px 0px' });
 
@@ -27,7 +32,7 @@ const BlueprintPromo = () => {
         <div className="absolute inset-0">
           <Image
             src="/work-supply-chain.jpg"
-            alt="Wooden packing table with a shipping ledger and laptop in a food warehouse loading bay"
+            alt={cahier.imageAlt}
             fill
             loading="lazy"
             sizes="100vw"
@@ -55,7 +60,7 @@ const BlueprintPromo = () => {
         >
           <motion.div variants={fadeInUp} className="mb-5">
             <span className="font-mono text-[0.7rem] uppercase tracking-[0.24em] text-secondary-200">
-              Cahier · Supply chain intelligence · In development
+              {cahier.kicker}
             </span>
           </motion.div>
 
@@ -64,10 +69,10 @@ const BlueprintPromo = () => {
             variants={fadeInUp}
             className="mb-6 font-display text-[clamp(2.1rem,5vw,3.75rem)] font-medium leading-[0.98] tracking-[-0.02em] text-white"
           >
-            When a buyer, inspector,
+            {cahier.title[0]}
             <br />
             <em className="font-medium not-italic text-secondary-100 md:italic">
-              or border asks where a batch came from.
+              {cahier.title[1]}
             </em>
           </motion.h2>
 
@@ -75,10 +80,7 @@ const BlueprintPromo = () => {
             variants={fadeInUp}
             className="mb-8 max-w-[44ch] font-body text-lg leading-relaxed text-white/90 md:text-[1.2rem]"
           >
-            Meet <span className="font-display italic text-white">Cahier</span>. It maps
-            your suppliers, lots, and customers, then checks them against recalls, tariffs, and
-            new rules. Built for Canadian food processors. Still in development, with a
-            prototype you can try.
+            {cahier.body}
           </motion.p>
 
           <motion.div
@@ -86,20 +88,20 @@ const BlueprintPromo = () => {
             className="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-4"
           >
             <Button
-              href="/blueprints/cahier"
+              href={localHref(locale, '/blueprints/cahier')}
               size="lg"
               variant="accent"
               icon={<ArrowUpRight className="h-5 w-5" />}
             >
-              Meet Cahier
+              {cahier.meet}
             </Button>
             <Button
-              href="/contact/cahier"
+              href={localHref(locale, '/contact/cahier')}
               size="lg"
               variant="secondary"
               className="border-white/75 bg-primary-950/35 text-white backdrop-blur-sm hover:border-white hover:bg-white hover:text-primary-900 focus:ring-offset-primary-950"
             >
-              Join early access
+              {cahier.join}
             </Button>
           </motion.div>
         </motion.div>

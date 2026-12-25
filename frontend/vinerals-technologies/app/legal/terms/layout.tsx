@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Terms of Service | Website and Engagement Terms',
@@ -23,9 +24,7 @@ export const metadata: Metadata = {
     title: 'Terms of Service | Vinerals Technologies',
     description: 'Website and professional engagement terms.',
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/legal/terms',
-  },
+  alternates: languageAlternates('en', '/legal/terms'),
   robots: {
     index: true,
     follow: true,

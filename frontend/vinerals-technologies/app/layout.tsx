@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Spectral, DM_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import DocumentLanguage from "@/components/ui/DocumentLanguage";
 import MotionPreference from "@/components/ui/MotionPreference";
 import "./globals.css";
 
@@ -106,9 +107,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${cormorant.variable} ${spectral.variable} ${dmMono.variable}`}>
       <body className="antialiased">
-        <a href="#main" className="skip-link">
-          Skip to content
-        </a>
+        <DocumentLanguage />
         <MotionPreference>{children}</MotionPreference>
         <Analytics />
       </body>

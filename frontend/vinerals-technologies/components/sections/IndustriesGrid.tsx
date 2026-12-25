@@ -7,7 +7,9 @@ import Link from 'next/link';
 import type { ReactNode } from 'react';
 import Section from '@/components/ui/Section';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
-import { INDUSTRIES } from '@/lib/constants';
+import { useLocale } from '@/hooks/useLocale';
+import { localHref } from '@/lib/i18n';
+import { COPY } from '@/content/copy';
 
 interface IndustriesGridProps {
   eyebrow?: string;
@@ -21,13 +23,12 @@ interface IndustriesGridProps {
  */
 const IndustriesGrid = ({
   eyebrow = 'III · Les secteurs',
-  title = (
-    <>
-      Sectors we <em>build for.</em>
-    </>
-  ),
-  description = "Four sectors we build for, each with its own regulations, data shapes, and constraints.",
+  title,
+  description,
 }: IndustriesGridProps) => {
+  const locale = useLocale();
+  const { industries } = COPY[locale];
+
   return (
     <Section background="white" paddingY="lg" id="industries-grid">
       <motion.div
@@ -45,13 +46,13 @@ const IndustriesGrid = ({
             variants={fadeInUp}
             className="section-headline max-w-[20ch] md:col-span-7"
           >
-            {title}
+            {title ?? industries.title}
           </motion.h2>
           <motion.p
             variants={fadeInUp}
             className="lead-text max-w-[42ch] md:col-span-5 md:ml-auto"
           >
-            {description}
+            {description ?? industries.body}
           </motion.p>
         </div>
 
@@ -59,14 +60,14 @@ const IndustriesGrid = ({
           variants={staggerContainer}
           className="grid grid-cols-1 border border-gray-400/45 md:grid-cols-2"
         >
-          {INDUSTRIES.map((industry, index) => {
+          {industries.list.map((industry, index) => {
             const isRight = index % 2 === 1;
             const isBottom = index >= 2;
 
             return (
               <motion.div key={industry.id} variants={fadeInUp}>
                 <Link
-                  href={`/industries/${industry.slug}`}
+                  href={localHref(locale, `/industries/${industry.slug}`)}
                   className={`group relative flex h-full flex-col bg-[var(--paper)] transition-colors duration-500 hover:bg-[var(--cream-deep)] ${
                     !isRight ? 'border-gray-400/45 md:border-r' : ''
                   } ${
@@ -106,7 +107,7 @@ const IndustriesGrid = ({
                     )}
 
                     <div className="mt-auto inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700">
-                      <span className="squiggle">Open the file</span>
+                      <span className="squiggle">{industries.read}</span>
                       <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
                     </div>
                   </div>

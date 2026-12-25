@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 import ContactView from '@/components/sections/ContactView';
 import { PARTNER } from '@/content/contact-topics';
 
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: ['/og-image.jpg'],
   },
-  alternates: { canonical: 'https://vineralstechnologies.com/contact/partner' },
+  alternates: languageAlternates('en', '/contact/partner'),
 };
 
 export default function PartnerContactPage() {

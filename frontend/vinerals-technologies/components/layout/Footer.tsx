@@ -7,7 +7,9 @@ import { usePathname } from 'next/navigation';
 import { Linkedin, Mail, ArrowUpRight, MapPin } from 'lucide-react';
 import Logo from '@/components/shared/Logo';
 import Button from '@/components/ui/Button';
-import { NAVIGATION, SITE_CONFIG, SOCIAL_LINKS } from '@/lib/constants';
+import { SITE_CONFIG, SOCIAL_LINKS } from '@/lib/constants';
+import { basePath, hasFrench, localeOf, localHref, type Locale } from '@/lib/i18n';
+import { COPY } from '@/content/copy';
 
 /**
  * Footer — closing colophon. Photographic invitation block, then an
@@ -15,16 +17,19 @@ import { NAVIGATION, SITE_CONFIG, SOCIAL_LINKS } from '@/lib/constants';
  * imprint line at the foot.
  */
 /** Partner and Cahier pages lead to the contact page that asks the right questions. */
-function contactHref(pathname: string) {
-  if (pathname.startsWith('/partners')) return '/contact/partner';
-  if (pathname.startsWith('/blueprints/cahier')) return '/contact/cahier';
+function contactHref(path: string) {
+  if (path.startsWith('/partners')) return '/contact/partner';
+  if (path.startsWith('/blueprints/cahier')) return '/contact/cahier';
   return '/contact';
 }
 
 const Footer = () => {
   const pathname = usePathname();
+  const locale = localeOf(pathname);
+  const path = basePath(pathname);
+  const { navigation, footer, book, seeWork } = COPY[locale];
   // The invitation leads to the contact page, so it has nothing to offer there.
-  const showInvitation = !pathname.startsWith('/contact');
+  const showInvitation = !path.startsWith('/contact');
   const currentYear = new Date().getFullYear();
 
   return (
@@ -36,7 +41,7 @@ const Footer = () => {
       <section className="relative overflow-hidden bg-primary-950 text-[var(--cream)]">
         <Image
           src="/footer-cta.jpg"
-          alt="A quiet consultation at a wooden table with notebooks, laptop, and coffee"
+          alt={footer.imageAlt}
           fill
           sizes="100vw"
           className="object-cover object-[center_40%]"
@@ -55,7 +60,7 @@ const Footer = () => {
           <div className="max-w-4xl">
             <div className="mb-8 flex items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.28em] text-white/85">
               <span aria-hidden className="h-px w-7 bg-secondary-300" />
-              Fin · Begin again
+              {footer.kicker}
             </div>
 
             <h2 lang="fr" className="mb-4 font-display text-5xl leading-[0.95] tracking-tight text-white [text-shadow:0_2px_24px_rgba(10,20,16,0.45)] md:text-7xl lg:text-[5.5rem]">
@@ -63,30 +68,30 @@ const Footer = () => {
               <br />
               était fait <em className="text-secondary-200">à la main?</em>
             </h2>
-            <p className="mb-10 font-display text-xl italic text-white/80 md:text-2xl">
-              What if your software were made by hand?
-            </p>
+            {footer.gloss && (
+              <p className="mb-10 font-display text-xl italic text-white/80 md:text-2xl">
+                {footer.gloss}
+              </p>
+            )}
 
             <p className="lead-text mb-12 max-w-xl text-white/90 [text-shadow:0_1px_14px_rgba(10,20,16,0.5)]">
-              Then it would fit the work you actually do, instead of bending
-              you around someone else&apos;s product. Book a consultation.
-              No fee for the first conversation. Honest counsel, no obligation.
+              {footer.body}
             </p>
 
             <div className="flex flex-col items-start gap-5 sm:flex-row">
               <Button
-                href={contactHref(pathname)}
+                href={localHref(locale, contactHref(path))}
                 size="lg"
                 variant="accent"
                 icon={<ArrowUpRight className="h-5 w-5" />}
               >
-                Book a consultation
+                {book}
               </Button>
               <Link
-                href="/work"
+                href={localHref(locale, '/work')}
                 className="inline-flex items-center gap-2 py-4 font-mono text-[0.72rem] uppercase tracking-[0.22em] text-white/90 transition-colors hover:text-white"
               >
-                <span>See our work</span>
+                <span>{seeWork}</span>
                 <ArrowUpRight className="h-4 w-4" />
               </Link>
             </div>
@@ -116,15 +121,15 @@ const Footer = () => {
               <Logo variant="light" size="lg" />
               <ul className="mt-5 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-white/60 space-y-2 leading-relaxed">
                 <li lang="fr" className="text-white/80">Coopérative de solidarité</li>
-                <li>Worker- &amp; community-owned</li>
-                <li>Founded {SITE_CONFIG.foundingYear} · Montréal</li>
-                <li>Available across Canada</li>
+                <li>{footer.ownership}</li>
+                <li>{footer.founded}</li>
+                <li>{footer.reach}</li>
               </ul>
             </div>
             <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-white/60 space-y-1 md:text-right">
               <div className="inline-flex items-center gap-2">
                 <MapPin className="w-3.5 h-3.5 text-secondary-400" />
-                {SITE_CONFIG.location}
+                {footer.location}
               </div>
               <div>
                 <a
@@ -149,23 +154,27 @@ const Footer = () => {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-12 pt-12 pb-16">
             <FooterColumn
               eyebrow="01 · Métier"
-              title="Services"
-              links={NAVIGATION.footer.services}
+              title={footer.columns.services}
+              links={navigation.footer.services}
+              locale={locale}
             />
             <FooterColumn
               eyebrow="02 · Maison"
-              title="The Cooperative"
-              links={NAVIGATION.footer.company}
+              title={footer.columns.company}
+              links={navigation.footer.company}
+              locale={locale}
             />
             <FooterColumn
               eyebrow="03 · Notes"
-              title="Resources"
-              links={NAVIGATION.footer.resources}
+              title={footer.columns.resources}
+              links={navigation.footer.resources}
+              locale={locale}
             />
             <FooterColumn
               eyebrow="04 · Correspondance"
-              title="Connect"
-              links={NAVIGATION.footer.connect}
+              title={footer.columns.connect}
+              links={navigation.footer.connect}
+              locale={locale}
             />
           </div>
 
@@ -174,23 +183,23 @@ const Footer = () => {
             <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-white/60 leading-relaxed">
               © {currentYear} {SITE_CONFIG.name} ·{' '}
               <span lang="fr" className="text-white/90">Coopérative de solidarité</span>{' '}
-              · Set in Cormorant, Spectral &amp; DM Mono · Made in Tio&apos;tia:ke / Montréal
+              · {footer.colophon}
             </div>
 
             <div className="flex items-center gap-3">
               <SocialLink href={SOCIAL_LINKS.linkedin} label="LinkedIn">
                 <Linkedin className="w-4 h-4" />
               </SocialLink>
-              <SocialLink href={`mailto:${SITE_CONFIG.email}`} label="Email" external={false}>
+              <SocialLink href={`mailto:${SITE_CONFIG.email}`} label={footer.email} external={false}>
                 <Mail className="w-4 h-4" />
               </SocialLink>
             </div>
 
-            <div className="flex items-center gap-6 font-mono text-[0.7rem] uppercase tracking-[0.22em]">
-              {NAVIGATION.footer.legal.map((link) => (
+            <div className="flex flex-wrap items-center gap-x-6 font-mono sm:flex-nowrap text-[0.7rem] uppercase tracking-[0.22em]">
+              {navigation.footer.legal.map((link) => (
                 <Link
                   key={link.href}
-                  href={link.href}
+                  href={localHref(locale, link.href)}
                   className="inline-block whitespace-nowrap py-1.5 text-white/60 hover:text-[var(--cream)] transition-colors"
                 >
                   {link.name}
@@ -210,7 +219,8 @@ const FooterColumn: React.FC<{
   eyebrow: string;
   title: string;
   links: readonly LinkItem[];
-}> = ({ eyebrow, title, links }) => (
+  locale: Locale;
+}> = ({ eyebrow, title, links, locale }) => (
   <div>
     <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-400 mb-3">
       {eyebrow}
@@ -233,10 +243,11 @@ const FooterColumn: React.FC<{
             </a>
           ) : (
             <Link
-              href={link.href}
+              href={localHref(locale, link.href)}
               className="text-white/70 hover:text-[var(--cream)] transition-colors text-[0.95rem] font-display inline-block py-1"
             >
               {link.name}
+              {locale === 'fr' && !hasFrench(link.href) && ` ${COPY.fr.header.otherLanguage}`}
             </Link>
           )}
         </li>

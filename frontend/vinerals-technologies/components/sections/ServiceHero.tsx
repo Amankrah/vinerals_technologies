@@ -6,6 +6,9 @@ import { motion } from 'framer-motion';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import Button from '@/components/ui/Button';
 import { heroVariants, heroItemVariants } from '@/hooks/useScrollAnimation';
+import { useLocale } from '@/hooks/useLocale';
+import { localHref } from '@/lib/i18n';
+import { COPY } from '@/content/copy';
 
 interface ServiceHeroProps {
   badge: string;
@@ -31,9 +34,14 @@ const ServiceHero: React.FC<ServiceHeroProps> = ({
   icon,
   image,
   imageAlt,
-  primaryCTA = { label: 'Book a consultation', href: '/contact' },
-  secondaryCTA = { label: 'See our work', href: '/work' },
+  primaryCTA: primary,
+  secondaryCTA: secondary,
 }) => {
+  const locale = useLocale();
+  const { book, seeWork } = COPY[locale];
+  const primaryCTA = primary ?? { label: book, href: localHref(locale, '/contact') };
+  const secondaryCTA = secondary ?? { label: seeWork, href: localHref(locale, '/work') };
+
   const renderTitle = () => {
     if (!highlightedWord) return <span>{title}</span>;
     const parts = title.split(highlightedWord);

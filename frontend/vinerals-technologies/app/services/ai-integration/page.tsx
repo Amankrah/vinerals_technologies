@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import ServiceHero from '@/components/sections/ServiceHero';
@@ -12,9 +13,7 @@ import { Brain, AlertCircle } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'AI Integration for Small Business | Practical AI Solutions',
   description: 'Implement AI in your business without the hype. Automation, analytics, LLM integration, and machine learning pointed at real jobs, with measurable ROI.',
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/services/ai-integration',
-  },
+  alternates: languageAlternates('en', '/services/ai-integration'),
 };
 
 export default function AIIntegrationPage() {

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import ServiceHero from '@/components/sections/ServiceHero';
@@ -33,9 +34,7 @@ export const metadata: Metadata = {
     url: 'https://vineralstechnologies.com/services',
     type: 'website',
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/services',
-  },
+  alternates: languageAlternates('en', '/services'),
 };
 
 const SERVICE_FAQS = [

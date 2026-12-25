@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import ServiceHero from '@/components/sections/ServiceHero';
@@ -12,9 +13,7 @@ import { Code2 } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Custom Software Development Montreal',
   description: 'Bespoke web applications and business software made by hand for your exact needs. Full-stack development, full code ownership. Montréal-based, serving Canada.',
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/services/custom-software',
-  },
+  alternates: languageAlternates('en', '/services/custom-software'),
 };
 
 export default function CustomSoftwarePage() {

@@ -6,7 +6,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Section from '@/components/ui/Section';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
-import { SERVICES } from '@/lib/constants';
+import { useLocale } from '@/hooks/useLocale';
+import { localHref } from '@/lib/i18n';
+import { COPY } from '@/content/copy';
 
 /**
  * ServicesGrid: photographic catalogue for /services.
@@ -14,6 +16,9 @@ import { SERVICES } from '@/lib/constants';
  * between two different visual languages.
  */
 const ServicesGrid = () => {
+  const locale = useLocale();
+  const { services, servicesGrid } = COPY[locale];
+
   return (
     <Section background="white" paddingY="lg" id="services-grid">
       <motion.div
@@ -26,17 +31,14 @@ const ServicesGrid = () => {
           <motion.div variants={fadeInUp} className="md:col-span-7">
             <span lang="fr" className="eyebrow mb-6 block">Le catalogue</span>
             <h2 className="section-headline max-w-[16ch]">
-              Four practices,
-              <br />
-              <em>one shop.</em>
+              {servicesGrid.title}
             </h2>
           </motion.div>
           <motion.p
             variants={fadeInUp}
             className="lead-text max-w-[40ch] md:col-span-5 md:ml-auto"
           >
-            Pick the practice that matches the job. The same senior team builds
-            each one, and you keep ownership of what we ship.
+            {servicesGrid.body}
           </motion.p>
         </div>
 
@@ -44,14 +46,14 @@ const ServicesGrid = () => {
           variants={staggerContainer}
           className="grid grid-cols-1 border border-gray-400/45 md:grid-cols-2"
         >
-          {SERVICES.map((service, index) => {
+          {services.list.map((service, index) => {
             const isRight = index % 2 === 1;
             const isBottom = index >= 2;
 
             return (
               <motion.div key={service.id} variants={fadeInUp}>
                 <Link
-                  href={`/services/${service.slug}`}
+                  href={localHref(locale, `/services/${service.slug}`)}
                   className={`group relative flex h-full flex-col bg-[var(--paper)] transition-colors duration-500 hover:bg-[var(--cream-deep)] ${
                     !isRight ? 'border-gray-400/45 md:border-r' : ''
                   } ${
@@ -89,7 +91,7 @@ const ServicesGrid = () => {
                     </p>
 
                     <div className="mt-auto inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700">
-                      <span className="squiggle">See this practice</span>
+                      <span className="squiggle">{servicesGrid.read}</span>
                       <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
                     </div>
                   </div>

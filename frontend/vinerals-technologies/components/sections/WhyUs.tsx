@@ -5,7 +5,8 @@ import { Building2, Handshake, Landmark, MessageCircle, Shield, Zap } from 'luci
 import Section from '@/components/ui/Section';
 import { FeatureCard } from '@/components/ui/Card';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
-import { WHY_US_FEATURES } from '@/lib/constants';
+import { useLocale } from '@/hooks/useLocale';
+import { COPY } from '@/content/copy';
 
 const iconMap = {
   Building:   Building2,
@@ -21,7 +22,8 @@ const iconMap = {
  * right. Each principle is a numbered manuscript note, no card.
  */
 const WhyUs = () => {
-  const features = WHY_US_FEATURES.map((feature) => {
+  const { whyUs } = COPY[useLocale()];
+  const features = whyUs.list.map((feature) => {
     const IconComponent = iconMap[feature.icon as keyof typeof iconMap] || Building2;
     return {
       icon: <IconComponent />,
@@ -43,14 +45,10 @@ const WhyUs = () => {
         <motion.div variants={fadeInUp} className="md:col-span-4 md:sticky md:top-32 md:self-start">
           <span className="eyebrow mb-4 md:mb-6 block">IV · Pourquoi</span>
           <h2 className="section-headline mb-4 md:mb-6">
-            Built differently,
-            <br />
-            <em>on purpose.</em>
+            {whyUs.title}
           </h2>
           <p className="lead-text max-w-[36ch]">
-            Craft, ownership, and honest counsel. How the cooperative shows up
-            in the work itself, including on the days nobody is reading the About
-            page.
+            {whyUs.body}
           </p>
         </motion.div>
 

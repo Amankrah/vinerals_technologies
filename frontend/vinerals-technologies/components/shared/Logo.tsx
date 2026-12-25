@@ -1,4 +1,8 @@
+'use client';
+
 import Link from 'next/link';
+import { useLocale } from '@/hooks/useLocale';
+import { localHref } from '@/lib/i18n';
 import { cn } from '@/lib/utils';
 import MonogramGrainJoin from '@/components/shared/logo-concepts/MonogramGrainJoin';
 import type { ConceptSize } from '@/components/shared/logo-concepts/types';
@@ -20,11 +24,14 @@ const sizeClasses: Record<NonNullable<LogoProps['size']>, string> = {
  * Software made by hand: two rails locking at a carved notch.
  */
 export default function Logo({ className, variant = 'default', size = 'md' }: LogoProps) {
+  const locale = useLocale();
   const isLight = variant === 'light';
+  // On the narrowest phones the header has no room for the second word.
+  const secondWord = size === 'md' && 'max-[359px]:hidden';
 
   return (
     <Link
-      href="/"
+      href={localHref(locale, '/')}
       className={cn(
         'inline-flex items-center gap-2.5 font-display leading-none transition-opacity hover:opacity-80',
         sizeClasses[size],
@@ -45,6 +52,7 @@ export default function Logo({ className, variant = 'default', size = 'md' }: Lo
           aria-hidden
           className={cn(
             'translate-y-[-0.2em] font-display text-[0.65em] italic',
+            secondWord,
             isLight ? 'text-secondary-200' : 'text-secondary-500'
           )}
         >
@@ -53,6 +61,7 @@ export default function Logo({ className, variant = 'default', size = 'md' }: Lo
         <span
           className={cn(
             'translate-y-[-0.15em] font-mono text-[0.42em] uppercase tracking-[0.28em]',
+            secondWord,
             isLight ? 'text-white/85' : 'text-[var(--ink-muted)]'
           )}
         >

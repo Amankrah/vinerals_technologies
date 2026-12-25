@@ -40,6 +40,15 @@ export default function NotFound() {
                 </li>
               ))}
             </ul>
+            <p lang="fr" className="mt-8 border-t border-gray-400/40 pt-6 text-[var(--ink-muted)]">
+              Page introuvable.{' '}
+              <Link
+                href="/fr"
+                className="inline-block py-1 text-primary-700 underline underline-offset-4 hover:text-secondary-600"
+              >
+                Aller à l’accueil en français
+              </Link>
+            </p>
           </div>
         </Section>
       </main>

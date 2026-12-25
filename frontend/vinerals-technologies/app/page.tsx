@@ -1,3 +1,5 @@
+import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Hero from '@/components/sections/Hero';
@@ -9,6 +11,8 @@ import BlueprintPromo from '@/components/sections/BlueprintPromo';
 import WhyUs from '@/components/sections/WhyUs';
 import StructuredData, { organizationSchema, localBusinessSchema } from '@/components/shared/StructuredData';
 import { getFeaturedProjects } from '@/content/projects';
+
+export const metadata: Metadata = { alternates: languageAlternates('en', '/') };
 
 // An even number keeps the two-column grid square.
 const homeProjects = getFeaturedProjects().slice(0, 2);

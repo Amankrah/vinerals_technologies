@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy | How We Handle Personal Information',
@@ -24,9 +25,7 @@ export const metadata: Metadata = {
     title: 'Privacy Policy | Vinerals Technologies',
     description: 'Personal information practices under PIPEDA and Québec Law 25.',
   },
-  alternates: {
-    canonical: 'https://vineralstechnologies.com/legal/privacy',
-  },
+  alternates: languageAlternates('en', '/legal/privacy'),
   robots: {
     index: true,
     follow: true,
