@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'For Government | Delivery for Digital & SME Mandates | Vinerals',
+  title: 'For Government | Delivery for Digital & SME Mandates',
   description:
     'Government technology partner: Vinerals Technologies delivers software for Québec and Canadian digital-economy and SME programmes. Social procurement fit, clear milestones, reporting you can stand behind.',
   keywords: [

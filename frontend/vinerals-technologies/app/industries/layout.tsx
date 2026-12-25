@@ -1,7 +1,12 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Industry Expertise | Software Made by Hand for Your Sector',
+  title: {
+    default: 'Industry Expertise | Software Made by Hand for Your Sector',
+    // Without a template here, the root '%s | Vinerals Technologies' stops at this layout
+    // and sub-pages render with no brand.
+    template: '%s | Vinerals Technologies',
+  },
   description:
     'Custom software made by hand for healthcare, food & agriculture, sustainability, and non-profits. Sector fluency, compliance built in, serving Montréal, Québec, and Canada.',
   keywords: [

@@ -1,7 +1,12 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Partners | Funders, Government & Consortiums',
+  title: {
+    default: 'Partners | Funders, Government & Consortiums',
+    // Without a template here, the root '%s | Vinerals Technologies' stops at this layout
+    // and sub-pages render with no brand.
+    template: '%s | Vinerals Technologies',
+  },
   description:
     'Partner with Vinerals Technologies, a Montréal solidarity cooperative. Pages for funders, government agencies, and industry consortiums across Québec and Canada.',
   keywords: [

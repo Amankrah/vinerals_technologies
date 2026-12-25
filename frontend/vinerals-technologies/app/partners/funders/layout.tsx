@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'For Funders & Foundations | Patient Capital for Craft Software | Vinerals',
+  title: 'For Funders & Foundations | Patient Capital for Craft Software',
   description:
     'Patient capital and foundation partnerships with Vinerals Technologies, a Montréal solidarity cooperative. Back hand-made software for growing businesses with social return and financial discipline.',
   keywords: [

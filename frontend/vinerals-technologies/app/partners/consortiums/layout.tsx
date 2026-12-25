@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'For Consortiums & Networks | Shared Platforms & Delivery Capacity | Vinerals',
+  title: 'For Consortiums & Networks | Shared Platforms & Delivery Capacity',
   description:
     'Technical partner for associations and sector networks. Shared platforms, member programmes, and sector initiatives. Systems no single member could fund alone, built by a Montréal solidarity cooperative.',
   keywords: [

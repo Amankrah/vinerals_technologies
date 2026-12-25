@@ -1,7 +1,12 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'About Vinerals Technologies | Software Made by Hand in Montréal',
+  title: {
+    default: 'About Vinerals Technologies | Software Made by Hand in Montréal',
+    // Without a template here, the root '%s | Vinerals Technologies' stops at this layout
+    // and sub-pages render with no brand.
+    template: '%s | Vinerals Technologies',
+  },
   description:
     'A Montréal solidarity cooperative. Custom software and AI made by hand: senior engineering, owned code, and terms Québec SMEs can plan around. Craft first. Not a discount agency.',
   keywords: [
