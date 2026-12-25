@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Spectral, DM_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import GoogleAnalytics from "@/components/analytics/GoogleAnalytics";
 import "./globals.css";
 
@@ -107,6 +108,7 @@ export default function RootLayout({
       <body className="antialiased">
         <GoogleAnalytics />
         {children}
+        <Analytics />
       </body>
     </html>
   );
