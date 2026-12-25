@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
-import WorkHero from '@/components/sections/WorkHero';
+import ServiceHero from '@/components/sections/ServiceHero';
 import ProjectsGrid from '@/components/sections/ProjectsGrid';
 import CapabilitiesSection from '@/components/sections/CapabilitiesSection';
 import ProcessSection from '@/components/sections/ProcessSection';
@@ -23,13 +23,9 @@ export default function WorkPage() {
     <>
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
-        <WorkHero
-          badge="Portfolio & Collaborations"
-          title="Work that already ships."
-          highlightedWord="ships."
-          description="Vinerals is young. Our founder is not. These platforms were built by hand at McGill’s SASEL Lab by Emmanuel Amankrah Kwofie, with academic and industry partners across Canada, Europe, and Africa. They are earlier research work, not Vinerals client projects."
-          image="/sector-food.jpg"
-          imageAlt="Hands holding freshly harvested greens at a farm packing table"
+        <ServiceHero
+          title="Seven research platforms, built at McGill"
+          description="Our CTO, Emmanuel Amankrah Kwofie, built these at McGill’s SASEL Lab, with academic and industry partners across Canada, Europe, and Africa. They are earlier research work, not Vinerals client projects."
           primaryCTA={{ label: 'Book a consultation', href: '/contact' }}
           secondaryCTA={{ label: 'See the platforms', href: '#projects' }}
         />
@@ -43,10 +39,7 @@ export default function WorkPage() {
             className="grid items-start gap-x-10 gap-y-8 md:grid-cols-12"
           >
             <motion.div variants={fadeInUp} className="md:col-span-5">
-              <span className="eyebrow mb-6 block">Where this work started</span>
-              <h2 className="section-headline max-w-[16ch]">
-                Built at <em>McGill.</em>
-              </h2>
+              <h2 className="section-headline max-w-[16ch]">Where these platforms come from</h2>
             </motion.div>
             <motion.div variants={fadeInUp} className="md:col-span-6 md:col-start-7">
               <p className="mb-5 max-w-[48ch] leading-relaxed text-[var(--ink-muted)]">
@@ -72,16 +65,14 @@ export default function WorkPage() {
               </p>
               <p className="mb-8 max-w-[48ch] leading-relaxed text-[var(--ink-muted)]">
                 The work sits inside partnerships with universities, research institutes, government
-                ministries, and industry across Canada, Europe, and Africa. That depth, and the habit
-                of shipping under real constraints, is what Vinerals brings to SME and mission-driven
-                projects.
+                ministries, and industry across Canada, Europe, and Africa.
               </p>
-              <div className="flex flex-wrap gap-x-8 gap-y-3 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-[var(--ink-soft)]">
+              <div className="flex flex-wrap gap-x-8 gap-y-3 text-[0.95rem] text-[var(--ink-soft)]">
                 <a
                   href="https://www.sasellab.com/technologies"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-primary-700 transition-colors hover:text-secondary-600"
+                  className="inline-flex items-center gap-2 text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 transition-colors hover:text-secondary-600"
                 >
                   SASEL technologies
                   <ArrowUpRight className="h-3.5 w-3.5" />
@@ -90,7 +81,7 @@ export default function WorkPage() {
                   href="https://www.eakwofie.com/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-primary-700 transition-colors hover:text-secondary-600"
+                  className="inline-flex items-center gap-2 text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 transition-colors hover:text-secondary-600"
                 >
                   Founder portfolio
                   <ArrowUpRight className="h-3.5 w-3.5" />
@@ -101,14 +92,7 @@ export default function WorkPage() {
         </Section>
 
         <ProjectsGrid
-          eyebrow="McGill · SASEL · Partners"
-          title={
-            <>
-              Seven platforms.
-              <br />
-              <em>Real deployments.</em>
-            </>
-          }
+          title="The platforms"
           description="Each card opens a short brief here, with a link to the full technology page at SASEL Lab."
           projects={shippedProjects}
         />
@@ -122,14 +106,9 @@ export default function WorkPage() {
               variants={staggerContainer}
             >
               <motion.div variants={fadeInUp} className="mb-12 max-w-3xl">
-                <span className="eyebrow mb-6 block">In development · Ateliers en cours</span>
-                <h2 className="section-headline mb-6">
-                  On the bench
-                  <br />
-                  <em>right now.</em>
-                </h2>
+                <h2 className="section-headline mb-6">What we are building now</h2>
                 <p className="lead-text">
-                  What Vinerals is building now. Not finished yet. You can{' '}
+                  Cahier is our first product, and it is not finished yet. You can{' '}
                   <a
                     href={CAHIER_PROTOTYPE_URL}
                     target="_blank"
@@ -169,7 +148,7 @@ export default function WorkPage() {
                   return (
                     <motion.div key={project.slug} variants={fadeInUp}>
                       <CardWrapper>
-                        <div className="mb-4 flex flex-wrap items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-[var(--ink-soft)]">
+                        <div className="mb-4 flex flex-wrap items-center gap-3 text-[0.95rem] text-[var(--ink-soft)]">
                           <span className="border border-gray-400/60 px-2.5 py-1 text-secondary-600">
                             In development
                           </span>
@@ -183,13 +162,12 @@ export default function WorkPage() {
                           {project.description}
                         </p>
                         {project.tags && project.tags.length > 0 && (
-                          <p className="mb-6 font-mono text-[0.7rem] uppercase tracking-[0.16em] text-[var(--ink-faint)]">
-                            {project.tags.join(' · ')}
+                          <p className="mb-6 text-[0.95rem] text-[var(--ink-faint)]">
+                            {project.tags.join(', ')}
                           </p>
                         )}
-                        <div className="mt-auto inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700">
-                          <span className="squiggle">Read the blueprint</span>
-                          <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
+                        <div className="mt-auto inline-flex items-center gap-2 text-[0.95rem] text-primary-700">
+                          <span className="underline decoration-[var(--ink-hairline)] underline-offset-4">Read the blueprint</span>
                         </div>
                       </CardWrapper>
                     </motion.div>
@@ -203,7 +181,7 @@ export default function WorkPage() {
         <CapabilitiesSection capabilities={CAPABILITIES} />
         <ProcessSection
           title="How we work"
-          description="Four steps from first conversation to handover. You stay in the loop without drowning in status updates."
+          description="Four steps from first conversation to handover. You see a working demo every two weeks."
           steps={PROCESS_STEPS}
         />
         <CTA />

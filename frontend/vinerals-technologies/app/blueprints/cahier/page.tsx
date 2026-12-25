@@ -18,22 +18,22 @@ import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 const modules = [
   {
     name: 'Traceability map',
-    title: 'See your whole chain, lot by lot.',
+    title: 'See your whole chain, lot by lot',
     body: 'Every supplier, lot, site, carrier, and customer on one map, built from your ERP and supplier documents. When a recall hits, you find the affected lots and customers and export the FSMA 204 or SFCR records.',
   },
   {
     name: 'Market access',
-    title: 'Know where you can sell and source.',
+    title: 'Know where you can sell and source',
     body: 'For each product: which markets are open, which need one change first, and what each route costs. For each input: qualified suppliers by country, with their CUSMA, CPTPP, CETA, or MFN rate.',
   },
   {
     name: 'Risk management',
-    title: 'Act before the risk reaches you.',
+    title: 'Act before the risk reaches you',
     body: 'An exposure score by supplier, route, input, and market, and what drives it. Test a tariff on your own volumes, and follow a playbook when a threshold is crossed.',
   },
   {
     name: 'Compliance watch',
-    title: 'Get only the rules that apply to you.',
+    title: 'Get only the rules that apply to you',
     body: 'Federal, provincial, US, and export-market changes, matched to your products and routes. Each one says what it touches, by when, and what to do.',
   },
 ];
@@ -103,7 +103,7 @@ const faqs = [
   {
     question: 'Who is Cahier for?',
     answer:
-      'Canadian food processors who buy or sell across provinces or borders. Mostly that means mid-sized companies, roughly 100 to 500 employees, and smaller ones that export. They are large enough to carry real compliance exposure, and usually too small to staff a trade-compliance office.',
+      'Canadian food processors who buy or sell across provinces or borders. Mostly that means mid-sized companies, roughly 100 to 500 employees, and smaller ones that export. They are large enough to carry compliance exposure, and usually too small to staff a trade-compliance office.',
   },
   {
     question: 'Can I use Cahier today?',
@@ -128,7 +128,7 @@ const faqs = [
   {
     question: 'Do we own the software, as with your custom projects?',
     answer:
-      'No. Cahier is a subscription, so we run and maintain the software. In our custom projects, you own the code. Before you connect anything, ask us how your data will be stored, used, and shared.',
+      'No. Cahier is a subscription, so we run and maintain the software. In our custom projects, you own the code once it is paid for. Before you connect anything, ask us how your data will be stored, used, and shared.',
   },
   {
     question: 'Rules keep getting delayed. Is this still urgent?',
@@ -148,12 +148,11 @@ export default function CahierBlueprintPage() {
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
-          badge="Cahier · Supply Chain Intelligence · In Development"
-          title="Cahier."
-          highlightedWord="Cahier."
-          description="An eagle’s eye view of your supply chain, for Canadian food processors. See where every input comes from, where every product can go, and what changed overnight."
-          image="/work-supply-chain.jpg"
-          imageAlt="Wooden packing table with a paper shipping notebook, clipboard, and laptop in a food warehouse loading bay"
+          title="Cahier, supply chain intelligence for food processors"
+          description="See where every input comes from, where every product can go, and what changed overnight. Cahier is for Canadian food processors, and it is still in development."
+          image="/cahier-prototype.jpg"
+          imageCaption="The Cahier prototype. The cheese plant is fictional and its figures are scripted."
+          imageAlt="Cahier’s morning view: money at risk, days to the next deadline, a map of suppliers and customers around the Great Lakes, and two items that need attention"
           primaryCTA={{ label: 'Try the prototype', href: CAHIER_PROTOTYPE_URL }}
           secondaryCTA={{ label: 'Join early access', href: '/contact/cahier' }}
         />
@@ -161,11 +160,9 @@ export default function CahierBlueprintPage() {
         <Section background="white" paddingY="sm">
           <motion.div
             initial={false}
-            className="mx-auto max-w-3xl border border-gray-400/45 bg-[var(--cream)] p-6 md:p-8"
+            className="max-w-3xl border border-gray-400/45 bg-[var(--cream)] p-6 md:p-8"
           >
-            <div className="mb-3 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600">
-              Status
-            </div>
+            
             <p className="font-display text-lg leading-relaxed text-[var(--ink)] md:text-xl">
               Cahier is in development, and we are looking for our first clients. The{' '}
               <a
@@ -188,16 +185,9 @@ export default function CahierBlueprintPage() {
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
-            className="mx-auto max-w-3xl"
+            className="max-w-3xl"
           >
-            <motion.div variants={fadeInUp} className="mb-6">
-              <span className="eyebrow">Why this exists</span>
-            </motion.div>
-            <motion.h2 variants={fadeInUp} className="section-headline mb-8">
-              Your supply chain
-              <br />
-              <em>has outgrown your spreadsheets.</em>
-            </motion.h2>
+            <motion.h2 variants={fadeInUp} className="section-headline mb-8">When a supply chain outgrows spreadsheets</motion.h2>
             <motion.div
               variants={staggerContainer}
               className="space-y-6 leading-relaxed text-[var(--ink-muted)]"
@@ -229,8 +219,7 @@ export default function CahierBlueprintPage() {
             variants={staggerContainer}
           >
             <motion.div variants={fadeInUp} className="mb-12 max-w-3xl">
-              <span className="eyebrow mb-6 block">Four modules, one map</span>
-              <h2 className="section-headline mb-6">What Cahier does.</h2>
+              <h2 className="section-headline mb-6">What Cahier does</h2>
               <p className="lead-text">
                 All four work from the same map of your business, so one change is checked against
                 everything at once.
@@ -244,12 +233,11 @@ export default function CahierBlueprintPage() {
                   variants={fadeInUp}
                   className="border-t border-gray-400/45 pt-6"
                 >
-                  <div className="mb-3 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-secondary-600">
-                    {item.name}
-                  </div>
+                  
                   <h3 className="mb-3 font-display text-2xl leading-tight text-[var(--ink)]">
-                    {item.title}
+                    {item.name}
                   </h3>
+                  <p className="mb-2 max-w-[52ch] font-medium leading-relaxed text-[var(--ink)]">{item.title}.</p>
                   <p className="max-w-[52ch] leading-relaxed text-[var(--ink-muted)]">{item.body}</p>
                 </motion.div>
               ))}
@@ -266,8 +254,8 @@ export default function CahierBlueprintPage() {
         />
 
         <FaqAccordion
-          title="Questions we hear early."
-          description="Price, setup, data, and what is real today."
+          title="Questions about Cahier"
+          description="Price, setup, data, and what exists today."
           faqs={faqs}
         />
 
@@ -277,16 +265,9 @@ export default function CahierBlueprintPage() {
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
-            className="mx-auto max-w-3xl"
+            className="max-w-3xl"
           >
-            <motion.div variants={fadeInUp} className="mb-6">
-              <span className="eyebrow">Start here</span>
-            </motion.div>
-            <motion.h2 variants={fadeInUp} className="section-headline mb-8">
-              Try it first.
-              <br />
-              <em>Then tell us what is missing.</em>
-            </motion.h2>
+            <motion.h2 variants={fadeInUp} className="section-headline mb-8">Try it, then tell us what is missing</motion.h2>
             <motion.p variants={fadeInUp} className="leading-relaxed text-[var(--ink-muted)]">
               Open the prototype and look for the question that cost you the most time last month.
               If Cahier would have helped, talk to us about being one of the first clients. If

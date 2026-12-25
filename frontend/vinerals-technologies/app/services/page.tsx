@@ -15,7 +15,7 @@ import { PROCESS_STEPS, ENGAGEMENT_MODELS } from '@/lib/constants';
 export const metadata: Metadata = {
   title: 'Software Development Services | Made by Hand',
   description:
-    'Custom software, AI, mobile, and data systems made by hand in Montréal. Senior engineering for SMEs. You own the code. Terms you can plan around.',
+    'Custom software, AI, mobile, and data systems made by hand in Montréal. Senior engineering for SMEs. You own the code once it is paid for.',
   keywords: [
     'software made by hand',
     'custom software development montreal',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Software Development Services | Vinerals Technologies',
     description:
-      'Custom software, AI, mobile, and data systems made by hand. Senior engineering, clear ownership, and honest counsel for SMEs.',
+      'Custom software, AI, mobile, and data systems for SMEs, made by hand by senior developers. You own the code once it is paid for.',
     url: 'https://vineralstechnologies.com/services',
     type: 'website',
   },
@@ -42,7 +42,7 @@ const SERVICE_FAQS = [
   {
     question: 'How long does a typical project take?',
     answer:
-      'It depends on scope. A focused web application usually lands in 4 to 8 weeks. A heavier system runs 3 to 6 months. You leave discovery with a real timeline, not a guess.',
+      'It depends on scope. A focused web application usually lands in 4 to 8 weeks. A heavier system runs 3 to 6 months. You leave discovery with a timeline.',
   },
   {
     question: 'Do you work with clients outside Montréal?',
@@ -52,7 +52,7 @@ const SERVICE_FAQS = [
   {
     question: 'What technologies do you use?',
     answer:
-      'A modern stack we know well: React, Next.js, Node.js, Python, PostgreSQL, and the major clouds (AWS, GCP, Vercel). We pick the tool for the job, not for our résumé.',
+      'A modern stack we know well: React, Next.js, Node.js, Python, PostgreSQL, and the major clouds (AWS, GCP, Vercel). We pick the tool that suits the job.',
   },
   {
     question: 'Will I own the code you write?',
@@ -88,29 +88,25 @@ export default function ServicesPage() {
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
-          badge="Our Services"
-          title="Software you can plan around."
-          highlightedWord="plan around."
-          description="Custom software, AI, mobile, and data systems. Senior people, clear scope, and code you own when the work is done."
-          image="/service-software.jpg"
-          imageAlt="Hands typing on a laptop at a wooden workshop desk"
+          title="Custom software, AI, mobile apps, and data systems"
+          description="Senior developers do the work, and you own the code once it is paid for. We set no minimum price."
           primaryCTA={{ label: 'Book a consultation', href: '/contact' }}
           secondaryCTA={{ label: 'See our work', href: '/work' }}
         />
         <ServicesGrid />
         <ProcessSection
           title="How we work"
-          description="Four steps from first conversation to handover. You stay in the loop without drowning in status updates."
+          description="Four steps from first conversation to handover. You see a working demo every two weeks."
           steps={PROCESS_STEPS}
         />
         <PricingSection
           title="Engagement models"
-          description="Three ways to work, so the shape matches your stage and how you buy. No minimum price."
+          description="Three ways to work, depending on your stage and how you buy. We set no minimum price."
           tiers={ENGAGEMENT_MODELS}
         />
         <FaqAccordion
-          title="Questions that come up first."
-          description="The ones people ask on the first call, answered here."
+          title="Common questions"
+          description="Timelines, technology, ownership, and support."
           faqs={SERVICE_FAQS}
         />
         <CTA />

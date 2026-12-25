@@ -2,13 +2,12 @@
 
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
-import IndustryHero from '@/components/sections/IndustryHero';
+import ServiceHero from '@/components/sections/ServiceHero';
 import ServiceDetails from '@/components/sections/ServiceDetails';
 import ProcessSection from '@/components/sections/ProcessSection';
 import CTA from '@/components/sections/CTA';
 import Section from '@/components/ui/Section';
 import StructuredData, { createFAQSchema, createBreadcrumbSchema } from '@/components/shared/StructuredData';
-import { Users } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 
@@ -31,7 +30,7 @@ const NON_PROFITS_FAQS = [
   },
   {
     question: 'Can you integrate with existing donor management and CRM systems?',
-    answer: 'Absolutely. We integrate with popular non-profit platforms like Salesforce Non-Profit Cloud, Blackbaud, Canada Helps, and other donor management systems. We can also build custom donor portals, volunteer management tools, and impact tracking that complement your existing systems.',
+    answer: 'Yes. We can integrate with popular non-profit platforms like Salesforce Non-Profit Cloud, Blackbaud, Canada Helps, and other donor management systems. We can also build custom donor portals, volunteer management tools, and impact tracking that complement your existing systems.',
   },
 ];
 
@@ -111,11 +110,11 @@ export default function NonProfitsPage() {
       <StructuredData data={faqSchema} />
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
-        <IndustryHero
-          badge="Non-Profit & Social Enterprise"
-          title="Software for mission-driven organisations."
-          description="Built by a cooperative, for cooperatives. We understand governance, impact measurement, and how to build software that serves a community instead of a shareholder."
-          icon={<Users className="w-16 h-16" />}
+        <ServiceHero
+          title="Software for non-profits and social enterprises"
+          description="We are a cooperative ourselves, so we know governance and impact measurement from the inside."
+          image="/sector-nonprofits.jpg"
+          imageAlt="Hands gathered around a wooden table in a cooperative meeting"
         />
 
         <Section background="gray" paddingY="lg">
@@ -124,25 +123,23 @@ export default function NonProfitsPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-3xl mx-auto"
+            className="max-w-3xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-6">
               The non-profit technology gap
             </motion.h2>
             <div className="space-y-4 text-gray-700">
               <motion.p variants={fadeInUp} className="leading-relaxed">
                 Non-profits and social enterprises are expected to run with the efficiency of a for-profit
                 company, with a fraction of the resources. Off-the-shelf software doesn’t fit cooperative
-                governance. SaaS subscriptions quietly eat into the programme line.
+                governance. SaaS subscriptions eat into the programme budget.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
                 We’re a solidarity cooperative ourselves. We know what it’s like to balance democratic
-                decision-making with operational efficiency. Your software needs to serve the mission,
-                not invent a new administrative burden.
+                decision-making with operational efficiency. Your software should not add administrative work.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
-                <strong>We build tools that amplify your impact.</strong> Not software that ticks a box.
-                And on terms that respect social sector realities.
+                We phase the work and set payment terms to suit social sector budgets.
               </motion.p>
             </div>
           </motion.div>
@@ -154,52 +151,52 @@ export default function NonProfitsPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-4xl mx-auto"
+            className="max-w-5xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-8 text-center">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-8">
               Where social sector software helps
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">Cooperative Management Systems</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Cooperative Management Systems</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Member portals, democratic voting, profit-sharing calculations, governance
                   documentation, and meeting management for worker and multi-stakeholder co-ops.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: a member and voting portal for a worker co-op
                 </p>
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">Impact Measurement Tools</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Impact Measurement Tools</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Theory of change tracking, outcome measurement, stakeholder surveys,
                   social return on investment (SROI) calculations, and funder reporting.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: an impact dashboard a social enterprise shares with funders
                 </p>
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">Donor & Volunteer Management</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Donor & Volunteer Management</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Donation processing, recurring giving, tax receipts, volunteer scheduling,
                   hour tracking, and communications for community-based organizations.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: one volunteer and donor CRM for a community centre
                 </p>
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">Grant Management Systems</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Grant Management Systems</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Grant opportunity tracking, application workflows, budget management,
                   milestone reporting, and multi-funder compliance for non-profits.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: grant deadlines and reports tracked in one place
                 </p>
               </motion.div>
@@ -215,14 +212,14 @@ export default function NonProfitsPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-3xl mx-auto"
+            className="max-w-3xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-6">
               Built for Democratic Governance
             </motion.h2>
-            <motion.div variants={fadeInUp} className="bg-accent-100 border-l-4 border-accent-600 rounded-lg p-6 mb-6">
-              <h3 className="font-bold text-gray-900 mb-2">We Understand Co-op Principles</h3>
-              <p className="text-sm text-gray-700">
+            <motion.div variants={fadeInUp} className="mb-6">
+              <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Tools that follow the co-op principles</h3>
+              <p className="leading-relaxed text-[var(--ink-muted)]">
                 As a solidarity cooperative, we design technology that respects the seven
                 cooperative principles and supports democratic decision-making:
               </p>
@@ -260,12 +257,12 @@ export default function NonProfitsPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-3xl mx-auto"
+            className="max-w-3xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">Engagement models</motion.h2>
-            <motion.div variants={fadeInUp} className="bg-white rounded-xl p-8 shadow-md">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-6">Engagement models</motion.h2>
+            <motion.div variants={fadeInUp}>
               <div className="mb-6">
-                <div className="text-2xl font-bold text-primary-900 mb-2">No minimum price</div>
+                <div className="mb-1 font-display text-2xl text-[var(--ink)]">No minimum price</div>
                 <div className="text-gray-600">Scoped to what you need and what you can spend.</div>
               </div>
               <div className="space-y-4 text-gray-700">
@@ -273,10 +270,10 @@ export default function NonProfitsPage() {
                   We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
-                  <strong>Social sector projects we can take on.</strong> Member portals, cooperative management systems, impact measurement platforms, donor and volunteer CRMs, and the kind of community engagement tools nobody else wants to build.
+                  <strong>Social sector projects we can take on.</strong> Member portals, cooperative management systems, impact measurement platforms, donor and volunteer CRMs, and community engagement tools.
                 </p>
-                <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
-                  <strong>Payment that fits your year.</strong> We can structure payment terms around the grant-funded revenue cycles you actually live with. Book a consultation to talk it through.
+                <p className="text-[0.95rem] text-[var(--ink-muted)] pt-4 border-t border-gray-200">
+                  <strong>Payment that fits your year.</strong> We can structure payment terms around grant-funded revenue cycles. Book a consultation to talk it through.
                 </p>
               </div>
             </motion.div>
@@ -289,15 +286,13 @@ export default function NonProfitsPage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-3xl mx-auto text-center"
+            className="max-w-3xl"
           >
             <motion.h2 variants={fadeInUp} className="section-headline mb-6">
-              Built by a cooperative, for cooperatives.
+              Built by a cooperative
             </motion.h2>
             <motion.p variants={fadeInUp} className="lead-text mb-8">
-              Vinerals Technologies is a solidarity cooperative. Worker-owned, democratically governed,
-              and committed to the social economy. Hiring us is a small act of support for the cooperative
-              movement, in addition to a software project.
+              Vinerals Technologies is a solidarity cooperative. It is owned by its workers and community and governed democratically, so hiring us also supports the cooperative movement.
             </motion.p>
           </motion.div>
         </Section>

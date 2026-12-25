@@ -1,108 +1,64 @@
-'use client';
-
-import { useRef } from 'react';
 import Image from 'next/image';
-import { motion, useInView } from 'framer-motion';
-import { ArrowUpRight } from 'lucide-react';
 import Button from '@/components/ui/Button';
-import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 
-/**
- * Homepage promo for Cahier (supply chain intelligence for food processors).
- * Mid-page announcement: one job, one visual, early-access CTAs.
- * Background Image mounts only when near viewport so it cannot steal LCP from the hero.
- */
+/** Home page block for Cahier. It shows a screen of the prototype, and says so. */
 const BlueprintPromo = () => {
-  const sectionRef = useRef<HTMLElement>(null);
-  const nearViewport = useInView(sectionRef, { once: true, margin: '200px 0px' });
-
   return (
     <section
-      ref={sectionRef}
       id="blueprint-promo"
       aria-labelledby="blueprint-promo-heading"
-      className="relative overflow-hidden bg-primary-950"
+      className="bg-primary-900 px-5 py-16 text-[var(--cream)] md:px-10 md:py-24 lg:px-14"
     >
-      {nearViewport ? (
-        <div className="absolute inset-0">
-          <Image
-            src="/work-supply-chain.jpg"
-            alt="Wooden packing table with a shipping ledger and laptop in a food warehouse loading bay"
-            fill
-            loading="lazy"
-            sizes="100vw"
-            className="object-cover object-[62%_45%] md:object-center"
-          />
-        </div>
-      ) : null}
-
-      <div
-        aria-hidden
-        className="absolute inset-0 bg-gradient-to-r from-primary-950/95 via-primary-950/80 to-primary-950/60 md:via-primary-950/80 md:to-primary-950/40 lg:via-primary-950/70 lg:to-transparent"
-      />
-      <div
-        aria-hidden
-        className="absolute inset-0 bg-gradient-to-t from-primary-950/90 via-transparent to-primary-950/40"
-      />
-
-      <div className="relative z-10 container mx-auto px-5 py-20 md:px-10 md:py-28 lg:px-14">
-        <motion.div
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: '-80px' }}
-          variants={staggerContainer}
-          className="max-w-xl lg:max-w-2xl"
-        >
-          <motion.div variants={fadeInUp} className="mb-5">
-            <span className="font-mono text-[0.7rem] uppercase tracking-[0.24em] text-secondary-200">
-              Cahier · Supply chain intelligence · In development
-            </span>
-          </motion.div>
-
-          <motion.h2
+      <div className="mx-auto grid max-w-[1320px] items-center gap-x-14 gap-y-12 lg:grid-cols-12">
+        <div className="lg:col-span-5">
+          <h2
             id="blueprint-promo-heading"
-            variants={fadeInUp}
-            className="mb-6 font-display text-[clamp(2.1rem,5vw,3.75rem)] font-medium leading-[0.98] tracking-[-0.02em] text-white"
+            className="mb-6 font-display text-[clamp(2.1rem,4.4vw,3.25rem)] font-medium leading-[1.02] tracking-[-0.018em] text-white"
           >
-            When a buyer, inspector,
-            <br />
-            <em className="font-medium not-italic text-secondary-100 md:italic">
-              or border asks where a batch came from.
-            </em>
-          </motion.h2>
-
-          <motion.p
-            variants={fadeInUp}
-            className="mb-8 max-w-[44ch] font-body text-lg leading-relaxed text-white/90 md:text-[1.2rem]"
-          >
-            Meet <span className="font-display italic text-white">Cahier</span>. It maps
-            your suppliers, lots, and customers, then checks them against recalls, tariffs, and
-            new rules. Built for Canadian food processors. Still in development, with a
-            prototype you can try.
-          </motion.p>
-
-          <motion.div
-            variants={fadeInUp}
-            className="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-4"
-          >
+            Cahier, our own product for food processors
+          </h2>
+          <p className="mb-4 max-w-[46ch] text-lg leading-relaxed text-white/90">
+            When a buyer, an inspector, or the border asks where a batch came from, someone has to
+            find out fast. Cahier maps your suppliers, lots, and customers, then checks them against
+            recalls, tariffs, and new rules.
+          </p>
+          <p className="mb-9 max-w-[46ch] text-lg leading-relaxed text-white/90">
+            It is built for Canadian food processors and still in development. You can try the
+            prototype.
+          </p>
+          <div className="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-4">
             <Button
               href="/blueprints/cahier"
               size="lg"
               variant="accent"
-              icon={<ArrowUpRight className="h-5 w-5" />}
+              className="focus:ring-offset-primary-900"
             >
-              Meet Cahier
+              See what Cahier does
             </Button>
             <Button
               href="/contact/cahier"
               size="lg"
               variant="secondary"
-              className="border-white/75 bg-primary-950/35 text-white backdrop-blur-sm hover:border-white hover:bg-white hover:text-primary-900 focus:ring-offset-primary-950"
+              className="border-white/75 text-white hover:border-white hover:bg-white hover:text-primary-900 focus:ring-offset-primary-900"
             >
               Join early access
             </Button>
-          </motion.div>
-        </motion.div>
+          </div>
+        </div>
+
+        <figure className="lg:col-span-7">
+          <Image
+            src="/cahier-prototype.jpg"
+            alt="Cahier’s morning view: money at risk, days to the next deadline, a map of suppliers and customers around the Great Lakes, and two items that need attention"
+            width={1440}
+            height={900}
+            sizes="(max-width: 1024px) 100vw, 58vw"
+            className="h-auto w-full border border-white/20"
+          />
+          <figcaption className="mt-3 text-[0.95rem] text-white/75">
+            The Cahier prototype. The cheese plant is fictional and its figures are scripted.
+          </figcaption>
+        </figure>
       </div>
     </section>
   );

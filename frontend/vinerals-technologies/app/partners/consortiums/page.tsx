@@ -3,7 +3,7 @@
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Section from '@/components/ui/Section';
-import PartnersHero from '@/components/sections/PartnersHero';
+import ServiceHero from '@/components/sections/ServiceHero';
 import CTA from '@/components/sections/CTA';
 import FaqAccordion from '@/components/sections/FaqAccordion';
 import StructuredData, {
@@ -11,36 +11,35 @@ import StructuredData, {
   createBreadcrumbSchema,
 } from '@/components/shared/StructuredData';
 import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 
 const WHY = [
   {
-    title: 'Shared cost, shared system.',
-    body: 'Members get serious platforms without each funding a full build alone. Architecture and ownership are designed for the network.',
+    title: 'Shared cost, shared system',
+    body: 'Members get a full platform without each paying for one. Architecture and ownership are designed for the network.',
   },
   {
-    title: 'One technical partner.',
-    body: 'Senior engineering across discovery, build, and handover, so the consortium owns the system with clear docs and credentials.',
+    title: 'One technical partner',
+    body: 'Senior engineering across discovery, build, and handover, with clear docs and credentials. The consortium owns the system once it is paid for.',
   },
   {
-    title: 'Cooperative alignment.',
+    title: 'Cooperative alignment',
     body: 'Transparent books and mission-first incentives match how associations and federations already work.',
   },
 ] as const;
 
 const MODELS = [
   {
-    title: 'Shared platform.',
+    title: 'Shared platform',
     body: 'One system for the network: membership tools, data layers, member portals, scoped so every participant benefits.',
   },
   {
-    title: 'Member programme.',
+    title: 'Member programme',
     body: 'Delivery for members under a consortium agreement: preferred terms, shared playbooks, collective learning.',
   },
   {
-    title: 'Sector initiative.',
+    title: 'Sector initiative',
     body: 'Joint builds for healthcare, food systems, cleantech, or social-economy priorities, funded and governed by the consortium.',
   },
 ] as const;
@@ -71,7 +70,7 @@ const CONSORTIUMS_FAQS = [
   {
     question: 'How do you handle knowledge sharing?',
     answer:
-      'Open by default within the partnership: working groups, documentation, and reusable patterns. We strengthen the ecosystem rather than holding process hostage.',
+      'Open by default within the partnership: working groups, documentation, and reusable patterns. What we learn stays available to the network.',
   },
   {
     question: 'How do we start?',
@@ -94,17 +93,11 @@ export default function ConsortiumsPage() {
       <StructuredData data={faqSchema} />
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
-        <PartnersHero
-          badge="For Consortiums & Networks"
-          title="Shared platforms. Shared delivery."
-          highlightedWord="delivery."
-          description="Technical partner for associations and sector networks. Systems no single member could fund or staff alone, built so the network owns them."
+        <ServiceHero
+          title="Shared platforms for associations and networks"
+          description="We can build systems that no single member could fund or staff alone, and the network owns them once they are paid for."
           image="/consortiums-atelier.jpg"
           imageAlt="Hands collaborating over laptops and notebooks at a shared table"
-          stats={[
-            { value: 'Shared', label: 'Infrastructure' },
-            { value: 'Owned', label: 'By the network' },
-          ]}
           primaryCTA={{ label: 'See engagement models', href: '#models' }}
           secondaryCTA={{ label: 'Contact us', href: '/contact/partner' }}
         />
@@ -118,26 +111,17 @@ export default function ConsortiumsPage() {
             className="grid items-start gap-x-10 gap-y-10 md:grid-cols-12"
           >
             <motion.div variants={fadeInUp} className="md:col-span-4">
-              <span className="eyebrow mb-6 block">Why us</span>
-              <h2 className="section-headline max-w-[14ch]">
-                Capacity the
-                <br />
-                <em>network needs.</em>
-              </h2>
+              <h2 className="section-headline max-w-[14ch]">What a network gets</h2>
             </motion.div>
-            <motion.ol
+            <motion.ul
               variants={staggerContainer}
               className="space-y-8 md:col-span-7 md:col-start-6"
             >
-              {WHY.map((item, i) => (
+              {WHY.map((item) => (
                 <motion.li
                   key={item.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
-                  <span className="numeral text-xl">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
                   <div>
                     <h3 className="mb-2 font-display text-xl text-[var(--ink)]">{item.title}</h3>
                     <p className="max-w-[48ch] leading-relaxed text-[var(--ink-muted)]">
@@ -146,7 +130,7 @@ export default function ConsortiumsPage() {
                   </div>
                 </motion.li>
               ))}
-            </motion.ol>
+            </motion.ul>
           </motion.div>
         </Section>
 
@@ -156,16 +140,9 @@ export default function ConsortiumsPage() {
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
-            className="mx-auto max-w-3xl"
+            className="max-w-3xl"
           >
-            <motion.div variants={fadeInUp} className="mb-6">
-              <span className="eyebrow">Models</span>
-            </motion.div>
-            <motion.h2 variants={fadeInUp} className="section-headline mb-8">
-              How engagement
-              <br />
-              <em>usually looks.</em>
-            </motion.h2>
+            <motion.h2 variants={fadeInUp} className="section-headline mb-8">Ways to structure the work</motion.h2>
             <motion.div
               variants={staggerContainer}
               className="space-y-8 border border-gray-400/45 bg-[var(--paper)] p-8 md:p-10"
@@ -180,10 +157,9 @@ export default function ConsortiumsPage() {
             <motion.div variants={fadeInUp} className="mt-10">
               <Link
                 href="/contact/partner"
-                className="inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 hover:text-secondary-600"
+                className="inline-flex items-center gap-2 text-[0.95rem] text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
               >
                 Start a consortium conversation
-                <ArrowUpRight className="h-4 w-4" />
               </Link>
             </motion.div>
           </motion.div>
@@ -195,26 +171,16 @@ export default function ConsortiumsPage() {
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
-            className="mx-auto max-w-3xl"
+            className="max-w-3xl"
           >
-            <motion.div variants={fadeInUp} className="mb-6">
-              <span className="eyebrow">Fit</span>
-            </motion.div>
-            <motion.h2 variants={fadeInUp} className="section-headline mb-8">
-              Who we are
-              <br />
-              <em>looking for.</em>
-            </motion.h2>
+            <motion.h2 variants={fadeInUp} className="section-headline mb-8">Who we are looking for</motion.h2>
             <motion.ul variants={staggerContainer} className="space-y-4">
               {FIT.map((line) => (
                 <motion.li
                   key={line}
                   variants={fadeInUp}
-                  className="flex items-start gap-3 leading-relaxed text-[var(--ink-muted)]"
+                  className="ml-5 list-disc pl-1 marker:text-secondary-600 leading-relaxed text-[var(--ink-muted)]"
                 >
-                  <span className="mt-1 text-secondary-600" aria-hidden>
-                    ·
-                  </span>
                   <span>{line}</span>
                 </motion.li>
               ))}
@@ -223,7 +189,7 @@ export default function ConsortiumsPage() {
         </Section>
 
         <FaqAccordion
-          title="Questions networks ask."
+          title="Questions networks ask"
           description="Who we partner with, member benefit, research, and how to start."
           faqs={CONSORTIUMS_FAQS}
         />

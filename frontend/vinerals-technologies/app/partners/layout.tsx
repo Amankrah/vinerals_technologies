@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Partners | Vinerals Technologies',
     description:
-      'Funders, government, and consortiums: craft software partnerships with a Montréal solidarity cooperative.',
+      'Funders, government, and consortiums: software partnerships with a Montréal solidarity cooperative.',
     images: ['https://vineralstechnologies.com/og-partners.jpg'],
   },
   alternates: {

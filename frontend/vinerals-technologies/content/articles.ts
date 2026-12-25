@@ -506,7 +506,7 @@ export const articles: Article[] = [
       'How SMEs can tell real AI opportunities from workflow, data, and clarity problems in disguise, plus a calm one-quarter plan to start.',
     excerpt:
       'A lot of “we need AI” turns out to be a workflow that never got fixed, data scattered across six places, or a product nobody has defined yet. Here is how to tell the difference before you spend anything.',
-    category: 'AI honesty',
+    category: 'Using AI',
     tags: [
       'AI',
       'SME',
@@ -744,7 +744,7 @@ export const articles: Article[] = [
       'What software ownership really includes for SMEs: source code, credentials, documentation, contracts, and a clean handover path without hostage fees.',
     excerpt:
       '“You own the code” is easy to say in a proposal and hard to cash in when you want to leave. Ownership is a package. Here is what should be in it, and what to watch for in the fine print.',
-    category: 'Craft & ownership',
+    category: 'Owning your code',
     tags: [
       'code ownership',
       'intellectual property',
@@ -1364,7 +1364,7 @@ export const articles: Article[] = [
       'How SMEs can scope an MVP that ships a useful first slice without disposable code: MVP vs prototype vs pilot, what to protect, phasing, and honest acceptance criteria.',
     excerpt:
       'An MVP should be the smallest honest version of the real system, not a throwaway demo. Here is how to cut scope without cutting the foundations you will need in six months.',
-    category: 'Craft & ownership',
+    category: 'Owning your code',
     tags: [
       'MVP',
       'scoping',
@@ -1982,7 +1982,7 @@ export const articles: Article[] = [
       'A practical pre-flight checklist for SMEs before AI projects: data sources, quality, volume, privacy under Law 25, pipelines vs exports, and clear go/no-go signals.',
     excerpt:
       'Models amplify whatever you feed them. Before you buy models or hype retainers, run this plain checklist on sources, quality, access, privacy, and whether your data is a pipeline or a pile of exports.',
-    category: 'AI honesty',
+    category: 'Using AI',
     tags: [
       'AI',
       'data quality',
@@ -2709,7 +2709,7 @@ export const articles: Article[] = [
       'When a software shop should say no to custom work: SaaS wins, org problems, budget mismatches, and what honest counsel looks like instead of selling hours.',
     excerpt:
       'A shop that always says yes is selling hours, not counsel. Here is when we tell SMEs not to build custom, what we offer instead, and what good clients do with a no.',
-    category: 'Craft & ownership',
+    category: 'Owning your code',
     tags: [
       'custom software',
       'honest counsel',

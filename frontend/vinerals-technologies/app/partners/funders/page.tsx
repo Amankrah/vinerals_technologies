@@ -3,7 +3,7 @@
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Section from '@/components/ui/Section';
-import PartnersHero from '@/components/sections/PartnersHero';
+import ServiceHero from '@/components/sections/ServiceHero';
 import CTA from '@/components/sections/CTA';
 import FaqAccordion from '@/components/sections/FaqAccordion';
 import StructuredData, {
@@ -11,36 +11,35 @@ import StructuredData, {
   createBreadcrumbSchema,
 } from '@/components/shared/StructuredData';
 import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 
 const THESIS = [
   {
-    title: 'The gap.',
-    body: 'Serious custom software costs real money. Growing businesses often face quotes they cannot justify, or settle for thin builds that become expensive to maintain.',
+    title: 'The problem',
+    body: 'Growing businesses often face quotes they cannot justify, or settle for thin builds that become expensive to maintain.',
   },
   {
-    title: 'The craft.',
-    body: 'Senior engineering, code the client owns, and honest counsel. Quality structured so a growing business can say yes.',
+    title: 'The work',
+    body: 'Senior developers build software that the client owns once it is paid for, and advise against building when that is the better choice.',
   },
   {
-    title: 'Your capital.',
-    body: 'Patient capital, grants, and programme funding extend reach without diluting craft. Surpluses stay in the cooperative mission.',
+    title: 'What your money does',
+    body: 'Patient capital, grants, and programme funding let us serve more clients at the same quality. Surpluses stay in the cooperative.',
   },
 ] as const;
 
 const MODEL = [
   {
-    title: 'Earned revenue first.',
-    body: 'Client work anchors the shop. Partner capital expands capacity and qualifying engagements. It does not replace a real delivery business.',
+    title: 'Client work comes first',
+    body: 'The cooperative is built to run on client work. Partner capital adds capacity and lets us take on projects that qualify.',
   },
   {
-    title: 'Hybrid by design.',
-    body: 'Market-rate projects fund the house. We have no subsidised track running today. Partner funding is what would open one for clinics, co-ops, climate startups, and charities.',
+    title: 'Partner funding would open a subsidised track',
+    body: 'We have no subsidised track running today. Partner funding is what would open one for clinics, co-ops, climate startups, and charities.',
   },
   {
-    title: 'Transparent use of funds.',
+    title: 'Transparent use of funds',
     body: 'Engineering capacity, delivery, and cooperative infrastructure, with milestones and reporting agreed before money moves.',
   },
 ] as const;
@@ -51,21 +50,13 @@ const TARGETS = [
     title: 'SMEs unlocked',
     body: 'Target by 2027: growing businesses with serious, owned software. This is a goal, not a claim of past results.',
   },
-  {
-    value: 'Craft',
-    title: 'Without dilution',
-    body: 'The same calibre larger shops ship, with terms structured so quality survives the budget conversation.',
-  },
+  
   {
     value: '10+',
     title: 'Quality jobs',
     body: 'Target: well-paid roles inside Montréal’s social economy by 2027.',
   },
-  {
-    value: 'Open',
-    title: 'Books & governance',
-    body: 'Solidarity cooperative: one member, one vote; surpluses to mission, workers, and community.',
-  },
+  
 ] as const;
 
 const IDEAL = [
@@ -79,7 +70,7 @@ const FUNDERS_FAQS = [
   {
     question: 'Are you raising venture capital?',
     answer:
-      'No. We seek patient capital, grants, and programme partnerships that fit a solidarity cooperative. We are not looking for extractive equity with an exit clock.',
+      'No. We seek patient capital, grants, and programme partnerships that fit a solidarity cooperative. We are not looking for equity investors who need an exit.',
   },
   {
     question: 'Which programmes do you work with?',
@@ -112,18 +103,12 @@ export default function FundersPage() {
       <StructuredData data={faqSchema} />
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
-        <PartnersHero
-          badge="For Funders & Foundations"
-          title="Patient capital for hand-made software."
-          highlightedWord="hand-made"
-          description="Social return with financial discipline. Back a Montréal solidarity cooperative that builds serious software for Québec SMEs, with transparent books and clear reporting."
+        <ServiceHero
+          title="Patient capital for software made by hand"
+          description="Back a Montréal solidarity cooperative that builds custom software for Québec SMEs, with transparent books and reporting agreed up front."
           image="/partners-atelier.jpg"
           imageAlt="Hands collaborating over a laptop at a workshop table"
-          stats={[
-            { value: 'Patient', label: 'Capital preferred' },
-            { value: 'Co-op', label: 'Governance' },
-          ]}
-          primaryCTA={{ label: 'Read the thesis', href: '#thesis' }}
+          primaryCTA={{ label: 'Why fund this work', href: '#thesis' }}
           secondaryCTA={{ label: 'Contact us', href: '/contact/partner' }}
         />
 
@@ -136,26 +121,17 @@ export default function FundersPage() {
             className="grid items-start gap-x-10 gap-y-10 md:grid-cols-12"
           >
             <motion.div variants={fadeInUp} className="md:col-span-4">
-              <span className="eyebrow mb-6 block">Thesis</span>
-              <h2 className="section-headline max-w-[14ch]">
-                Why back
-                <br />
-                <em>this shop.</em>
-              </h2>
+              <h2 className="section-headline max-w-[14ch]">Why fund this work</h2>
             </motion.div>
-            <motion.ol
+            <motion.ul
               variants={staggerContainer}
               className="space-y-8 md:col-span-7 md:col-start-6"
             >
-              {THESIS.map((item, i) => (
+              {THESIS.map((item) => (
                 <motion.li
                   key={item.title}
                   variants={fadeInUp}
-                  className="grid grid-cols-[3rem_1fr] gap-x-6 border-b border-gray-400/35 pb-8 last:border-0 last:pb-0"
                 >
-                  <span className="numeral text-xl">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
                   <div>
                     <h3 className="mb-2 font-display text-xl text-[var(--ink)]">{item.title}</h3>
                     <p className="max-w-[48ch] leading-relaxed text-[var(--ink-muted)]">
@@ -164,7 +140,7 @@ export default function FundersPage() {
                   </div>
                 </motion.li>
               ))}
-            </motion.ol>
+            </motion.ul>
           </motion.div>
         </Section>
 
@@ -174,16 +150,9 @@ export default function FundersPage() {
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
-            className="mx-auto max-w-3xl"
+            className="max-w-3xl"
           >
-            <motion.div variants={fadeInUp} className="mb-6">
-              <span className="eyebrow">Model</span>
-            </motion.div>
-            <motion.h2 variants={fadeInUp} className="section-headline mb-8">
-              How the money
-              <br />
-              <em>works.</em>
-            </motion.h2>
+            <motion.h2 variants={fadeInUp} className="section-headline mb-8">How the money works</motion.h2>
             <motion.div
               variants={staggerContainer}
               className="space-y-8 border border-gray-400/45 bg-[var(--paper)] p-8 md:p-10"
@@ -206,15 +175,9 @@ export default function FundersPage() {
             variants={staggerContainer}
           >
             <motion.div variants={fadeInUp} className="mb-10 md:mb-14">
-              <span className="eyebrow mb-6 block">Horizon</span>
-              <h2 className="section-headline max-w-[18ch]">
-                Goals we are
-                <br />
-                <em>aiming for.</em>
-              </h2>
+              <h2 className="section-headline max-w-[18ch]">Our targets</h2>
               <p className="lead-text mt-6 max-w-[42ch]">
-                These are targets, not audited past results. We will not dress ambition as
-                achievement.
+                These are goals, and we have not reached them yet. We are a solidarity cooperative with one vote per member, and our books are open to partners.
               </p>
             </motion.div>
             <motion.div
@@ -223,7 +186,7 @@ export default function FundersPage() {
             >
               {TARGETS.map((goal) => (
                 <motion.div key={goal.title} variants={fadeInUp}>
-                  <div className="mb-3 font-display text-4xl italic leading-none text-primary-700 md:text-5xl">
+                  <div className="mb-3 font-display text-4xl leading-none text-primary-700 md:text-5xl">
                     {goal.value}
                   </div>
                   <h3 className="mb-2 font-display text-xl text-[var(--ink)]">{goal.title}</h3>
@@ -242,26 +205,16 @@ export default function FundersPage() {
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
             variants={staggerContainer}
-            className="mx-auto max-w-3xl"
+            className="max-w-3xl"
           >
-            <motion.div variants={fadeInUp} className="mb-6">
-              <span className="eyebrow">Fit</span>
-            </motion.div>
-            <motion.h2 variants={fadeInUp} className="section-headline mb-8">
-              Who we are
-              <br />
-              <em>looking for.</em>
-            </motion.h2>
+            <motion.h2 variants={fadeInUp} className="section-headline mb-8">Who we are looking for</motion.h2>
             <motion.ul variants={staggerContainer} className="mb-10 space-y-4">
               {IDEAL.map((line) => (
                 <motion.li
                   key={line}
                   variants={fadeInUp}
-                  className="flex items-start gap-3 leading-relaxed text-[var(--ink-muted)]"
+                  className="ml-5 list-disc pl-1 marker:text-secondary-600 leading-relaxed text-[var(--ink-muted)]"
                 >
-                  <span className="mt-1 text-secondary-600" aria-hidden>
-                    ·
-                  </span>
                   <span>{line}</span>
                 </motion.li>
               ))}
@@ -269,18 +222,17 @@ export default function FundersPage() {
             <motion.div variants={fadeInUp}>
               <Link
                 href="/contact/partner"
-                className="inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 hover:text-secondary-600"
+                className="inline-flex items-center gap-2 text-[0.95rem] text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
               >
                 Start a funding conversation
-                <ArrowUpRight className="h-4 w-4" />
               </Link>
             </motion.div>
           </motion.div>
         </Section>
 
         <FaqAccordion
-          title="Questions funders ask."
-          description="VC vs patient capital, programmes, measurement, and how to engage."
+          title="Questions funders ask"
+          description="Venture capital, programmes, measurement, and how to start."
           faqs={FUNDERS_FAQS}
         />
 

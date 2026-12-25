@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'For Funders & Foundations | Patient Capital for Craft Software',
+  title: 'For Funders & Foundations | Patient Capital for Software Made by Hand',
   description:
     'Patient capital and foundation partnerships with Vinerals Technologies, a Montréal solidarity cooperative. Back hand-made software for growing businesses with social return and financial discipline.',
   keywords: [
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'For Funders & Foundations | Vinerals Technologies',
     description:
-      'Patient capital for craft software. Solidarity cooperative governance, transparent reporting.',
+      'Patient capital for software made by hand. Solidarity cooperative governance, transparent reporting.',
     images: ['https://vineralstechnologies.com/og-partners-funders.jpg'],
   },
   alternates: {

@@ -12,16 +12,13 @@ export default function ContactView({ topic }: { topic: ContactTopic }) {
   return (
     <>
       <Header />
-      <main id="main" tabIndex={-1} className="pt-16 md:pt-28">
-        <Section background="white" paddingY="sm">
-          <div className="mx-auto max-w-5xl text-center">
-            <p className="eyebrow mb-4 justify-center">Contact</p>
+      <main id="main" tabIndex={-1} className="pt-16">
+        <Section background="white" paddingY="sm" className="pt-20 md:pt-28">
+          <div className="mx-auto max-w-2xl">
             <h1 className="section-headline mb-4">
-              {topic.headline[0]}
-              <br />
-              <em>{topic.headline[1]}</em>
+              {topic.headline}
             </h1>
-            <p className="lead-text mx-auto max-w-[44ch]">{topic.lead}</p>
+            <p className="lead-text max-w-[44ch]">{topic.lead}</p>
           </div>
         </Section>
 
@@ -29,9 +26,9 @@ export default function ContactView({ topic }: { topic: ContactTopic }) {
           <div className="mx-auto max-w-2xl">
             <ContactPanel topic={topic} />
 
-            <div className="border border-gray-400/45 bg-[var(--paper)] p-6 shadow-paper sm:p-8 md:p-10">
-              <h2 className="mb-8 text-center font-display text-2xl text-[var(--ink)]">
-                A few quick questions, answered.
+            <div className="border border-gray-400/45 bg-[var(--paper)] p-6 sm:p-8 md:p-12">
+              <h2 className="mb-8 font-display text-3xl leading-tight text-[var(--ink)]">
+                Common questions
               </h2>
               <div className="space-y-6">
                 {topic.faqs.map((faq) => (

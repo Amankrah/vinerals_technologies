@@ -2,13 +2,12 @@
 
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
-import IndustryHero from '@/components/sections/IndustryHero';
+import ServiceHero from '@/components/sections/ServiceHero';
 import ServiceDetails from '@/components/sections/ServiceDetails';
 import ProcessSection from '@/components/sections/ProcessSection';
 import CTA from '@/components/sections/CTA';
 import Section from '@/components/ui/Section';
 import StructuredData, { createFAQSchema, createBreadcrumbSchema } from '@/components/shared/StructuredData';
-import { Heart } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 
@@ -111,11 +110,11 @@ export default function HealthcarePage() {
       <StructuredData data={faqSchema} />
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
-        <IndustryHero
-          badge="Healthcare Technology"
-          title="Software shaped around patient care."
+        <ServiceHero
+          title="Healthcare software shaped around patient care"
           description="We would build with the clinicians and patients who will use the software, and design around the privacy rules that apply to you from the start."
-          icon={<Heart className="w-16 h-16" />}
+          image="/sector-healthcare.jpg"
+          imageAlt="Clinician reviewing a tablet beside a paper chart in a clinic"
         />
 
         <Section background="gray" paddingY="lg">
@@ -124,25 +123,20 @@ export default function HealthcarePage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-3xl mx-auto"
+            className="max-w-3xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-6">
               The healthcare software problem
             </motion.h2>
             <div className="space-y-4 text-gray-700">
               <motion.p variants={fadeInUp} className="leading-relaxed">
-                Too much healthcare software feels like it was designed far from the clinic. Clunky interfaces that slow down clinicians. Compliance features
-                that feel like a tick-box exercise. Systems that don’t integrate with the workflows
-                already running the floor.
+                Too much healthcare software feels like it was designed far from the clinic. Its interfaces slow clinicians down, its compliance features feel like a tick-box exercise, and it does not fit the workflows already in place.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
-                We come at it differently. We start with the people on the floor: how patients move
-                through a visit, how clinical notes get written, and what patient privacy rules look
-                like in the actual day-to-day. Design comes after that.
+                We start with the people on the floor: how patients move through a visit, how clinical notes get written, and what patient privacy rules mean day to day. Design comes after that.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
-                <strong>The aim is healthcare software that solves real problems,</strong> not
-                software that meets a spec sheet and ignores the people using it.
+                The aim is healthcare software that helps the people using it, as well as meeting the specification.
               </motion.p>
             </div>
           </motion.div>
@@ -154,51 +148,51 @@ export default function HealthcarePage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-4xl mx-auto"
+            className="max-w-5xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-8 text-center">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-8">
               Where healthcare software helps
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">Patient Portals</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Patient Portals</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Secure patient access to health records, test results, appointment booking,
                   and secure messaging with providers.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: a patient portal for a community clinic
                 </p>
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">Telehealth Platforms</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Telehealth Platforms</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Video consultations, online booking, secure messages, and intake forms for
                   primary and specialty care.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: virtual care for a rural health network
                 </p>
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">Clinical Workflow Tools</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Clinical Workflow Tools</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Patient intake, referral management, and care coordination dashboards.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: one operations dashboard across several clinics
                 </p>
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="font-bold text-gray-900 mb-3">Health Data Analytics</h3>
-                <p className="text-sm text-gray-700 mb-4">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Health Data Analytics</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Population health dashboards, clinical outcomes tracking, quality improvement
                   metrics, and public health reporting.
                 </p>
-                <p className="text-xs text-secondary-700 font-medium">
+                <p className="text-[0.95rem] text-secondary-700">
                   Could look like: reporting that brings regional health data together
                 </p>
               </motion.div>
@@ -214,14 +208,14 @@ export default function HealthcarePage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-3xl mx-auto"
+            className="max-w-3xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-6">
               Privacy & Security
             </motion.h2>
-            <motion.div variants={fadeInUp} className="bg-accent-100 border-l-4 border-accent-600 rounded-lg p-6 mb-6">
-              <h3 className="font-bold text-gray-900 mb-2">Privacy, planned from the start.</h3>
-              <p className="text-sm text-gray-700">
+            <motion.div variants={fadeInUp} className="mb-6">
+              <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">How we plan for privacy</h3>
+              <p className="leading-relaxed text-[var(--ink-muted)]">
                 We design to the requirements that
                 apply to you, such as Québec’s health information law, PHIPA in Ontario, and HIPAA in
                 the US, and we document how. We do not certify
@@ -261,12 +255,12 @@ export default function HealthcarePage() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
-            className="max-w-3xl mx-auto"
+            className="max-w-3xl"
           >
-            <motion.h2 variants={fadeInUp} className="section-headline mb-6 text-center">Engagement models</motion.h2>
-            <motion.div variants={fadeInUp} className="bg-white rounded-xl p-8 shadow-md">
+            <motion.h2 variants={fadeInUp} className="section-headline mb-6">Engagement models</motion.h2>
+            <motion.div variants={fadeInUp}>
               <div className="mb-6">
-                <div className="text-2xl font-bold text-primary-900 mb-2">No minimum price</div>
+                <div className="mb-1 font-display text-2xl text-[var(--ink)]">No minimum price</div>
                 <div className="text-gray-600">Scoped to what you need and what you can spend.</div>
               </div>
               <div className="space-y-4 text-gray-700">
@@ -276,7 +270,7 @@ export default function HealthcarePage() {
                 <p>
                   <strong>Healthcare projects we can take on.</strong> Patient portals, telehealth platforms, clinical workflow systems, EMR integrations. Privacy requirements are part of the scope from the start.
                 </p>
-                <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
+                <p className="text-[0.95rem] text-[var(--ink-muted)] pt-4 border-t border-gray-200">
                   Documentation, security testing, and staff training are scoped with you and written into the quote. Book a consultation. We reply within 24 hours, and the first conversation has no fee.
                 </p>
               </div>

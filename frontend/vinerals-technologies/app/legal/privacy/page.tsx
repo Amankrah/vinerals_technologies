@@ -13,9 +13,8 @@ export default function PrivacyPage() {
       <main id="main" tabIndex={-1} className="pt-16">
         <Section background="white" paddingY="lg">
           <div className="mx-auto max-w-3xl">
-            <span className="eyebrow mb-6 block">Legal</span>
             <h1 className="section-headline mb-4">Privacy Policy</h1>
-            <p className="mb-6 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-[var(--ink-soft)]">
+            <p className="mb-6 text-[0.95rem] text-[var(--ink-soft)]">
               Last updated: {LAST_UPDATED}
             </p>
             <p className="lead-text max-w-[48ch]">
@@ -311,13 +310,13 @@ export default function PrivacyPage() {
           <div className="mx-auto flex max-w-3xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
             <Link
               href="/"
-              className="font-mono text-[0.7rem] uppercase tracking-[0.18em] text-primary-700 hover:text-secondary-600"
+              className="text-[0.95rem] text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
             >
               ← Home
             </Link>
             <Link
               href="/legal/terms"
-              className="font-mono text-[0.7rem] uppercase tracking-[0.18em] text-primary-700 hover:text-secondary-600"
+              className="text-[0.95rem] text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
             >
               Terms of Service →
             </Link>

@@ -7,11 +7,10 @@ import ProcessSection from '@/components/sections/ProcessSection';
 import CTA from '@/components/sections/CTA';
 import Section from '@/components/ui/Section';
 import StructuredData, { createServiceSchema, createBreadcrumbSchema } from '@/components/shared/StructuredData';
-import { Code2 } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Custom Software Development Montreal',
-  description: 'Bespoke web applications and business software made by hand for your exact needs. Full-stack development, full code ownership. Montréal-based, serving Canada.',
+  description: 'Bespoke web applications and business software made by hand for your exact needs. Full-stack development, and you own the code once it is paid for. Montréal-based, serving Canada.',
   alternates: {
     canonical: 'https://vineralstechnologies.com/services/custom-software',
   },
@@ -44,7 +43,7 @@ export default function CustomSoftwarePage() {
     deliverables: {
       title: 'What You Get',
       items: [
-        'Full source code ownership',
+        'Ownership of the code once it is paid for',
         'Comprehensive documentation',
         'Automated testing suite',
         'CI/CD pipeline setup',
@@ -65,25 +64,25 @@ export default function CustomSoftwarePage() {
       number: 2,
       title: 'Design & Planning',
       subtitle: 'Transparent',
-      description: 'Wireframes, a technical spec, and a timeline with the milestones drawn in. Nothing hidden, nothing waved off as “we’ll figure it out later.”',
+      description: 'Wireframes, a technical spec, and a timeline with the milestones marked.',
     },
     {
       number: 3,
       title: 'Development',
       subtitle: 'Iterative',
-      description: 'Two-week sprints with a working demo at the end of each one. You see software, not slides.',
+      description: 'Two-week sprints, each ending with a working demo.',
     },
     {
       number: 4,
       title: 'Deployment',
       subtitle: 'Ongoing',
-      description: 'Hosting set up, the launch shipped, your team trained, the docs handed over. We stay reachable for the questions that show up at week three.',
+      description: 'Hosting set up, the launch shipped, your team trained, the docs handed over. We stay reachable for the questions that come up in the weeks after.',
     },
   ];
 
   const serviceSchema = createServiceSchema({
     name: 'Custom Software Development',
-    description: 'Bespoke web applications and business software built for your exact needs. Full-stack development with full code ownership.',
+    description: 'Bespoke web applications and business software built for your exact needs. Full-stack development, and you own the code once it is paid for.',
   });
 
   const breadcrumbSchema = createBreadcrumbSchema([
@@ -99,18 +98,18 @@ export default function CustomSoftwarePage() {
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
-          badge="Custom Software Development"
-          title="Software shaped around how you actually work."
-          description="We build the system your process needs, then hand you the keys: source, docs, and credentials."
-          icon={<Code2 className="w-16 h-16" />}
+          title="Custom software shaped around how you work"
+          description="We build the system your process needs, then hand over the source code, documentation, and credentials."
+          image="/service-software.jpg"
+          imageAlt="Hands typing on a laptop at a wooden workshop desk"
         />
 
         <Section background="gray" paddingY="lg">
-          <div className="max-w-3xl mx-auto text-center mb-12">
+          <div className="max-w-5xl">
             <h2 className="section-headline mb-6">
               Why custom, instead of off the shelf?
             </h2>
-            <div className="space-y-4 text-left">
+            <div className="space-y-4">
               <p className="text-gray-700 leading-relaxed">
                 Off-the-shelf tools work when your process is standard. When it is not, you end up paying for workarounds, extra seats, and features you never use.
               </p>
@@ -118,7 +117,7 @@ export default function CustomSoftwarePage() {
                 Custom software fits the job: a CRM for how you sell, inventory that matches your warehouse, a client portal that replaces the spreadsheet your team still lives in.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                <strong>You own what we ship.</strong> Source code, documentation, and credentials in your accounts. No platform sitting between you and your system.
+                You own the code once it is paid for. The source, documentation, and credentials sit in your accounts, with no platform of ours in between.
               </p>
             </div>
           </div>
@@ -128,11 +127,11 @@ export default function CustomSoftwarePage() {
         <ProcessSection steps={processSteps} />
 
         <Section background="gray" paddingY="lg">
-          <div className="max-w-3xl mx-auto">
-            <h2 className="section-headline mb-6 text-center">Engagement models</h2>
-            <div className="bg-white rounded-xl p-8 shadow-md">
+          <div className="max-w-3xl">
+            <h2 className="section-headline mb-6">Engagement models</h2>
+            <div>
               <div className="mb-6">
-                <div className="text-2xl font-bold text-primary-900 mb-2">No minimum price</div>
+                <div className="mb-1 font-display text-2xl text-[var(--ink)]">No minimum price</div>
                 <div className="text-gray-600">Scoped to what you need and what you can spend.</div>
               </div>
               <div className="space-y-4 text-gray-700">
@@ -140,9 +139,9 @@ export default function CustomSoftwarePage() {
                   We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
-                  <strong>Pick the shape that fits.</strong> Fixed-price work with milestones, or time and materials with clear tracking. We match how your team buys software.
+                  We can work at a fixed price with milestones, or on time and materials with clear tracking, whichever suits how your team buys software.
                 </p>
-                <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
+                <p className="text-[0.95rem] text-[var(--ink-muted)] pt-4 border-t border-gray-200">
                   Book a consultation. We reply within 24 hours, and the first conversation has no fee.
                 </p>
               </div>

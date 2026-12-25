@@ -4,7 +4,7 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Section from '@/components/ui/Section';
 import CTA from '@/components/sections/CTA';
-import IndustryHero from '@/components/sections/IndustryHero';
+import ServiceHero from '@/components/sections/ServiceHero';
 import IndustriesGrid from '@/components/sections/IndustriesGrid';
 import FaqAccordion from '@/components/sections/FaqAccordion';
 import StructuredData, {
@@ -18,7 +18,7 @@ const INDUSTRIES_FAQS = [
   {
     question: 'Why does industry expertise matter for software development?',
     answer:
-      'Every sector has its own rules, workflows, and edge cases, and software that ignores them misses the point. We map yours before we write code, so the system solves the problem you actually have. Food systems is where our founders’ own background is deepest.',
+      'Every sector has its own rules, workflows, and edge cases, and software that ignores them misses the point. We map yours before we write code, so the system solves the problem you have. Food systems is where our founders’ own background is deepest.',
   },
   {
     question: 'Do you only work with the industries listed on this site?',
@@ -49,7 +49,7 @@ const CROSS_SECTOR = [
   },
   {
     title: 'Data integration',
-    body: 'EMRs, ERPs, IoT sensors, supply-chain APIs, and the environmental databases nobody else wants to touch.',
+    body: 'EMRs, ERPs, IoT sensors, supply-chain APIs, and environmental databases.',
   },
   {
     title: 'Mobile & field work',
@@ -70,13 +70,9 @@ export default function IndustriesPage() {
       <StructuredData data={faqSchema} />
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
-        <IndustryHero
-          badge="Industries We Serve"
-          title="Software shaped to your sector."
-          highlightedWord="sector."
-          description="We learn your regulations, the shape of your data, and the workflows your team actually runs. Then we make software by hand for that reality."
-          image="/sector-nonprofits.jpg"
-          imageAlt="Hands gathered around a wooden table in a cooperative meeting"
+        <ServiceHero
+          title="Software for healthcare, food, sustainability, and non-profits"
+          description="We learn your regulations, your data, and how your team works. Then we build the software around them."
           primaryCTA={{ label: 'Find your sector', href: '#industries-grid' }}
           secondaryCTA={{ label: 'See our work', href: '/work' }}
         />
@@ -90,10 +86,7 @@ export default function IndustriesPage() {
             className="grid items-start gap-x-10 gap-y-8 md:grid-cols-12"
           >
             <motion.div variants={fadeInUp} className="md:col-span-4">
-              <span className="eyebrow mb-6 block">Pourquoi</span>
-              <h2 className="section-headline max-w-[14ch]">
-                Why your sector <em>matters.</em>
-              </h2>
+              <h2 className="section-headline max-w-[14ch]">Why your sector matters</h2>
             </motion.div>
             <motion.div
               variants={staggerContainer}
@@ -103,9 +96,7 @@ export default function IndustriesPage() {
                 variants={fadeInUp}
                 className="max-w-[52ch] leading-relaxed text-[var(--ink-muted)]"
               >
-                A generic shop treats every project the same. They learn your
-                industry on your dime, make assumptions that don’t fit, and hand
-                over software that misses the point.
+                A developer who treats every project the same learns your industry at your expense, makes assumptions that don’t fit, and hands over software that misses the point.
               </motion.p>
               <motion.p
                 variants={fadeInUp}
@@ -115,27 +106,15 @@ export default function IndustriesPage() {
                 learned from the people who work with them. Food systems is
                 where our founders’ own background is deepest.
               </motion.p>
-              <motion.p
-                variants={fadeInUp}
-                className="max-w-[52ch] font-display text-xl italic leading-snug text-[var(--ink)]"
-              >
-                Less ramp-up. Fewer revisions. Software that solves the problem
-                you face every day.
-              </motion.p>
+              
             </motion.div>
           </motion.div>
         </Section>
 
         <IndustriesGrid
-          eyebrow="Le catalogue"
-          title={
-            <>
-              Four sectors.
-              <br />
-              <em>Open a file.</em>
-            </>
-          }
-          description="Each dossier covers what we build for that sector, with its regulations, data shapes, and constraints."
+          photos
+          title="Our four sectors"
+          description="Each page covers what we can build for that sector, and the regulations and data that come with it."
         />
 
         <Section background="gray" paddingY="lg">
@@ -146,10 +125,7 @@ export default function IndustriesPage() {
             variants={staggerContainer}
           >
             <motion.div variants={fadeInUp} className="mb-12 max-w-3xl md:mb-14">
-              <span className="eyebrow mb-6 block">Muscles transversaux</span>
-              <h2 className="section-headline mb-4">
-                The cross-sector <em>muscles.</em>
-              </h2>
+              <h2 className="section-headline mb-4">What carries over between sectors</h2>
               <p className="lead-text max-w-[46ch]">
                 Capabilities that travel with us from one sector to the next.
               </p>
@@ -163,19 +139,16 @@ export default function IndustriesPage() {
                 <motion.article
                   key={item.title}
                   variants={fadeInUp}
-                  className={`bg-[var(--paper)] p-8 md:p-10 ${
+                  className={`bg-[var(--paper)] p-6 lg:p-10 ${
                     index < CROSS_SECTOR.length - 1
                       ? 'border-b border-gray-400/45 md:border-b-0 md:border-r'
                       : ''
                   }`}
                 >
-                  <span className="numeral mb-5 block text-2xl">
-                    {String(index + 1).padStart(2, '0')}
-                  </span>
                   <h3 className="mb-3 font-display text-2xl leading-tight text-[var(--ink)]">
                     {item.title}
                   </h3>
-                  <p className="text-sm leading-relaxed text-[var(--ink-muted)]">
+                  <p className="leading-relaxed text-[var(--ink-muted)]">
                     {item.body}
                   </p>
                 </motion.article>
@@ -185,8 +158,8 @@ export default function IndustriesPage() {
         </Section>
 
         <FaqAccordion
-          title="Questions you’re probably already asking."
-          description="The ones that come up when someone is weighing whether sector fit matters."
+          title="Common questions"
+          description="How much sector experience matters, compliance, and cost."
           faqs={INDUSTRIES_FAQS}
         />
 

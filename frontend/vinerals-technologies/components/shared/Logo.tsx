@@ -16,7 +16,7 @@ const sizeClasses: Record<NonNullable<LogoProps['size']>, string> = {
 };
 
 /**
- * Logo — craft monogram (Grain join) + wordmark.
+  * Logo: monogram (Grain join) and wordmark.
  * Software made by hand: two rails locking at a carved notch.
  */
 export default function Logo({ className, variant = 'default', size = 'md' }: LogoProps) {

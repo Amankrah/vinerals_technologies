@@ -23,21 +23,14 @@ export default function Home() {
         <Hero />
         <ProblemSolution />
         <Services />
-        <IndustriesGrid />
         <ProjectsGrid
-          eyebrow="Before Vinerals · McGill"
-          title={
-            <>
-              Vinerals is young.
-              <br />
-              <em>The craft behind it is not.</em>
-            </>
-          }
-          description="Two platforms our CTO, Emmanuel Amankrah Kwofie, designed and engineered at McGill’s SASEL Lab. They are earlier research work, not Vinerals client projects."
+          title="What our CTO built before Vinerals"
+          description="Emmanuel Amankrah Kwofie designed and engineered these two platforms at McGill’s SASEL Lab. They are earlier research work, not Vinerals client projects."
           projects={homeProjects}
-          moreLink={{ label: 'See all the platforms', href: '/work' }}
+          moreLink={{ label: 'See all seven McGill platforms', href: '/work' }}
         />
         <BlueprintPromo />
+        <IndustriesGrid />
         <WhyUs />
       </main>
       <Footer />

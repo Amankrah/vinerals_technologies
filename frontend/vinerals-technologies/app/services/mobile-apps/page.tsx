@@ -7,7 +7,6 @@ import ProcessSection from '@/components/sections/ProcessSection';
 import CTA from '@/components/sections/CTA';
 import Section from '@/components/ui/Section';
 import StructuredData, { createServiceSchema } from '@/components/shared/StructuredData';
-import { Smartphone } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Mobile App Development Montreal | iOS & Android',
@@ -69,7 +68,7 @@ export default function MobileAppsPage() {
     {
       number: 2,
       title: 'Design & prototype',
-      subtitle: 'On a real phone',
+      subtitle: 'On your phone',
       description: 'Mobile-first screens and interactive prototypes you can tap through before production code starts.',
     },
     {
@@ -92,59 +91,59 @@ export default function MobileAppsPage() {
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
-          badge="Mobile Application Development"
-          title="Apps your customers will actually keep on the home screen."
-          description="Field tools and customer apps for iOS, Android, and the web. Fast to load, clear to use, built to last past launch week."
-          icon={<Smartphone className="w-16 h-16" />}
+          title="Mobile apps for field teams and customers"
+          description="Field tools and customer apps for iOS, Android, and the web, built to load fast and stay in use after launch week."
+          image="/service-mobile.jpg"
+          imageAlt="Hands holding a phone near a greenhouse doorway"
         />
 
         <Section background="gray" paddingY="lg">
-          <div className="max-w-3xl mx-auto text-center mb-12">
+          <div className="max-w-5xl">
             <h2 className="section-headline mb-6">
               Which platform makes sense for you?
             </h2>
-            <div className="grid md:grid-cols-3 gap-6 text-left">
-              <div className="bg-white rounded-xl p-6 shadow-md">
-                <h3 className="font-bold text-gray-900 mb-3">Cross-platform</h3>
-                <p className="text-sm text-gray-700 mb-4">
-                  One codebase, two apps. The practical way to ship on iOS and Android from a single build.
+            <div className="grid md:grid-cols-3 gap-6">
+              <div className="border-t border-[var(--ink-hairline)] pt-5">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Cross-platform</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
+                  One codebase gives you both an iOS and an Android app.
                 </p>
-                <div className="text-sm">
+                <div>
                   <div className="text-secondary-700 font-medium mb-1">Best for:</div>
-                  <ul className="text-gray-600 space-y-1 text-xs">
-                    <li>• Standard app functionality</li>
-                    <li>• Most business use cases</li>
-                    <li>• Getting to market quickly</li>
+                  <ul className="text-gray-600 space-y-1">
+                    <li className="ml-5 list-disc marker:text-secondary-600">Standard app functionality</li>
+                    <li className="ml-5 list-disc marker:text-secondary-600">Most business use cases</li>
+                    <li className="ml-5 list-disc marker:text-secondary-600">Getting to market quickly</li>
                   </ul>
                 </div>
               </div>
 
-              <div className="bg-white rounded-xl p-6 shadow-md">
-                <h3 className="font-bold text-gray-900 mb-3">Progressive Web App</h3>
-                <p className="text-sm text-gray-700 mb-4">
-                  A web app that behaves like a native one. No App Store review cycle, no install step for many users.
+              <div className="border-t border-[var(--ink-hairline)] pt-5">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Progressive Web App</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
+                  A web app that behaves like a native one, without an App Store review or, for many users, an install.
                 </p>
-                <div className="text-sm">
+                <div>
                   <div className="text-secondary-700 font-medium mb-1">Best for:</div>
-                  <ul className="text-gray-600 space-y-1 text-xs">
-                    <li>• Content-heavy apps</li>
-                    <li>• Frequent updates</li>
-                    <li>• When search visibility matters</li>
+                  <ul className="text-gray-600 space-y-1">
+                    <li className="ml-5 list-disc marker:text-secondary-600">Content-heavy apps</li>
+                    <li className="ml-5 list-disc marker:text-secondary-600">Frequent updates</li>
+                    <li className="ml-5 list-disc marker:text-secondary-600">When search visibility matters</li>
                   </ul>
                 </div>
               </div>
 
-              <div className="bg-white rounded-xl p-6 shadow-md">
-                <h3 className="font-bold text-gray-900 mb-3">Native apps</h3>
-                <p className="text-sm text-gray-700 mb-4">
+              <div className="border-t border-[var(--ink-hairline)] pt-5">
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Native apps</h3>
+                <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Separate iOS and Android codebases when you need the deepest hardware access or the tightest performance.
                 </p>
-                <div className="text-sm">
+                <div>
                   <div className="text-secondary-700 font-medium mb-1">Best for:</div>
-                  <ul className="text-gray-600 space-y-1 text-xs">
-                    <li>• Complex animations</li>
-                    <li>• Deep hardware integration</li>
-                    <li>• Performance-critical apps</li>
+                  <ul className="text-gray-600 space-y-1">
+                    <li className="ml-5 list-disc marker:text-secondary-600">Complex animations</li>
+                    <li className="ml-5 list-disc marker:text-secondary-600">Deep hardware integration</li>
+                    <li className="ml-5 list-disc marker:text-secondary-600">Performance-critical apps</li>
                   </ul>
                 </div>
               </div>
@@ -156,11 +155,11 @@ export default function MobileAppsPage() {
         <ProcessSection steps={processSteps} />
 
         <Section background="white" paddingY="lg">
-          <div className="max-w-3xl mx-auto">
-            <h2 className="section-headline mb-6 text-center">Engagement models</h2>
-            <div className="bg-white rounded-xl p-8 shadow-md border border-gray-200">
+          <div className="max-w-3xl">
+            <h2 className="section-headline mb-6">Engagement models</h2>
+            <div className="border-t border-[var(--ink-hairline)] pt-6">
               <div className="mb-6">
-                <div className="text-2xl font-bold text-primary-900 mb-2">No minimum price</div>
+                <div className="mb-1 font-display text-2xl text-[var(--ink)]">No minimum price</div>
                 <div className="text-gray-600">Scoped to what you need and what you can spend.</div>
               </div>
               <div className="space-y-4 text-gray-700">
@@ -168,9 +167,9 @@ export default function MobileAppsPage() {
                   We can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.
                 </p>
                 <p>
-                  <strong>Platform choice comes first.</strong> Cross-platform, PWA, or native. We help you pick for your users and your constraints, instead of pushing whatever is easiest for us.
+                  The first decision is cross-platform, PWA, or native. We help you choose based on your users and constraints, even when another option would be easier for us.
                 </p>
-                <p className="text-sm text-gray-600 pt-4 border-t border-gray-200">
+                <p className="text-[0.95rem] text-[var(--ink-muted)] pt-4 border-t border-gray-200">
                   Book a consultation. We reply within 24 hours, and the first conversation has no fee.
                 </p>
               </div>
@@ -179,10 +178,10 @@ export default function MobileAppsPage() {
         </Section>
 
         <Section background="gray" paddingY="lg">
-          <div className="max-w-3xl mx-auto">
-            <h2 className="section-headline mb-6 text-center">Features we can build</h2>
-            <div className="bg-white rounded-xl p-8 shadow-md">
-              <div className="grid md:grid-cols-2 gap-4 text-sm text-gray-700">
+          <div className="max-w-3xl">
+            <h2 className="section-headline mb-6">Features we can build</h2>
+            <div>
+              <div className="grid md:grid-cols-2 gap-4 leading-relaxed text-[var(--ink-muted)]">
                 <div className="flex items-start gap-2">
                   <span className="text-secondary-600">✓</span>
                   <span>User authentication (email, social, biometric)</span>

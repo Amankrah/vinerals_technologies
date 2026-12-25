@@ -1,9 +1,5 @@
-'use client';
-
 import React from 'react';
-import { motion } from 'framer-motion';
 import Section from '@/components/ui/Section';
-import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 
 interface ProcessStep {
   readonly number: number;
@@ -18,61 +14,31 @@ interface ProcessSectionProps {
   steps: readonly ProcessStep[];
 }
 
-/**
- * ProcessSection — a process serial. Steps run as numbered chapters
- * with hairline connectors. Borrows the layout of a magazine's
- * how-it's-made spread.
- */
+/** Steps in order. The numbers are the only ones on the page, because these are a sequence. */
 const ProcessSection: React.FC<ProcessSectionProps> = ({
   title = 'How we work',
-  description = 'A transparent, collaborative process. Built like an editorial calendar, not a Gantt chart.',
+  description,
   steps,
 }) => {
   return (
     <Section background="gray" paddingY="lg">
-      <motion.div
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: '-100px' }}
-        variants={staggerContainer}
-      >
-        <motion.div variants={fadeInUp} className="max-w-3xl mb-16">
-          <span lang="fr" className="eyebrow mb-6 block">Le procédé</span>
-          <h2 className="section-headline mb-6">{title}</h2>
-          <p className="lead-text">{description}</p>
-        </motion.div>
+      <div className="mb-10 max-w-3xl md:mb-14">
+        <h2 className="section-headline">{title}</h2>
+        {description && <p className="lead-text mt-6">{description}</p>}
+      </div>
 
-        <motion.div
-          variants={staggerContainer}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-0 border border-gray-400/45 bg-[var(--paper)]"
-        >
-          {steps.map((step, index) => (
-            <motion.div
-              key={index}
-              variants={fadeInUp}
-              className={`relative p-8 md:p-10 ${
-                index < steps.length - 1 ? 'lg:border-r border-b lg:border-b-0 border-gray-400/45' : ''
-              } ${
-                index < steps.length - 2 ? 'md:border-b lg:border-b-0' : ''
-              }`}
-            >
-              <div className="numeral text-4xl md:text-5xl mb-6">
-                {String(step.number).padStart(2, '0')}
-              </div>
-              <h3 className="font-display text-xl text-[var(--ink)] mb-2 leading-tight">
-                {step.title}
-              </h3>
-              <div className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700 mb-4">
-                {step.subtitle}
-              </div>
-              <hr className="rule-soft mb-4 w-10" />
-              <p className="text-sm text-[var(--ink-muted)] leading-relaxed">
-                {step.description}
-              </p>
-            </motion.div>
-          ))}
-        </motion.div>
-      </motion.div>
+      <ol className="grid grid-cols-1 gap-x-10 gap-y-10 md:grid-cols-2 lg:grid-cols-4">
+        {steps.map((step) => (
+          <li key={step.number} className="border-t border-[var(--ink-hairline)] pt-5">
+            <span aria-hidden className="numeral mb-4 block text-3xl">
+              {step.number}
+            </span>
+            <h3 className="font-display text-2xl leading-tight text-[var(--ink)]">{step.title}</h3>
+            <p className="mb-3 mt-1 text-[0.95rem] font-medium text-primary-700">{step.subtitle}</p>
+            <p className="leading-relaxed text-[var(--ink-muted)]">{step.description}</p>
+          </li>
+        ))}
+      </ol>
     </Section>
   );
 };

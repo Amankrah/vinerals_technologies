@@ -16,7 +16,6 @@ const Section: React.FC<SectionProps> = ({
   id,
   className,
 }) => {
-  // Cream paper substrate alternating with deeper bands and forest blocks.
   const backgrounds = {
     white:   'bg-[var(--cream)] text-[var(--ink-soft)]',
     gray:    'bg-[var(--cream-deep)] text-[var(--ink-soft)]',
@@ -41,7 +40,7 @@ const Section: React.FC<SectionProps> = ({
         className
       )}
     >
-      {/* Hairline rule at the top — magazine section separator. */}
+      {/* Hairline rule at the top. */}
       <div
         aria-hidden
         className={cn(

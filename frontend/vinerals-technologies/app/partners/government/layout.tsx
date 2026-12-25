@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'For Government | Vinerals Technologies',
     description:
-      'Implementation capacity for digital-economy and SME programmes across Québec and Canada. Senior engineering, owned code, clear reporting.',
+      'Implementation capacity for digital-economy and SME programmes across Québec and Canada. Senior developers, clear reporting, and code the client owns once it is paid for.',
     url: 'https://vineralstechnologies.com/partners/government',
     type: 'website',
     images: [

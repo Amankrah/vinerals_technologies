@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Cooperative Model | Vinerals Technologies',
     description:
-      'A Québec solidarity cooperative: worker and community ownership, democratic governance, and craft that stays with the people doing the work.',
+      'A Québec solidarity cooperative: worker and community ownership, democratic governance, and decisions that stay with the people doing the work.',
     url: 'https://vineralstechnologies.com/about/cooperative',
     type: 'website',
     images: [

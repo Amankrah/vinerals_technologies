@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'For Consortiums & Networks | Vinerals Technologies',
     description:
-      'Shared platforms. Shared delivery. Technical partner for associations and sector networks.',
+      'A technical partner for associations and sector networks that need a shared platform.',
     images: ['https://vineralstechnologies.com/og-partners-consortiums.jpg'],
   },
   alternates: {

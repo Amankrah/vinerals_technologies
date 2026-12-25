@@ -1,121 +1,58 @@
-'use client';
-
-import { motion } from 'framer-motion';
-import { ArrowUpRight } from 'lucide-react';
-import Image from 'next/image';
 import Link from 'next/link';
-import type { ReactNode } from 'react';
 import Section from '@/components/ui/Section';
-import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
+import PhotoCardGrid from '@/components/ui/PhotoCardGrid';
 import { INDUSTRIES } from '@/lib/constants';
 
 interface IndustriesGridProps {
-  eyebrow?: string;
-  title?: ReactNode;
+  title?: string;
   description?: string;
+  /** Photographs on /industries. The home page uses a plain list. */
+  photos?: boolean;
 }
 
-/**
- * IndustriesGrid — four photographic dossiers. Heading copy can be
- * swapped so the landing page and /industries don’t repeat each other.
- */
+/** The four sectors. */
 const IndustriesGrid = ({
-  eyebrow = 'III · Les secteurs',
-  title = (
-    <>
-      Sectors we <em>build for.</em>
-    </>
-  ),
-  description = "Four sectors we build for, each with its own regulations, data shapes, and constraints.",
+  title = 'Sectors we build for',
+  description = 'Each has its own regulations, data, and constraints. Our founders’ own background is deepest in food systems.',
+  photos = false,
 }: IndustriesGridProps) => {
   return (
     <Section background="white" paddingY="lg" id="industries-grid">
-      <motion.div
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: '-100px' }}
-        variants={staggerContainer}
-      >
-        <motion.div variants={fadeInUp} className="mb-4">
-          <span className="eyebrow">{eyebrow}</span>
-        </motion.div>
+      <div className="mb-10 max-w-3xl md:mb-14">
+        <h2 className="section-headline mb-6">{title}</h2>
+        <p className="lead-text max-w-[56ch]">{description}</p>
+      </div>
 
-        <div className="mb-10 grid items-end gap-x-10 gap-y-6 md:mb-16 md:grid-cols-12">
-          <motion.h2
-            variants={fadeInUp}
-            className="section-headline max-w-[20ch] md:col-span-7"
-          >
-            {title}
-          </motion.h2>
-          <motion.p
-            variants={fadeInUp}
-            className="lead-text max-w-[42ch] md:col-span-5 md:ml-auto"
-          >
-            {description}
-          </motion.p>
-        </div>
-
-        <motion.div
-          variants={staggerContainer}
-          className="grid grid-cols-1 border border-gray-400/45 md:grid-cols-2"
-        >
-          {INDUSTRIES.map((industry, index) => {
-            const isRight = index % 2 === 1;
-            const isBottom = index >= 2;
-
-            return (
-              <motion.div key={industry.id} variants={fadeInUp}>
-                <Link
-                  href={`/industries/${industry.slug}`}
-                  className={`group relative flex h-full flex-col bg-[var(--paper)] transition-colors duration-500 hover:bg-[var(--cream-deep)] ${
-                    !isRight ? 'border-gray-400/45 md:border-r' : ''
-                  } ${
-                    !isBottom ? 'border-b border-gray-400/45' : ''
-                  }`}
-                >
-                  <div className="relative aspect-[4/3] overflow-hidden bg-primary-950">
-                    <Image
-                      src={industry.image}
-                      alt={industry.imageAlt}
-                      fill
-                      sizes="(max-width: 768px) 100vw, 50vw"
-                      className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
-                    />
-                    <div
-                      aria-hidden
-                      className="absolute inset-0 bg-gradient-to-t from-primary-950/35 via-transparent to-transparent opacity-80"
-                    />
-                    <span className="absolute left-5 top-5 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-white [text-shadow:0_1px_12px_rgba(10,20,16,0.55)] md:left-6 md:top-6">
-                      {String(index + 1).padStart(2, '0')}
-                    </span>
-                  </div>
-
-                  <div className="flex flex-1 flex-col p-7 md:p-9 lg:p-10">
-                    <h3 className="mb-3 font-display text-3xl leading-tight text-[var(--ink)] transition-colors group-hover:text-primary-700 md:text-[2.1rem]">
-                      {industry.name}
-                    </h3>
-
-                    <p className="mb-5 max-w-[40ch] leading-relaxed text-[var(--ink-muted)]">
-                      {industry.description}
-                    </p>
-
-                    {industry.features.length > 0 && (
-                      <p className="mb-8 font-mono text-[0.7rem] uppercase tracking-[0.16em] text-[var(--ink-faint)]">
-                        {industry.features.join(' · ')}
-                      </p>
-                    )}
-
-                    <div className="mt-auto inline-flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.22em] text-primary-700">
-                      <span className="squiggle">Open the file</span>
-                      <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
-                    </div>
-                  </div>
-                </Link>
-              </motion.div>
-            );
-          })}
-        </motion.div>
-      </motion.div>
+      {photos ? (
+        <PhotoCardGrid
+          cards={INDUSTRIES.map((industry) => ({
+            href: `/industries/${industry.slug}`,
+            title: industry.name,
+            description: industry.description,
+            image: industry.image,
+            imageAlt: industry.imageAlt,
+            note: industry.features.join(', '),
+          }))}
+        />
+      ) : (
+        <ul className="border-t border-gray-400/45">
+          {INDUSTRIES.map((industry) => (
+            <li key={industry.id} className="border-b border-gray-400/45">
+              <Link
+                href={`/industries/${industry.slug}`}
+                className="group grid gap-x-10 gap-y-2 py-6 md:grid-cols-12 md:items-baseline"
+              >
+                <h3 className="font-display text-2xl leading-tight text-[var(--ink)] underline decoration-[var(--ink-hairline)] decoration-1 underline-offset-[6px] transition-colors group-hover:text-primary-700 group-hover:decoration-primary-700 md:col-span-5">
+                  {industry.name}
+                </h3>
+                <p className="max-w-[56ch] leading-relaxed text-[var(--ink-muted)] md:col-span-7">
+                  {industry.description}
+                </p>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
     </Section>
   );
 };

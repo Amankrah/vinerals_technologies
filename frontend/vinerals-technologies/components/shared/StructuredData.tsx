@@ -25,7 +25,7 @@ export const organizationSchema = {
   url: 'https://vineralstechnologies.com',
   logo: 'https://vineralstechnologies.com/logo.png',
   description:
-    'Montréal solidarity cooperative. Custom software and AI, made by hand for SMEs — senior engineering, owned code, terms you can plan around.',
+    'Montréal solidarity cooperative. Custom software and AI, made by hand for SMEs by senior developers. Clients own the code once it is paid for.',
   foundingDate: '2026',
   foundingLocation: {
     '@type': 'Place',
