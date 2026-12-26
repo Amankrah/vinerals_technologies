@@ -144,7 +144,7 @@ html {
   background-color: var(--cream);
   scroll-padding-top: 5.5rem;
 }
-@media (min-width: 768px) {
+@media (min-width: 48rem) {
   html { scroll-padding-top: 6.5rem; }
 }
 body {
@@ -241,6 +241,17 @@ a { color: inherit; }
 /* The address is wider than the text column on the narrowest phones. */
 a[href^="mailto:"] { overflow-wrap: anywhere; }
 
+/* With a large browser font on a phone, one long word can be wider than the screen and
+   make the whole page scroll sideways. Rem in a media query follows that font setting,
+   so ordinary phones never match. */
+@media (max-width: 18rem) {
+  body {
+    overflow-wrap: anywhere;
+    hyphens: auto;
+    hyphenate-limit-chars: 10 4 4;
+  }
+}
+
 /* ============================================================
    SCROLLBAR — warm, restrained
    ============================================================ */
@@ -306,10 +317,10 @@ main:focus { outline: none; }
   padding-left: 1.25rem;
   padding-right: 1.25rem;
 }
-@media (min-width: 768px) {
+@media (min-width: 48rem) {
   .container { max-width: calc(1320px + 5rem); padding-left: 2.5rem; padding-right: 2.5rem; }
 }
-@media (min-width: 1024px) {
+@media (min-width: 64rem) {
   .container { max-width: calc(1320px + 7rem); padding-left: 3.5rem; padding-right: 3.5rem; }
 }
 

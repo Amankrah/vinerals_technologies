@@ -26,8 +26,11 @@ const sizeClasses: Record<NonNullable<LogoProps['size']>, string> = {
 export default function Logo({ className, variant = 'default', size = 'md' }: LogoProps) {
   const locale = useLocale();
   const isLight = variant === 'light';
-  // On the narrowest phones the header has no room for the second word.
-  const secondWord = size === 'md' && 'max-[359px]:hidden';
+  // There is no room for the second word on the narrowest phones, or on any phone
+  // once the reader's browser font is large. Rem in a media query follows that setting.
+  // At the largest font settings the header has room for the mark alone.
+  const secondWord =
+    size === 'lg' ? '[@media(max-width:19.7rem)]:hidden' : '[@media(max-width:22.4rem)]:hidden';
 
   return (
     <Link
@@ -40,14 +43,16 @@ export default function Logo({ className, variant = 'default', size = 'md' }: Lo
           : 'text-[var(--ink)]',
         className
       )}
-      aria-label="Vinerals Technologies · accueil"
+      aria-label={locale === 'fr' ? 'Vinerals Technologies, accueil' : 'Vinerals Technologies, home'}
     >
       <MonogramGrainJoin
         size={size as ConceptSize}
         className={isLight ? 'text-white' : 'text-primary-800'}
       />
       <span className="inline-flex items-baseline gap-2">
-        <span className="italic">Vinerals</span>
+        <span className={cn('italic', size === 'md' && '[@media(max-width:13.8rem)]:hidden')}>
+          Vinerals
+        </span>
         <span
           aria-hidden
           className={cn(

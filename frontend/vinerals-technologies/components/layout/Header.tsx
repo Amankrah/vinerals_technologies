@@ -12,7 +12,7 @@ import { basePath, localeOf, localHref } from '@/lib/i18n';
 import { COPY } from '@/content/copy';
 
 // Matches Tailwind's `xl`. Below this width the full nav does not fit on one line.
-const DESKTOP_QUERY = '(min-width: 1280px)';
+const DESKTOP_QUERY = '(min-width: 80rem)';
 
 function isNavActive(pathname: string, href: string) {
   return pathname === href || pathname.startsWith(`${href}/`);
@@ -153,7 +153,7 @@ const NavDropdown = ({
 /**
  * Header. On the home page at rest it is transparent over the photograph.
  *
- * Below 1280px the nav becomes a menu that fills the screen and scrolls.
+ * Below the xl breakpoint the nav becomes a menu that fills the screen and scrolls.
  */
 const Header = () => {
   const pathname = usePathname();
@@ -240,8 +240,8 @@ const Header = () => {
     >
       <nav
         className={cn(
-          'container relative mx-auto pt-5 md:pt-6',
-          mobileMenuOpen ? 'flex min-h-0 flex-1 flex-col' : 'pb-5 md:pb-6'
+          'container relative mx-auto pt-5 md:pt-6 [@media(max-height:430px)]:pt-3',
+          mobileMenuOpen ? 'flex min-h-0 flex-1 flex-col' : 'pb-5 md:pb-6 [@media(max-height:430px)]:pb-3'
         )}
         aria-label={header.primary}
       >

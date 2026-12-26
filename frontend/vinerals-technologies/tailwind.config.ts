@@ -14,6 +14,15 @@ const config: Config = {
     './app/**/*.{js,ts,jsx,tsx,mdx}',
   ],
   theme: {
+    // Tailwind's own breakpoints, in rem. A reader with a large browser font gets the
+    // compact layout sooner, instead of a wide one whose contents no longer fit.
+    screens: {
+      sm: '40rem',
+      md: '48rem',
+      lg: '64rem',
+      xl: '80rem',
+      '2xl': '96rem',
+    },
     extend: {
       colors: {
         // Paper surface — what was "white" is now warm paper, not sterile #fff.

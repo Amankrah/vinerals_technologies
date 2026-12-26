@@ -53,7 +53,7 @@ const Footer = () => {
 
         <div className="relative container mx-auto py-20 md:py-28">
           <div className="max-w-4xl">
-            <h2 lang="fr" className="mb-4 font-display text-5xl leading-[0.95] tracking-tight text-white [text-shadow:0_2px_24px_rgba(10,20,16,0.45)] md:text-7xl lg:text-[5.5rem]">
+            <h2 lang="fr" className="mb-4 font-display text-[min(3rem,15vw)] leading-[0.95] tracking-tight text-white [text-shadow:0_2px_24px_rgba(10,20,16,0.45)] md:text-7xl lg:text-[5.5rem]">
               Et si votre logiciel suivait votre façon de travailler?
             </h2>
             {footer.gloss && (
@@ -126,7 +126,7 @@ const Footer = () => {
           </div>
 
           {/* Sitemap columns */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-12 pt-12 pb-16">
+          <div className="grid grid-cols-2 [@media(max-width:19.7rem)]:grid-cols-1 md:grid-cols-4 gap-x-8 gap-y-12 pt-12 pb-16">
             <FooterColumn
               title={footer.columns.services}
               links={navigation.footer.services}
