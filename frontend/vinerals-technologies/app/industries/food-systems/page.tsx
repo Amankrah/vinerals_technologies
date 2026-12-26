@@ -7,6 +7,7 @@ import ServiceHero from '@/components/sections/ServiceHero';
 import ServiceDetails from '@/components/sections/ServiceDetails';
 import ProcessSection from '@/components/sections/ProcessSection';
 import CTA from '@/components/sections/CTA';
+import FaqAccordion from '@/components/sections/FaqAccordion';
 import Section from '@/components/ui/Section';
 import StructuredData, { createFAQSchema, createBreadcrumbSchema } from '@/components/shared/StructuredData';
 import { motion } from 'framer-motion';
@@ -19,7 +20,7 @@ const FOOD_SYSTEMS_FAQS = [
   },
   {
     question: 'Can your software help with food safety compliance?',
-    answer: 'Yes. We build systems that help you meet Canadian Food Inspection Agency (CFIA) requirements, HACCP protocols, and provincial food safety regulations. That can include automating compliance documents, temperature monitoring, and audit trails.',
+    answer: 'Yes. We can build systems that help you meet Canadian Food Inspection Agency (CFIA) requirements, HACCP protocols, and provincial food safety regulations. That can include automating compliance documents, temperature monitoring, and audit trails.',
   },
   {
     question: 'Do you work with small farms or only large food processors?',
@@ -317,6 +318,12 @@ export default function FoodSystemsPage() {
             </motion.div>
           </motion.div>
         </Section>
+
+        <FaqAccordion
+          title="Common questions"
+          description="Traceability, food safety, sensors, and smaller farms."
+          faqs={FOOD_SYSTEMS_FAQS}
+        />
 
         <CTA />
       </main>

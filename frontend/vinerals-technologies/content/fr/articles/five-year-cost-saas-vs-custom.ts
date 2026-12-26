@@ -88,7 +88,7 @@ const article: ArticleText = {
               },
               {
                 title: 'Entretien et changements.',
-                body: 'Correctifs de sécurité, mises à jour des dépendances, petites demandes de fonctions. Pour planifier, prévoyez de 15 % à 25 % du coût initial par an.',
+                body: 'Correctifs de sécurité, mises à jour des dépendances, petites demandes de fonctions. Pour planifier, prévoyez de 15 % à 20 % du coût initial par an.',
               },
               {
                 title: 'Responsabilité du produit à l’interne.',
@@ -227,7 +227,7 @@ const article: ArticleText = {
               },
               {
                 title: 'Exploitation, années 2 à 5.',
-                body: 'Hébergement : de 12 000 $ à 36 000 $ CA par an. Entretien, de 15 % à 25 % du coût de réalisation : de 22 000 $ à 55 000 $ CA par an.',
+                body: 'Hébergement : de 12 000 $ à 36 000 $ CA par an. Entretien, de 15 % à 20 % du coût de réalisation : de 22 000 $ à 44 000 $ CA par an.',
               },
               {
                 title: 'Améliorations.',
@@ -235,7 +235,7 @@ const article: ArticleText = {
               },
               {
                 title: 'Total sur cinq ans (à titre d’exemple).',
-                body: 'Environ 320 000 $ à 660 000 $ CA, avec une variation plus grande, liée à la part des améliorations par rapport à la simple exploitation.',
+                body: 'Environ 320 000 $ à 620 000 $ CA, avec une variation plus grande, liée à la part des améliorations par rapport à la simple exploitation.',
               },
             ],
           },

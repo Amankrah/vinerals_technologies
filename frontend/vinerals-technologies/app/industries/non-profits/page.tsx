@@ -6,6 +6,7 @@ import ServiceHero from '@/components/sections/ServiceHero';
 import ServiceDetails from '@/components/sections/ServiceDetails';
 import ProcessSection from '@/components/sections/ProcessSection';
 import CTA from '@/components/sections/CTA';
+import FaqAccordion from '@/components/sections/FaqAccordion';
 import Section from '@/components/ui/Section';
 import StructuredData, { createFAQSchema, createBreadcrumbSchema } from '@/components/shared/StructuredData';
 import { motion } from 'framer-motion';
@@ -30,7 +31,7 @@ const NON_PROFITS_FAQS = [
   },
   {
     question: 'Can you integrate with existing donor management and CRM systems?',
-    answer: 'Yes. We can integrate with popular non-profit platforms like Salesforce Non-Profit Cloud, Blackbaud, Canada Helps, and other donor management systems. We can also build custom donor portals, volunteer management tools, and impact tracking that work alongside your existing systems.',
+    answer: 'Yes. We can integrate with popular non-profit platforms like Salesforce Non-Profit Cloud, Blackbaud, CanadaHelps, and other donor management systems. We can also build custom donor portals, volunteer management tools, and impact tracking that work alongside your existing systems.',
   },
 ];
 
@@ -280,7 +281,13 @@ export default function NonProfitsPage() {
           </motion.div>
         </Section>
 
-        <Section background="white" paddingY="lg">
+        <FaqAccordion
+          title="Common questions"
+          description="Governance, measuring impact, cost, and the tools you already use."
+          faqs={NON_PROFITS_FAQS}
+        />
+
+        <Section background="gray" paddingY="lg">
           <motion.div
             initial="hidden"
             whileInView="visible"

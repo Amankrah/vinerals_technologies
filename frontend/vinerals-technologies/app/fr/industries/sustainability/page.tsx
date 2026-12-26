@@ -4,6 +4,7 @@ import Footer from '@/components/layout/Footer';
 import ServiceHero from '@/components/sections/ServiceHero';
 import ServiceDetails from '@/components/sections/ServiceDetails';
 import ProcessSection from '@/components/sections/ProcessSection';
+import FaqAccordion from '@/components/sections/FaqAccordion';
 import Section from '@/components/ui/Section';
 import StructuredData, { createFAQSchema, createBreadcrumbSchema } from '@/components/shared/StructuredData';
 import { frenchMetadata } from '@/lib/french-metadata';
@@ -267,6 +268,12 @@ export default function FrenchSustainabilityPage() {
             </div>
           </div>
         </Section>
+
+        <FaqAccordion
+          title="Questions fréquentes"
+          description="Le suivi du carbone, les rapports ESG, l’économie circulaire et les données énergétiques."
+          faqs={SUSTAINABILITY_FAQS}
+        />
       </main>
       <Footer />
     </>

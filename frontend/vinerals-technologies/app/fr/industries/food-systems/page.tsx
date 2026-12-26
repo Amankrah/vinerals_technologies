@@ -5,6 +5,7 @@ import Footer from '@/components/layout/Footer';
 import ServiceHero from '@/components/sections/ServiceHero';
 import ServiceDetails from '@/components/sections/ServiceDetails';
 import ProcessSection from '@/components/sections/ProcessSection';
+import FaqAccordion from '@/components/sections/FaqAccordion';
 import Section from '@/components/ui/Section';
 import StructuredData, { createFAQSchema, createBreadcrumbSchema } from '@/components/shared/StructuredData';
 import { frenchMetadata } from '@/lib/french-metadata';
@@ -22,7 +23,7 @@ const FOOD_SYSTEMS_FAQS = [
   },
   {
     question: 'Vos logiciels peuvent-ils aider à la conformité en salubrité des aliments?',
-    answer: 'Oui. Nous bâtissons des systèmes qui vous aident à répondre aux exigences de l’Agence canadienne d’inspection des aliments (ACIA), aux protocoles HACCP et à la réglementation provinciale sur la salubrité des aliments. Il peut s’agir d’automatiser les documents de conformité, la surveillance des températures et les pistes d’audit.',
+    answer: 'Oui. Nous pouvons bâtir des systèmes qui vous aident à répondre aux exigences de l’Agence canadienne d’inspection des aliments (ACIA), aux protocoles HACCP et à la réglementation provinciale sur la salubrité des aliments. Il peut s’agir d’automatiser les documents de conformité, la surveillance des températures et les pistes d’audit.',
   },
   {
     question: 'Travaillez-vous avec de petites fermes ou seulement avec de grands transformateurs alimentaires?',
@@ -292,6 +293,12 @@ export default function FrenchFoodSystemsPage() {
             </div>
           </div>
         </Section>
+
+        <FaqAccordion
+          title="Questions fréquentes"
+          description="La traçabilité, la salubrité des aliments, les capteurs et les petites fermes."
+          faqs={FOOD_SYSTEMS_FAQS}
+        />
       </main>
       <Footer />
     </>

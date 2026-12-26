@@ -6,6 +6,7 @@ import ServiceHero from '@/components/sections/ServiceHero';
 import ServiceDetails from '@/components/sections/ServiceDetails';
 import ProcessSection from '@/components/sections/ProcessSection';
 import CTA from '@/components/sections/CTA';
+import FaqAccordion from '@/components/sections/FaqAccordion';
 import Section from '@/components/ui/Section';
 import StructuredData, { createFAQSchema, createBreadcrumbSchema } from '@/components/shared/StructuredData';
 import { motion } from 'framer-motion';
@@ -14,7 +15,7 @@ import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 const HEALTHCARE_FAQS = [
   {
     question: 'How do you handle health privacy law, such as PHIPA and HIPAA?',
-    answer: 'We design to the requirements that apply to you, such as Québec’s health information law, PHIPA in Ontario, and HIPAA in the US, and we document how. That can include encryption, role-based access, audit logging, and alerts for potential security incidents. We do not certify compliance. Some products used in Québec’s health network also need provincial certification before they are deployed, and we would check that with you first. Compliance also depends on how your organisation runs the system, so have your legal or privacy adviser confirm the final position.',
+    answer: 'We design to the requirements that apply to you, such as Québec’s health information law, PHIPA in Ontario, and HIPAA in the US, and we document how. That can include encryption, role-based access, audit logging, and alerts for potential security incidents. We do not certify compliance. Some products used in Québec’s health network also need provincial certification before they are deployed, and we would check that with you first. Compliance also depends on how your organization runs the system, so have your legal or privacy adviser confirm the final position.',
   },
   {
     question: 'Can you integrate with existing EMR/EHR systems?',
@@ -277,6 +278,12 @@ export default function HealthcarePage() {
             </motion.div>
           </motion.div>
         </Section>
+
+        <FaqAccordion
+          title="Common questions"
+          description="Privacy law, existing record systems, telehealth, and security."
+          faqs={HEALTHCARE_FAQS}
+        />
 
         <CTA />
       </main>

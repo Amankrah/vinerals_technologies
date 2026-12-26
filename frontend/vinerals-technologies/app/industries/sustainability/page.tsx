@@ -6,6 +6,7 @@ import ServiceHero from '@/components/sections/ServiceHero';
 import ServiceDetails from '@/components/sections/ServiceDetails';
 import ProcessSection from '@/components/sections/ProcessSection';
 import CTA from '@/components/sections/CTA';
+import FaqAccordion from '@/components/sections/FaqAccordion';
 import Section from '@/components/ui/Section';
 import StructuredData, { createFAQSchema, createBreadcrumbSchema } from '@/components/shared/StructuredData';
 import { motion } from 'framer-motion';
@@ -279,6 +280,12 @@ export default function SustainabilityPage() {
             </motion.div>
           </motion.div>
         </Section>
+
+        <FaqAccordion
+          title="Common questions"
+          description="Carbon tracking, ESG reports, circular economy, and energy data."
+          faqs={SUSTAINABILITY_FAQS}
+        />
 
         <CTA />
       </main>

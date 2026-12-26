@@ -370,7 +370,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'There are two cautions. Custom keeps costing after launch: plan on annual maintenance somewhere around 15 to 25 percent of the build cost, plus hosting and the internal time to decide what gets built next. And while “we could build it” is almost always true, you still have to ask whether building it is the best use of the money and attention you have this year.',
+              text: 'There are two cautions. Custom keeps costing after launch: plan on annual maintenance somewhere around 15 to 20 percent of the build cost, plus hosting and the internal time to decide what gets built next. And while “we could build it” is almost always true, you still have to ask whether building it is the best use of the money and attention you have this year.',
             },
           ],
         },
@@ -425,7 +425,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'A fair five-year custom total is also more than the build. Count the initial build, then annual maintenance in that 15 to 25 percent range, hosting, and the internal time to steer it.',
+              text: 'A fair five-year custom total is also more than the build. Count the initial build, then annual maintenance in that 15 to 20 percent range, hosting, and the internal time to steer it.',
             },
             {
               type: 'p',
@@ -2416,7 +2416,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Maintenance and change.',
-                  body: 'Security patches, dependency updates, small feature requests. As a planning band, budget fifteen to twenty-five percent of the original build per year.',
+                  body: 'Security patches, dependency updates, small feature requests. As a planning band, budget fifteen to twenty percent of the original build per year.',
                 },
                 {
                   title: 'Internal product ownership.',
@@ -2555,7 +2555,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Years 2 to 5 run.',
-                  body: 'Hosting CAD $12,000 to $36,000 per year. Maintenance at fifteen to twenty-five percent of build: CAD $22,000 to $55,000 per year.',
+                  body: 'Hosting CAD $12,000 to $36,000 per year. Maintenance at fifteen to twenty percent of build: CAD $22,000 to $44,000 per year.',
                 },
                 {
                   title: 'Enhancements.',
@@ -2563,7 +2563,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Five-year total (illustrative).',
-                  body: 'Roughly CAD $320,000 to $660,000, with more variance tied to how much you improve versus merely run.',
+                  body: 'Roughly CAD $320,000 to $620,000, with more variance tied to how much you improve versus merely run.',
                 },
               ],
             },

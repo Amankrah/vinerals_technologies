@@ -126,7 +126,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Il y a deux mises en garde. Le sur-mesure continue de coûter après le lancement : prévoyez un entretien annuel d’environ 15 à 25 % du coût de réalisation, en plus de l’hébergement et du temps qu’il faut à l’interne pour décider de la suite. Et même si « nous pourrions le bâtir » est presque toujours vrai, il reste à savoir si c’est la meilleure façon d’employer l’argent et l’attention dont vous disposez cette année.',
+            text: 'Il y a deux mises en garde. Le sur-mesure continue de coûter après le lancement : prévoyez un entretien annuel d’environ 15 à 20 % du coût de réalisation, en plus de l’hébergement et du temps qu’il faut à l’interne pour décider de la suite. Et même si « nous pourrions le bâtir » est presque toujours vrai, il reste à savoir si c’est la meilleure façon d’employer l’argent et l’attention dont vous disposez cette année.',
           },
         ],
       },
@@ -181,7 +181,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Un total juste pour cinq ans de sur-mesure dépasse aussi le coût de réalisation. Comptez le projet initial, puis l’entretien annuel dans cette même fourchette de 15 à 25 %, l’hébergement et le temps qu’il faut à l’interne pour piloter le tout.',
+            text: 'Un total juste pour cinq ans de sur-mesure dépasse aussi le coût de réalisation. Comptez le projet initial, puis l’entretien annuel dans cette même fourchette de 15 à 20 %, l’hébergement et le temps qu’il faut à l’interne pour piloter le tout.',
           },
           {
             type: 'p',

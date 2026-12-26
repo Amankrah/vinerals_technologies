@@ -4,6 +4,7 @@ import Footer from '@/components/layout/Footer';
 import ServiceHero from '@/components/sections/ServiceHero';
 import ServiceDetails from '@/components/sections/ServiceDetails';
 import ProcessSection from '@/components/sections/ProcessSection';
+import FaqAccordion from '@/components/sections/FaqAccordion';
 import Section from '@/components/ui/Section';
 import StructuredData, { createFAQSchema, createBreadcrumbSchema } from '@/components/shared/StructuredData';
 import { frenchMetadata } from '@/lib/french-metadata';
@@ -263,6 +264,12 @@ export default function FrenchHealthcarePage() {
             </div>
           </div>
         </Section>
+
+        <FaqAccordion
+          title="Questions fréquentes"
+          description="Les lois sur la confidentialité, les systèmes de dossiers existants, la télésanté et la sécurité."
+          faqs={HEALTHCARE_FAQS}
+        />
       </main>
       <Footer />
     </>

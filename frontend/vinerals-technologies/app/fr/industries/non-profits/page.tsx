@@ -4,6 +4,7 @@ import Footer from '@/components/layout/Footer';
 import ServiceHero from '@/components/sections/ServiceHero';
 import ServiceDetails from '@/components/sections/ServiceDetails';
 import ProcessSection from '@/components/sections/ProcessSection';
+import FaqAccordion from '@/components/sections/FaqAccordion';
 import Section from '@/components/ui/Section';
 import StructuredData, { createFAQSchema, createBreadcrumbSchema } from '@/components/shared/StructuredData';
 import { frenchMetadata } from '@/lib/french-metadata';
@@ -265,7 +266,13 @@ export default function FrenchNonProfitsPage() {
           </div>
         </Section>
 
-        <Section background="white" paddingY="lg">
+        <FaqAccordion
+          title="Questions fréquentes"
+          description="La gouvernance, la mesure d’impact, les coûts et les outils que vous utilisez déjà."
+          faqs={NON_PROFITS_FAQS}
+        />
+
+        <Section background="gray" paddingY="lg">
           <div className="max-w-3xl">
             <h2 className="section-headline mb-6">Bâti par une coopérative</h2>
             <p className="lead-text mb-8">
