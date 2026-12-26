@@ -42,7 +42,9 @@ const TEXT: Record<
     cahier: {
       title: 'Cahier, for food processors',
       body: [
-        'When a buyer, an inspector, or the border asks where a batch came from, someone has to find out fast. Cahier maps your suppliers, lots, and customers, then checks them against recalls, tariffs, and new rules.',
+        'A supplier calls to recall an ingredient you have already used. Which products did it go into, and who bought them?',
+        // The prototype's own answer, under Trace. Check it again if the prototype's data changes.
+        'Look up lot CUL-2026-0821-A in the prototype and Cahier tells you: two products, four shipments, four customers. It also watches for tariffs and new rules that affect your products.',
       ],
       status: 'It is still in development, and we are looking for our first clients among Canadian food processors.',
       join: 'Join early access',
@@ -69,7 +71,8 @@ const TEXT: Record<
     cahier: {
       title: 'Cahier, pour les transformateurs alimentaires',
       body: [
-        'Quand un acheteur, un inspecteur ou la douane demande d’où vient un lot, il faut trouver la réponse vite. Cahier cartographie vos fournisseurs, vos lots et vos clients, puis les compare aux rappels, aux droits de douane et aux nouvelles règles.',
+        'Un fournisseur vous apprend qu’un ingrédient que vous avez déjà utilisé est rappelé. Dans quels produits se trouve-t-il, et qui les a achetés?',
+        'Cherchez le lot CUL-2026-0821-A dans le prototype et Cahier vous répond : deux produits, quatre expéditions, quatre clients. Il surveille aussi les droits de douane et les nouvelles règles qui touchent vos produits.',
       ],
       status: 'Il est encore en développement, et nous cherchons nos premiers clients parmi les transformateurs alimentaires canadiens.',
       join: 'Demander un accès anticipé',
