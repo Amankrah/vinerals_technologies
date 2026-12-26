@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import NewTabNote from '@/components/shared/NewTabNote';
 import { cn } from '@/lib/utils';
 
 interface ButtonProps {
@@ -120,7 +121,7 @@ const Button = React.forwardRef<HTMLButtonElement | HTMLAnchorElement, ButtonPro
           ref={ref as never}
         >
           {content}
-          <span className="sr-only"> (opens in a new tab)</span>
+          <NewTabNote />
         </a>
       );
     }

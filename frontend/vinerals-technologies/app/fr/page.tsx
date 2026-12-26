@@ -5,8 +5,7 @@ import Hero from '@/components/sections/Hero';
 import BuildOrSubscribe from '@/components/sections/BuildOrSubscribe';
 import Services from '@/components/sections/Services';
 import IndustriesGrid from '@/components/sections/IndustriesGrid';
-import MorphinkPromo from '@/components/sections/MorphinkPromo';
-import BlueprintPromo from '@/components/sections/BlueprintPromo';
+import OwnProducts from '@/components/sections/OwnProducts';
 import WhyUs from '@/components/sections/WhyUs';
 import StructuredData, { organizationSchema, localBusinessSchema } from '@/components/shared/StructuredData';
 import { frenchMetadata } from '@/lib/french-metadata';
@@ -26,8 +25,7 @@ export default function FrenchHome() {
       <main id="main" tabIndex={-1}>
         <Hero />
         <Services />
-        <MorphinkPromo locale="fr" />
-        <BlueprintPromo />
+        <OwnProducts locale="fr" />
         <IndustriesGrid />
         <BuildOrSubscribe locale="fr" />
         <WhyUs />

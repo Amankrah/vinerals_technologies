@@ -143,14 +143,6 @@ interface SiteCopy {
     }[];
   };
   projectStatus: Record<NonNullable<Project['status']>, string>;
-  cahier: {
-    title: string;
-    body: readonly string[];
-    see: string;
-    join: string;
-    imageAlt: string;
-    caption: string;
-  };
   whyUs: { title: string; list: readonly { title: string; description: string }[] };
   processTitle: string;
   pricing: { closing: string; cost: string };
@@ -202,19 +194,6 @@ const EN: SiteCopy = {
     list: INDUSTRIES,
   },
   projectStatus: { live: 'live', beta: 'beta', 'in-development': 'in development' },
-  cahier: {
-    title: 'Cahier, our own product for food processors',
-    body: [
-      'When a buyer, an inspector, or the border asks where a batch came from, someone has to find out fast. Cahier maps your suppliers, lots, and customers, then checks them against recalls, tariffs, and new rules.',
-      'It is built for Canadian food processors and still in development. You can try the prototype.',
-    ],
-    see: 'See what Cahier does',
-    join: 'Join early access',
-    imageAlt:
-      'Cahier’s morning view: money at risk, days to the next deadline, a map of suppliers and customers around the Great Lakes, and two items that need attention',
-    caption:
-      'The Cahier prototype. The cheese plant is fictional and its figures are scripted.',
-  },
   whyUs: { title: 'What changes when you hire a cooperative', list: WHY_US_FEATURES },
   processTitle: 'How we work',
   pricing: {
@@ -272,19 +251,6 @@ const FR: SiteCopy = {
     list: INDUSTRIES_FR,
   },
   projectStatus: { live: 'en service', beta: 'bêta', 'in-development': 'en développement' },
-  cahier: {
-    title: 'Cahier, notre produit pour les transformateurs alimentaires',
-    body: [
-      'Quand un acheteur, un inspecteur ou la douane demande d’où vient un lot, il faut trouver la réponse vite. Cahier cartographie vos fournisseurs, vos lots et vos clients, puis les compare aux rappels, aux droits de douane et aux nouvelles règles.',
-      'Il est conçu pour les transformateurs alimentaires canadiens et encore en développement. Vous pouvez essayer le prototype.',
-    ],
-    see: 'Voir ce que fait Cahier',
-    join: 'Demander un accès anticipé',
-    imageAlt:
-      'La vue du matin dans Cahier : montant à risque, jours avant la prochaine échéance, carte des fournisseurs et des clients autour des Grands Lacs, et deux éléments à traiter',
-    caption:
-      'Le prototype de Cahier. La fromagerie est fictive et ses chiffres sont préparés d’avance.',
-  },
   whyUs: { title: 'Ce qui change quand vous engagez une coopérative', list: WHY_US_FR },
   processTitle: 'Comment nous travaillons',
   pricing: {

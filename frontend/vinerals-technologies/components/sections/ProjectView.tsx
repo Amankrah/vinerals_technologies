@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import PhoneScreens from '@/components/sections/PhoneScreens';
+import NewTabNote from '@/components/shared/NewTabNote';
 import Section from '@/components/ui/Section';
 import { COPY } from '@/content/copy';
 import { localHref, type Locale } from '@/lib/i18n';
@@ -152,7 +153,8 @@ export default function ProjectView({
                 className="group mb-2 inline-flex items-center justify-center gap-2.5 border border-primary-800 bg-primary-700 px-8 py-4 text-lg text-[var(--cream)] transition-colors hover:bg-primary-800"
               >
                 {text.view}
-                <ArrowUpRight className="h-5 w-5" />
+                <ArrowUpRight aria-hidden className="h-5 w-5" />
+                <NewTabNote />
               </a>
             )}
           </div>
@@ -240,6 +242,7 @@ export default function ProjectView({
                   className="text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
                 >
                   {text.lab}
+                  <NewTabNote />
                 </a>
                 {text.experience[2]}
               </p>
@@ -251,7 +254,8 @@ export default function ProjectView({
                   className="inline-flex items-center gap-2 text-[0.95rem] text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
                 >
                   {text.fullPage}
-                  <ArrowUpRight className="h-4 w-4" />
+                  <ArrowUpRight aria-hidden className="h-4 w-4" />
+                  <NewTabNote />
                 </a>
               )}
             </div>

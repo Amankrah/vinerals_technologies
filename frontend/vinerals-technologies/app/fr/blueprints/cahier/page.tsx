@@ -8,7 +8,7 @@ import ServiceDetails from '@/components/sections/ServiceDetails';
 import ServiceHero from '@/components/sections/ServiceHero';
 import Button from '@/components/ui/Button';
 import Section from '@/components/ui/Section';
-import { COPY } from '@/content/copy';
+import { CAHIER_MORNING } from '@/content/cahier';
 import { CAHIER_PROTOTYPE_URL } from '@/lib/constants';
 import { frenchMetadata } from '@/lib/french-metadata';
 
@@ -133,8 +133,6 @@ const PROBLEMS = [
 ];
 
 export default function FrenchCahierPage() {
-  const { imageAlt, caption, join } = COPY.fr.cahier;
-
   return (
     <>
       <Header />
@@ -142,11 +140,11 @@ export default function FrenchCahierPage() {
         <ServiceHero
           title="Cahier, une vue d’ensemble de votre chaîne d’approvisionnement alimentaire"
           description="Voyez d’où vient chaque intrant, où chaque produit peut aller et ce qui a changé pendant la nuit. Cahier s’adresse aux transformateurs alimentaires canadiens et est encore en développement."
-          image="/cahier-prototype.jpg"
-          imageCaption={caption}
-          imageAlt={imageAlt}
+          image={CAHIER_MORNING.fr.wide.src}
+          imageCaption="Le prototype de Cahier. La fromagerie est fictive et ses chiffres sont préparés d’avance."
+          imageAlt={CAHIER_MORNING.fr.wide.alt}
           primaryCTA={{ label: 'Essayer le prototype', href: CAHIER_PROTOTYPE_URL }}
-          secondaryCTA={{ label: join, href: '/fr/contact/cahier' }}
+          secondaryCTA={{ label: 'Demander un accès anticipé', href: '/fr/contact/cahier' }}
         />
 
         <Section background="white" paddingY="sm">
@@ -267,7 +265,7 @@ export default function FrenchCahierPage() {
                 Essayer le prototype
               </Button>
               <Button href="/fr/contact/cahier" size="lg" variant="secondary">
-                {join}
+                Demander un accès anticipé
               </Button>
             </div>
           </div>

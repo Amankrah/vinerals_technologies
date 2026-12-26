@@ -8,6 +8,7 @@ import ProcessSection from '@/components/sections/ProcessSection';
 import FaqAccordion from '@/components/sections/FaqAccordion';
 import Section from '@/components/ui/Section';
 import Button from '@/components/ui/Button';
+import { CAHIER_MORNING } from '@/content/cahier';
 import { CAHIER_PROTOTYPE_URL } from '@/lib/constants';
 import { ArrowUpRight } from 'lucide-react';
 import { motion } from 'framer-motion';
@@ -150,9 +151,9 @@ export default function CahierBlueprintPage() {
         <ServiceHero
           title="Cahier, supply chain intelligence for food processors"
           description="See where every input comes from, where every product can go, and what changed overnight. Cahier is for Canadian food processors, and it is still in development."
-          image="/cahier-prototype.jpg"
+          image={CAHIER_MORNING.en.wide.src}
           imageCaption="The Cahier prototype. The cheese plant is fictional and its figures are scripted."
-          imageAlt="Cahier’s morning view: money at risk, days to the next deadline, a map of suppliers and customers around the Great Lakes, and two items that need attention"
+          imageAlt={CAHIER_MORNING.en.wide.alt}
           primaryCTA={{ label: 'Try the prototype', href: CAHIER_PROTOTYPE_URL }}
           secondaryCTA={{ label: 'Join early access', href: '/contact/cahier' }}
         />
