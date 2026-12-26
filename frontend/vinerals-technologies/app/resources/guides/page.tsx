@@ -67,7 +67,7 @@ export default function GuidesPage() {
                   <span className="text-secondary-600 mt-1 text-xl">✓</span>
                   <div>
                     <strong>Technology Selection Criteria:</strong> How to choose the right tech
-                    stack for your organization's needs
+                    stack for your organization&apos;s needs
                   </div>
                 </motion.div>
                 <motion.div variants={fadeInUp} className="flex items-start gap-3">

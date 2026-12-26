@@ -1,4 +1,4 @@
-import { Content, BlogPost, Guide } from '@/types/content';
+import { Content } from '@/types/content';
 import { blogPosts } from './blog-posts';
 import { guides } from './guides';
 
