@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { languageAlternates } from '@/lib/i18n';
+import { SHARE_IMAGE } from '@/lib/share-image';
 
 export const metadata: Metadata = {
   title: 'Photo credits | Licensed images used on this site',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
       'Credits for photographs and product screenshots used on the Vinerals Technologies website.',
     type: 'website',
     url: 'https://vineralstechnologies.com/legal/credits',
+    images: [SHARE_IMAGE],
   },
   twitter: {
     card: 'summary',

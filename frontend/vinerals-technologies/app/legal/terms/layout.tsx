@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { languageAlternates } from '@/lib/i18n';
+import { SHARE_IMAGE } from '@/lib/share-image';
 
 export const metadata: Metadata = {
   title: 'Terms of Service | Website and Engagement Terms',
@@ -18,6 +19,7 @@ export const metadata: Metadata = {
       'Website use and engagement terms for Vinerals Technologies, a Montréal solidarity cooperative.',
     type: 'website',
     url: 'https://vineralstechnologies.com/legal/terms',
+    images: [SHARE_IMAGE],
   },
   twitter: {
     card: 'summary',

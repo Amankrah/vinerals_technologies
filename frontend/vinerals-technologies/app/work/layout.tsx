@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { languageAlternates } from '@/lib/i18n';
+import { SHARE_IMAGE } from '@/lib/share-image';
 
 export const metadata: Metadata = {
   title: 'Our Work | Morphink, Cahier, and Research at McGill',
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
       'Morphink, a daily word game, and Cahier, for food processors. Plus our work experience on research-funded projects at McGill.',
     type: 'website',
     url: 'https://vineralstechnologies.com/work',
-    images: ['/og-image.jpg'],
+    images: [SHARE_IMAGE],
   },
   twitter: {
     title: 'Our Work | Vinerals Technologies',

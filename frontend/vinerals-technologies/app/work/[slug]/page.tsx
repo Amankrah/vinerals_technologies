@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { languageAlternates } from '@/lib/i18n';
+import { SHARE_IMAGE } from '@/lib/share-image';
 import ProjectView from '@/components/sections/ProjectView';
 import { projects, getProjectBySlug } from '@/content/projects';
 
@@ -36,6 +37,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       description: project.description,
       type: 'article',
       url: `https://vineralstechnologies.com/work/${project.slug}`,
+      images: [SHARE_IMAGE],
     },
     alternates: languageAlternates('en', `/work/${project.slug}`),
   };

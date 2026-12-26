@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { languageAlternates } from '@/lib/i18n';
+import { SHARE_IMAGE } from '@/lib/share-image';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy | How We Handle Personal Information',
@@ -19,6 +20,7 @@ export const metadata: Metadata = {
       'How we collect, use, and protect personal information under Canadian and Québec privacy law.',
     type: 'website',
     url: 'https://vineralstechnologies.com/legal/privacy',
+    images: [SHARE_IMAGE],
   },
   twitter: {
     card: 'summary',

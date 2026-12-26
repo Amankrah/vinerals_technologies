@@ -31,6 +31,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       publishedTime: article.publishedDate,
       images: [{ url: article.image, width: 1200, height: 675, alt: article.imageAlt }],
     },
+    twitter: {
+      ...metadata.twitter,
+      images: [{ url: article.image, alt: article.imageAlt }],
+    },
   };
 }
 

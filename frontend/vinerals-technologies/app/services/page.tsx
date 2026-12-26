@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { languageAlternates } from '@/lib/i18n';
+import { SHARE_IMAGE } from '@/lib/share-image';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import ServiceHero from '@/components/sections/ServiceHero';
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
       'Custom software, AI, mobile, and data systems for small and mid-sized businesses, built by senior developers. You own the code once it is paid for.',
     url: 'https://vineralstechnologies.com/services',
     type: 'website',
-    images: ['/og-image.jpg'],
+    images: [SHARE_IMAGE],
   },
   alternates: languageAlternates('en', '/services'),
 };

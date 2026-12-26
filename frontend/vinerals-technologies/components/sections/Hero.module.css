@@ -7,9 +7,13 @@
 
 .photo {
   position: absolute;
-  /* Starts above the window: the top of the photo is only blinds. */
-  inset: -3rem 0 auto;
-  height: 30rem;
+  /*
+   * Starts above the window: the top of the photo is only blinds.
+   * The vw and svh limits matter when the browser font is large: they stop the
+   * photo growing with it, which would push the face down behind the headline.
+   */
+  inset: max(-3rem, -15vw) 0 auto;
+  height: min(30rem, 128vw, 68svh);
 }
 .image {
   object-fit: cover;
@@ -112,16 +116,16 @@
 
 @media (max-height: 760px) {
   .photo {
-    height: 24rem;
+    height: min(24rem, 120vw, 68svh);
   }
   .content {
-    padding-top: min(11rem, 32svh);
+    padding-top: min(11rem, max(32svh, 6rem));
   }
 }
 /* The photo grows with the width, so the screens reach lower. */
 @media (max-height: 760px) and (min-width: 48rem) {
   .content {
-    padding-top: min(12.5rem, 32svh);
+    padding-top: min(12.5rem, max(32svh, 6rem));
   }
 }
 @media (max-height: 640px) {
@@ -136,6 +140,19 @@
   }
   .body {
     font-size: 1rem;
+  }
+}
+
+/* Short and nearly square, such as a small floating window: one-line headline, buttons side by side. */
+@media (max-height: 640px) and (min-width: 28rem) {
+  .title {
+    max-width: none;
+    margin-bottom: 1rem;
+    font-size: min(3.5rem, 10.5vw);
+  }
+  .actions {
+    flex-direction: row;
+    align-items: center;
   }
 }
 
