@@ -21,19 +21,19 @@ const Hero = () => {
     <section className="relative min-h-[100svh] overflow-hidden bg-primary-950">
       <div className={styles.photo}>
         <Image
-          src="/hero-warehouse.jpg"
+          src="/hero-developer.jpg"
           alt={hero.imageAlt}
           fill
           priority
           fetchPriority="high"
           // Often cropped to height, so the file must be wider than the viewport.
-          sizes="(min-aspect-ratio: 3/2) 100vw, (min-aspect-ratio: 5/4) 155vh, (max-width: 767px) 740px, 125vh"
+          sizes="(min-aspect-ratio: 5/4) 90vw, (max-width: 767px) 740px, 125vh"
           className={styles.image}
         />
         <div aria-hidden className={styles.photoFade} />
       </div>
 
-      {/* Dark layers sit only behind the nav and the copy, so the person on the right stays clear. */}
+      {/* Dark layers sit only behind the nav and the copy, so the screens on the right stay clear. */}
       <div
         aria-hidden
         className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-primary-950/90 via-primary-950/60 to-transparent md:h-48"
