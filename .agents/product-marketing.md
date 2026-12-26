@@ -9,7 +9,7 @@
 - **We reply within 24 hours.**
 
 ## Product
-**Vinerals Technologies** is a Montréal-based solidarity cooperative that builds custom software and AI systems for small and medium businesses. Founded 2025. Bilingual EN/FR. Worker- and community-owned, not investor-owned.
+**Vinerals Technologies** is a Montréal-based solidarity cooperative that builds custom software and AI systems for small and medium businesses. Founded 10 March 2026. Bilingual EN/FR. Worker- and community-owned, not investor-owned.
 
 The core offer: **enterprise-quality custom development at SME-accessible terms, made possible by mission-aligned funding** (government programs, foundations, impact funders) that subsidizes qualifying engagements.
 
@@ -62,7 +62,7 @@ Healthcare · Food & Agriculture · Sustainability & Cleantech · Non-profits & 
 - Code ownership 100% — concrete, falsifiable claim
 
 ## Things to NOT say
-- Don't claim specific customer counts or revenue (founded 2025; numbers don't exist yet)
+- Don't claim specific customer counts or revenue (founded March 2026; numbers don't exist yet)
 - Don't fabricate testimonials (legal liability + trust)
 - Don't promise "guaranteed funding" — qualification is real and not automatic
 - Don't use "AI-powered" as filler — say what the AI does
