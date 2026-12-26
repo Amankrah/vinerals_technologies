@@ -21,7 +21,6 @@ const TEXT: Record<
   Locale,
   {
     title: string;
-    body: string;
     morphink: ProductText;
     cahier: ProductText & { status: string; join: string; caption: string; mapCredit: string };
     before: string;
@@ -30,7 +29,6 @@ const TEXT: Record<
 > = {
   en: {
     title: 'Two products of our own',
-    body: 'Both open in your browser, and neither asks for an account.',
     morphink: {
       title: 'Morphink, a daily word game',
       body: [
@@ -57,7 +55,6 @@ const TEXT: Record<
   },
   fr: {
     title: 'Nos deux produits',
-    body: 'Les deux s’ouvrent dans votre navigateur, sans compte.',
     morphink: {
       title: 'Morphink, un jeu de mots quotidien',
       body: [
@@ -155,12 +152,9 @@ export default function OwnProducts({ locale }: { locale: Locale }) {
       className="bg-primary-900 px-5 py-16 text-[var(--cream)] md:px-10 md:py-24 lg:px-14"
     >
       <div className="mx-auto max-w-[82.5rem]">
-        <div className="mb-8 max-w-3xl md:mb-14">
-          <h2 id="projects-heading" className="section-headline mb-6 !text-white">
-            {text.title}
-          </h2>
-          <p className="lead-text max-w-[56ch]">{text.body}</p>
-        </div>
+        <h2 id="projects-heading" className="section-headline mb-8 !text-white md:mb-12">
+          {text.title}
+        </h2>
 
         <ul>
           <Product
