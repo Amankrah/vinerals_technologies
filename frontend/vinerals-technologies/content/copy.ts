@@ -5,9 +5,8 @@ import {
   NAVIGATION,
   SERVICES,
   SITE_CONFIG,
-  WHY_US_FEATURES,
 } from '@/lib/constants';
-import { INDUSTRIES_FR, SERVICES_FR, WHY_US_FR } from '@/content/fr/data';
+import { INDUSTRIES_FR, SERVICES_FR } from '@/content/fr/data';
 
 /**
  * Words used by the shared layout and sections, in both languages. Links are written as
@@ -143,7 +142,6 @@ interface SiteCopy {
     }[];
   };
   projectStatus: Record<NonNullable<Project['status']>, string>;
-  whyUs: { title: string; list: readonly { title: string; description: string }[] };
   processTitle: string;
   pricing: { closing: string; cost: string };
 }
@@ -192,7 +190,6 @@ const EN: SiteCopy = {
     list: INDUSTRIES,
   },
   projectStatus: { live: 'live', beta: 'beta', 'in-development': 'in development' },
-  whyUs: { title: 'What changes when you hire a cooperative', list: WHY_US_FEATURES },
   processTitle: 'How we work',
   pricing: {
     closing:
@@ -247,7 +244,6 @@ const FR: SiteCopy = {
     list: INDUSTRIES_FR,
   },
   projectStatus: { live: 'en service', beta: 'bêta', 'in-development': 'en développement' },
-  whyUs: { title: 'Ce qui change quand vous engagez une coopérative', list: WHY_US_FR },
   processTitle: 'Comment nous travaillons',
   pricing: {
     closing:

@@ -24,7 +24,7 @@ export default function Home() {
         <OwnProducts locale="en" />
         <Sectors locale="en" />
         <BuildOrSubscribe locale="en" />
-        <WhyUs />
+        <WhyUs locale="en" />
       </main>
       <Footer />
     </>

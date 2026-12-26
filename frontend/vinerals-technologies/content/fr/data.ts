@@ -3,7 +3,6 @@ import {
   INDUSTRIES,
   PROCESS_STEPS,
   SERVICES,
-  WHY_US_FEATURES,
 } from '@/lib/constants';
 
 /** One entry per item of the English list, so a missing translation fails the build. */
@@ -91,26 +90,6 @@ export const INDUSTRIES_FR = INDUSTRIES.map((industry) => ({
   ...industry,
   ...INDUSTRY_TEXT[industry.id],
 }));
-
-const WHY_US_TEXT = [
-  {
-    title: 'Elle appartient à ses membres',
-    description:
-      'Vinerals appartient aux personnes qui font le travail et à la communauté que nous servons. Aucun investisseur externe n’attend que nous vendions.',
-  },
-  {
-    title: 'Vous parlez à la personne qui développe',
-    description:
-      'La personne qui répond à vos questions est celle qui fait le travail. Quand une idée est mauvaise, elle vous le dit.',
-  },
-  {
-    title: 'Le code vous appartient une fois payé',
-    description:
-      'Le code source, les accès et la documentation que nous avons préparés pour vous sont alors à vous, et une autre équipe peut prendre la relève.',
-  },
-] satisfies SameLength<typeof WHY_US_FEATURES, { title: string; description: string }>;
-
-export const WHY_US_FR = WHY_US_FEATURES.map((feature, i) => ({ ...feature, ...WHY_US_TEXT[i] }));
 
 const PROCESS_TEXT = [
   {

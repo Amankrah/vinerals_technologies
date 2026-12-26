@@ -28,7 +28,7 @@ export default function FrenchHome() {
         <OwnProducts locale="fr" />
         <Sectors locale="fr" />
         <BuildOrSubscribe locale="fr" />
-        <WhyUs />
+        <WhyUs locale="fr" />
       </main>
       <Footer />
     </>

@@ -243,25 +243,6 @@ export const HOW_IT_WORKS = [
   },
 ] as const;
 
-// Home page: what the cooperative changes for a client
-export const WHY_US_FEATURES = [
-  {
-    title: 'It belongs to its members',
-    description:
-      'Vinerals is owned by the people doing the work and the community we serve. There are no outside investors waiting for us to sell.',
-  },
-  {
-    title: 'You talk to the developer',
-    description:
-      'The person who answers your questions is the one doing the work. When something is a bad idea, they will tell you.',
-  },
-  {
-    title: 'You own the code',
-    description:
-      'Once the work is paid for, the source, credentials, and documentation we wrote for you are yours, so another team can pick it up.',
-  },
-] as const;
-
 export const PROCESS_STEPS = [
   {
     number: 1,
