@@ -140,9 +140,9 @@ export default function FrenchCahierPage() {
         <ServiceHero
           title="Cahier, une vue d’ensemble de votre chaîne d’approvisionnement alimentaire"
           description="Voyez d’où vient chaque intrant, où chaque produit peut aller et ce qui a changé pendant la nuit. Cahier s’adresse aux transformateurs alimentaires canadiens et est encore en développement."
-          image={CAHIER_MORNING.fr.wide.src}
+          image={CAHIER_MORNING.fr.src}
           imageCaption="Le prototype de Cahier. La fromagerie est fictive et ses chiffres sont préparés d’avance."
-          imageAlt={CAHIER_MORNING.fr.wide.alt}
+          imageAlt={CAHIER_MORNING.fr.alt}
           primaryCTA={{ label: 'Essayer le prototype', href: CAHIER_PROTOTYPE_URL }}
           secondaryCTA={{ label: 'Demander un accès anticipé', href: '/fr/contact/cahier' }}
         />

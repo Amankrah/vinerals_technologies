@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import Button from '@/components/ui/Button';
-import { CAHIER_MORNING } from '@/content/cahier';
+import { CAHIER_RECALL } from '@/content/cahier';
 import { MORPHINK_ICON, MORPHINK_SCREENS } from '@/content/morphink';
 import { CAHIER_PROTOTYPE_URL, MORPHINK_URL } from '@/lib/constants';
 import { localHref, type Locale } from '@/lib/i18n';
@@ -22,7 +22,7 @@ const TEXT: Record<
   {
     title: string;
     morphink: ProductText;
-    cahier: ProductText & { status: string; join: string; caption: string; mapCredit: string };
+    cahier: ProductText & { status: string; join: string; caption: string };
     before: string;
     experience: string;
   }
@@ -43,7 +43,7 @@ const TEXT: Record<
       title: 'Cahier, for food processors',
       body: [
         'A supplier calls to recall an ingredient you have already used. Which products did it go into, and who bought them?',
-        // The prototype's own answer, under Trace. Check it again if the prototype's data changes.
+        // The prototype's own answer, under Trace. Check it, and the pictures, if the prototype's data changes.
         'Look up lot CUL-2026-0821-A in the prototype and Cahier tells you: two products, four shipments, four customers. It also watches for tariffs and new rules that affect your products.',
       ],
       status: 'It is still in development, and we are looking for our first clients among Canadian food processors.',
@@ -51,7 +51,6 @@ const TEXT: Record<
       open: 'Try the prototype',
       about: 'About Cahier',
       caption: 'The Cahier prototype. The cheese plant is fictional and its figures are scripted.',
-      mapCredit: 'Map © OpenStreetMap contributors, © CARTO.',
     },
     before: 'Before Vinerals, our team worked on research-funded projects in food systems.',
     experience: 'See our work experience at McGill',
@@ -79,7 +78,6 @@ const TEXT: Record<
       open: 'Essayer le prototype',
       about: 'À propos de Cahier',
       caption: 'Le prototype de Cahier. La fromagerie est fictive et ses chiffres sont préparés d’avance.',
-      mapCredit: 'Carte © les contributeurs d’OpenStreetMap, © CARTO.',
     },
     before: 'Avant Vinerals, notre équipe a travaillé à des projets de recherche financés, dans le domaine des systèmes alimentaires.',
     experience: 'Voir notre expérience de travail à McGill',
@@ -148,7 +146,7 @@ function Product({
 export default function OwnProducts({ locale }: { locale: Locale }) {
   const text = TEXT[locale];
   const screens = MORPHINK_SCREENS[locale].slice(0, 3);
-  const { wide, tablet, phone } = CAHIER_MORNING[locale];
+  const { wide, tablet, phone } = CAHIER_RECALL[locale];
 
   return (
     <section
@@ -217,11 +215,7 @@ export default function OwnProducts({ locale }: { locale: Locale }) {
                 sizes="58vw"
                 className="hidden h-auto w-full border border-white/20 xl:block"
               />
-              <figcaption className="mt-3 text-[0.95rem] text-white/75">
-                {text.cahier.caption}{' '}
-                {/* The phone picture has no map in it. */}
-                <span className="hidden sm:inline">{text.cahier.mapCredit}</span>
-              </figcaption>
+              <figcaption className="mt-3 text-[0.95rem] text-white/75">{text.cahier.caption}</figcaption>
             </figure>
           </Product>
         </ul>

@@ -151,9 +151,9 @@ export default function CahierBlueprintPage() {
         <ServiceHero
           title="Cahier, supply chain intelligence for food processors"
           description="See where every input comes from, where every product can go, and what changed overnight. Cahier is for Canadian food processors, and it is still in development."
-          image={CAHIER_MORNING.en.wide.src}
+          image={CAHIER_MORNING.en.src}
           imageCaption="The Cahier prototype. The cheese plant is fictional and its figures are scripted."
-          imageAlt={CAHIER_MORNING.en.wide.alt}
+          imageAlt={CAHIER_MORNING.en.alt}
           primaryCTA={{ label: 'Try the prototype', href: CAHIER_PROTOTYPE_URL }}
           secondaryCTA={{ label: 'Join early access', href: '/contact/cahier' }}
         />
