@@ -100,7 +100,7 @@ function Product({
   children: ReactNode;
 }) {
   return (
-    <li className="grid items-center gap-x-14 gap-y-8 border-t border-white/20 py-10 md:py-16 lg:grid-cols-12">
+    <li className="grid items-center gap-x-14 gap-y-8 border-t border-white/20 py-10 first:border-t-0 first:pt-0 md:py-16 md:first:pt-0 lg:grid-cols-12">
       <div className="lg:col-span-5">
         {icon && <Image src={icon} alt="" width={512} height={512} sizes="64px" className="mb-5 h-16 w-16" />}
         <h3 className="mb-5 font-display text-[clamp(min(1.85rem,8vw),3.2vw,2.5rem)] leading-[1.08] text-white">
@@ -152,7 +152,7 @@ export default function OwnProducts({ locale }: { locale: Locale }) {
       className="bg-primary-900 px-5 py-16 text-[var(--cream)] md:px-10 md:py-24 lg:px-14"
     >
       <div className="mx-auto max-w-[82.5rem]">
-        <h2 id="projects-heading" className="section-headline mb-8 !text-white md:mb-12">
+        <h2 id="projects-heading" className="section-headline mb-8 !text-white md:mb-10">
           {text.title}
         </h2>
 
