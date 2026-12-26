@@ -27,7 +27,7 @@ const TEXT: Record<Locale, ResourcesText> = {
     title: 'Notes on buying and building software',
     description:
       'For SMEs and social enterprises deciding what to build, what it costs, who owns it, and where AI helps.',
-    imageAlt: 'Notebook, pen, and laptop on a wooden workshop desk',
+    imageAlt: 'A wall of bookshelves filled with books',
     latest: 'Read the latest',
     published: 'Published notes',
     publishedLead: 'Everything we have published so far.',
@@ -46,7 +46,7 @@ const TEXT: Record<Locale, ResourcesText> = {
     title: 'Articles sur l’achat et la réalisation de logiciels',
     description:
       'Pour les PME et les entreprises sociales qui se demandent quoi bâtir, combien ça coûte, à qui ça appartient et où l’IA peut aider.',
-    imageAlt: 'Carnet, stylo et ordinateur portable sur un bureau d’atelier en bois',
+    imageAlt: 'Un mur de bibliothèques remplies de livres',
     latest: 'Lire les articles',
     published: 'Articles publiés',
     publishedLead: 'Tout ce que nous avons publié jusqu’ici.',

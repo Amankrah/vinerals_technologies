@@ -84,7 +84,7 @@ export default function AboutPage() {
           title="A Montréal software cooperative"
           description="Vinerals is a solidarity cooperative. We make software by hand for small and mid-sized businesses, and you own the code once it is paid for."
           image="/about-vignette.jpg"
-          imageAlt="Hands at a wooden workshop desk with a laptop and notebook"
+          imageAlt="Four colleagues reviewing a tablet and laptop around a wooden table"
           primaryCTA={{ label: 'Read on', href: '#who-we-are' }}
           secondaryCTA={{ label: 'Book a consultation', href: '/contact' }}
         />

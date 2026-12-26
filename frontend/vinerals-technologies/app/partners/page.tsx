@@ -94,7 +94,7 @@ export default function PartnersPage() {
           title="Partners who fund software that lasts"
           description="We are a Québec solidarity cooperative. We build custom software for growing businesses, and we partner with funders, government, and consortiums whose mandates line up with that work."
           image="/partners-atelier.jpg"
-          imageAlt="Hands reviewing work together at a wooden workshop table"
+          imageAlt="Hands reviewing printed charts and graphs on a wooden table"
           primaryCTA={{ label: 'Choose a path', href: '#doors' }}
           secondaryCTA={{ label: 'Contact us', href: '/contact/partner' }}
         />

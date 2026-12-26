@@ -17,7 +17,7 @@ const article: ArticleText = {
     'Québec',
   ],
   readTime: '8 min de lecture',
-  imageAlt: 'Croquis d’un flux de travail et ordinateur portable sur un bureau en bois',
+  imageAlt: 'Écran d’ordinateur portable affichant des graphiques d’analytique Web',
   navTitle: 'L’IA ou un meilleur logiciel?',
   content: {
     intro: [

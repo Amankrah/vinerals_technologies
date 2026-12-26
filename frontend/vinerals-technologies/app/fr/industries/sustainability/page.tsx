@@ -117,7 +117,7 @@ export default function FrenchSustainabilityPage() {
           title="Des logiciels pour mesurer, réduire et déclarer votre empreinte"
           description="Suivi du carbone, rapports ESG et mesure de l’impact environnemental, dans un système adapté à votre entreprise."
           image="/sector-sustainability.jpg"
-          imageAlt="Mains réglant une tablette de terrain près de panneaux solaires en fin de journée"
+          imageAlt="Travailleur casqué en train d’installer un champ de panneaux solaires"
         />
 
         <Section background="gray" paddingY="lg">

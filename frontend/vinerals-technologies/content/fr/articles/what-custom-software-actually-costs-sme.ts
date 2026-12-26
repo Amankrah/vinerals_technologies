@@ -17,7 +17,7 @@ const article: ArticleText = {
     'Québec',
   ],
   readTime: '7 min de lecture',
-  imageAlt: 'Soumissions imprimées, calculatrice et ordinateur portable sur un bureau en bois',
+  imageAlt: 'Documents fiscaux et calculatrice de téléphone étalés sur une table blanche',
   navTitle: 'Ce que coûte un logiciel sur mesure',
   content: {
     intro: [

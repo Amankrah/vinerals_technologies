@@ -104,7 +104,7 @@ export default function FrenchGovernmentPage() {
           title="La réalisation de logiciels pour les mandats publics"
           description="Nous pouvons réaliser des logiciels pour les programmes québécois et canadiens destinés à l’économie numérique et aux PME, avec une reddition de comptes adaptée à votre cadre. Le code appartient au client une fois payé."
           image="/government-atelier.jpg"
-          imageAlt="Bureau avec des documents et un ordinateur portable, dans une lumière naturelle douce"
+          imageAlt="Professionnels assis le long d’une table de conférence pendant une réunion"
           primaryCTA={{ label: 'Façons de collaborer', href: '#ask' }}
           secondaryCTA={{ label: 'Nous joindre', href: '/fr/contact/partner' }}
         />

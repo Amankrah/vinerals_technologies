@@ -93,7 +93,7 @@ export default function DataSystemsPage() {
           title="Data systems that give you numbers you can trust"
           description="Pipelines underneath, dashboards on top, and reporting that takes minutes instead of half a day."
           image="/service-data.jpg"
-          imageAlt="Hands reviewing a dashboard on a laptop with printed charts"
+          imageAlt="Overhead view of a team reviewing printed charts around a meeting table"
         />
 
         <Section background="gray" paddingY="lg">

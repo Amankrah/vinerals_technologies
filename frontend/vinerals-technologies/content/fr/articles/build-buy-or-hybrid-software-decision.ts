@@ -18,7 +18,7 @@ const article: ArticleText = {
   ],
   readTime: '8 min de lecture',
   imageAlt:
-    'Tablette et croquis dans un carnet sur une table d’atelier, pour décider entre bâtir et acheter',
+    'Main plaçant une punaise sur un mur de planification avec des maquettes d’écrans et une carte',
   navTitle: 'Bâtir, acheter ou combiner',
   content: {
     intro: [

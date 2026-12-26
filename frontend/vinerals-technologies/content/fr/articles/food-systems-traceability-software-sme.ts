@@ -17,7 +17,7 @@ const article: ArticleText = {
     'Québec',
   ],
   readTime: '8 min de lecture',
-  imageAlt: 'Étiquettes de lots, carnet de terrain et étiquettes de production sur un bureau en bois',
+  imageAlt: 'Bovins et silos devant une grange de ferme québécoise en hiver',
   navTitle: 'Traçabilité alimentaire',
   content: {
     intro: [

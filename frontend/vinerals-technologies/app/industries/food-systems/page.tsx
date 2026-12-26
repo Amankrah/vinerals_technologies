@@ -115,7 +115,7 @@ export default function FoodSystemsPage() {
           title="Food and agriculture software, from farm to fork"
           description="Traceability and supply chain tools that small producers can use as well as large ones."
           image="/sector-food.jpg"
-          imageAlt="Hands holding freshly harvested greens at a farm packing table"
+          imageAlt="Food production line with filling equipment and a posted process diagram"
         />
 
         <Section background="gray" paddingY="lg">

@@ -118,7 +118,7 @@ export default function FrenchFoodSystemsPage() {
           title="Des logiciels pour l’agriculture et l’alimentation, de la ferme à la table"
           description="Des outils de traçabilité et de chaîne d’approvisionnement que les petits producteurs peuvent utiliser aussi bien que les grands."
           image="/sector-food.jpg"
-          imageAlt="Mains tenant des légumes verts fraîchement récoltés à une table d’emballage à la ferme"
+          imageAlt="Ligne de production alimentaire avec de l’équipement de remplissage et un schéma du procédé"
         />
 
         <Section background="gray" paddingY="lg">

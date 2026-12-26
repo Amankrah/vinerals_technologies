@@ -18,7 +18,7 @@ const article: ArticleText = {
     'Québec',
   ],
   readTime: '8 min de lecture',
-  imageAlt: 'Feuilles d’exportation de données et liste de vérification sur un bureau en bois',
+  imageAlt: 'Feuille de graphiques imprimés à côté d’un ordinateur portable et d’un carnet',
   navTitle: 'Données prêtes pour l’IA?',
   content: {
     intro: [

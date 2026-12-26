@@ -108,7 +108,7 @@ export default function FrenchFundersPage() {
           title="Du capital patient pour des logiciels faits à la main"
           description="Soutenez une coopérative de solidarité de Montréal qui bâtit des logiciels sur mesure pour les PME du Québec, avec des livres transparents et une reddition de comptes convenue d’avance."
           image="/partners-atelier.jpg"
-          imageAlt="Mains travaillant ensemble autour d’un ordinateur portable, à une table d’atelier"
+          imageAlt="Mains examinant des graphiques imprimés sur une table en bois"
           primaryCTA={{ label: 'Pourquoi financer ce travail', href: '#thesis' }}
           secondaryCTA={{ label: 'Nous joindre', href: '/fr/contact/partner' }}
         />

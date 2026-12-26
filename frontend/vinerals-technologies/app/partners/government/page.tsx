@@ -101,7 +101,7 @@ export default function GovernmentPage() {
           title="Software delivery for public mandates"
           description="We can deliver software for Québec and Canadian digital-economy and SME programmes, with reporting that fits your framework. The client owns the code once it is paid for."
           image="/government-atelier.jpg"
-          imageAlt="Desk with documents and a laptop in soft natural light"
+          imageAlt="Professionals seated along a conference table during a meeting"
           primaryCTA={{ label: 'Ways to work together', href: '#ask' }}
           secondaryCTA={{ label: 'Contact us', href: '/contact/partner' }}
         />

@@ -103,7 +103,7 @@ export default function FrenchMissionPage() {
           title="Des développeurs d’expérience, à la portée des petites entreprises"
           description="Nous divisons les projets en étapes selon votre budget, nous vous disons quand il vaut mieux ne pas bâtir, et nous vous remettons un code qui vous appartient une fois payé."
           image="/mission-atelier.jpg"
-          imageAlt="Mains tapant sur un ordinateur portable posé sur un établi en bois"
+          imageAlt="Développeur travaillant à un ordinateur de bureau avec du code à l’écran"
           primaryCTA={{ label: 'Nos valeurs', href: '#core-values' }}
           secondaryCTA={{ label: 'Prendre rendez-vous', href: '/fr/contact' }}
         />

@@ -88,7 +88,7 @@ export default function FrenchAboutPage() {
           title="Une coopérative de développement logiciel à Montréal"
           description="Vinerals est une coopérative de solidarité. Nous faisons des logiciels à la main pour les petites et moyennes entreprises, et le code vous appartient une fois payé."
           image="/about-vignette.jpg"
-          imageAlt="Mains sur un établi en bois, avec un ordinateur portable et un carnet"
+          imageAlt="Quatre collègues examinant une tablette et un ordinateur portable autour d’une table en bois"
           primaryCTA={{ label: 'Lire la suite', href: '#who-we-are' }}
           secondaryCTA={{ label: 'Prendre rendez-vous', href: '/fr/contact' }}
         />

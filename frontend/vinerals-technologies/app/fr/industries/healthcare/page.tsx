@@ -117,7 +117,7 @@ export default function FrenchHealthcarePage() {
           title="Des logiciels de santé conçus autour des soins aux patients"
           description="Nous bâtirions le logiciel avec les cliniciens et les patients qui l’utiliseront, et nous le concevrions dès le départ en fonction des règles de confidentialité qui s’appliquent à vous."
           image="/sector-healthcare.jpg"
-          imageAlt="Personne soignante consultant une tablette à côté d’un dossier papier dans une clinique"
+          imageAlt="Membre du personnel d’une clinique montrant une tablette à une visiteuse au comptoir"
         />
 
         <Section background="gray" paddingY="lg">

@@ -18,7 +18,7 @@ const article: ArticleText = {
     'Québec',
   ],
   readTime: '8 min de lecture',
-  imageAlt: 'Description de projet avec une note « pas encore » sur un bureau de consultation',
+  imageAlt: 'Personnes discutant autour d’une table de café, avec des ordinateurs et des papiers',
   navTitle: 'Quand ne pas bâtir',
   content: {
     intro: [

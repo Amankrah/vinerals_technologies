@@ -144,7 +144,7 @@ export default function FrenchCooperativePage() {
           title="Ce que la propriété change au travail"
           description="Nous sommes une coopérative de solidarité du Québec, propriété de nos travailleurs et de la communauté. Aucun investisseur externe n’attend que nous vendions."
           image="/cooperative-atelier.jpg"
-          imageAlt="Mains réunies autour d’une table d’atelier en bois"
+          imageAlt="Cinq personnes en réunion autour d’une table, avec des notes et un ordinateur portable"
           primaryCTA={{ label: 'Ce que ça change', href: '#in-the-work' }}
           secondaryCTA={{ label: 'Prendre rendez-vous', href: '/fr/contact' }}
         />

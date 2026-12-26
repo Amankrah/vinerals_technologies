@@ -97,7 +97,7 @@ export default function ConsortiumsPage() {
           title="Shared platforms for associations and networks"
           description="We can build systems that no single member could fund or staff alone, and the network owns them once they are paid for."
           image="/consortiums-atelier.jpg"
-          imageAlt="Hands collaborating over laptops and notebooks at a shared table"
+          imageAlt="Colleagues reviewing a laptop and printed documents at a meeting table"
           primaryCTA={{ label: 'See engagement models', href: '#models' }}
           secondaryCTA={{ label: 'Contact us', href: '/contact/partner' }}
         />

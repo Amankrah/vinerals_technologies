@@ -18,7 +18,7 @@ const article: ArticleText = {
   ],
   readTime: '8 min de lecture',
   imageAlt:
-    'Esquisse d’une feuille de route par phases et notes d’architecture sur un bureau en bois',
+    'Mains annotant un croquis sur papier à côté d’ordinateurs portables ouverts',
   navTitle: 'Définir un MVP',
   content: {
     intro: [

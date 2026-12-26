@@ -107,7 +107,7 @@ export default function FundersPage() {
           title="Patient capital for software made by hand"
           description="Back a Montréal solidarity cooperative that builds custom software for Québec SMEs, with transparent books and reporting agreed up front."
           image="/partners-atelier.jpg"
-          imageAlt="Hands collaborating over a laptop at a workshop table"
+          imageAlt="Hands reviewing printed charts and graphs on a wooden table"
           primaryCTA={{ label: 'Why fund this work', href: '#thesis' }}
           secondaryCTA={{ label: 'Contact us', href: '/contact/partner' }}
         />

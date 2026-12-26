@@ -86,6 +86,7 @@ const NAVIGATION_FR: Navigation = {
     legal: [
       { name: 'Confidentialité', href: '/legal/privacy' },
       { name: 'Conditions d’utilisation', href: '/legal/terms' },
+      { name: 'Crédits photo', href: '/legal/credits' },
     ],
   },
 };
@@ -179,7 +180,7 @@ const EN: SiteCopy = {
     close: 'Close menu',
   },
   footer: {
-    imageAlt: 'A consultation at a wooden table with notebooks, laptop, and coffee',
+    imageAlt: 'A team working together at laptops around a wooden table',
     gloss: 'What if your software were made by hand?',
     body: "It would fit the work you do, instead of bending you around someone else's product. The first conversation has no fee and no obligation.",
     ownership: 'Owned by its workers and community',
@@ -196,7 +197,8 @@ const EN: SiteCopy = {
     email: 'Email',
   },
   hero: {
-    imageAlt: 'Hands and a laptop on a wooden workbench',
+    imageAlt:
+      'Snow falling on a row of brick and pastel houses on the Plateau in Montréal, with a car buried under snow at the curb',
     title: 'Software, made by hand, for SMEs.',
     body: 'Vinerals is a Montréal solidarity cooperative. Our senior developers build custom software and AI around the way your business runs, with no minimum price.',
   },
@@ -275,7 +277,7 @@ const FR: SiteCopy = {
     close: 'Fermer le menu',
   },
   footer: {
-    imageAlt: 'Une consultation autour d’une table en bois, avec carnets, ordinateur et café',
+    imageAlt: 'Une équipe travaillant ensemble sur des ordinateurs portables autour d’une table en bois',
     body: 'Il s’adapterait à votre travail, au lieu de vous plier au produit de quelqu’un d’autre. La première conversation est sans frais et sans obligation.',
     ownership: 'Propriété de ses travailleurs et de la communauté',
     founded: `Fondée à Montréal en ${SITE_CONFIG.foundingYear}`,
@@ -291,7 +293,8 @@ const FR: SiteCopy = {
     email: 'Courriel',
   },
   hero: {
-    imageAlt: 'Mains et ordinateur portable sur un établi en bois',
+    imageAlt:
+      'Neige sur une rangée de maisons de brique et de façades pastel du Plateau à Montréal, une voiture ensevelie au bord du trottoir',
     title: 'Des logiciels faits à la main, pour les PME.',
     body: 'Vinerals est une coopérative de solidarité de Montréal. Nos développeurs d’expérience conçoivent des logiciels sur mesure et des solutions d’IA selon le fonctionnement de votre entreprise, sans prix minimum.',
   },

@@ -18,7 +18,7 @@ const article: ArticleText = {
   ],
   readTime: '8 min de lecture',
   imageAlt:
-    'Modèle de description de projet d’une page, crayon et papillons adhésifs sur un bureau en bois',
+    'Atelier d’équipe avec des papillons adhésifs sur un mur blanc',
   navTitle: 'Décrire votre projet',
   content: {
     intro: [

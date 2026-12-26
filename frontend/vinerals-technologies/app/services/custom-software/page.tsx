@@ -100,7 +100,7 @@ export default function CustomSoftwarePage() {
           title="Custom software shaped around how you work"
           description="We build the system your process needs, then hand over the source code, documentation, and credentials."
           image="/service-software.jpg"
-          imageAlt="Hands typing on a laptop at a wooden workshop desk"
+          imageAlt="Hands typing on a laptop showing CSS on a wooden desk"
         />
 
         <Section background="gray" paddingY="lg">

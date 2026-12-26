@@ -92,6 +92,7 @@ export const NAVIGATION = {
     legal: [
       { name: 'Privacy Policy', href: '/legal/privacy' },
       { name: 'Terms of Service', href: '/legal/terms' },
+      { name: 'Photo credits', href: '/legal/credits' },
     ],
   },
 } as const;
@@ -107,7 +108,7 @@ export const SERVICES = [
     features: ['Web applications', 'internal tools', 'client portals'],
     icon: 'Code',
     image: '/service-software.jpg',
-    imageAlt: 'Hands typing on a laptop at a wooden workshop desk',
+    imageAlt: 'Hands typing on a laptop showing CSS on a wooden desk',
   },
   {
     id: 'ai-integration',
@@ -119,7 +120,7 @@ export const SERVICES = [
     features: ['Automation', 'analytics', 'LLM integration'],
     icon: 'Brain',
     image: '/service-ai.jpg',
-    imageAlt: 'Notebook diagrams beside a laptop with soft abstract AI nodes',
+    imageAlt: 'Developer reviewing code on two monitors at an office desk',
   },
   {
     id: 'mobile-apps',
@@ -131,7 +132,7 @@ export const SERVICES = [
     features: ['iOS', 'Android', 'progressive web apps'],
     icon: 'Smartphone',
     image: '/service-mobile.jpg',
-    imageAlt: 'Hands holding a phone near a greenhouse doorway',
+    imageAlt: 'Hands holding a young plant and a phone in a field',
   },
   {
     id: 'data-systems',
@@ -143,7 +144,7 @@ export const SERVICES = [
     features: ['Databases', 'dashboards', 'ETL pipelines'],
     icon: 'Database',
     image: '/service-data.jpg',
-    imageAlt: 'Hands reviewing a dashboard on a laptop with printed charts',
+    imageAlt: 'Overhead view of a team reviewing printed charts around a meeting table',
   },
 ] as const;
 
@@ -156,7 +157,7 @@ export const INDUSTRIES = [
     features: ['EMR & EHR integrations', 'telehealth platforms', 'clinical workflow tools'],
     icon: 'Heart',
     image: '/sector-healthcare.jpg',
-    imageAlt: 'Clinician reviewing a tablet beside a paper chart in a clinic',
+    imageAlt: 'Clinic staff member showing a tablet to a visitor at a reception desk',
   },
   {
     id: 'food-systems',
@@ -166,7 +167,7 @@ export const INDUSTRIES = [
     features: ['Traceability systems', 'farm management', 'online marketplaces'],
     icon: 'Wheat',
     image: '/sector-food.jpg',
-    imageAlt: 'Hands holding freshly harvested greens at a farm packing table',
+    imageAlt: 'Food production line with filling equipment and a posted process diagram',
   },
   {
     id: 'sustainability',
@@ -176,7 +177,7 @@ export const INDUSTRIES = [
     features: ['Carbon accounting', 'ESG dashboards', 'circular economy tools'],
     icon: 'Leaf',
     image: '/sector-sustainability.jpg',
-    imageAlt: 'Hands adjusting a field tablet beside solar panels at golden hour',
+    imageAlt: 'Worker in a hard hat installing a solar panel array',
   },
   {
     id: 'non-profits',
@@ -186,7 +187,7 @@ export const INDUSTRIES = [
     features: ['Donor & member CRMs', 'impact measurement', 'cooperative platforms'],
     icon: 'Users',
     image: '/sector-nonprofits.jpg',
-    imageAlt: 'Hands gathered around a wooden table in a cooperative meeting',
+    imageAlt: 'Volunteers unloading boxes of strawberries from a truck',
   },
 ] as const;
 

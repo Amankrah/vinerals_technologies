@@ -97,7 +97,7 @@ export default function FrenchPartnersPage() {
           title="Des partenaires pour financer des logiciels qui durent"
           description="Nous sommes une coopérative de solidarité du Québec. Nous bâtissons des logiciels sur mesure pour les entreprises en croissance, et nous voulons collaborer avec des bailleurs de fonds, des organismes publics et des consortiums dont le mandat rejoint ce travail."
           image="/partners-atelier.jpg"
-          imageAlt="Mains examinant un travail ensemble à une table d’atelier en bois"
+          imageAlt="Mains examinant des graphiques imprimés sur une table en bois"
           primaryCTA={{ label: 'Trouver votre page', href: '#doors' }}
           secondaryCTA={{ label: 'Nous joindre', href: '/fr/contact/partner' }}
         />

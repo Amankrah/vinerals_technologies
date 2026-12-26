@@ -100,7 +100,7 @@ export default function FrenchConsortiumsPage() {
           title="Des plateformes partagées pour les associations et les réseaux"
           description="Nous pouvons bâtir des systèmes qu’aucun membre ne pourrait financer ou doter en personnel à lui seul, et ils appartiennent au réseau une fois payés."
           image="/consortiums-atelier.jpg"
-          imageAlt="Mains travaillant ensemble autour d’ordinateurs portables et de carnets, à une table commune"
+          imageAlt="Collègues examinant un ordinateur portable et des documents imprimés à une table de réunion"
           primaryCTA={{ label: 'Voir les formules de collaboration', href: '#models' }}
           secondaryCTA={{ label: 'Nous joindre', href: '/fr/contact/partner' }}
         />

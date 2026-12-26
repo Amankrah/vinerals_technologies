@@ -21,7 +21,7 @@ export const projects: Project[] = [
     externalUrl: 'https://www.sasellab.com/technologies/ecodish365',
     image: '/work-ecodish365.jpg',
     imageAlt:
-      'A plated meal beside a tablet scoring nutrition and environmental impact',
+      'EcoDish365 homepage describing a unified environmental-nutrition platform',
     description:
       'A decision platform that scores meals on nutrition and environmental impact. Canada’s Nutrient File, Health Star Rating, Food Compass, HEFI, HENI, and ReCiPe 2016 LCA in one place.',
     challenge:
@@ -50,7 +50,7 @@ export const projects: Project[] = [
     externalUrl: 'https://www.sasellab.com/technologies/proteinprocess',
     image: '/work-proteinprocess.jpg',
     imageAlt:
-      'Yellow peas and fine protein flour on a research workbench for dry fractionation',
+      'ProteinProcessIO homepage showing the air classification simulation window',
     description:
       'A physics-based desktop simulator for plant-protein dry fractionation. RF pretreatment, hammer milling, and air classification, validated against NRC Canada experimental data.',
     challenge:
@@ -79,7 +79,7 @@ export const projects: Project[] = [
     externalUrl: 'https://www.sasellab.com/technologies/soyaflow',
     image: '/work-soyaflow.jpg',
     imageAlt:
-      'Soybean meal sacks on a loading dock with a delivery truck and route tablet',
+      'SoyaFlow homepage for soybean meal distribution across Canada, the US, and Spain',
     description:
       'A distribution platform for Soya Excel across Canada, the US, and Spain. Reorder forecasts, clustered delivery routes, and fleet KPIs without putting IoT sensors on every farm bin.',
     challenge:
@@ -108,7 +108,7 @@ export const projects: Project[] = [
     externalUrl: 'https://www.sasellab.com/technologies/fsfi-rwanda',
     image: '/work-fsfi-rwanda.jpg',
     imageAlt:
-      'Terraced East African farmland with planning maps and a financing dashboard',
+      'Terraced farmland on a hillside in Rwanda, with houses along the ridge',
     description:
       'Food Systems Financing Intelligence for Rwanda’s Ministry of Agriculture. Thirty-seven PSTA 5-aligned indicators show where public and partner funds relieve stress across the food system.',
     challenge:
@@ -137,7 +137,7 @@ export const projects: Project[] = [
     externalUrl: 'https://www.sasellab.com/technologies/fsvc',
     image: '/work-fsvc.jpg',
     imageAlt:
-      'Field researcher capturing survey data on a tablet in an agricultural field',
+      'A farmer standing in a crop field holding a tablet',
     description:
       'An offline-first survey and analytics platform for food-system research. Design studies, collect on tablets without connectivity, sync cleanly, then run statistics in one tool.',
     challenge:
@@ -166,7 +166,7 @@ export const projects: Project[] = [
     externalUrl: 'https://www.sasellab.com/technologies/defensefood',
     image: '/work-defensefood.jpg',
     imageAlt:
-      'European food trade corridor with crates and a network risk dashboard',
+      'Laptop showing the DefenseFood knowledge platform and food-safety resources',
     description:
       'EU food-fraud vulnerability intelligence. Forty-three quantitative formulas score trade corridors using UN Comtrade, RASFF hazards, FAOSTAT, and Eurostat.',
     challenge:
@@ -195,7 +195,7 @@ export const projects: Project[] = [
     externalUrl: 'https://www.sasellab.com/technologies/green-means-go',
     image: '/work-green-means-go.jpg',
     imageAlt:
-      'West African farm assessment with tablet for life-cycle sustainability scoring',
+      'Maize plants growing in a farm field in Ghana',
     description:
       'Life Cycle Assessment for African agri-food value chains. Farm and processor footprints in minutes, aligned with ISO 14040/14044 and export requirements such as EU CBAM and EUDR.',
     challenge:
@@ -222,7 +222,7 @@ export const projects: Project[] = [
     externalUrl: '/blueprints/cahier',
     image: '/work-supply-chain.jpg',
     imageAlt:
-      'Wooden packing table with a paper shipping notebook, clipboard, and laptop in a food warehouse loading bay',
+      'Cahier’s morning view: money at risk, a supplier map around the Great Lakes, and two items that need attention',
     description:
       'Supply chain intelligence for Canadian food processors. One map of suppliers, lots, products, and customers, checked against recalls, tariffs, and rule changes.',
     challenge:

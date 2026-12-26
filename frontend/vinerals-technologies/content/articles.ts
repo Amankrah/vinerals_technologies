@@ -68,7 +68,7 @@ export const articles: Article[] = [
     featured: true,
     status: 'published',
     image: '/article-custom-software-cost.jpg',
-    imageAlt: 'Quote papers, calculator, and laptop on a wooden desk',
+    imageAlt: 'Tax papers and a phone calculator spread on a white table',
     navTitle: 'What custom software costs',
     slateId: 'custom-software-cost',
     content: {
@@ -264,7 +264,7 @@ export const articles: Article[] = [
     featured: true,
     status: 'published',
     image: '/article-build-buy-hybrid.jpg',
-    imageAlt: 'Tablet and notebook sketches on a workshop table for a build-or-buy decision',
+    imageAlt: 'Hand placing a pin on a planning wall of wireframe screens and a map',
     navTitle: 'Build, buy, or hybrid',
     slateId: 'build-vs-buy',
     content: {
@@ -525,7 +525,7 @@ export const articles: Article[] = [
     featured: true,
     status: 'published',
     image: '/article-ai-or-better-software.jpg',
-    imageAlt: 'Workflow sketch and laptop on a wooden desk',
+    imageAlt: 'Laptop screen showing website analytics charts',
     navTitle: 'AI or better software?',
     slateId: 'ai-or-better-software',
     content: {
@@ -763,7 +763,7 @@ export const articles: Article[] = [
     featured: true,
     status: 'published',
     image: '/article-you-own-the-code.jpg',
-    imageAlt: 'Source code pages, handover envelope, and contract folder on a wooden desk',
+    imageAlt: 'Close-up of source code on a computer screen',
     navTitle: 'What code ownership means',
     slateId: 'you-own-the-code',
     content: {
@@ -1034,7 +1034,7 @@ export const articles: Article[] = [
     featured: true,
     status: 'published',
     image: '/article-brief-software-shop.jpg',
-    imageAlt: 'One-page brief template, pencil, and sticky notes on a wooden desk',
+    imageAlt: 'Team workshop with sticky notes on a white wall',
     navTitle: 'How to brief a shop',
     slateId: 'brief-a-shop',
     content: {
@@ -1383,7 +1383,7 @@ export const articles: Article[] = [
     featured: true,
     status: 'published',
     image: '/article-mvp-scoping.jpg',
-    imageAlt: 'Phased roadmap sketch and architecture notes on a wooden desk',
+    imageAlt: 'Hands marking a paper sketch beside open laptops',
     navTitle: 'Scoping an MVP',
     slateId: 'mvp-without-corner',
     content: {
@@ -1679,7 +1679,7 @@ export const articles: Article[] = [
     featured: true,
     status: 'published',
     image: '/article-food-traceability.jpg',
-    imageAlt: 'Lot tags, field notebook, and batch labels on a wooden desk',
+    imageAlt: 'Cattle and silos outside a Quebec farm barn in winter',
     navTitle: 'Food traceability',
     slateId: 'food-traceability',
     content: {
@@ -2002,7 +2002,7 @@ export const articles: Article[] = [
     featured: true,
     status: 'published',
     image: '/article-data-ready-ai.jpg',
-    imageAlt: 'Data export sheets and checklist clipboard on a wooden desk',
+    imageAlt: 'Printed chart sheet beside a laptop and a notebook',
     navTitle: 'Data ready for AI?',
     slateId: 'data-ready-for-ai',
     content: {
@@ -2345,7 +2345,7 @@ export const articles: Article[] = [
     featured: true,
     status: 'published',
     image: '/article-saas-vs-custom-tco.jpg',
-    imageAlt: 'Five-year cost sketch and calculator on a wooden desk',
+    imageAlt: 'Hand signing a document with a pen',
     navTitle: 'SaaS vs custom TCO',
     slateId: 'saas-vs-custom-tco',
     content: {
@@ -2729,7 +2729,7 @@ export const articles: Article[] = [
     featured: true,
     status: 'published',
     image: '/article-when-not-to-build.jpg',
-    imageAlt: 'Project brief with not-yet note on a consultation desk',
+    imageAlt: 'People talking around a café table with laptops and papers',
     navTitle: 'When not to build',
     slateId: 'when-not-to-build',
     content: {

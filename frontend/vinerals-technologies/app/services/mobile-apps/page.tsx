@@ -93,7 +93,7 @@ export default function MobileAppsPage() {
           title="Mobile apps for field teams and customers"
           description="Field tools and customer apps for iOS, Android, and the web, built to load fast and stay in use after launch week."
           image="/service-mobile.jpg"
-          imageAlt="Hands holding a phone near a greenhouse doorway"
+          imageAlt="Hands holding a young plant and a phone in a field"
         />
 
         <Section background="gray" paddingY="lg">

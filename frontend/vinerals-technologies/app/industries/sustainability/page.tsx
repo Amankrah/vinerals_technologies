@@ -114,7 +114,7 @@ export default function SustainabilityPage() {
           title="Software to measure, reduce, and report your footprint"
           description="Carbon tracking, ESG reporting, and environmental impact measurement on a system that fits your business."
           image="/sector-sustainability.jpg"
-          imageAlt="Hands adjusting a field tablet beside solar panels at golden hour"
+          imageAlt="Worker in a hard hat installing a solar panel array"
         />
 
         <Section background="gray" paddingY="lg">

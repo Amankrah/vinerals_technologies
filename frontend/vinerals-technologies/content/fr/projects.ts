@@ -20,7 +20,7 @@ const TEXT: Record<string, ProjectText> = {
     client: LAB,
     services: [SOFTWARE, DATA, AI],
     imageAlt:
-      'Un repas servi à côté d’une tablette qui affiche ses cotes nutritionnelle et environnementale',
+      'Page d’accueil d’EcoDish365 présentant une plateforme unifiée nutrition-environnement',
     description:
       'Une plateforme d’aide à la décision qui évalue les repas selon leur valeur nutritive et leur impact environnemental. Fichier canadien sur les éléments nutritifs, Health Star Rating, Food Compass, HEFI, HENI et ACV ReCiPe 2016 réunis au même endroit.',
     challenge:
@@ -38,7 +38,7 @@ const TEXT: Record<string, ProjectText> = {
   proteinprocessio: {
     client: 'SASEL Lab, en partenariat avec le CNRC',
     services: [SOFTWARE, DATA],
-    imageAlt: 'Pois jaunes et fine farine protéique sur un plan de travail de recherche',
+    imageAlt: 'Page d’accueil de ProteinProcessIO montrant la fenêtre de simulation de classification pneumatique',
     description:
       'Un logiciel de simulation pour ordinateur, fondé sur les lois de la physique, pour le fractionnement à sec des protéines végétales. Prétraitement par radiofréquences, broyage à marteaux et classification pneumatique, validés avec les données expérimentales du CNRC.',
     challenge:
@@ -57,7 +57,7 @@ const TEXT: Record<string, ProjectText> = {
     client: 'SASEL Lab et Soya Excel',
     services: [AI, SOFTWARE, DATA],
     imageAlt:
-      'Sacs de tourteau de soja sur un quai de chargement, avec un camion et une tablette d’itinéraires',
+      'Page d’accueil de SoyaFlow pour la distribution de tourteau de soja au Canada, aux États-Unis et en Espagne',
     description:
       'Une plateforme de distribution pour Soya Excel au Canada, aux États-Unis et en Espagne. Prévision des commandes, itinéraires de livraison regroupés et indicateurs de flotte, sans installer de capteurs dans chaque silo de ferme.',
     challenge:
@@ -76,7 +76,7 @@ const TEXT: Record<string, ProjectText> = {
     client: 'Gouvernement du Rwanda, AKADEMIYA2063, IFPRI et McGill',
     services: [DATA, SOFTWARE],
     imageAlt:
-      'Terres agricoles en terrasses d’Afrique de l’Est, avec des cartes de planification et un tableau de bord financier',
+      'Terres agricoles en terrasses sur une colline du Rwanda, avec des maisons le long de la crête',
     description:
       'Un outil d’analyse du financement des systèmes alimentaires pour le ministère de l’Agriculture du Rwanda. Trente-sept indicateurs alignés sur le PSTA 5 montrent où les fonds publics et ceux des partenaires soulagent les tensions du système alimentaire.',
     challenge:
@@ -94,7 +94,7 @@ const TEXT: Record<string, ProjectText> = {
   fsvc: {
     client: LAB,
     services: [MOBILE, DATA, SOFTWARE],
-    imageAlt: 'Collecte de données d’enquête sur une tablette dans un champ agricole',
+    imageAlt: 'Un agriculteur debout dans un champ de culture, une tablette à la main',
     description:
       'Une plateforme d’enquête et d’analyse pour la recherche sur les systèmes alimentaires, conçue pour fonctionner hors ligne. On y prépare les études, on recueille les données sur tablette sans connexion, on les synchronise, puis on fait les statistiques dans le même outil.',
     challenge:
@@ -113,7 +113,7 @@ const TEXT: Record<string, ProjectText> = {
     client: LAB,
     services: [DATA, AI, SOFTWARE],
     imageAlt:
-      'Corridor commercial alimentaire européen avec des caisses et un tableau de bord des risques du réseau',
+      'Ordinateur portable affichant la plateforme de connaissances DefenseFood et des ressources en salubrité alimentaire',
     description:
       'Un outil d’analyse de la vulnérabilité à la fraude alimentaire dans l’Union européenne. Quarante-trois formules quantitatives évaluent les corridors commerciaux à partir de UN Comtrade, des dangers signalés au RASFF, de FAOSTAT et d’Eurostat.',
     challenge:
@@ -132,7 +132,7 @@ const TEXT: Record<string, ProjectText> = {
     client: LAB,
     services: [DATA, SOFTWARE],
     imageAlt:
-      'Évaluation d’une ferme d’Afrique de l’Ouest avec une tablette pour l’analyse du cycle de vie',
+      'Plants de maïs poussant dans un champ agricole au Ghana',
     description:
       'L’analyse du cycle de vie pour les chaînes de valeur agroalimentaires africaines. L’empreinte des fermes et des transformateurs en quelques minutes, alignée sur les normes ISO 14040 et 14044 et sur les exigences d’exportation comme le MACF et le RDUE de l’Union européenne.',
     challenge:
@@ -151,7 +151,7 @@ const TEXT: Record<string, ProjectText> = {
     client: 'Vinerals Technologies',
     services: [DATA, SOFTWARE, AI],
     imageAlt:
-      'Table d’emballage en bois avec un carnet d’expédition, une planchette et un ordinateur, au quai d’un entrepôt alimentaire',
+      'La vue du matin dans Cahier : montant à risque, carte des fournisseurs autour des Grands Lacs, et deux éléments à traiter',
     description:
       'Une vue d’ensemble de la chaîne d’approvisionnement pour les transformateurs alimentaires canadiens. Une seule carte des fournisseurs, des lots, des produits et des clients, comparée aux rappels, aux droits de douane et aux nouvelles règles.',
     challenge:

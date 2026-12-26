@@ -114,7 +114,7 @@ export default function NonProfitsPage() {
           title="Software for non-profits and social enterprises"
           description="We are a cooperative ourselves, so we know governance and impact measurement from the inside."
           image="/sector-nonprofits.jpg"
-          imageAlt="Hands gathered around a wooden table in a cooperative meeting"
+          imageAlt="Volunteers unloading boxes of strawberries from a truck"
         />
 
         <Section background="gray" paddingY="lg">

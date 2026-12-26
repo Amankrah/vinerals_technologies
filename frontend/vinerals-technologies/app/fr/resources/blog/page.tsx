@@ -22,7 +22,7 @@ export default function FrenchBlogPage() {
           title="Notes d’atelier"
           description="Pour les PME qui comparent les coûts, la propriété et le choix entre bâtir et acheter."
           image="/resources-atelier.jpg"
-          imageAlt="Carnet, stylo et ordinateur portable sur un bureau d’atelier en bois"
+          imageAlt="Un mur de bibliothèques remplies de livres"
           primaryCTA={{ label: 'Parcourir les articles', href: '#notes' }}
           secondaryCTA={{ label: 'Toutes les ressources', href: '/fr/resources' }}
         />

@@ -141,7 +141,7 @@ export default function CooperativePage() {
           title="How ownership changes the work"
           description="We are a Québec solidarity cooperative, owned by our workers and community. No outside investor is waiting for us to sell."
           image="/cooperative-atelier.jpg"
-          imageAlt="Hands gathered around a wooden workshop table"
+          imageAlt="Five people in a meeting around a conference table with notes and a laptop"
           primaryCTA={{ label: 'How it shows up', href: '#in-the-work' }}
           secondaryCTA={{ label: 'Book a consultation', href: '/contact' }}
         />

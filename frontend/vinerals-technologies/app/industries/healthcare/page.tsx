@@ -114,7 +114,7 @@ export default function HealthcarePage() {
           title="Healthcare software shaped around patient care"
           description="We would build with the clinicians and patients who will use the software, and design around the privacy rules that apply to you from the start."
           image="/sector-healthcare.jpg"
-          imageAlt="Clinician reviewing a tablet beside a paper chart in a clinic"
+          imageAlt="Clinic staff member showing a tablet to a visitor at a reception desk"
         />
 
         <Section background="gray" paddingY="lg">

@@ -93,7 +93,7 @@ export default function AIIntegrationPage() {
           title="AI integration for the jobs where it pays"
           description="We find the few jobs where a model saves you time or money, build those, and tell you when AI is the wrong tool."
           image="/service-ai.jpg"
-          imageAlt="Notebook diagrams beside a laptop with soft abstract AI nodes"
+          imageAlt="Developer reviewing code on two monitors at an office desk"
         />
 
         <Section background="gray" paddingY="lg">

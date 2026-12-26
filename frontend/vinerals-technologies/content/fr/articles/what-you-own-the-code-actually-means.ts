@@ -18,7 +18,7 @@ const article: ArticleText = {
   ],
   readTime: '8 min de lecture',
   imageAlt:
-    'Pages de code source, enveloppe de passation et chemise de contrat sur un bureau en bois',
+    'Gros plan de code source sur un écran d’ordinateur',
   navTitle: 'Ce que veut dire la propriété du code',
   content: {
     intro: [

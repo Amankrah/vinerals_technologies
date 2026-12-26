@@ -117,7 +117,7 @@ export default function FrenchNonProfitsPage() {
           title="Des logiciels pour les OBNL et les entreprises sociales"
           description="Nous sommes nous-mêmes une coopérative : nous connaissons donc la gouvernance et la mesure d’impact de l’intérieur."
           image="/sector-nonprofits.jpg"
-          imageAlt="Mains réunies autour d’une table en bois lors d’une rencontre de coopérative"
+          imageAlt="Bénévoles déchargeant des caisses de fraises d’un camion"
         />
 
         <Section background="gray" paddingY="lg">

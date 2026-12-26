@@ -43,3 +43,6 @@ next-env.d.ts
 # documentation (private/internal)
 /docs
 docs/
+
+# photo and video working files (never published)
+/.media-staging/

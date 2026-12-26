@@ -23,7 +23,7 @@ const SERVICE_TEXT: Record<
     description:
       'Applications Web, outils internes et portails clients conçus selon votre façon de travailler. Nous vous remettons le code source et la documentation.',
     features: ['Applications Web', 'outils internes', 'portails clients'],
-    imageAlt: 'Mains tapant sur un ordinateur portable posé sur un établi en bois',
+    imageAlt: 'Mains tapant sur un ordinateur portable affichant du CSS, sur un bureau en bois',
   },
   'ai-integration': {
     name: 'Intégration de l’IA et de l’apprentissage automatique',
@@ -31,7 +31,7 @@ const SERVICE_TEXT: Record<
     description:
       'Une IA ciblée sur des tâches concrètes : documents, tri des courriels, prévisions, automatisation. Nous disons non quand un modèle n’est pas la bonne réponse.',
     features: ['Automatisation', 'analytique', 'modèles de langage'],
-    imageAlt: 'Schémas dans un carnet à côté d’un ordinateur portable',
+    imageAlt: 'Développeuse consultant du code sur deux écrans, à un bureau',
   },
   'mobile-apps': {
     name: 'Applications mobiles',
@@ -39,7 +39,7 @@ const SERVICE_TEXT: Record<
     description:
       'Des applications pour vos équipes sur le terrain et vos clients, sur iOS, Android et le Web. Conçues pour rester utiles après la semaine du lancement.',
     features: ['iOS', 'Android', 'applications Web progressives'],
-    imageAlt: 'Mains tenant un téléphone près de l’entrée d’une serre',
+    imageAlt: 'Mains tenant une jeune plante et un téléphone dans un champ',
   },
   'data-systems': {
     name: 'Systèmes de données et analytique',
@@ -47,7 +47,7 @@ const SERVICE_TEXT: Record<
     description:
       'Des pipelines, des bases de données et des tableaux de bord qui transforment des données éparses en chiffres fiables pour votre équipe.',
     features: ['Bases de données', 'tableaux de bord', 'pipelines ETL'],
-    imageAlt: 'Mains consultant un tableau de bord à l’écran, avec des graphiques imprimés',
+    imageAlt: 'Vue de haut d’une équipe examinant des graphiques imprimés autour d’une table',
   },
 };
 
@@ -60,28 +60,28 @@ const INDUSTRY_TEXT: Record<
     description:
       'Portails patients, télésanté et petits systèmes de données pour le quotidien des cliniques.',
     features: ['Intégration aux DME et aux DSE', 'plateformes de télésanté', 'outils pour les cliniques'],
-    imageAlt: 'Personne soignante consultant une tablette à côté d’un dossier papier',
+    imageAlt: 'Membre du personnel d’une clinique montrant une tablette à une visiteuse au comptoir',
   },
   'food-systems': {
     name: 'Agroalimentaire',
     description:
       'Chaîne d’approvisionnement, traçabilité et plateformes nutritionnelles pour les producteurs, les coopératives et les transformateurs.',
     features: ['Systèmes de traçabilité', 'gestion agricole', 'marchés en ligne'],
-    imageAlt: 'Mains tenant des légumes verts fraîchement récoltés à une table d’emballage',
+    imageAlt: 'Ligne de production alimentaire avec de l’équipement de remplissage et un schéma du procédé',
   },
   sustainability: {
     name: 'Développement durable et technologies propres',
     description:
       'Suivi du carbone, rapports ESG et systèmes qui soutiennent une économie circulaire.',
     features: ['Comptabilité carbone', 'tableaux de bord ESG', 'outils d’économie circulaire'],
-    imageAlt: 'Mains réglant une tablette de terrain près de panneaux solaires en fin de journée',
+    imageAlt: 'Travailleur casqué en train d’installer un champ de panneaux solaires',
   },
   'non-profits': {
     name: 'OBNL et entreprises sociales',
     description:
       'Outils pour les OBNL, gestion de coopératives et mesure d’impact, pour les équipes dont la mission passe en premier.',
     features: ['Suivi des donateurs et des membres', 'mesure d’impact', 'plateformes coopératives'],
-    imageAlt: 'Mains réunies autour d’une table en bois lors d’une rencontre de coopérative',
+    imageAlt: 'Bénévoles déchargeant des caisses de fraises d’un camion',
   },
 };
 

@@ -18,7 +18,7 @@ const article: ArticleText = {
     'Québec',
   ],
   readTime: '9 min de lecture',
-  imageAlt: 'Esquisse de coûts sur cinq ans et calculatrice sur un bureau en bois',
+  imageAlt: 'Main signant un document avec un stylo',
   navTitle: 'Coût total : SaaS ou sur mesure',
   content: {
     intro: [

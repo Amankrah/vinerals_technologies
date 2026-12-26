@@ -101,7 +101,7 @@ export default function MissionPage() {
           title="Senior software development, within reach of smaller businesses"
           description="We phase projects to fit the budget you have, tell you when not to build, and hand over code that you own once it is paid for."
           image="/mission-atelier.jpg"
-          imageAlt="Hands typing on a laptop at a wooden workshop desk"
+          imageAlt="Developer working at a desktop computer with code on screen"
           primaryCTA={{ label: 'Our values', href: '#core-values' }}
           secondaryCTA={{ label: 'Book a consultation', href: '/contact' }}
         />

@@ -36,6 +36,7 @@ const TRANSLATED: ReadonlySet<string> = new Set([
   '/contact/partner',
   '/legal/privacy',
   '/legal/terms',
+  '/legal/credits',
 ]);
 
 /** One project brief or article. The build fails if a published one has no French text. */

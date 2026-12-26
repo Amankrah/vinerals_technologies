@@ -22,7 +22,7 @@ export default function BlogPage() {
           title="Workshop notes"
           description="For SMEs weighing up costs, ownership, and whether to build or buy."
           image="/resources-atelier.jpg"
-          imageAlt="Notebook, pen, and laptop on a wooden workshop desk"
+          imageAlt="A wall of bookshelves filled with books"
           primaryCTA={{ label: 'Browse notes', href: '#notes' }}
           secondaryCTA={{ label: 'All resources', href: '/resources' }}
         />
