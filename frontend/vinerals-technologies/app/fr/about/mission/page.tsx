@@ -142,7 +142,7 @@ export default function FrenchMissionPage() {
             <div className="md:col-span-4">
               <h2 className="section-headline max-w-[14ch]">Ce qui fait obstacle</h2>
               <p className="lead-text mt-6 max-w-[32ch]">
-                Trois choses freinent les petites entreprises, et ni les logiciels prêts à l’emploi ni le développement à l’étranger ne les règlent en général.
+                Un logiciel par abonnement convient à beaucoup de petites entreprises. Quand l’une d’elles a besoin de son propre logiciel, trois choses ont tendance à l’arrêter.
               </p>
             </div>
             <ul className="space-y-8 md:col-span-7 md:col-start-6">
@@ -165,7 +165,7 @@ export default function FrenchMissionPage() {
               Pourquoi ce n’est pas un rabais
             </h3>
             <p className="mb-6 leading-relaxed text-[var(--ink-muted)]">
-              Les firmes de développement montréalaises bien établies font un excellent travail, à des tarifs de moyenne entreprise. Le développement à l’étranger sacrifie la qualité et le contexte pour une facture moins élevée. Les logiciels-services (SaaS) imposent des compromis qui conviennent rarement au travail réel. Comme coopérative de solidarité, nous gardons la qualité et changeons les conditions, en réalisant le travail par étapes.
+              Les firmes de développement montréalaises bien établies font un excellent travail, à des tarifs de moyenne entreprise. Le développement à l’étranger sacrifie la qualité et le contexte pour une facture moins élevée. Un abonnement est souvent le meilleur choix, et nous le disons quand c’est le cas. Quand il faut vraiment bâtir, nous gardons la qualité et changeons les conditions, en réalisant le travail par étapes.
             </p>
             <blockquote className="pullquote">
               Les organisations qui ont le plus besoin d’un logiciel sur mesure sont celles qui peuvent le moins se le permettre.

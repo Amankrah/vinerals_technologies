@@ -9,7 +9,7 @@ const WhyUs = () => {
   const { whyUs } = COPY[useLocale()];
 
   return (
-    <Section background="gray" paddingY="lg">
+    <Section background="white" paddingY="lg">
       <h2 className="section-headline mb-10 max-w-[22ch] md:mb-14">
         {whyUs.title}
       </h2>

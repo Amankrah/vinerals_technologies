@@ -1,7 +1,6 @@
 import type { Locale } from '@/lib/i18n';
 import type { Project } from '@/types/project';
 import {
-  COST_ARTICLE_HREF,
   INDUSTRIES,
   NAVIGATION,
   SERVICES,
@@ -121,18 +120,6 @@ interface SiteCopy {
   };
   /** `note` answers what the consultation costs, beside the button. */
   hero: Heading & { imageAlt: string; note: string };
-  problem: {
-    title: string;
-    problemLabel: string;
-    answerLabel: string;
-    /** Each problem beside our answer to it. */
-    pairs: readonly {
-      problem: string;
-      detail: string;
-      link?: { label: string; href: string };
-      answer: string;
-    }[];
-  };
   services: Heading & {
     list: readonly {
       slug: string;
@@ -204,42 +191,13 @@ const EN: SiteCopy = {
     body: 'Vinerals is a Montréal cooperative that builds custom software and AI tools for small and mid-sized businesses. Senior developers do the work, there is no minimum price, and you own the code once it is paid for.',
     note: 'The first consultation has no fee and no obligation.',
   },
-  problem: {
-    title: 'Why most small businesses go without custom software',
-    problemLabel: 'What gets in the way',
-    answerLabel: 'What we do about it',
-    pairs: [
-      {
-        problem: 'It is hard to tell which AI fits',
-        detail:
-          'AI is everywhere, and the part that suits your business is a much shorter list. Most agencies assume you already know which is which.',
-        answer:
-          'We explain what is possible, in plain language, before any code is written. If our advice is not to build it, we tell you.',
-      },
-      {
-        problem: 'Good software is expensive',
-        detail:
-          'An internal tool or focused first version typically runs $15K to $50K CAD. A full business application runs $50K to $150K, sometimes higher.',
-        link: { label: 'What it costs, by size of project', href: COST_ARTICLE_HREF },
-        answer:
-          'We set no minimum price, and we can phase larger work into smaller commitments that you can plan around.',
-      },
-      {
-        problem: 'Senior developers work elsewhere',
-        detail:
-          'The experienced people are at funded startups and large firms. Smaller businesses end up with juniors who are still learning, or offshore teams far from the business.',
-        answer:
-          'Senior developers do the work here. The team that starts your project is the team that finishes it.',
-      },
-    ],
-  },
   services: {
-    title: 'Four services, one team',
-    body: 'Your database, AI model, mobile app, and dashboards come from the same people, instead of arriving from four different vendors.',
+    title: 'Our services',
+    body: 'We build new software and connect it to the tools you already use.',
     list: SERVICES,
     all: 'All services and how we work',
   },
-  servicesGrid: { title: 'What we build', body: 'The same senior team builds all four.' },
+  servicesGrid: { title: 'What we build', body: 'New software, connected to the tools you already use.' },
   industries: {
     title: 'Sectors we build for',
     body: 'Each has its own regulations, data, and constraints. Our founders’ own background is deepest in food systems.',
@@ -301,47 +259,15 @@ const FR: SiteCopy = {
     body: 'Vinerals est une coopérative montréalaise qui conçoit des logiciels sur mesure et des outils d’IA pour les petites et moyennes entreprises. Des développeurs d’expérience font le travail, il n’y a pas de prix minimum et le code vous appartient une fois payé.',
     note: 'La première conversation est sans frais et sans obligation.',
   },
-  problem: {
-    title: 'Pourquoi la plupart des petites entreprises se passent de logiciels sur mesure',
-    problemLabel: 'Ce qui bloque',
-    answerLabel: 'Ce que nous faisons',
-    pairs: [
-      {
-        problem: 'Il est difficile de savoir quelle IA convient',
-        detail:
-          'L’IA est partout, et ce qui convient à votre entreprise tient sur une liste beaucoup plus courte. La plupart des agences supposent que vous savez déjà faire le tri.',
-        answer:
-          'Nous expliquons ce qui est possible, en langage clair, avant d’écrire du code. S’il vaut mieux ne rien bâtir, nous vous le disons.',
-      },
-      {
-        problem: 'Un bon logiciel coûte cher',
-        detail:
-          'Un outil interne ou une première version ciblée coûte généralement de 15 000 $ à 50 000 $ CA. Une application d’affaires complète coûte de 50 000 $ à 150 000 $, parfois plus.',
-        link: {
-          label: 'Ce que ça coûte, selon la taille du projet',
-          href: COST_ARTICLE_HREF,
-        },
-        answer:
-          'Nous n’avons pas de prix minimum, et un gros projet peut se diviser en engagements plus petits et prévisibles.',
-      },
-      {
-        problem: 'Les développeurs d’expérience travaillent ailleurs',
-        detail:
-          'Ils sont dans de jeunes entreprises bien financées et de grandes organisations. Les petites entreprises se retrouvent avec des débutants encore en apprentissage, ou avec des équipes à l’étranger, loin de leur réalité.',
-        answer:
-          'Ici, des développeurs d’expérience font le travail. L’équipe qui commence votre projet est celle qui le termine.',
-      },
-    ],
-  },
   services: {
-    title: 'Quatre services, une seule équipe',
-    body: 'Votre base de données, votre modèle d’IA, votre application mobile et vos tableaux de bord viennent des mêmes personnes, plutôt que de quatre fournisseurs différents.',
+    title: 'Nos services',
+    body: 'Nous bâtissons de nouveaux logiciels et les relions aux outils que vous utilisez déjà.',
     list: SERVICES_FR,
     all: 'Nos services et notre démarche',
   },
   servicesGrid: {
     title: 'Ce que nous bâtissons',
-    body: 'La même équipe d’expérience réalise les quatre.',
+    body: 'De nouveaux logiciels, reliés aux outils que vous utilisez déjà.',
   },
   industries: {
     title: 'Les secteurs auxquels nous nous adressons',

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Hero from '@/components/sections/Hero';
-import ProblemSolution from '@/components/sections/ProblemSolution';
+import BuildOrSubscribe from '@/components/sections/BuildOrSubscribe';
 import Services from '@/components/sections/Services';
 import IndustriesGrid from '@/components/sections/IndustriesGrid';
 import MorphinkPromo from '@/components/sections/MorphinkPromo';
@@ -25,11 +25,11 @@ export default function FrenchHome() {
       <Header />
       <main id="main" tabIndex={-1}>
         <Hero />
-        <ProblemSolution />
         <Services />
         <MorphinkPromo locale="fr" />
         <BlueprintPromo />
         <IndustriesGrid />
+        <BuildOrSubscribe locale="fr" />
         <WhyUs />
       </main>
       <Footer />

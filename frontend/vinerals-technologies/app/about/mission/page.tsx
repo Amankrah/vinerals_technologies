@@ -167,7 +167,7 @@ export default function MissionPage() {
             <motion.div variants={fadeInUp} className="md:col-span-4">
               <h2 className="section-headline max-w-[14ch]">What gets in the way</h2>
               <p className="lead-text mt-6 max-w-[32ch]">
-                Three things stop small businesses, and neither off-the-shelf nor offshore software usually solves them.
+                Many small businesses do well with software they subscribe to. When one does need its own, three things tend to stop it.
               </p>
             </motion.div>
             <motion.ul
@@ -209,8 +209,9 @@ export default function MissionPage() {
               className="mb-6 leading-relaxed text-[var(--ink-muted)]"
             >
               Established Montréal shops do excellent work at mid-market rates. Offshore trades
-              quality and context for a lower invoice. SaaS forces compromises that rarely fit the
-              actual work. As a solidarity cooperative we keep the quality and change the terms, by phasing the work.
+              quality and context for a lower invoice. A subscription is often the better buy, and we
+              say so when it is. When you do need something built, we keep the quality and change the
+              terms, by phasing the work.
             </motion.p>
             <motion.blockquote variants={fadeInUp} className="pullquote">
               The organisations that need custom software the most can afford it the least.
