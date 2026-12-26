@@ -1,13 +1,17 @@
 import Link from 'next/link';
+import Button from '@/components/ui/Button';
 import Section from '@/components/ui/Section';
 import { COST_ARTICLE_HREF } from '@/lib/constants';
 import { localHref, type Locale } from '@/lib/i18n';
 
 const ADVICE_HREF = '/resources/when-not-to-build-custom-software';
 
-interface Side {
+interface Option {
   title: string;
   points: readonly string[];
+  /** What this option costs, and what the figure covers. */
+  cost: string;
+  costNote: string;
 }
 
 const TEXT: Record<
@@ -16,13 +20,13 @@ const TEXT: Record<
     title: string;
     body: string;
     /** In display order: subscribe, add, build. */
-    options: readonly Side[];
-    price: string;
+    options: readonly Option[];
+    /** Goes before the cost of each option. */
+    costLabel: string;
     upkeep: string;
     cost: string;
     advice: string;
-    /** The link sits between `test` and `reply`. */
-    unsure: { title: string; test: string; contact: string; reply: string };
+    unsure: { title: string; body: string; contact: string };
   }
 > = {
   en: {
@@ -33,36 +37,40 @@ const TEXT: Record<
         title: 'Subscribe when',
         points: [
           'The job is common to most businesses, such as accounting, payroll, or booking.',
-          'A product on the market covers what you need, at a cost you can keep paying as you grow.',
           'You are still working out how the process should go.',
         ],
+        cost: 'A monthly fee',
+        costNote: 'Per-user pricing goes up as you hire.',
       },
       {
         title: 'Add to what you have when',
         points: [
-          'Your tools work, but your staff copy the same data from one to another. Connecting them may be enough.',
-          'One step has no good product, and the spreadsheet you use for it causes errors or lost time. You can have that one piece built and keep the rest.',
+          'Your staff copy the same data from one tool to another. Connecting the tools may be enough.',
+          'One step has no good product, so you run it on a spreadsheet that causes errors.',
         ],
+        cost: '$15K to $50K CAD',
+        costNote: 'Typical price if you have one piece built, such as an internal tool.',
       },
       {
         title: 'Build when',
         points: [
           'No product fits how you work, and changing how you work would cost you more.',
-          'The way you do this job is why customers choose you, and a product would have you do it like everyone else.',
+          'Customers choose you for how you do this job, and a product would have you do it like everyone else.',
         ],
+        cost: '$50K to $150K CAD',
+        costNote:
+          'Typical price of a full business application, sometimes higher. A focused first version typically runs $15K to $50K.',
       },
     ],
-    price:
-      'Having one piece built, such as an internal tool or a focused first version, typically runs $15K to $50K CAD. A full business application runs $50K to $150K, sometimes higher.',
+    costLabel: 'Cost',
     upkeep:
-      'After launch, a common rule is to set aside 15 to 20% of the build cost each year for maintenance. On a $50K build, that is $7,500 to $10,000 a year, and hosting is extra.',
+      'After launch, a common rule is to set aside 15 to 20% of the build cost each year for maintenance. On a $50K build, that is $7,500 to $10,000, plus hosting.',
     cost: 'What it costs, by size of project',
     advice: 'When not to build custom software',
     unsure: {
       title: 'Still not sure?',
-      test: 'Write the job down in one sentence, such as “We need to know which of the restaurants we supply have not reordered in 60 days.” If you know a product that does it, try that first. If you do not, or it falls short,',
-      contact: 'send us the sentence',
-      reply: '. In a first conversation, with no fee and no obligation, we will tell you what we would do in your place, even if that is not to build.',
+      body: 'Write the job down in one sentence, such as “We need to know which of the restaurants we supply have not reordered in 60 days.” In a first conversation, with no fee and no obligation, we will tell you what we would do in your place.',
+      contact: 'Email us your sentence',
     },
   },
   fr: {
@@ -73,16 +81,20 @@ const TEXT: Record<
         title: 'Abonnez-vous quand',
         points: [
           'La tâche est commune à la plupart des entreprises, comme la comptabilité, la paie ou la prise de rendez-vous.',
-          'Un produit sur le marché répond à vos besoins, à un coût que vous pourrez assumer en grandissant.',
           'Vous cherchez encore la bonne façon de faire le travail.',
         ],
+        cost: 'Des frais mensuels',
+        costNote: 'Un tarif par utilisateur augmente quand vous embauchez.',
       },
       {
         title: 'Complétez vos outils quand',
         points: [
-          'Vos outils fonctionnent, mais votre équipe recopie les mêmes données de l’un à l’autre. Les relier peut suffire.',
-          'Aucun bon produit ne couvre une étape précise, et le chiffrier qui la remplace cause des erreurs ou des pertes de temps. Vous pouvez faire bâtir seulement cette partie et garder le reste.',
+          'Votre équipe recopie les mêmes données d’un outil à l’autre. Relier ces outils peut suffire.',
+          'Aucun bon produit ne couvre une étape précise, et le chiffrier que vous utilisez cause des erreurs.',
         ],
+        cost: '15 000 $ à 50 000 $ CA',
+        costNote:
+          'Prix habituel si vous faites bâtir une seule partie, comme un outil interne.',
       },
       {
         title: 'Faites bâtir quand',
@@ -90,19 +102,20 @@ const TEXT: Record<
           'Aucun produit ne convient à votre façon de travailler, et la changer vous coûterait plus cher.',
           'Vos clients vous choisissent pour votre façon de faire ce travail, et un produit vous obligerait à le faire comme tout le monde.',
         ],
+        cost: '50 000 $ à 150 000 $ CA',
+        costNote:
+          'Prix habituel d’une application d’affaires complète, parfois plus. Une première version ciblée coûte généralement de 15 000 $ à 50 000 $.',
       },
     ],
-    price:
-      'Faire bâtir une seule partie, comme un outil interne ou une première version ciblée, coûte généralement de 15 000 $ à 50 000 $ CA. Une application d’affaires complète coûte de 50 000 $ à 150 000 $, parfois plus.',
+    costLabel: 'Coût',
     upkeep:
-      'Après le lancement, une règle courante est de prévoir chaque année de 15 à 20 % du coût de réalisation pour l’entretien. Pour un projet de 50 000 $, cela donne de 7 500 $ à 10 000 $ par année, sans compter l’hébergement.',
+      'Après le lancement, une règle courante est de prévoir chaque année de 15 à 20 % du coût de réalisation pour l’entretien. Pour un projet de 50 000 $, cela donne de 7 500 $ à 10 000 $, plus l’hébergement.',
     cost: 'Ce que ça coûte, selon la taille du projet',
     advice: 'Quand ne pas bâtir de logiciel sur mesure',
     unsure: {
       title: 'Vous hésitez encore?',
-      test: 'Décrivez la tâche en une phrase, par exemple : « Nous devons savoir lesquels de nos restaurants clients n’ont rien commandé depuis 60 jours. » Si vous connaissez un produit qui fait ce travail, essayez-le d’abord. Sinon, ou s’il ne suffit pas,',
-      contact: 'envoyez-nous cette phrase',
-      reply: '. Lors d’une première conversation, sans frais et sans obligation, nous vous dirons ce que nous ferions à votre place, même si c’est de ne pas bâtir.',
+      body: 'Décrivez la tâche en une phrase, par exemple : « Nous devons savoir lesquels de nos restaurants clients n’ont rien commandé depuis 60 jours. » Lors d’une première conversation, sans frais et sans obligation, nous vous dirons ce que nous ferions à votre place.',
+      contact: 'Envoyez votre phrase par courriel',
     },
   },
 };
@@ -116,33 +129,45 @@ export default function BuildOrSubscribe({ locale }: { locale: Locale }) {
 
   return (
     <Section background="gray" paddingY="lg">
-      <div className="mb-10 max-w-3xl md:mb-14">
-        <h2 className="section-headline mb-6">{text.title}</h2>
+      <div className="mb-8 grid gap-x-16 gap-y-5 md:mb-10 lg:grid-cols-2">
+        <h2 className="section-headline text-balance">{text.title}</h2>
         <p className="lead-text max-w-[56ch]">{text.body}</p>
       </div>
 
-      <div className="grid gap-x-16 gap-y-10 lg:grid-cols-3 lg:gap-x-12">
-        {text.options.map((side) => (
-          <div key={side.title}>
-            <h3 className="mb-5 font-display text-2xl leading-snug text-[var(--ink)]">{side.title}</h3>
-            <ul className="border-t border-gray-400/45">
-              {side.points.map((point) => (
-                <li
-                  key={point}
-                  className="border-b border-gray-400/45 py-4 leading-relaxed text-[var(--ink-muted)]"
-                >
+      {/* One row per option: when it fits, then what it costs. */}
+      <div className="border-b border-gray-400/45">
+        {text.options.map((option) => (
+          <div
+            key={option.title}
+            className="grid gap-x-12 gap-y-3 border-t border-gray-400/45 py-6 md:grid-cols-[1fr_2fr] lg:grid-cols-[3fr_5fr_4fr]"
+          >
+            <h3 className="font-display text-2xl leading-tight text-[var(--ink)]">{option.title}</h3>
+            <ul className="max-w-[56ch] space-y-1 leading-relaxed text-[var(--ink-muted)]">
+              {option.points.map((point) => (
+                <li key={point} className="ml-5 list-disc pl-1 marker:text-secondary-600">
                   {point}
                 </li>
               ))}
             </ul>
+            <div className="md:col-start-2 lg:col-start-3">
+              {/* Lining figures: the old-style 1 of this font reads as a capital I in a price. */}
+              <p className="font-display text-2xl leading-tight text-[var(--ink)] [font-feature-settings:'lnum']">
+                <span className="font-body text-base text-[var(--ink-muted)] lg:block">
+                  {text.costLabel}
+                </span>{' '}
+                {option.cost}
+              </p>
+              <p className="mt-1 max-w-[44ch] leading-relaxed text-[var(--ink-muted)]">
+                {option.costNote}
+              </p>
+            </div>
           </div>
         ))}
       </div>
 
-      <div className="mt-12 grid gap-x-16 gap-y-10 md:mt-14 lg:grid-cols-2">
-        <div className="leading-relaxed text-[var(--ink-muted)]">
-          <p className="max-w-[62ch]">{text.price}</p>
-          <p className="mt-3 max-w-[62ch]">{text.upkeep}</p>
+      <div className="mt-8 grid gap-x-16 gap-y-8 md:mt-10 lg:grid-cols-2">
+        <div>
+          <p className="max-w-[56ch] leading-relaxed text-[var(--ink-muted)]">{text.upkeep}</p>
           <ul className="mt-4 flex flex-col gap-x-8 gap-y-2 sm:flex-row sm:flex-wrap">
             <li>
               <Link href={localHref(locale, COST_ARTICLE_HREF)} className={linkClassName}>
@@ -157,20 +182,16 @@ export default function BuildOrSubscribe({ locale }: { locale: Locale }) {
           </ul>
         </div>
 
-        <div className="max-w-[62ch]">
-          <h3 className="mb-3 font-display text-2xl leading-snug text-[var(--ink)]">
+        <div>
+          <h3 className="mb-3 font-display text-2xl leading-tight text-[var(--ink)]">
             {text.unsure.title}
           </h3>
-          <p className="leading-relaxed text-[var(--ink-muted)]">
-            {text.unsure.test}{' '}
-            <Link
-              href={localHref(locale, '/contact')}
-              className="text-primary-700 underline underline-offset-4 hover:text-secondary-600"
-            >
-              {text.unsure.contact}
-            </Link>
-            {text.unsure.reply}
+          <p className="mb-5 max-w-[56ch] leading-relaxed text-[var(--ink-muted)]">
+            {text.unsure.body}
           </p>
+          <Button href={localHref(locale, '/contact')} variant="secondary">
+            {text.unsure.contact}
+          </Button>
         </div>
       </div>
     </Section>
