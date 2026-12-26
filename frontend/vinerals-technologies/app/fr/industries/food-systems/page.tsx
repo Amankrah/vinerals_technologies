@@ -134,9 +134,9 @@ export default function FrenchFoodSystemsPage() {
                 sur la confiance.
               </p>
               <p className="leading-relaxed">
-                Parmi nos fondateurs, une personne a dirigé une entreprise de transformation alimentaire
-                au Ghana, et une autre a bâti des plateformes sur les systèmes alimentaires au SASEL Lab
-                de McGill. Nous concevons en tenant compte des saisons, des denrées périssables et des
+                Notre équipe a bâti des plateformes sur les systèmes alimentaires au SASEL Lab de McGill,
+                et l’une des personnes qui ont fondé Vinerals a dirigé une entreprise de transformation
+                alimentaire au Ghana. Nous concevons en tenant compte des saisons, des denrées périssables et des
                 nombreuses composantes changeantes d’une chaîne d’approvisionnement agricole.
               </p>
               <p className="leading-relaxed">

@@ -43,7 +43,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
       'Cloud & DevOps',
     ],
     languages: ['English'],
-    bio: 'Co-founder and CTO of Vinerals Technologies. He turns research into production software, with a focus on sustainable food systems. IBM AI Engineering Professional; MPhil Human Nutrition & Dietetics; PhD candidate in Bioresource Engineering at McGill. Platforms he designed and engineered at SASEL Lab include EcoDish365, ProteinProcessIO (with NRC Canada), and the Food System Financing Intelligence platform for Rwanda, with partners across Canada, Europe, and Africa. Day-to-day stack: Next.js, React, Python, FastAPI, Django, Rust, AWS, and ML.',
+    bio: 'Co-founder and CTO of Vinerals Technologies. He turns research into production software, with a focus on sustainable food systems. IBM AI Engineering Professional; MPhil Human Nutrition & Dietetics; PhD candidate in Bioresource Engineering at McGill. Platforms he worked on with the team at SASEL Lab include EcoDish365, ProteinProcessIO (with NRC Canada), and the Food System Financing Intelligence platform for Rwanda, with partners across Canada, Europe, and Africa. Day-to-day stack: Next.js, React, Python, FastAPI, Django, Rust, AWS, and ML.',
     note: 'He leads engineering delivery and technical validation. The same person who ships the system is the person you can reach when something needs to change.',
     linkedin: 'https://www.linkedin.com/in/eakwofie/',
     email: 'contact@vineralstechnologies.com',

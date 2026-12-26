@@ -33,7 +33,7 @@ const INDUSTRIES_FAQS = [
   {
     question: 'What makes your team qualified for these industries?',
     answer:
-      'Our founders come from food systems and sustainability research. One built food systems platforms at McGill’s SASEL Lab, one ran a food-processing business in Ghana, and one leads data protection and compliance. In sectors where we have less background, such as healthcare, we start by learning your rules and workflows from the people who live with them.',
+      'Our founders come from food systems and sustainability research. As a team, we built food systems platforms at McGill’s SASEL Lab. One of us also ran a food-processing business in Ghana, and one leads data protection and compliance. In sectors where we have less background, such as healthcare, we start by learning your rules and workflows from the people who live with them.',
   },
   {
     question: 'Are there subsidised tracks for industry-specific projects?',

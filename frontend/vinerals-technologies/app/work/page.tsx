@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import ServiceHero from '@/components/sections/ServiceHero';
@@ -33,19 +34,24 @@ export default function WorkPage() {
           title="Work experience at McGill"
           links={[
             { label: 'SASEL Lab technologies', href: 'https://www.sasellab.com/technologies' },
-            { label: 'Emmanuel’s portfolio', href: 'https://www.eakwofie.com/' },
           ]}
           projects={researchProjects}
         >
           <p>
-            Before Vinerals, our team worked on research-funded projects at McGill University,
-            building sustainable digital infrastructure for food systems.
+            Before Vinerals,{' '}
+            <Link
+              href="/about/team"
+              className="text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
+            >
+              our team
+            </Link>{' '}
+            worked on research-funded projects at McGill University, building sustainable digital
+            infrastructure for food systems.
           </p>
           <p>
-            Emmanuel Amankrah Kwofie, now our CTO, designed and developed these seven platforms at
-            the SASEL Lab, with universities, research institutes, government ministries, and
-            industry across Canada, Europe, and Africa. They are research work, not Vinerals
-            projects.
+            We designed and developed these seven platforms at the SASEL Lab, with universities,
+            research institutes, government ministries, and industry across Canada, Europe, and
+            Africa. They are research work, not Vinerals projects.
           </p>
         </WorkExperience>
 

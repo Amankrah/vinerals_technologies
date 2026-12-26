@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import CapabilitiesSection from '@/components/sections/CapabilitiesSection';
@@ -74,19 +75,23 @@ export default function FrenchWorkPage() {
           title="Expérience de travail à McGill"
           links={[
             { label: 'Technologies du SASEL Lab (en anglais)', href: 'https://www.sasellab.com/technologies' },
-            { label: 'Portfolio d’Emmanuel (en anglais)', href: 'https://www.eakwofie.com/' },
           ]}
           projects={RESEARCH_PROJECTS_FR}
         >
           <p>
-            Avant Vinerals, notre équipe a travaillé à l’Université McGill dans des projets de
-            recherche financés, à bâtir une infrastructure numérique durable pour les systèmes
-            alimentaires.
+            Avant Vinerals,{' '}
+            <Link
+              href="/fr/about/team"
+              className="text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
+            >
+              notre équipe
+            </Link>{' '}
+            a travaillé à l’Université McGill dans des projets de recherche financés, à bâtir une
+            infrastructure numérique durable pour les systèmes alimentaires.
           </p>
           <p>
-            Emmanuel Amankrah Kwofie, maintenant à la direction de la technologie chez Vinerals, a
-            conçu et développé ces sept plateformes au SASEL Lab, avec des universités, des
-            instituts de recherche, des ministères et des entreprises du Canada, d’Europe et
+            Nous avons conçu et développé ces sept plateformes au SASEL Lab, avec des universités,
+            des instituts de recherche, des ministères et des entreprises du Canada, d’Europe et
             d’Afrique. Ce sont des travaux de recherche, et non des projets de Vinerals.
           </p>
         </WorkExperience>

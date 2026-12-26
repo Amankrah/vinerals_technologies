@@ -138,8 +138,8 @@ export default function FoodSystemsPage() {
                 or trust.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
-                One of our founders ran a food-processing
-                business in Ghana, and another built food systems platforms at McGill’s SASEL Lab.
+                Our team built food systems platforms at McGill’s SASEL Lab, and one of our founders
+                ran a food-processing business in Ghana.
                 We design for seasonality, perishability, and the moving parts of an agricultural supply chain.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">

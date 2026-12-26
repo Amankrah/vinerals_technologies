@@ -36,7 +36,7 @@ const INDUSTRIES_FAQS = [
   {
     question: 'Qu’est-ce qui qualifie votre équipe pour ces secteurs?',
     answer:
-      'Nos fondateurs viennent de la recherche en systèmes alimentaires et en développement durable. Une personne a bâti des plateformes sur les systèmes alimentaires au SASEL Lab de McGill, une autre a dirigé une entreprise de transformation alimentaire au Ghana, et une troisième est responsable de la protection des données et de la conformité. Dans les secteurs que nous connaissons moins, comme la santé, nous commençons par apprendre vos règles et vos flux de travail auprès des personnes qui les vivent.',
+      'Nos fondateurs viennent de la recherche en systèmes alimentaires et en développement durable. En équipe, nous avons bâti des plateformes sur les systèmes alimentaires au SASEL Lab de McGill. L’une des personnes de l’équipe a aussi dirigé une entreprise de transformation alimentaire au Ghana, et une autre est responsable de la protection des données et de la conformité. Dans les secteurs que nous connaissons moins, comme la santé, nous commençons par apprendre vos règles et vos flux de travail auprès des personnes qui les vivent.',
   },
   {
     question: 'Existe-t-il des formules subventionnées pour les projets propres à un secteur?',

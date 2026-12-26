@@ -10,7 +10,6 @@ export const metadata: Metadata = {
     'Cahier',
     'SASEL Lab',
     'McGill software',
-    'Emmanuel Amankrah Kwofie',
     'food systems technology',
     'custom software montreal',
     'research software portfolio',

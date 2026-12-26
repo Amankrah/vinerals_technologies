@@ -16,9 +16,10 @@ interface ProjectText {
   challenge: string;
   approach: string;
   features: string;
-  founderTitle: string;
-  /** The sentence around two links: before the name, between the links, after the lab. */
-  founder: readonly [string, string, string];
+  experienceTitle: string;
+  /** The sentence around two links: before the team, between the links, after the lab. */
+  experience: readonly [string, string, string];
+  team: string;
   lab: string;
   fullPage: string;
   more: string;
@@ -35,10 +36,11 @@ const TEXT: Record<Locale, ProjectText> = {
     challenge: 'Challenge',
     approach: 'Approach',
     features: 'What it does',
-    founderTitle: 'Work experience at McGill',
-    founder: [
+    experienceTitle: 'Work experience at McGill',
+    team: 'our team',
+    experience: [
       'Research work, not a Vinerals project. Designed and developed by',
-      ', founder and CTO of Vinerals Technologies, at',
+      ' at',
       ', with academic and industry partners across Canada, Europe, and Africa.',
     ],
     lab: 'SASEL Lab, McGill University',
@@ -59,10 +61,11 @@ const TEXT: Record<Locale, ProjectText> = {
     challenge: 'Problème',
     approach: 'Approche',
     features: 'Ce que fait la plateforme',
-    founderTitle: 'Expérience de travail à McGill',
-    founder: [
+    experienceTitle: 'Expérience de travail à McGill',
+    team: 'notre équipe',
+    experience: [
       'Un travail de recherche, et non un projet de Vinerals. Plateforme conçue et développée par',
-      ', qui a cofondé Vinerals Technologies et en dirige la technologie, au',
+      ' au',
       ', avec des partenaires universitaires et industriels du Canada, d’Europe et d’Afrique.',
     ],
     lab: 'SASEL Lab de l’Université McGill',
@@ -220,19 +223,17 @@ export default function ProjectView({
           <Section background="white" paddingY="lg">
             <div className="mx-auto max-w-5xl">
               <h2 className="mb-4 font-display text-3xl text-[var(--ink)]">
-                {text.founderTitle}
+                {text.experienceTitle}
               </h2>
               <p className="mb-6 max-w-[54ch] leading-relaxed text-[var(--ink-muted)]">
-                {text.founder[0]}{' '}
-                <a
-                  href="https://www.eakwofie.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                {text.experience[0]}{' '}
+                <Link
+                  href={localHref(locale, '/about/team')}
                   className="text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
                 >
-                  Emmanuel Amankrah Kwofie
-                </a>
-                {text.founder[1]}{' '}
+                  {text.team}
+                </Link>
+                {text.experience[1]}{' '}
                 <a
                   href={project.partnerUrl || 'https://www.sasellab.com/technologies'}
                   target="_blank"
@@ -241,7 +242,7 @@ export default function ProjectView({
                 >
                   {text.lab}
                 </a>
-                {text.founder[2]}
+                {text.experience[2]}
               </p>
               {project.externalUrl && (
                 <a
