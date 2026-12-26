@@ -10,7 +10,7 @@ import { cn } from '@/lib/utils';
 import styles from './Hero.module.css';
 
 /**
- * Hero: a full-width photograph with the headline, one paragraph and two
+ * Hero: a full-width photograph with the headline, one line and two
  * actions in its dark left side.
  */
 const Hero = () => {
@@ -50,11 +50,7 @@ const Hero = () => {
         <div className={styles.copy}>
           <div aria-hidden className={styles.copyFade} />
           <h1
-            className={cn(
-              'font-display font-medium tracking-[-0.025em] text-white',
-              styles.title,
-              locale === 'fr' && styles.titleFr
-            )}
+            className={cn('font-display font-medium tracking-[-0.025em] text-white', styles.title)}
           >
             {hero.title}
           </h1>
@@ -74,7 +70,6 @@ const Hero = () => {
               {seeWork}
             </Button>
           </div>
-          <p className={cn('font-body text-base text-white/90', styles.note)}>{hero.note}</p>
         </div>
       </div>
     </section>

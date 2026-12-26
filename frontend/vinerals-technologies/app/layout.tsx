@@ -69,20 +69,20 @@ export const metadata: Metadata = {
     url: 'https://vineralstechnologies.com',
     siteName: 'Vinerals Technologies',
     title: 'Vinerals Technologies | Custom Software and AI for Small Businesses',
-    description: 'Software that fits your business, and belongs to it. Senior developers, no minimum price, and you own the code once it is paid for.',
+    description: 'Custom software and AI for small and mid-sized businesses. Senior developers, no minimum price, and you own the code once it is paid for.',
     images: [
       {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Vinerals Technologies. Software that fits your business, and belongs to it.',
+        alt: 'Vinerals Technologies. Own your software.',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Vinerals Technologies | Custom Software and AI for Small Businesses',
-    description: 'Software that fits your business, and belongs to it. Senior developers, no minimum price, and you own the code once it is paid for.',
+    description: 'Custom software and AI for small and mid-sized businesses. Senior developers, no minimum price, and you own the code once it is paid for.',
     images: ['/og-image.jpg'],
   },
   icons: {

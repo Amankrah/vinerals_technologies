@@ -26,7 +26,7 @@ export const metadata: Metadata = {
         url: 'https://vineralstechnologies.com/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Vinerals Technologies. Software that fits your business, and belongs to it.',
+        alt: 'Vinerals Technologies. Own your software.',
       },
     ],
   },

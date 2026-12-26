@@ -118,8 +118,7 @@ interface SiteCopy {
     madeIn: string;
     email: string;
   };
-  /** `note` answers what the consultation costs, beside the button. */
-  hero: Heading & { imageAlt: string; note: string };
+  hero: Heading & { imageAlt: string };
   services: Heading & {
     list: readonly {
       slug: string;
@@ -187,9 +186,8 @@ const EN: SiteCopy = {
   hero: {
     imageAlt:
       'A developer in headphones at work, with code on two monitors and a laptop',
-    title: 'Software that fits your business, and belongs to it.',
-    body: 'Vinerals is a Montréal cooperative that builds custom software and AI tools for small and mid-sized businesses. Senior developers do the work, there is no minimum price, and you own the code once it is paid for.',
-    note: 'The first consultation has no fee and no obligation.',
+    title: 'Own your software.',
+    body: 'Custom software and AI for small and mid-sized businesses.',
   },
   services: {
     title: 'Our services',
@@ -255,9 +253,8 @@ const FR: SiteCopy = {
   hero: {
     imageAlt:
       'Une personne en train de programmer, casque sur les oreilles, devant deux écrans et un ordinateur portable',
-    title: 'Un logiciel à votre mesure, et qui vous appartient.',
-    body: 'Vinerals est une coopérative montréalaise qui conçoit des logiciels sur mesure et des outils d’IA pour les petites et moyennes entreprises. Des développeurs d’expérience font le travail, il n’y a pas de prix minimum et le code vous appartient une fois payé.',
-    note: 'La première conversation est sans frais et sans obligation.',
+    title: 'Un logiciel à vous.',
+    body: 'Des logiciels sur mesure et de l’IA pour les PME.',
   },
   services: {
     title: 'Nos services',

@@ -10,7 +10,7 @@ export const COST_ARTICLE_HREF = '/resources/what-custom-software-actually-costs
 export const SITE_CONFIG = {
   name: 'Vinerals Technologies',
   shortName: 'Vinerals Tech',
-  tagline: 'Software that fits your business, and belongs to it.',
+  tagline: 'Own your software.',
   description:
     'A Montréal solidarity cooperative. We build custom software and AI for small and mid-sized businesses, and you own the code once it is paid for.',
   url: 'https://vineralstechnologies.com',
@@ -370,7 +370,7 @@ export const CAPABILITIES = [
 // Value propositions by audience
 export const VALUE_PROPS = {
   sme: {
-    headline: 'Software that fits your business, and belongs to it.',
+    headline: 'Own your software.',
     subhead:
       'Senior engineering, shaped around your work, not bent around someone else’s product. We translate what’s possible, build what earns its keep, and structure terms a growing business can plan around.',
     points: [
