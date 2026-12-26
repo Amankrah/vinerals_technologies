@@ -4,19 +4,19 @@ import { languageAlternates } from '@/lib/i18n';
 export const metadata: Metadata = {
   title: 'For Funders & Foundations | Patient Capital for a Software Cooperative',
   description:
-    'Patient capital and foundation partnerships with Vinerals Technologies, a Montréal solidarity cooperative. Back hand-made software for growing businesses with social return and financial discipline.',
+    'Patient capital and foundation partnerships with Vinerals Technologies, a Montréal solidarity cooperative. Support custom software for growing businesses, with open books and agreed reporting.',
   keywords: [
     'patient capital cooperative',
     'foundation technology partner canada',
     'solidarity cooperative funding',
     'social innovation software grants',
-    'impact funding craft software',
+    'impact funding custom software',
     'montreal cooperative funders',
   ],
   openGraph: {
     title: 'For Funders & Foundations | Vinerals Technologies',
     description:
-      'Patient capital for hand-made software. Back a solidarity cooperative that keeps quality intact for Québec SMEs.',
+      'Patient capital for a Montréal solidarity cooperative that builds custom software for Québec SMEs.',
     url: 'https://vineralstechnologies.com/partners/funders',
     type: 'website',
     images: [

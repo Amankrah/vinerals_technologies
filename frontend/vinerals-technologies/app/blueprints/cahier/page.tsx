@@ -40,7 +40,7 @@ const modules = [
 
 const details = {
   whatWeOffer: {
-    title: 'Who It Is For',
+    title: 'Who it is for',
     items: [
       'You process food in Canada and sell across borders or provinces',
       'You have no dedicated trade-compliance team',
@@ -49,7 +49,7 @@ const details = {
     ],
   },
   technologies: {
-    title: 'What It Works From',
+    title: 'What it works from',
     items: [
       'Your company profile, which is enough for compliance watch and market access',
       'Your ERP, or a guided spreadsheet import, which turns on traceability and risk',
@@ -58,7 +58,7 @@ const details = {
     ],
   },
   deliverables: {
-    title: 'How It Behaves',
+    title: 'How it behaves',
     items: [
       'Every alert links to its source',
       'A person reviews high-impact changes first',

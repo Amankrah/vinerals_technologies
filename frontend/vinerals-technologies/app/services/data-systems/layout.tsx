@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'Data Systems & Analytics | Vinerals Technologies',
-    description: 'Turn your data into decisions with modern infrastructure and visualization. Databases, dashboards, ETL pipelines, and analytics.',
+    description: 'Databases, pipelines, and dashboards that turn scattered records into numbers your team can trust.',
     url: 'https://vineralstechnologies.com/services/data-systems',
     type: 'website',
     images: [
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Data Systems & Analytics | Vinerals Technologies',
-    description: 'Modern data infrastructure and analytics for SMEs. Databases, dashboards, ETL pipelines.',
+    description: 'Databases, pipelines, and dashboards that turn scattered records into numbers your team can trust.',
     images: ['https://vineralstechnologies.com/og-image.jpg'],
   },
   alternates: languageAlternates('en', '/services/data-systems'),

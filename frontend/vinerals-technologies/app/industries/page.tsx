@@ -18,7 +18,7 @@ const INDUSTRIES_FAQS = [
   {
     question: 'Why does industry expertise matter for software development?',
     answer:
-      'Every sector has its own rules, workflows, and edge cases, and software that ignores them misses the point. We map yours before we write code, so the system solves the problem you have. Food systems is where our founders’ own background is deepest.',
+      'Every sector has its own rules, workflows, and edge cases, and software that ignores them often goes unused. We map yours before we write code, so the system solves the problem you have. Food systems is where our founders’ own background is deepest.',
   },
   {
     question: 'Do you only work with the industries listed on this site?',
@@ -96,7 +96,7 @@ export default function IndustriesPage() {
                 variants={fadeInUp}
                 className="max-w-[52ch] leading-relaxed text-[var(--ink-muted)]"
               >
-                A developer who treats every project the same learns your industry at your expense, makes assumptions that don’t fit, and hands over software that misses the point.
+                A developer who treats every project the same learns your industry at your expense, and hands over software built on assumptions that don’t fit.
               </motion.p>
               <motion.p
                 variants={fadeInUp}
@@ -127,7 +127,7 @@ export default function IndustriesPage() {
             <motion.div variants={fadeInUp} className="mb-12 max-w-3xl md:mb-14">
               <h2 className="section-headline mb-4">What carries over between sectors</h2>
               <p className="lead-text max-w-[46ch]">
-                Capabilities that travel with us from one sector to the next.
+                Three things we bring to any sector.
               </p>
             </motion.div>
 

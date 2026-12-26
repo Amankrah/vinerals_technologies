@@ -3,9 +3,9 @@ import type { ArticleText } from './types';
 const article: ArticleText = {
   title: 'Ce que coûte réellement un logiciel sur mesure pour une PME',
   description:
-    'Un guide en langage clair sur le coût d’un logiciel sur mesure pour une PME en 2026 : fourchettes en dollars canadiens, facteurs de coût et façon de lire une soumission.',
+    'Ce que coûte un logiciel sur mesure pour une PME en 2026 : fourchettes en dollars canadiens selon la taille du projet, facteurs de coût et façon de lire une soumission.',
   excerpt:
-    'Le prix d’un logiciel sur mesure, c’est surtout la somme de la portée, du risque et de la propriété. Voici un cadre budgétaire pratique, avec des fourchettes de 2026 en dollars canadiens, et les parties d’une soumission que vous pouvez ignorer.',
+    'La portée, le risque et la propriété expliquent la plus grande partie du prix. Cet article donne des fourchettes de 2026 en dollars canadiens et montre quoi chercher dans une soumission.',
   category: 'Décisions',
   tags: [
     'logiciel sur mesure',
@@ -21,13 +21,13 @@ const article: ArticleText = {
   navTitle: 'Ce que coûte un logiciel sur mesure',
   content: {
     intro: [
-      'Demander le prix d’un logiciel sur mesure a de quoi échauder n’importe qui. Vous recevez une soumission de 40 000 $ et une autre de 300 000 $ pour ce qui semble être la même chose, et vous ne vous fiez plus à aucun des deux chiffres. Cette réaction est légitime. Le problème, en général, c’est que « logiciel sur mesure » peut désigner un cabanon de jardin ou un immeuble d’appartements. Les mots sont les mêmes, mais les chantiers n’ont rien à voir.',
-      'Le prix n’est pas une formule que nous gardons dans un tiroir. Il dépend surtout de trois choses : tout ce que vous demandez au logiciel de faire, l’ampleur des dégâts possibles s’il tombe en panne, et à qui appartient le résultat une fois le projet terminé. La suite de l’article explique ces trois idées.',
-      'Une précision sur les chiffres : les fourchettes données ici sont indicatives. Elles reflètent ce que des PME canadiennes et nord-américaines ont généralement payé pour des projets sur mesure en 2025 et en 2026, auprès d’agences, de petits studios et de pigistes d’expérience. Votre projet se situera quelque part dans la fourchette. Il ne tombera pas sur un chiffre exact, comme par magie.',
+      'Demandez à deux firmes ce que coûtera votre projet, et vous pourriez recevoir une soumission de 40 000 $ et une autre de 300 000 $, pour ce qui semble être la même chose. Il est raisonnable de se méfier des deux. Le problème, c’est que « logiciel sur mesure » désigne des projets aussi éloignés par la taille qu’un cabanon de jardin et un immeuble d’appartements.',
+      'Trois choses expliquent la plus grande partie du prix : tout ce que vous demandez au logiciel de faire, l’ampleur des dégâts possibles s’il tombe en panne, et à qui appartient le résultat. La suite de l’article explique comment chacune apparaît dans une soumission.',
+      'Les fourchettes données ici sont indicatives. Elles reflètent ce que des PME canadiennes et nord-américaines ont généralement payé pour des projets sur mesure en 2025 et en 2026, auprès d’agences, de petits studios et de pigistes d’expérience. Servez-vous-en pour situer votre projet, et demandez une soumission pour obtenir le chiffre exact.',
     ],
     sections: [
       {
-        heading: 'Ce qui fait réellement varier le prix',
+        heading: 'Ce qui fait varier le prix',
         blocks: [
           {
             type: 'p',
@@ -38,34 +38,34 @@ const article: ArticleText = {
             items: [
               {
                 title: 'La portée.',
-                body: 'C’est le nombre de tâches distinctes que le logiciel doit accomplir. Saisir et approuver des notes de frais, c’est petit. Le même outil avec la budgétisation, les prévisions, plusieurs devises et un tableau de bord pour les gestionnaires, ce sont quatre outils sous un seul nom. La portée est le facteur qui pèse le plus lourd, et celui que les gens sous-estiment le plus, parce que les fonctions semblent gratuites quand on les décrit à voix haute.',
+                body: 'C’est le nombre de tâches distinctes que le logiciel doit accomplir. Saisir et approuver des notes de frais, c’est petit. Ajoutez la budgétisation, les prévisions, plusieurs devises et un tableau de bord pour les gestionnaires, et vous payez pour quatre outils. La portée pèse plus lourd que tout le reste dans cette liste, et on la sous-estime parce que les fonctions semblent gratuites quand on les décrit à voix haute.',
               },
               {
                 title: 'Les intégrations.',
-                body: 'Un logiciel vit rarement seul. Dès qu’il doit communiquer avec votre système comptable, votre système de gestion de la relation client (CRM), un service de paiement ou la très vieille API d’un fournisseur, le coût grimpe. Dans une bonne journée, la connexion est simple à écrire. Dans une journée normale, le système de quelqu’un d’autre se comporte d’une manière que personne n’a documentée, et quelqu’un doit prendre le temps de le comprendre. Chaque intégration est une petite négociation avec un système que vous ne contrôlez pas.',
+                body: 'Le coût grimpe dès que le logiciel doit communiquer avec votre système comptable, votre système de gestion de la relation client (CRM), un service de paiement ou la vieille API d’un fournisseur. Parfois, la connexion est simple à écrire. Le plus souvent, l’autre système se comporte d’une manière que personne n’a documentée, et un développeur doit comprendre pourquoi.',
               },
               {
                 title: 'La conformité et la sensibilité des données.',
-                body: 'Des noms et des courriels demandent un certain type de travail. Des dossiers de santé, des données de paiement ou tout ce qui relève de la Loi 25 du Québec en demandent un autre. La conformité influence la construction de l’ensemble : l’endroit où se trouvent les données, qui peut les voir, comment les accès sont consignés. Ce travail est bien réel, mais il ne se voit pas dans une démonstration. C’est pourquoi les soumissions trop minces ont tendance à l’omettre.',
+                body: 'Des noms et des courriels demandent un certain type de travail. Des dossiers de santé, des données de paiement ou tout ce qui relève de la Loi 25 du Québec en demandent un autre. La conformité influence la construction de l’ensemble : l’endroit où se trouvent les données, qui peut les voir, comment les accès sont consignés. Ce travail ne se voit pas dans une démonstration. C’est pourquoi les soumissions trop minces ont tendance à l’omettre.',
               },
               {
                 title: 'Les données.',
-                body: 'Partir de zéro, c’est l’idéal. Migrer quinze ans de dossiers à partir d’un cimetière de chiffriers, ou d’un système dont plus personne n’a les accès d’administration, c’est un projet en soi. Les données en désordre sont l’un des postes les plus régulièrement sous-évalués dans les soumissions de notre secteur.',
+                body: 'Migrer quinze ans de dossiers à partir de vieux chiffriers, ou d’un système dont plus personne n’a les accès d’administration, c’est un projet en soi. Les données en désordre sont l’un des postes le plus souvent sous-évalués dans un projet sur mesure.',
               },
               {
                 title: 'La finition.',
-                body: 'Des écrans qui restent clairs quand ils sont vides, des messages d’erreur compréhensibles, un outil qui fonctionne encore sur un téléphone à 23 h : cette dernière étape demande souvent plus d’efforts que prévu. Vous pouvez décider du degré de finition que vous achetez. Faites-en un choix délibéré, avant de découvrir plus tard qu’il en manque.',
+                body: 'Des écrans qui restent clairs quand ils sont vides, des messages d’erreur compréhensibles, un outil qui fonctionne encore sur un téléphone à 23 h : cette dernière étape demande souvent plus d’efforts que prévu. Décidez du degré de finition que vous payez avant le début de la réalisation.',
               },
             ],
           },
         ],
       },
       {
-        heading: 'Ce que ça coûte généralement, selon la forme du projet',
+        heading: 'Ce que ça coûte généralement, selon la taille du projet',
         blocks: [
           {
             type: 'p',
-            text: 'Pensez en formes de projet plutôt qu’en listes de fonctions. Voici à peu près où se situent les prix en 2026, en dollars canadiens, pour un projet réellement sur mesure, réalisé par des gens d’expérience.',
+            text: 'Voici à peu près où se situent les prix en 2026, en dollars canadiens, pour un projet sur mesure réalisé par des gens d’expérience.',
           },
           {
             type: 'list',
@@ -73,16 +73,16 @@ const article: ArticleText = {
               {
                 title:
                   'Un outil interne ou un produit minimum viable (MVP) ciblé : environ 15 000 $ à 50 000 $.',
-                body: 'Une seule tâche claire, une poignée d’utilisateurs, peu ou pas d’intégrations. Par exemple, un système de réservation, un suivi d’inventaire ou une preuve de concept avant de vous engager. Il faut souvent de quatre à dix semaines de travail. Beaucoup de bons logiciels de PME se situent ici, et on peut très bien choisir de commencer à cette échelle.',
+                body: 'Une seule tâche claire, une poignée d’utilisateurs, peu ou pas d’intégrations : un système de réservation, un suivi d’inventaire ou une preuve de concept avant de vous engager. Il faut souvent de quatre à dix semaines de travail. Bien des PME n’ont jamais besoin de plus.',
               },
               {
                 title: 'Une application d’affaires complète : environ 50 000 $ à 150 000 $.',
-                body: 'Plusieurs types d’utilisateurs, quelques intégrations, des tableaux de bord, des flux de travail, certains rapports. C’est le système sur lequel repose réellement une partie de vos activités. Cette fourchette est la plus courante pour les PME, et elle est large parce que « quelques intégrations » cache beaucoup de choses.',
+                body: 'Plusieurs types d’utilisateurs, quelques intégrations, des tableaux de bord, des flux de travail, certains rapports. Une partie de vos activités repose sur ce système. Cette fourchette est la plus courante pour les PME, et elle est large parce que « quelques intégrations » peut représenter des quantités de travail très différentes.',
               },
               {
                 title:
                   'Une plateforme plus vaste ou en plusieurs parties : environ 150 000 $ à 330 000 $ et plus.',
-                body: 'Plusieurs modules reliés, des intégrations plus poussées, plus d’utilisateurs, des attentes sérieuses en matière de fiabilité. Vous ne bâtissez plus un outil, mais ce à quoi l’outil se branche.',
+                body: 'Plusieurs modules reliés, des intégrations plus poussées, plus d’utilisateurs et des attentes fermes en matière de fiabilité. D’autres outils de l’entreprise commencent à en dépendre.',
               },
               {
                 title:
@@ -93,23 +93,23 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'À titre de référence pour les tarifs : au Canada, les développeurs d’expérience facturent généralement autour de 100 $ à 160 $ l’heure. Les agences locales se situent couramment autour de 125 $ à 250 $, et les pigistes d’expérience, à environ 50 $ à 120 $. Les tarifs à l’étranger ressemblent souvent à 25 $ à 80 $ sur papier. En général, vous reperdez une partie de cet écart : il faut coordonner le travail, composer avec le décalage horaire, et savoir à qui appartient le code et qui le comprend encore un an plus tard.',
+            text: 'Les tarifs horaires aident à comprendre ces chiffres. Au Canada, les développeurs d’expérience facturent généralement autour de 100 $ à 160 $ l’heure. Les agences locales se situent couramment autour de 125 $ à 250 $, et les pigistes d’expérience, à environ 50 $ à 120 $. Les tarifs à l’étranger ressemblent souvent à 25 $ à 80 $ sur papier. En général, vous reperdez une partie de cet écart en coordination et en décalage horaire, et un an plus tard, il se peut qu’on ne sache plus très bien à qui appartient le code ni qui le comprend encore.',
           },
         ],
       },
       {
-        heading: 'Le coût après le lancement, que personne ne vous annonce',
+        heading: 'Le coût après le lancement',
         blocks: [
           {
             type: 'p',
-            text: 'La réalisation, c’est la mise de fonds. Un logiciel que vous utilisez continue de coûter de l’argent. Une soumission qui laisse croire le contraire ne vous rend pas service.',
+            text: 'Un logiciel continue de coûter de l’argent après son lancement. Une soumission qui n’en parle pas est incomplète.',
           },
           {
             type: 'list',
             items: [
               {
                 title: 'L’entretien.',
-                body: 'Les bibliothèques reçoivent des correctifs de sécurité. Les navigateurs changent. Les intégrations évoluent sans vous demander votre avis. Une règle courante consiste à prévoir de 15 à 20 % du coût de réalisation par année pour garder le tout en bon état. Ce chiffre est indicatif, mais il vaut mieux que zéro pour planifier, et zéro est ce que la plupart des gens prévoient.',
+                body: 'Les bibliothèques ont besoin de correctifs de sécurité, les navigateurs changent, et les systèmes reliés au vôtre aussi. Une règle courante consiste à prévoir de 15 à 20 % du coût de réalisation par année pour garder le tout en bon état. Ce chiffre est indicatif, mais la plupart des gens ne prévoient rien, et il constitue une meilleure base pour planifier.',
               },
               {
                 title: 'L’hébergement et les services.',
@@ -117,7 +117,7 @@ const article: ArticleText = {
               },
               {
                 title: 'Les changements.',
-                body: 'Votre entreprise changera, et un bon logiciel devrait changer avec elle. L’équipe qui l’a bâti peut généralement faire la modification en une journée. Une équipe qui le découvre a besoin d’une semaine. C’est l’argument discret en faveur d’un code qui vous appartient et d’une relation suivie avec des gens qui le comprennent.',
+                body: 'Votre entreprise changera, et un bon logiciel devrait changer avec elle. L’équipe qui l’a bâti peut généralement faire une modification en une journée. Une équipe qui le découvre a besoin d’une semaine. C’est une bonne raison d’être propriétaire de votre code et de rester en contact avec des gens qui le comprennent.',
               },
             ],
           },
@@ -128,23 +128,23 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Une soumission est un document qui montre comment quelqu’un réfléchit. Lisez-la sous cet angle, en plus de regarder le prix.',
+            text: 'Une soumission montre comment une firme réfléchit à votre projet. Lisez donc le texte aussi attentivement que le prix.',
           },
           {
             type: 'p',
-            text: 'Une bonne soumission énonce ses hypothèses. Elle dit ce qui est inclus, ce qui est exclu, ce qui se passe quand la portée change, et à qui appartiennent le code et les comptes à la fin. Elle parle des tests, de la passation et de ce à quoi ressemblera l’entretien. Elle est précise au sujet des intégrations, parce que c’est là que se cachent les surprises.',
+            text: 'Une bonne soumission énonce ses hypothèses. Elle dit ce qui est inclus, ce qui est exclu, ce qui se passe quand la portée change, et à qui appartiennent le code et les comptes à la fin. Elle parle des tests, de la passation et de ce à quoi ressemblera l’entretien. Elle est précise au sujet des intégrations, parce que la plupart des surprises viennent de là.',
           },
           {
             type: 'p',
-            text: 'Une soumission inquiétante se résume à un seul chiffre, une courte liste de fonctions et un ton assuré. La précision est difficile à feindre. L’assurance, elle, ne l’est pas.',
+            text: 'Une soumission inquiétante se résume à un seul chiffre, une courte liste de fonctions et un ton assuré. N’importe qui peut paraître sûr de soi. Les détails qui viennent d’une bonne compréhension du travail sont beaucoup plus difficiles à feindre.',
           },
           {
             type: 'p',
-            text: 'Quand un chiffre est nettement plus bas que les autres, c’est généralement pour l’une des raisons suivantes. Le fournisseur a discrètement réduit la portée dont vous aurez en fait besoin. Il compte se rattraper plus tard avec des demandes de changement. Il ne comprend pas encore les intégrations. Ou bien ce qu’il bâtit ne vous appartient pas. La soumission la moins chère finit souvent par coûter cher, une fois que les raccourcis commencent à paraître. On peut trouver du travail bon marché qui est aussi bien fait. Trouver du travail bon marché qui est aussi complet, pour un projet réellement sur mesure, c’est rare.',
+            text: 'Quand un chiffre est nettement plus bas que les autres, il y a quatre explications courantes. La firme a retranché des éléments dont vous aurez besoin, compte se rattraper avec des demandes de changement, ne comprend pas encore les intégrations, ou ne vous cédera pas la propriété de ce qu’elle bâtit. N’importe laquelle peut faire de la soumission la moins chère une soumission coûteuse. On peut trouver du travail bon marché et bien fait, mais un projet sur mesure qui soit à la fois bon marché, bien fait et complet, c’est rare.',
           },
           {
             type: 'p',
-            text: 'Demandez quelques soumissions. Passez ensuite plus de temps à comparer ce que chaque fournisseur a compris de votre problème qu’à comparer les prix.',
+            text: 'Demandez quelques soumissions, puis passez plus de temps à comparer ce que chaque firme a compris de votre problème qu’à comparer les prix.',
           },
         ],
       },
@@ -153,18 +153,18 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Vous avez de bons moyens d’agir sur le prix. Ils n’exigent pas de couper dans la qualité. Ils exigent de réduire vos ambitions pendant un certain temps.',
+            text: 'La plus grande partie des économies vient d’une première version qui en fait moins.',
           },
           {
             type: 'list',
             items: [
               {
                 title: 'Réduisez la première version.',
-                body: 'C’est la mesure la plus efficace de toutes. Bâtissez le seul flux de travail qui vous nuit le plus aujourd’hui, mettez-le en service, utilisez-le, puis décidez de la suite à partir de ce que vous aurez constaté. La moitié des fonctions de la plupart des premiers devis techniques s’avèrent sans importance une fois que vous avez l’essentiel entre les mains.',
+                body: 'Rien d’autre dans cette liste ne fait économiser autant. Bâtissez le flux de travail qui vous nuit le plus aujourd’hui, mettez-le en service, puis décidez de la suite selon l’usage que les gens en font. La moitié des fonctions de la plupart des premiers devis techniques s’avèrent sans importance une fois que vous avez l’essentiel entre les mains.',
               },
               {
                 title: 'Utilisez des outils ordinaires et éprouvés.',
-                body: 'Vous n’avez pas besoin d’une architecture inédite. Avec une technologie standard et bien comprise, il coûte moins cher de bâtir, de recruter et d’entretenir. Gardez les idées ingénieuses pour la partie de votre entreprise qui est réellement unique.',
+                body: 'Avec une technologie standard et bien comprise, il coûte moins cher de bâtir, de recruter et d’entretenir. Réservez les solutions inhabituelles à la partie de votre entreprise qui ne ressemble à aucune autre.',
               },
               {
                 title: 'Fournissez de l’information propre.',
@@ -172,11 +172,11 @@ const article: ArticleText = {
               },
               {
                 title: 'Reportez les intégrations dont vous n’avez pas encore besoin.',
-                body: 'Une exportation manuelle au premier jour, puis une synchronisation automatisée au sixième mois. C’est souvent le bon ordre, et il retire une somme importante du projet initial.',
+                body: 'Vous pouvez souvent commencer par une exportation manuelle et ajouter une synchronisation automatisée au sixième mois. Cela retire une somme importante du projet initial.',
               },
               {
                 title: 'Soyez propriétaire du code.',
-                body: 'Cela ne réduira pas le coût au départ, mais les changements futurs se feront à des conditions que vous maîtrisez. Quand le code vous appartient, vous n’êtes jamais pris en otage, au deuxième projet, par ceux qui ont fait le premier.',
+                body: 'Cela ne réduira pas le coût du premier projet. Les changements futurs se feront par contre à des conditions que vous maîtrisez, puisque n’importe quelle firme pourra soumissionner pour le deuxième.',
               },
             ],
           },
@@ -184,8 +184,8 @@ const article: ArticleText = {
       },
     ],
     closing: [
-      'S’il y a une chose à retenir, c’est que le chiffre au bas d’une soumission découle de décisions sur lesquelles vous pouvez agir. La portée, le risque et la propriété sont les réglages. Ajustez-les délibérément, et le prix cesse de paraître arbitraire.',
-      'Nous bâtissons des logiciels sur mesure pour les PME, avec des gens d’expérience, un code qui vous appartient une fois payé et des conseils qui consistent parfois à vous dire qu’un projet plus petit serait plus judicieux. Si vous avez devant vous deux soumissions qui ne concordent pas et que vous aimeriez un avis clair sur ce que vous regardez, nous en discuterons avec plaisir. Rien ne vous oblige à bâtir quoi que ce soit au bout du compte.',
+      'Le chiffre au bas d’une soumission découle de choix sur la portée, le risque et la propriété, et vous avez votre mot à dire sur les trois. Faites ces choix avant de demander des soumissions, et les prix que vous recevrez seront plus faciles à comprendre.',
+      'Nous sommes une coopérative de solidarité de Montréal qui bâtit des logiciels sur mesure pour les PME. Si vous avez deux soumissions qui ne concordent pas, montrez-nous les deux et nous vous dirons ce qui, à notre avis, explique l’écart. La première conversation est sans frais, et rien ne vous oblige à bâtir quoi que ce soit au bout du compte.',
     ],
   },
 };

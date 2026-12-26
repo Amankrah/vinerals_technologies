@@ -3,7 +3,7 @@ import type { ArticleText } from './types';
 const article: ArticleText = {
   title: 'Avez-vous besoin de l’IA ou d’un meilleur logiciel?',
   description:
-    'Comment une PME peut distinguer les occasions concrètes d’utiliser l’IA des problèmes de processus, de données ou de clarté qui se cachent derrière, avec un plan posé pour commencer en un trimestre.',
+    'Comment une PME peut distinguer une tâche qui convient à l’IA d’un problème de processus ou de données, avec un plan d’un trimestre pour le vérifier.',
   excerpt:
     'Bien des « il nous faut de l’IA » cachent en fait un processus jamais corrigé, des données éparpillées à six endroits ou un produit que personne n’a encore défini. Voici comment faire la différence avant de dépenser quoi que ce soit.',
   category: 'Utiliser l’IA',
@@ -21,21 +21,21 @@ const article: ArticleText = {
   navTitle: 'L’IA ou un meilleur logiciel?',
   content: {
     intro: [
-      'En ce moment, beaucoup de propriétaires d’entreprise reçoivent le même message d’un membre de leur conseil d’administration, de la publication LinkedIn d’un concurrent ou d’un neveu toujours en ligne : il vous faut de l’IA. La pression existe, et elle n’est pas insensée. Une partie de tout cela comptera. L’ennui, c’est que « il nous faut de l’IA » est un souhait accompagné d’un budget, qui arrive avant que quiconque ait dit à quoi l’IA doit servir.',
-      'Il y a une tendance à connaître. Bien souvent, ce que l’on décrit comme un problème d’IA est un processus qui n’a jamais été corrigé, des données qui se trouvent à six endroits ou un produit que personne n’a clairement défini. L’IA ne règle rien de tout cela. En général, elle ne fait qu’accélérer ces problèmes, et vous payez plus cher pour ce privilège.',
-      'Cet article vous invite donc à ralentir le temps d’un après-midi. Il montre où l’IA aide réellement une petite ou moyenne entreprise aujourd’hui, où elle n’aide pas, même si on en parle peu, et comment consacrer un premier trimestre à le découvrir sans jeter l’argent par les fenêtres.',
+      'Beaucoup de propriétaires d’entreprise reçoivent le même message d’un membre de leur conseil d’administration, de la publication LinkedIn d’un concurrent ou d’un neveu toujours en ligne : il vous faut de l’IA. Une partie de tout cela comptera pour votre entreprise. L’ennui, c’est que « il nous faut de l’IA » arrive généralement avant que quiconque ait dit à quoi l’IA doit servir.',
+      'Souvent, ce que l’on décrit comme un problème d’IA est un processus qui n’a jamais été corrigé, des données qui se trouvent à six endroits ou un produit que personne n’a clairement défini. Ajouter de l’IA à l’un ou l’autre accélère généralement le même problème et le rend plus coûteux.',
+      'Cet article montre où l’IA aide une petite ou moyenne entreprise aujourd’hui, où elle n’aide pas, et comment consacrer un premier trimestre à le découvrir sans dépenser beaucoup.',
     ],
     sections: [
       {
-        heading: 'L’écart entre l’engouement et ce qui aide réellement',
+        heading: 'Ce que montre une démonstration, et ce que l’IA peut faire dans votre bureau',
         blocks: [
           {
             type: 'p',
-            text: 'Les démonstrations sont conçues pour avoir l’air magiques : un système qui lit n’importe quel document, répond à n’importe quelle question et fait tourner l’entreprise pendant que vous dormez. Dans une démonstration contrôlée, avec des données propres et une question facile, ça fonctionne. Dans votre bureau, avec le PDF d’un fournisseur que quelqu’un a numérisé de travers en 2019, l’après-midi se passe autrement.',
+            text: 'Une démonstration montre un système qui lit n’importe quel document et répond à n’importe quelle question. Avec des données propres et une question facile, il fonctionne. Avec le PDF d’un fournisseur que quelqu’un a numérisé de travers en 2019, il se peut que non.',
           },
           {
             type: 'p',
-            text: 'Voici la distinction que nous trouvons utile. L’IA générale, censée tout faire, n’est pas encore assez fiable pour que vous y misiez des sommes importantes. L’IA ciblée, appliquée à une seule tâche bien définie, est discrètement efficace et s’améliore plusieurs fois par année. Les gains que l’on observe réellement dans les PME viennent presque toujours d’un usage ciblé.',
+            text: 'L’IA générale, censée tout faire, n’est pas encore assez fiable pour des décisions qui mettent de l’argent en jeu. L’IA ciblée, appliquée à une seule tâche bien définie, fonctionne bien et s’améliore à quelques mois d’intervalle. Dans les PME, les gains viennent presque toujours d’un usage ciblé.',
           },
           {
             type: 'list',
@@ -60,7 +60,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Rien de cela ne remplace un service entier. Tout cela fait gagner quelques heures par semaine sur des tâches que les gens font déjà à contrecœur. C’est un rendement concret, et c’est celui qu’il vaut la peine de viser en premier.',
+            text: 'Rien de cela ne remplace un service entier. Vous gagnez quelques heures par semaine sur des tâches que les gens font déjà à contrecœur, et c’est le rendement à viser en premier.',
           },
         ],
       },
@@ -69,7 +69,7 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Une bonne partie des demandes d’IA sont un autre problème déguisé. Personne n’est de mauvaise foi. L’IA est le mot du moment, alors chaque irritant porte ce nom. En voici quelques-unes parmi les plus courantes.',
+            text: 'Bien des demandes d’IA décrivent un autre problème. L’IA est le mot que tout le monde emploie, alors on l’associe à toutes sortes d’ennuis. Ces quatre cas sont courants.',
           },
           {
             type: 'list',
@@ -80,21 +80,21 @@ const article: ArticleText = {
               },
               {
                 title: '« Il nous faut de l’IA pour prévoir la demande. »',
-                body: 'Parfois, c’est le cas. Souvent, vous n’avez jamais affiché les ventes de l’année dernière dans une seule vue. Un tableau de bord clair répond à la question que vous vous posez réellement cette semaine, pour beaucoup moins cher.',
+                body: 'Parfois, c’est le cas. Souvent, personne n’a jamais affiché les ventes de l’année dernière dans une seule vue. Un tableau de bord clair peut répondre à la question de cette semaine pour beaucoup moins cher.',
               },
               {
                 title: '« L’IA devrait automatiser la réception de nos demandes. »',
-                body: 'Bien souvent, la réception des demandes, ce sont trois formulaires, deux boîtes de courriel et un chiffrier que quatre personnes modifient en même temps. Ramenez d’abord le tout à un seul parcours. Décidez ensuite si un modèle doit y intervenir quelque part.',
+                body: 'Bien souvent, la réception des demandes, ce sont trois formulaires, deux boîtes de courriel et un chiffrier que quatre personnes modifient en même temps. Ramenez d’abord le tout à un seul parcours, puis décidez si un modèle y a sa place.',
               },
               {
                 title: '« Nous voulons que l’IA comprenne nos données. »',
-                body: 'Celle-là est généralement un problème de données présenté comme un problème d’IA. Si vos dossiers sont éparpillés et incohérents, aucun modèle ne vous sauvera. Il vous donnera simplement, avec assurance, des réponses qui se trouvent être fausses.',
+                body: 'C’est généralement un problème de données. Si vos dossiers sont éparpillés et incohérents, un modèle vous donnera avec assurance des réponses fausses.',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Le signe est simple. Si un employé de niveau intermédiaire, muni d’un processus clair et d’un outil convenable, pouvait faire le travail, vous avez un problème de logiciel ou de processus. Tournez-vous vers l’IA quand la tâche exige réellement du jugement sur du texte ou des images, à un volume qu’une personne ne peut pas suivre.',
+            text: 'Voici un test simple. Si un employé de niveau intermédiaire, muni d’un processus clair et d’un outil convenable, peut faire le travail, vous avez un problème de logiciel ou de processus. L’IA convient aux tâches qui exigent du jugement sur du texte ou des images, à un volume qu’une personne ne peut pas suivre.',
           },
         ],
       },
@@ -103,7 +103,7 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Quand l’IA mérite sa place dans une PME, le premier projet a souvent le même profil : il est petit, mesurable, sans grandes conséquences s’il tourne mal, et il s’appuie sur des données que vous avez déjà.',
+            text: 'Les premiers projets d’IA qui rapportent dans une PME ont quelques points communs. Ils sont petits et mesurables, on y perd peu s’ils tournent mal, et ils s’appuient sur des données que vous avez déjà.',
           },
           {
             type: 'list',
@@ -114,7 +114,7 @@ const article: ArticleText = {
               },
               {
                 title: 'La rédaction de brouillons dans un outil que les gens utilisent déjà.',
-                body: 'Des brouillons de réponse dans la boîte de soutien, des premiers résumés de longs échanges. La personne garde le contrôle : un mauvais brouillon se supprime et ne vous coûte pas un client.',
+                body: 'Des brouillons de réponse dans la boîte de soutien, des premiers résumés de longs échanges. Une personne lit chacun d’eux avant l’envoi, de sorte qu’un mauvais brouillon ne coûte que le temps de le supprimer.',
               },
               {
                 title: 'La recherche interne dans vos propres documents.',
@@ -124,7 +124,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Et en voici quelques-uns qui, en général, ne sont pas encore rentables.',
+            text: 'Ceux-ci, en général, ne sont pas encore rentables.',
           },
           {
             type: 'list',
@@ -132,11 +132,11 @@ const article: ArticleText = {
               {
                 title:
                   'L’automatisation du contact avec les clients, sans intervention humaine, dès le début.',
-                body: 'L’échec est public, et c’est votre marque qui en porte le poids.',
+                body: 'Quand le système échoue, il échoue en public, sous votre nom.',
               },
               {
                 title: 'Les prévisions qui engagent des sommes importantes.',
-                body: 'Répartition, prix, inventaire. Pas avant d’avoir un historique propre et quelqu’un qui peut vérifier que les résultats ont du sens.',
+                body: 'Répartition, prix, inventaire. Attendez d’avoir un historique propre et quelqu’un qui peut vérifier que les résultats ont du sens.',
               },
               {
                 title:
@@ -147,7 +147,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Une habitude à adopter : faites vérifier les résultats par une personne pour la première version de quoi que ce soit. C’est moins cher, c’est plus sûr, et vous apprenez où le modèle échoue réellement avant de le laisser travailler seul.',
+            text: 'Faites vérifier les résultats par une personne pour la première version de quoi que ce soit. C’est moins cher et plus sûr, et vous voyez où le modèle échoue avant de vous y fier.',
           },
         ],
       },
@@ -156,11 +156,11 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'La plupart des projets d’IA qui s’enlisent ne s’enlisent pas à cause du modèle, mais à cause des données sur lesquelles il repose. Les modèles sont aujourd’hui presque un produit de base. Vos données sont la partie qui vous appartient, et celle qui détermine si tout cela fonctionne.',
+            text: 'La plupart des projets d’IA qui s’enlisent le font à cause des données sur lesquelles ils reposent. Les modèles sont aujourd’hui presque un produit de base. Vos données vous sont propres, et ce sont elles qui déterminent si tout cela fonctionne.',
           },
           {
             type: 'p',
-            text: 'Avant de commencer, il vous faut des réponses franches à quelques questions simples.',
+            text: 'Répondez à quatre questions avant de commencer.',
           },
           {
             type: 'list',
@@ -171,11 +171,11 @@ const article: ArticleText = {
               },
               {
                 title: 'Sont-elles cohérentes?',
-                body: 'Le nom d’un même client écrit de quatre façons, des dates dans trois formats, des champs que les gens remplissent quand ils en ont envie. Un modèle qui s’appuie là-dessus sera incohérent avec assurance.',
+                body: 'Le nom d’un même client écrit de quatre façons, des dates dans trois formats, des champs que les gens remplissent quand ils en ont envie. Un modèle qui s’appuie là-dessus répétera les incohérences.',
               },
               {
                 title: 'En avez-vous assez?',
-                body: 'Pour extraire des champs de documents, il vous faut une bonne pile d’exemples, y compris les plus laids. Pour toute prévision, il vous faut généralement plus d’un an d’historique réel.',
+                body: 'Pour extraire des champs de documents, il vous faut beaucoup d’exemples, y compris les plus laids. Pour toute prévision, il vous faut généralement plus d’un an d’historique.',
               },
               {
                 title: 'Avez-vous le droit de les utiliser?',
@@ -185,16 +185,16 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Vous n’avez pas besoin de données parfaites. Vous devez savoir à quoi ressemble ce que vous avez. La moitié de ce qui a l’air d’un projet d’IA se révèle être un mois passé à nettoyer discrètement des dossiers, et ce mois vaut souvent plus que le modèle qui vient s’y ajouter.',
+            text: 'Vos données n’ont pas à être parfaites, mais vous devez savoir dans quel état elles sont. La moitié de ce qui a l’air d’un projet d’IA se révèle être un mois passé à nettoyer des dossiers, et ce mois vaut souvent plus que le modèle qui vient ensuite.',
           },
         ],
       },
       {
-        heading: 'Un plan posé pour le premier trimestre',
+        heading: 'Un plan pour le premier trimestre',
         blocks: [
           {
             type: 'p',
-            text: 'Si vous voulez commencer sans miser toute l’année, voici une démarche qui tient la route. Elle prend environ treize semaines, en trois temps. Adaptez les semaines à votre réalité.',
+            text: 'Ce plan prend environ treize semaines et limite l’ampleur de la première étape. Adaptez les semaines à votre entreprise.',
           },
           {
             type: 'list',
@@ -205,7 +205,7 @@ const article: ArticleText = {
               },
               {
                 title: 'Semaines 4 à 6 : mettez les données en ordre.',
-                body: 'Réunissez les dossiers pertinents au même endroit. Nettoyez le désordre évident. Fixez les règles et les contraintes de confidentialité. C’est la partie ingrate, et c’est là que se cache la plus grande part de la valeur.',
+                body: 'Réunissez les dossiers pertinents au même endroit, nettoyez le désordre évident, puis fixez les règles et les contraintes de confidentialité. Ce travail est ingrat, et la plus grande part de la valeur en vient.',
               },
               {
                 title:
@@ -220,14 +220,14 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Un trimestre suffit pour savoir si l’IA aide ce coin précis de votre entreprise. C’est assez court pour qu’une erreur reste peu coûteuse. Et l’exercice fait généralement ressortir les corrections de processus et de données qui étaient, depuis le début, le travail à faire.',
+            text: 'Un trimestre suffit pour savoir si l’IA aide pour cette tâche, et il est assez court pour qu’une erreur reste peu coûteuse. L’exercice fait aussi souvent ressortir les corrections de processus et de données dont l’entreprise avait besoin de toute façon.',
           },
         ],
       },
     ],
     closing: [
-      'Si la réponse, à la fin du trimestre, est « le problème, c’était le processus, et il est maintenant réglé », c’est une réussite, même si aucun modèle n’est mis en service. Vous aurez dépensé un peu pour éviter de dépenser beaucoup au mauvais endroit.',
-      'Nous bâtissons des logiciels sur mesure pour les PME, et une partie de ce travail consiste à vous dire quand il vous faut un meilleur logiciel, des données plus propres ou un processus plus clair avant que l’IA entre en jeu. Si l’on vous presse de faire de l’IA et que vous aimeriez un avis clair sur ce qui est pertinent pour vous, nous prendrons volontiers le temps d’y travailler avec vous. Apportez la tâche qui vous agace le plus. Nous partirons de là.',
+      'Si, à la fin du trimestre, vous constatez que le problème était le processus et qu’il est maintenant réglé, c’est un bon résultat, même si aucun modèle n’est mis en service. Vous aurez dépensé un peu et évité de dépenser beaucoup au mauvais endroit.',
+      'Nous bâtissons des logiciels sur mesure pour les PME, et nous vous dirons quand il vous faut un meilleur logiciel, des données plus propres ou un processus plus clair avant toute IA. Si l’on vous presse de « faire de l’IA », prenez rendez-vous et dites-nous quelle tâche vous agace le plus. Nous pouvons commencer par celle-là.',
     ],
   },
 };

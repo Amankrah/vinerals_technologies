@@ -3,7 +3,7 @@ import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Sustainability & Cleantech Software Montreal | ESG, Carbon Tracking & Circular Economy',
-  description: 'Cleantech and sustainability technology solutions for environmental organizations, green businesses, and sustainable enterprises in Montreal, Quebec, and Canada. Carbon tracking systems, ESG reporting platforms, circular economy software, renewable energy monitoring, and climate action technology.',
+  description: 'Sustainability software for organizations in Montreal, Quebec, and across Canada: carbon tracking, ESG reporting, circular economy platforms, and renewable energy monitoring.',
   keywords: [
     'cleantech software montreal',
     'sustainability technology canada',
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'Sustainability & Cleantech Technology | Vinerals Technologies',
-    description: 'Build technology that drives climate action and sustainability. Carbon tracking, ESG reporting, circular economy platforms, and environmental monitoring solutions for Canadian cleantech and green businesses.',
+    description: 'Carbon tracking, ESG reporting, circular economy platforms, and renewable energy monitoring for Canadian organizations.',
     url: 'https://vineralstechnologies.com/industries/sustainability',
     type: 'website',
     images: [
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Sustainability & Cleantech Technology | Vinerals Technologies',
-    description: 'Carbon tracking, ESG reporting, circular economy platforms, and climate action technology for Canadian sustainability organizations.',
+    description: 'Carbon tracking, ESG reporting, circular economy platforms, and renewable energy monitoring for Canadian organizations.',
     images: ['https://vineralstechnologies.com/og-image.jpg'],
   },
   alternates: languageAlternates('en', '/industries/sustainability'),

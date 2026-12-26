@@ -104,7 +104,7 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
       </div>
     ),
     offer: [
-      'Applications Web adaptées à votre flux de travail',
+      'Applications Web sur mesure',
       'Outils internes et tableaux de bord',
       'Portails clients et plateformes publiques',
       'Progiciels de gestion intégrés (PGI)',
@@ -121,7 +121,7 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
     ],
     included: [
       'Le code source, à vous une fois payé',
-      'Une documentation complète',
+      'De la documentation',
       'Des tests automatisés',
       'Un pipeline de déploiement (CI/CD)',
       'Une formation pour votre équipe',
@@ -132,7 +132,7 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
         title: 'Découverte',
         subtitle: 'Sans frais',
         description:
-          'Nous parcourons le processus avec votre équipe, du début à la fin, et décrivons le système qui convient. Vous y voyez plus clair, que vous reteniez nos services ou non.',
+          'Nous parcourons le processus avec votre équipe, du début à la fin, et décrivons le système qui conviendrait. Rien ne vous oblige à retenir nos services par la suite.',
       },
       {
         title: 'Conception et planification',
@@ -164,7 +164,7 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
   'ai-integration': {
     metaTitle: 'Intégration de l’IA pour les PME à Montréal',
     metaDescription:
-      'Une IA pratique pour votre entreprise : traitement de documents, automatisation, prévisions et modèles de langage appliqués à des tâches concrètes et mesurables.',
+      'L’IA pour des tâches précises dans une petite entreprise : traitement de documents, tri des demandes, premiers jets et prévisions, avec des résultats mesurables.',
     name: 'Intégration de l’IA et de l’apprentissage automatique',
     title: 'L’intégration de l’IA pour les tâches où elle est rentable',
     lead: 'Nous trouvons les quelques tâches où un modèle vous fait gagner du temps ou de l’argent, nous les réalisons, et nous vous le disons quand l’IA n’est pas le bon outil.',
@@ -172,9 +172,7 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
       <div className="max-w-5xl">
         <h2 className="section-headline mb-6">Les tâches où l’IA est généralement rentable</h2>
         <p className="lead-text mb-10 max-w-[60ch]">
-          Nous ne faisons pas de l’IA pour elle-même. Chaque projet doit répondre à une question
-          simple : est-ce que cela fera gagner du temps, réduira les coûts ou améliorera des
-          résultats que vous pouvez mesurer? Si la réponse est non, nous le disons dès le départ.
+          Avant de proposer un projet, nous nous demandons s’il fera gagner du temps, réduira les coûts ou améliorera quelque chose que vous pouvez mesurer. Si la réponse est non, nous le disons.
         </p>
         <div className="grid md:grid-cols-2 gap-6">
           <Card
@@ -217,11 +215,11 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
       'Ajustement fin et systèmes RAG',
     ],
     included: [
-      'Une mise en œuvre axée sur le rendement',
+      'Une façon de mesurer les résultats',
       'Des flux de travail d’IA sur mesure',
       'Des intégrations d’API',
       'Un tableau de suivi de l’utilisation',
-      'Des stratégies pour réduire les coûts',
+      'Des façons de réduire les coûts d’API',
       'Une formation et de la documentation',
     ],
     steps: [
@@ -486,7 +484,7 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
         title: 'Architecture',
         subtitle: 'Planification',
         description:
-          'Un schéma, des pipelines et des esquisses de tableaux de bord alignés sur ces questions, et non sur la liste de fonctions d’un fournisseur.',
+          'Un schéma, des pipelines et des esquisses de tableaux de bord qui répondent à ces questions.',
       },
       {
         title: 'Mise en œuvre',
@@ -498,7 +496,7 @@ export const SERVICE_PAGES_FR: Record<string, FrenchService> = {
         title: 'Ajustements',
         subtitle: 'En continu',
         description:
-          'Nous regardons ce qui sert, ajoutons les indicateurs qui méritent leur place et retirons les autres.',
+          'Nous regardons ce qui sert, ajoutons les indicateurs que les gens demandent et retirons ceux que personne n’ouvre.',
       },
     ],
     engagement: (

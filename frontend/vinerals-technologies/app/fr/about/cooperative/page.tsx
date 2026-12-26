@@ -58,11 +58,11 @@ const WHY_STRUCTURE = [
   },
   {
     title: 'Elle protège les personnes qui font le travail',
-    body: 'Un bon logiciel a un coût. Nous réalisons le travail par étapes selon votre budget, sans réduire les salaires ni la qualité.',
+    body: 'Nous réalisons le travail par étapes selon votre budget, sans réduire les salaires ni la qualité.',
   },
   {
     title: 'Elle appartient à ses travailleurs',
-    body: 'Les personnes qui écrivent le code participent aux décisions sur la gestion de l’entreprise. Il en résulte des décisions plus claires, un travail plus solide et une charge qui n’épuise pas l’équipe qui livre votre projet.',
+    body: 'Les personnes qui écrivent le code participent aux décisions sur la gestion de l’entreprise. Elles ont aussi leur mot à dire sur la charge de travail, pour que l’équipe de votre projet ne s’épuise pas.',
   },
   {
     title: 'Elle nous permet de penser à long terme',

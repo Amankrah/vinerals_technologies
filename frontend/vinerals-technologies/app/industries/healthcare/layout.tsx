@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     'healthcare it solutions',
   ],
   openGraph: {
-    title: 'Healthcare Technology Solutions | Vinerals Technologies',
+    title: 'Healthcare Software | Vinerals Technologies',
     description: 'Healthcare software designed around the privacy rules that apply to you. Patient portals, telehealth, and clinical workflow tools for Canadian clinics and providers.',
     url: 'https://vineralstechnologies.com/industries/healthcare',
     type: 'website',
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Healthcare Technology Solutions | Vinerals Technologies',
+    title: 'Healthcare Software | Vinerals Technologies',
     description: 'Healthcare software designed around the privacy rules that apply to you. Patient portals, telehealth platforms, clinical workflow automation.',
     images: ['https://vineralstechnologies.com/og-image.jpg'],
   },

@@ -10,15 +10,15 @@ import Section from '@/components/ui/Section';
 import StructuredData, { createServiceSchema } from '@/components/shared/StructuredData';
 
 export const metadata: Metadata = {
-  title: 'AI Integration for Small Business | Practical AI Solutions',
-  description: 'Implement AI in your business without the hype. Automation, analytics, LLM integration, and machine learning for specific jobs, with results you can measure.',
+  title: 'AI Integration for Small Business',
+  description: 'AI for specific jobs in a small business: document processing, support triage, drafting, and forecasting, with results you can measure.',
   alternates: languageAlternates('en', '/services/ai-integration'),
 };
 
 export default function AIIntegrationPage() {
   const serviceDetails = {
     whatWeOffer: {
-      title: 'Practical AI Applications',
+      title: 'What we can build',
       items: [
         'Document processing and data extraction',
         'Customer support chatbots with LLMs',
@@ -29,7 +29,7 @@ export default function AIIntegrationPage() {
       ],
     },
     technologies: {
-      title: 'AI Technologies',
+      title: 'Technologies',
       items: [
         'OpenAI GPT-4, Claude, Gemini',
         'LangChain, LlamaIndex',
@@ -40,13 +40,13 @@ export default function AIIntegrationPage() {
       ],
     },
     deliverables: {
-      title: 'What You Get',
+      title: 'What you get',
       items: [
-        'ROI-focused implementation',
+        'A way to measure the results',
         'Custom AI workflows',
         'API integrations',
         'Usage monitoring dashboard',
-        'Cost optimization strategies',
+        'Ways to keep API usage costs down',
         'Training and documentation',
       ],
     },
@@ -69,7 +69,7 @@ export default function AIIntegrationPage() {
       number: 3,
       title: 'Implementation',
       subtitle: 'Production-ready',
-      description: 'Error handling, fallbacks when the model fails, and a clear line of sight on API usage costs.',
+      description: 'Error handling, fallbacks when the model fails, and a clear view of API usage costs.',
     },
     {
       number: 4,
@@ -81,7 +81,7 @@ export default function AIIntegrationPage() {
 
   const serviceSchema = createServiceSchema({
     name: 'AI & Machine Learning Integration',
-    description: 'Practical AI solutions for business automation, analytics, and intelligent workflows. Implementations sized to the job, with results you can measure.',
+    description: 'AI for specific jobs in a small business: document processing, support triage, drafting, and forecasting, with results you can measure.',
   });
 
   return (
@@ -102,7 +102,7 @@ export default function AIIntegrationPage() {
               Jobs where AI usually pays back
             </h2>
             <p className="lead-text mb-10 max-w-[60ch]">
-              We do not build AI for its own sake. Every project has to answer a plain question: will this save time, cut costs, or improve outcomes you can measure? If the answer is no, we say so upfront.
+              Before we propose a project, we ask whether it will save time, cut costs, or improve something you can measure. If the answer is no, we say so.
             </p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="border-t border-[var(--ink-hairline)] pt-5">

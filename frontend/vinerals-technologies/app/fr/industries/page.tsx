@@ -21,7 +21,7 @@ const INDUSTRIES_FAQS = [
   {
     question: 'Pourquoi la connaissance du secteur compte-t-elle en développement logiciel?',
     answer:
-      'Chaque secteur a ses règles, ses flux de travail et ses cas particuliers, et un logiciel qui les ignore passe à côté du besoin. Nous cartographions les vôtres avant d’écrire du code, pour que le système règle le problème que vous avez. C’est en agroalimentaire que nos fondateurs ont le plus d’expérience.',
+      'Chaque secteur a ses règles, ses flux de travail et ses cas particuliers, et un logiciel qui les ignore reste souvent inutilisé. Nous cartographions les vôtres avant d’écrire du code, pour que le système règle le problème que vous avez. C’est en agroalimentaire que nos fondateurs ont le plus d’expérience.',
   },
   {
     question: 'Travaillez-vous seulement avec les secteurs présentés sur ce site?',
@@ -87,9 +87,7 @@ export default function FrenchIndustriesPage() {
             </div>
             <div className="space-y-5 md:col-span-7 md:col-start-6">
               <p className="max-w-[52ch] leading-relaxed text-[var(--ink-muted)]">
-                Un développeur qui traite tous les projets de la même façon apprend votre secteur à
-                vos frais, fait des suppositions qui ne tiennent pas et vous remet un logiciel qui
-                passe à côté du besoin.
+                Un développeur qui traite tous les projets de la même façon apprend votre secteur à vos frais et vous remet un logiciel fondé sur des suppositions qui ne tiennent pas.
               </p>
               <p className="max-w-[52ch] leading-relaxed text-[var(--ink-muted)]">
                 Nous commençons par le vocabulaire, la réglementation et les cas particuliers, appris
@@ -110,7 +108,7 @@ export default function FrenchIndustriesPage() {
           <div className="mb-12 max-w-3xl md:mb-14">
             <h2 className="section-headline mb-4">Ce qui se transpose d’un secteur à l’autre</h2>
             <p className="lead-text max-w-[46ch]">
-              Des capacités que nous apportons avec nous d’un secteur au suivant.
+              Trois choses que nous apportons dans tous les secteurs.
             </p>
           </div>
 

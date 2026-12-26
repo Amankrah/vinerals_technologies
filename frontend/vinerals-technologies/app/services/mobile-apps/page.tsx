@@ -23,7 +23,7 @@ const serviceSchema = createServiceSchema({
 export default function MobileAppsPage() {
   const serviceDetails = {
     whatWeOffer: {
-      title: 'Mobile Solutions',
+      title: 'What we can build',
       items: [
         'Cross-platform apps (iOS + Android)',
         'Progressive Web Apps (PWAs)',
@@ -34,7 +34,7 @@ export default function MobileAppsPage() {
       ],
     },
     technologies: {
-      title: 'Mobile Technologies',
+      title: 'Technologies',
       items: [
         'React Native, Expo',
         'Flutter (Dart)',
@@ -45,9 +45,9 @@ export default function MobileAppsPage() {
       ],
     },
     deliverables: {
-      title: 'What You Get',
+      title: 'What you get',
       items: [
-        'Fully functional iOS and Android apps',
+        'Working iOS and Android apps',
         'App Store and Play Store presence',
         'Push notification setup',
         'Offline functionality',

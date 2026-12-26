@@ -52,36 +52,31 @@ export default function GuidesPage() {
                 <motion.div variants={fadeInUp} className="flex items-start gap-3">
                   <span className="text-secondary-600 mt-1 text-xl">✓</span>
                   <div>
-                    <strong>Project Planning Frameworks:</strong> Step-by-step processes for
-                    scoping and planning custom software projects
+                    How to scope and plan a custom software project, step by step
                   </div>
                 </motion.div>
                 <motion.div variants={fadeInUp} className="flex items-start gap-3">
                   <span className="text-secondary-600 mt-1 text-xl">✓</span>
                   <div>
-                    <strong>AI Implementation Roadmaps:</strong> Practical guides for identifying
-                    AI opportunities and implementing solutions
+                    How to find a task that suits AI, and how to test the idea
                   </div>
                 </motion.div>
                 <motion.div variants={fadeInUp} className="flex items-start gap-3">
                   <span className="text-secondary-600 mt-1 text-xl">✓</span>
                   <div>
-                    <strong>Technology Selection Criteria:</strong> How to choose the right tech
-                    stack for your organization&apos;s needs
+                    How to choose technology that suits your organization
                   </div>
                 </motion.div>
                 <motion.div variants={fadeInUp} className="flex items-start gap-3">
                   <span className="text-secondary-600 mt-1 text-xl">✓</span>
                   <div>
-                    <strong>Maintenance Best Practices:</strong> Strategies for keeping your software
-                    running smoothly after launch
+                    How to maintain software after launch
                   </div>
                 </motion.div>
                 <motion.div variants={fadeInUp} className="flex items-start gap-3">
                   <span className="text-secondary-600 mt-1 text-xl">✓</span>
                   <div>
-                    <strong>Vendor Selection Guides:</strong> Questions to ask and red flags to watch
-                    for when choosing a development partner
+                    Questions to ask, and warning signs to watch for, when you choose a developer
                   </div>
                 </motion.div>
               </motion.div>

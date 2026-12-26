@@ -45,12 +45,12 @@ const SERVICE_FAQS = [
   {
     question: 'Do you work with clients outside Montréal?',
     answer:
-      'Yes. We are based in Montréal and can work with clients across Canada and beyond. Remote collaboration is normal for us, and we have the rhythms that make it work.',
+      'Yes. We are based in Montréal and can work with clients across Canada and beyond. Remote collaboration is normal for us.',
   },
   {
     question: 'What technologies do you use?',
     answer:
-      'A modern stack we know well: React, Next.js, Node.js, Python, PostgreSQL, and the major clouds (AWS, GCP, Vercel). We pick the tool that suits the job.',
+      'Tools we know well: React, Next.js, Node.js, Python, PostgreSQL, and the major clouds (AWS, GCP, Vercel). We pick the tool that suits the job.',
   },
   {
     question: 'Will I own the code you write?',

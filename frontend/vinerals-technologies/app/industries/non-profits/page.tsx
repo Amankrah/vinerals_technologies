@@ -14,15 +14,15 @@ import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 const NON_PROFITS_FAQS = [
   {
     question: 'What makes technology for non-profits different from business software?',
-    answer: 'Non-profit technology must balance limited budgets with high impact needs, support diverse stakeholder groups (donors, volunteers, beneficiaries, board members), measure social impact not just revenue, and often requires specialized features like grant reporting, donation management, and volunteer coordination.',
+    answer: 'Budgets are smaller, and more kinds of people use the system: donors, volunteers, beneficiaries, and board members. It also has to measure social impact as well as revenue, and it often needs grant reporting, donation management, and volunteer coordination.',
   },
   {
     question: 'Can you help cooperatives manage member ownership and governance?',
-    answer: 'Yes. We build cooperative management systems that handle member directories, voting and decision-making processes, equity/ownership tracking, dividend calculations, governance documentation, and democratic participation tools designed specifically for cooperative organizational structures.',
+    answer: 'Yes. We can build systems for member directories, voting, member shares, dividend calculations, and governance documents, designed around how a cooperative makes decisions.',
   },
   {
     question: 'How do you measure and report social impact?',
-    answer: 'We create impact measurement systems that track program outcomes, beneficiary data, social return on investment (SROI), and alignment with UN Sustainable Development Goals. Our dashboards help you report impact to funders, boards, and the public with compelling data visualization.',
+    answer: 'We can build systems that track program outcomes, beneficiary data, social return on investment (SROI), and progress toward the UN Sustainable Development Goals. Dashboards then show the results to your funders, your board, and the public.',
   },
   {
     question: 'Do you offer discounted rates for non-profits?',
@@ -30,7 +30,7 @@ const NON_PROFITS_FAQS = [
   },
   {
     question: 'Can you integrate with existing donor management and CRM systems?',
-    answer: 'Yes. We can integrate with popular non-profit platforms like Salesforce Non-Profit Cloud, Blackbaud, Canada Helps, and other donor management systems. We can also build custom donor portals, volunteer management tools, and impact tracking that complement your existing systems.',
+    answer: 'Yes. We can integrate with popular non-profit platforms like Salesforce Non-Profit Cloud, Blackbaud, Canada Helps, and other donor management systems. We can also build custom donor portals, volunteer management tools, and impact tracking that work alongside your existing systems.',
   },
 ];
 
@@ -43,7 +43,7 @@ export default function NonProfitsPage() {
   const faqSchema = createFAQSchema(NON_PROFITS_FAQS);
   const serviceDetails = {
     whatWeOffer: {
-      title: 'Social Sector Solutions',
+      title: 'What we can build',
       items: [
         'Cooperative management systems',
         'Impact measurement and reporting',
@@ -54,7 +54,7 @@ export default function NonProfitsPage() {
       ],
     },
     technologies: {
-      title: 'Non-Profit Tech Stack',
+      title: 'Technologies',
       items: [
         'Member portal and authentication',
         'Payment processing (donations, fees)',
@@ -65,7 +65,7 @@ export default function NonProfitsPage() {
       ],
     },
     deliverables: {
-      title: 'What You Get',
+      title: 'What you get',
       items: [
         'Member self-service portals',
         'Impact reporting dashboards',
@@ -80,27 +80,27 @@ export default function NonProfitsPage() {
   const processSteps = [
     {
       number: 1,
-      title: 'Mission Alignment',
+      title: 'Mission and governance',
       subtitle: 'Week 1',
-      description: 'We start by understanding your mission, governance structure, and how technology can amplify your impact.',
+      description: 'We start with your mission, how you are governed, and where software could save you work.',
     },
     {
       number: 2,
-      title: 'Stakeholder Co-Design',
+      title: 'Design with your people',
       subtitle: 'Weeks 2-3',
-      description: 'Involve staff, board members, volunteers, and beneficiaries in designing solutions that work for everyone.',
+      description: 'Staff, board members, volunteers, and beneficiaries help design the system they will use.',
     },
     {
       number: 3,
-      title: 'Phased Implementation',
+      title: 'Building in phases',
       subtitle: 'Weeks 4-10',
-      description: 'Build in stages to respect budget constraints and allow for learning and iteration.',
+      description: 'We build in stages, so you can stay within budget and change course as you learn.',
     },
     {
       number: 4,
-      title: 'Capacity Building',
-      subtitle: 'Final Phase',
-      description: 'Train your team to manage and evolve the system, reducing long-term dependency on consultants.',
+      title: 'Training',
+      subtitle: 'Final phase',
+      description: 'We train your team to run and change the system, so that you rely less on consultants.',
     },
   ] as const;
 
@@ -158,7 +158,7 @@ export default function NonProfitsPage() {
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Cooperative Management Systems</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Cooperative management systems</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Member portals, democratic voting, profit-sharing calculations, governance
                   documentation, and meeting management for worker and multi-stakeholder co-ops.
@@ -169,7 +169,7 @@ export default function NonProfitsPage() {
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Impact Measurement Tools</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Impact measurement tools</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Theory of change tracking, outcome measurement, stakeholder surveys,
                   social return on investment (SROI) calculations, and funder reporting.
@@ -180,7 +180,7 @@ export default function NonProfitsPage() {
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Donor & Volunteer Management</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Donor and volunteer management</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Donation processing, recurring giving, tax receipts, volunteer scheduling,
                   hour tracking, and communications for community-based organizations.
@@ -191,7 +191,7 @@ export default function NonProfitsPage() {
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Grant Management Systems</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Grant management systems</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Grant opportunity tracking, application workflows, budget management,
                   milestone reporting, and multi-funder compliance for non-profits.
@@ -215,7 +215,7 @@ export default function NonProfitsPage() {
             className="max-w-3xl"
           >
             <motion.h2 variants={fadeInUp} className="section-headline mb-6">
-              Built for Democratic Governance
+              Built for democratic governance
             </motion.h2>
             <motion.div variants={fadeInUp} className="mb-6">
               <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Tools that follow the co-op principles</h3>

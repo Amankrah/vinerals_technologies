@@ -43,7 +43,7 @@ export default function HealthcarePage() {
   const faqSchema = createFAQSchema(HEALTHCARE_FAQS);
   const serviceDetails = {
     whatWeOffer: {
-      title: 'Healthcare Solutions',
+      title: 'What we can build',
       items: [
         'Patient portals and management systems',
         'Telehealth and virtual care platforms',
@@ -54,7 +54,7 @@ export default function HealthcarePage() {
       ],
     },
     technologies: {
-      title: 'Healthcare Technologies',
+      title: 'Technologies',
       items: [
         'FHIR (Fast Healthcare Interoperability Resources)',
         'HL7 messaging standards',
@@ -65,7 +65,7 @@ export default function HealthcarePage() {
       ],
     },
     deliverables: {
-      title: 'What We Can Include',
+      title: 'What we can include',
       items: [
         'Source code and technical documentation',
         'Notes on how privacy requirements were addressed',
@@ -80,26 +80,26 @@ export default function HealthcarePage() {
   const processSteps = [
     {
       number: 1,
-      title: 'Requirements Review',
+      title: 'Requirements review',
       subtitle: 'Week 1',
       description: 'We go through your data handling, patient privacy needs, and the rules you work under (Québec’s health information law, PHIPA, HIPAA, or whichever apply to you), with your privacy adviser where you have one.',
     },
     {
       number: 2,
-      title: 'Clinical Workflow Mapping',
+      title: 'Clinical workflow mapping',
       subtitle: 'Week 2',
       description: 'We spend time with your clinical staff to understand current workflows, pain points, and where software could help.',
     },
     {
       number: 3,
-      title: 'Secure Development',
+      title: 'Secure development',
       subtitle: 'Weeks 3-8',
       description: 'We build with security in mind throughout: encryption, access controls, audit logging, and testing along the way.',
     },
     {
       number: 4,
-      title: 'Training & Handoff',
-      subtitle: 'Final Week',
+      title: 'Training and handoff',
+      subtitle: 'Final week',
       description: 'Training for clinical and administrative staff, with documentation for the roles that need it.',
     },
   ] as const;
@@ -155,7 +155,7 @@ export default function HealthcarePage() {
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Patient Portals</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Patient portals</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Secure patient access to health records, test results, appointment booking,
                   and secure messaging with providers.
@@ -166,7 +166,7 @@ export default function HealthcarePage() {
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Telehealth Platforms</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Telehealth platforms</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Video consultations, online booking, secure messages, and intake forms for
                   primary and specialty care.
@@ -177,7 +177,7 @@ export default function HealthcarePage() {
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Clinical Workflow Tools</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Clinical workflow tools</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Patient intake, referral management, and care coordination dashboards.
                 </p>
@@ -187,7 +187,7 @@ export default function HealthcarePage() {
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Health Data Analytics</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Health data analytics</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Population health dashboards, clinical outcomes tracking, quality improvement
                   metrics, and public health reporting.
@@ -211,7 +211,7 @@ export default function HealthcarePage() {
             className="max-w-3xl"
           >
             <motion.h2 variants={fadeInUp} className="section-headline mb-6">
-              Privacy & Security
+              Privacy and security
             </motion.h2>
             <motion.div variants={fadeInUp} className="mb-6">
               <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">How we plan for privacy</h3>

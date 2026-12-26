@@ -47,8 +47,8 @@ const MODEL = [
 const TARGETS = [
   {
     value: '50+',
-    title: 'SMEs unlocked',
-    body: 'Target by 2027: growing businesses with serious, owned software. This is a goal, not a claim of past results.',
+    title: 'SMEs with their own software',
+    body: 'Target by 2027: growing businesses running software that they own. This is a goal, and we make no claim of past results.',
   },
   
   {

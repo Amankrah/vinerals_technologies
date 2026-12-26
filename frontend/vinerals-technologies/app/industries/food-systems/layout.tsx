@@ -3,7 +3,7 @@ import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'Food & Agriculture Technology Montreal | Supply Chain, Traceability & Farm Tech',
-  description: 'Food systems and agriculture technology solutions serving Montreal, Quebec, and Canadian farmers, food processors, and distributors. Supply chain traceability, farm management software, food safety compliance, nutrition platforms, and sustainable agriculture technology.',
+  description: 'Software for farmers, food processors, and distributors in Montreal, Quebec, and across Canada: supply chain traceability, farm management, food safety records, and nutrition platforms.',
   keywords: [
     'food technology montreal',
     'agriculture software canada',
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'Food & Agriculture Technology | Vinerals Technologies',
-    description: 'Build food systems technology that connects farms to tables. Supply chain traceability, farm management, food safety compliance, and sustainable agriculture solutions serving Canadian producers and processors.',
+    description: 'Traceability, farm management, and food safety software for Canadian producers and processors.',
     url: 'https://vineralstechnologies.com/industries/food-systems',
     type: 'website',
     images: [
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Food & Agriculture Technology | Vinerals Technologies',
-    description: 'Supply chain traceability, farm management, food safety compliance, and sustainable agriculture technology for Canadian food systems.',
+    description: 'Traceability, farm management, and food safety software for Canadian producers and processors.',
     images: ['https://vineralstechnologies.com/og-image.jpg'],
   },
   alternates: languageAlternates('en', '/industries/food-systems'),

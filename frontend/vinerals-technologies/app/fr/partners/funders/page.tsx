@@ -14,7 +14,7 @@ import { frenchMetadata } from '@/lib/french-metadata';
 export const metadata: Metadata = frenchMetadata(
   '/partners/funders',
   'Bailleurs de fonds et fondations | Capital patient',
-  'Soutenez une coopérative de solidarité de Montréal et ses logiciels sur mesure pour les PME, avec un rendement social et une discipline financière.'
+  'Soutenez une coopérative de solidarité de Montréal qui bâtit des logiciels sur mesure pour les PME, avec des livres ouverts et des rapports convenus d’avance.'
 );
 
 const THESIS = [
@@ -50,8 +50,8 @@ const MODEL = [
 const TARGETS = [
   {
     value: '50+',
-    title: 'PME outillées',
-    body: 'Cible d’ici 2027 : des entreprises en croissance dotées d’un logiciel solide qui leur appartient. C’est un objectif, et non un résultat déjà obtenu.',
+    title: 'PME avec leur propre logiciel',
+    body: 'Cible d’ici 2027 : des entreprises en croissance qui utilisent un logiciel qui leur appartient. C’est un objectif, et nous n’affirmons pas l’avoir déjà atteint.',
   },
   {
     value: '10+',

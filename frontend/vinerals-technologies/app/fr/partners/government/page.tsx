@@ -14,7 +14,7 @@ import { frenchMetadata } from '@/lib/french-metadata';
 export const metadata: Metadata = frenchMetadata(
   '/partners/government',
   'Gouvernement | Réalisation de mandats numériques et PME',
-  'Des logiciels pour les programmes québécois et canadiens destinés à l’économie numérique et aux PME. Approvisionnement social, jalons clairs et rapports fiables.'
+  'Des logiciels pour les programmes québécois et canadiens destinés à l’économie numérique et aux PME. Approvisionnement social, jalons clairs et rapports adaptés à votre cadre.'
 );
 
 const ALIGNMENT = [

@@ -59,7 +59,7 @@ export default async function FrenchServicePage({ params }: PageProps) {
         </Section>
 
         <ServiceDetails
-          whatWeOffer={{ title: 'Ce que nous bâtissons', items: service.offer }}
+          whatWeOffer={{ title: 'Ce que nous pouvons bâtir', items: service.offer }}
           technologies={{ title: 'Technologies', items: service.tools }}
           deliverables={{ title: 'Ce que vous recevez', items: service.included }}
         />

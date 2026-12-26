@@ -17,23 +17,23 @@ export const metadata: Metadata = frenchMetadata(
 const SUSTAINABILITY_FAQS = [
   {
     question: 'Qu’est-ce que le suivi de l’empreinte carbone, et comment fonctionne-t-il?',
-    answer: 'Le suivi de l’empreinte carbone mesure les émissions de gaz à effet de serre (GES) de vos activités, y compris les émissions directes (portée 1), la consommation d’énergie (portée 2) et les activités de la chaîne d’approvisionnement (portée 3). Notre logiciel automatise la collecte de données à partir des factures de services publics, du suivi de la flotte et des données des fournisseurs, pour calculer les émissions selon des méthodes reconnues comme le GHG Protocol (Protocole des GES).',
+    answer: 'Le suivi de l’empreinte carbone mesure les émissions de gaz à effet de serre (GES) de vos activités, y compris les émissions directes (portée 1), la consommation d’énergie (portée 2) et les activités de la chaîne d’approvisionnement (portée 3). Nous pouvons bâtir un logiciel qui recueille les données des factures de services publics, du suivi de la flotte et des fournisseurs, puis calcule les émissions selon des méthodes reconnues comme le GHG Protocol (Protocole des GES).',
   },
   {
     question: 'Pouvez-vous aider à produire des rapports ESG pour les investisseurs et les parties prenantes?',
-    answer: 'Oui. Nous bâtissons des tableaux de bord ESG qui suivent des indicateurs environnementaux, sociaux et de gouvernance alignés sur des cadres comme GRI, SASB et TCFD. Nos systèmes produisent des rapports pour les investisseurs, des rapports annuels de développement durable et des déclarations au CDP, avec des pistes de données prêtes pour un audit.',
+    answer: 'Oui. Nous pouvons bâtir des tableaux de bord qui suivent des indicateurs environnementaux, sociaux et de gouvernance selon des cadres comme GRI, SASB et TCFD. Ils peuvent produire des rapports pour les investisseurs, des rapports annuels de développement durable et des déclarations au CDP, en indiquant d’où vient chaque chiffre.',
   },
   {
     question: 'Travaillez-vous avec de petites entreprises ou seulement avec de grandes sociétés?',
-    answer: 'Nous pouvons travailler avec des organisations de toutes tailles engagées dans le développement durable. Nous n’avons pas de prix minimum, et un gros projet peut se diviser en engagements plus petits. Nous n’avons aucune subvention à offrir en ce moment. Si un programme externe semble convenir à votre projet, nous vous l’indiquerons.',
+    answer: 'Nous pouvons travailler avec des organisations de toutes tailles. Nous n’avons pas de prix minimum, et un gros projet peut se diviser en engagements plus petits. Nous n’avons aucune subvention à offrir en ce moment. Si un programme externe semble convenir à votre projet, nous vous l’indiquerons.',
   },
   {
     question: 'Comment les plateformes d’économie circulaire réduisent-elles les déchets?',
-    answer: 'Les plateformes d’économie circulaire suivent les flux de matières, repèrent les occasions de réemploi, mettent les flux de déchets en lien avec les utilisateurs qui ont besoin de ces matières et mesurent l’effet de la réduction des déchets. Elles aident les entreprises à passer d’un modèle linéaire (« extraire, fabriquer, jeter ») à des systèmes circulaires où les matières conservent leur valeur.',
+    answer: 'Les plateformes d’économie circulaire suivent les flux de matières, repèrent les occasions de réemploi, mettent les flux de déchets en lien avec les utilisateurs qui ont besoin de ces matières et mesurent l’effet de la réduction des déchets. Le but est de garder en usage des matières qui seraient autrement jetées.',
   },
   {
     question: 'Pouvez-vous intégrer des systèmes d’énergie renouvelable et des capteurs IdO?',
-    answer: 'Oui. Nous pouvons intégrer des systèmes de surveillance solaire, des compteurs intelligents, des capteurs environnementaux et des systèmes de gestion de bâtiments pour suivre en temps réel la production et la consommation d’énergie, les émissions et les conditions environnementales, et ainsi assurer un suivi complet du développement durable.',
+    answer: 'Oui. Nous pouvons intégrer des systèmes de surveillance solaire, des compteurs intelligents, des capteurs environnementaux et des systèmes de gestion de bâtiments pour suivre en temps réel la production et la consommation d’énergie, les émissions et les conditions environnementales.',
   },
 ];
 
@@ -46,7 +46,7 @@ export default function FrenchSustainabilityPage() {
   const faqSchema = createFAQSchema(SUSTAINABILITY_FAQS);
   const serviceDetails = {
     whatWeOffer: {
-      title: 'Solutions pour le développement durable',
+      title: 'Ce que nous pouvons bâtir',
       items: [
         'Suivi de l’empreinte carbone et rapports',
         'Tableaux de bord ESG (environnement, société, gouvernance)',
@@ -57,7 +57,7 @@ export default function FrenchSustainabilityPage() {
       ],
     },
     technologies: {
-      title: 'Technologies propres',
+      title: 'Technologies',
       items: [
         'Intégration de capteurs IdO (énergie, déchets, émissions)',
         'Données géospatiales et cartographie',
@@ -83,27 +83,27 @@ export default function FrenchSustainabilityPage() {
   const processSteps = [
     {
       number: 1,
-      title: 'Évaluation de l’impact',
+      title: 'Indicateurs et exigences',
       subtitle: 'Semaine 1',
-      description: 'Nous déterminons vos principaux indicateurs environnementaux, vos sources de données et vos exigences de déclaration (GRI, CDP, TCFD, B Corp).',
+      description: 'Nous dressons la liste de vos principaux indicateurs environnementaux, de vos sources de données et de vos exigences de déclaration (GRI, CDP, TCFD, B Corp).',
     },
     {
       number: 2,
       title: 'Architecture des données',
       subtitle: 'Semaines 2 et 3',
-      description: 'Nous concevons des systèmes pour recueillir, valider et regrouper les données de développement durable provenant de vos activités, de votre chaîne d’approvisionnement et de tiers.',
+      description: 'Nous planifions comment les données de vos activités, de votre chaîne d’approvisionnement et de tiers seront recueillies, vérifiées et regroupées.',
     },
     {
       number: 3,
       title: 'Développement des tableaux de bord',
       subtitle: 'Semaines 4 à 8',
-      description: 'Nous réalisons des tableaux de bord en temps réel pour les équipes internes, et des rapports destinés aux parties prenantes, avec visualisations et mise en récit.',
+      description: 'Nous réalisons des tableaux de bord en temps réel pour vos équipes, et des rapports pour les personnes de l’extérieur de l’entreprise.',
     },
     {
       number: 4,
       title: 'Poursuivre l’amélioration',
       subtitle: 'En continu',
-      description: 'Des rapports automatisés, la détection des anomalies et le suivi des objectifs font du système une boucle de rétroaction plutôt qu’un exercice annuel.',
+      description: 'Des rapports automatisés, la détection des anomalies et le suivi des objectifs vous permettent d’agir sur les chiffres pendant l’année, avant le rapport annuel.',
     },
   ] as const;
 
@@ -202,7 +202,7 @@ export default function FrenchSustainabilityPage() {
 
         <Section background="white" paddingY="lg">
           <div className="max-w-3xl">
-            <h2 className="section-headline mb-6">Normes et cadres pris en charge</h2>
+            <h2 className="section-headline mb-6">Normes et cadres que nous pouvons prendre en compte</h2>
             <div className="mb-6">
               <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Normes de déclaration</h3>
               <p className="leading-relaxed text-[var(--ink-muted)]">

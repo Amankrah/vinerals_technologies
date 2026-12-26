@@ -3,9 +3,9 @@ import type { ArticleText } from './types';
 const article: ArticleText = {
   title: 'Quand nous vous dirons de ne pas bâtir sur mesure',
   description:
-    'Quand une firme de développement devrait refuser un projet sur mesure : un SaaS qui suffit, des problèmes d’organisation, un budget mal ajusté, et à quoi ressemble un conseil franc quand on ne cherche pas à vendre des heures.',
+    'Quand une firme de développement devrait refuser un projet sur mesure : un produit existant convient, le problème vient de l’organisation ou le budget ne correspond pas au travail.',
   excerpt:
-    'Une firme qui dit toujours oui vend des heures plutôt que des conseils. Voici quand nous disons aux PME de ne pas bâtir sur mesure, ce que nous proposons à la place et ce que les bons clients font d’un non.',
+    'Parfois, le logiciel sur mesure est le mauvais achat. Voici quand nous vous dirons de ne pas bâtir, ce que nous proposons à la place et quoi faire après un non.',
   category: 'Propriété du code',
   tags: [
     'logiciel sur mesure',
@@ -22,9 +22,9 @@ const article: ArticleText = {
   navTitle: 'Quand ne pas bâtir',
   content: {
     intro: [
-      'Le logiciel sur mesure est notre travail. En refuser fait partie de ce travail.',
-      'Cela semble mauvais pour les affaires, jusqu’à ce qu’on ait vu une entreprise dépenser une somme à six chiffres pour un logiciel qui réglait le mauvais problème, refaire un outil qui existait déjà par abonnement, sous forme de logiciel-service (SaaS), ou lancer un système dont personne à l’interne ne voulait être responsable après le départ de l’agence.',
-      'Une firme qui dit toujours oui vend des heures plutôt que des conseils. Cet article explique quand nous refusons un projet sur mesure, ce que nous disons à la place et ce que les acheteurs qui veulent un partenaire franc devraient attendre d’un bon non.',
+      'Le logiciel sur mesure est notre travail, et nous vous le déconseillerons parfois.',
+      'Cela peut sembler mauvais pour les affaires. Pourtant, des entreprises dépensent des sommes à six chiffres pour un logiciel qui règle le mauvais problème, refont un outil qui existait déjà par abonnement, sous forme de logiciel-service (SaaS), ou lancent un système dont personne à l’interne ne sera responsable après le départ de l’agence.',
+      'Cet article explique quand nous refusons un projet sur mesure, ce que nous proposons à la place et ce que vous devriez attendre d’une firme qui dit non.',
     ],
     sections: [
       {
@@ -32,45 +32,45 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Voici la raison la plus simple de refuser : un logiciel que vous pouvez louer fait déjà bien le travail, et le sur-mesure servirait l’ego plutôt qu’un avantage.',
+            text: 'La raison la plus simple de refuser, c’est qu’un logiciel que vous pouvez louer fait déjà bien le travail.',
           },
           {
             type: 'list',
             items: [
               {
                 title: 'Tâches administratives courantes.',
-                body: 'Paie, comptabilité de base, système de gestion de la relation client (CRM) standard, marketing par courriel. Des produits bien établis existent. Achetez-les et gardez votre budget de sur-mesure pour ce qui vous distingue.',
+                body: 'Paie, comptabilité de base, système de gestion de la relation client (CRM) standard, marketing par courriel. Des produits bien établis existent. Achetez-les et gardez votre budget pour le travail qui vous distingue.',
               },
               {
-                title: 'Un bon outil spécialisé que vous n’avez pas assez essayé.',
-                body: 'Parfois, la bonne réponse est de passer deux semaines de plus à évaluer des outils existants, au lieu de six mois à bâtir.',
+                title: 'Un produit existant que vous n’avez pas encore pleinement mis à l’essai.',
+                body: 'Deux semaines de plus à évaluer des outils existants peuvent vous épargner six mois de réalisation.',
               },
               {
-                title: 'Le problème vient du processus, et non du logiciel.',
+                title: 'Le problème, c’est le processus.',
                 body: 'Quatre approbations pour une tâche de deux minutes seront pénibles dans n’importe quel système. Corrigez d’abord les étapes, puis voyez quel outil convient.',
               },
               {
                 title: 'L’équipe est toute petite et le besoin est générique.',
-                body: 'Sous une certaine taille, les abonnements l’emportent sur le coût total et la rapidité. Le sur-mesure devient rentable quand le processus est particulier et stable.',
+                body: 'Sous une certaine taille, les abonnements l’emportent sur le coût total et la rapidité. Le sur-mesure a du sens quand le processus est particulier et stable.',
               },
               {
                 title: 'La rapidité ce trimestre compte plus que l’adéquation l’an prochain.',
-                body: 'Louer un outil assez proche de vos besoins pendant que vous apprenez est un choix valable. Le sur-mesure est un engagement.',
+                body: 'Louer un outil assez proche de vos besoins pendant que vous apprenez est un choix valable, car un projet sur mesure est un engagement.',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Parfois, la bonne réponse est de retourner au produit prêt à l’emploi avec une courte liste de choix de configuration. C’est une rencontre réussie.',
+            text: 'Parfois, la bonne réponse est de retourner au produit prêt à l’emploi avec une courte liste de choix de configuration, et c’est un bon résultat.',
           },
         ],
       },
       {
-        heading: 'Les projets qui sont en fait des problèmes d’organisation',
+        heading: 'Quand le problème vient de l’organisation',
         blocks: [
           {
             type: 'p',
-            text: 'On demande un logiciel alors que le problème de fond concerne les responsabilités, les incitatifs ou des services qui ne s’entendent pas sur ce qu’est « le processus ».',
+            text: 'Des entreprises demandent parfois un logiciel alors que le problème vient des responsabilités, des incitatifs ou de services qui ne s’entendent pas sur ce qu’est « le processus ».',
           },
           {
             type: 'list',
@@ -81,25 +81,25 @@ const article: ArticleText = {
               },
               {
                 title: 'Des définitions du succès qui se contredisent.',
-                body: 'Les opérations veulent de la rapidité. Les finances veulent du contrôle. Les ventes veulent de la souplesse. Tant que la direction ne s’entend pas sur une tâche principale, le logiciel devient un champ de bataille.',
+                body: 'Les opérations veulent de la rapidité, les finances veulent du contrôle et les ventes veulent de la souplesse. Tant que la direction ne s’entend pas sur une tâche principale, le logiciel ne satisfera personne.',
               },
               {
                 title: 'Une résistance au changement traitée comme un problème d’interface.',
-                body: 'Si les employés sur le terrain n’utilisent pas l’outil actuel parce qu’on ne les a jamais consultés, une application sur mesure plus jolie répétera la même histoire.',
+                body: 'Si les employés sur le terrain n’utilisent pas l’outil actuel parce qu’on ne les a jamais consultés, une application sur mesure plus jolie recevra le même accueil.',
               },
               {
                 title: 'Des données que personne n’entretiendra.',
                 body: 'Un système sur mesure a besoin de quelqu’un qui s’occupe des données de référence. Sans cela, vous obtenez une base de données vide qui a coûté cher.',
               },
               {
-                title: 'De la politique déguisée en exigences.',
+                title: 'Des exigences que personne n’a classées par priorité.',
                 body: 'Quand chaque partie prenante ajoute un veto et que personne ne classe les priorités, le projet n’est pas prêt pour une soumission.',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Dans ces cas, nous pourrions proposer des ateliers animés sur le processus, un projet pilote plus petit ou une clarification des responsabilités avant d’écrire du code. C’est en bâtissant dans le flou organisationnel qu’on épuise les budgets.',
+            text: 'Dans ces cas, nous pourrions proposer des ateliers animés sur le processus, un projet pilote plus petit ou la désignation d’une personne responsable avant d’écrire du code.',
           },
         ],
       },
@@ -108,18 +108,18 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Parfois, l’idée est bonne, mais l’entreprise n’est pas encore en position de la porter.',
+            text: 'Parfois, l’idée est bonne et l’entreprise n’est pas encore en position de la porter.',
           },
           {
             type: 'list',
             items: [
               {
                 title: 'Un budget inférieur au travail à faire.',
-                body: 'Nous préférons le dire plutôt que de livrer une portée réduite qui échoue en production et qui compromet la suite.',
+                body: 'Nous préférons le dire plutôt que de livrer une portée réduite qui échoue en production et qui décourage tout le monde de réessayer.',
               },
               {
                 title: 'Un échéancier qui ne tient que si rien ne va mal.',
-                body: 'Des dates fixes, sans marge pour l’analyse des besoins, les surprises d’intégration ou les tests avec les utilisateurs, conviennent à un prototype, mais pas à un produit minimum viable (MVP).',
+                body: 'Des dates fixes, sans marge pour l’analyse des besoins, les surprises d’intégration ou les tests avec les utilisateurs, conviennent à un prototype. Elles ne conviennent pas à un produit minimum viable (MVP).',
               },
               {
                 title: 'Aucun plan pour les coûts d’exploitation.',
@@ -130,14 +130,14 @@ const article: ArticleText = {
                 body: 'Si vous avez besoin de la pleine propriété du code, de votre propre dépôt et d’une passation en règle, mais que le budget suppose un produit hébergé en marque blanche, mieux vaut nous arrêter avant que les deux parties soient mécontentes.',
               },
               {
-                title: 'Un projet d’IA sans données prêtes à l’horizon.',
-                body: 'Nous ne vendrons pas un projet de modèle quand les données ne passent pas la vérification préalable et que personne ne veut d’abord financer les corrections ennuyeuses.',
+                title: 'Un projet d’IA sans données utilisables.',
+                body: 'Nous ne vendrons pas un projet de modèle quand les données ne sont pas prêtes et que personne ne veut d’abord en financer le nettoyage.',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Constater cet écart, ce n’est pas porter un jugement moral. C’est une question d’adéquation. Un non aujourd’hui peut devenir un oui dans douze mois, quand le budget, la personne responsable et les données auront suivi.',
+            text: 'Un non aujourd’hui peut devenir un oui dans douze mois, quand le budget, la personne responsable et les données auront suivi.',
           },
         ],
       },
@@ -146,18 +146,18 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Un non utile est précis, arrive tôt et vous laisse une voie à suivre. Un courriel vague qui dit « nous ne sommes pas le bon partenaire » ne suffit pas.',
+            text: 'Un non utile est précis, arrive tôt et vous laisse quelque chose à faire ensuite.',
           },
           {
             type: 'list',
             items: [
               {
                 title: 'Nous nommons la raison clairement.',
-                body: 'Un SaaS qui convient, l’état de l’organisation, le budget, les données, l’échéancier. Sans jargon d’entreprise.',
+                body: 'Il peut s’agir d’un SaaS qui convient, de l’état de l’organisation, du budget, des données ou de l’échéancier.',
               },
               {
                 title: 'Nous le disons avant que vous ayez quoi que ce soit à payer.',
-                body: 'Ce n’est pas par hasard que la première conversation est sans frais. Quand le non est évident, c’est là qu’il doit arriver.',
+                body: 'La première conversation est sans frais, et quand la réponse est clairement non, c’est là que vous devriez l’entendre.',
               },
               {
                 title: 'Nous indiquons d’autres options.',
@@ -165,49 +165,49 @@ const article: ArticleText = {
               },
               {
                 title: 'Nous proposons un oui plus étroit quand il existe.',
-                body: 'Parfois, la réponse n’est pas « pas de sur-mesure », mais « pas ce sur-mesure-là ». Un court audit, un prototype, la correction d’une intégration, un sprint de nettoyage des données.',
+                body: 'Parfois, un travail plus petit a du sens : un court audit, un prototype, la correction d’une intégration, un sprint de nettoyage des données.',
               },
               {
                 title: 'Nous restons prêts à en reparler.',
-                body: 'Les circonstances changent. Un non aujourd’hui ne vous met pas sur une liste noire. Il décrit la situation du moment.',
+                body: 'Les circonstances changent, et vous êtes les bienvenus quand les vôtres auront changé.',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Vous devriez sortir de la conversation en comprenant ce qui devrait changer pour que le sur-mesure ait du sens. Si ce n’est pas le cas, demandez-le. C’est cette clarté que nous vous devons.',
+            text: 'Vous devriez sortir de la conversation en comprenant ce qui devrait changer pour que le sur-mesure ait du sens. Si ce n’est pas le cas, demandez-le.',
           },
         ],
       },
       {
-        heading: 'Ce que les bons clients font après un non',
+        heading: 'Quoi faire après un non',
         blocks: [
           {
             type: 'p',
-            text: 'La meilleure réaction à un non est la curiosité, plutôt que l’argumentation.',
+            text: 'Si une firme vous dit de ne pas bâtir, voici ce qui aide.',
           },
           {
             type: 'list',
             items: [
               {
-                title: 'Ils mettent l’autre option à l’essai.',
-                body: 'Ils font réellement l’essai du SaaS, resserrent le processus, désignent une personne responsable. Ils vérifient si le non était justifié.',
+                title: 'Mettez l’autre option à l’essai.',
+                body: 'Essayez le SaaS, resserrez le processus, désignez une personne responsable. Voyez si le non était justifié.',
               },
               {
-                title: 'Ils règlent l’obstacle nommé.',
-                body: 'Nettoyage des données, accord de la direction, budget pour les coûts d’exploitation. Puis ils reviennent avec des preuves.',
+                title: 'Réglez l’obstacle nommé.',
+                body: 'Nettoyage des données, accord de la direction, budget pour les coûts d’exploitation. Revenez ensuite avec des preuves.',
               },
               {
-                title: 'Ils réduisent la demande.',
-                body: 'Un processus, une intégration, un trimestre. Une portée plus petite et réaliste transforme souvent un non en oui.',
+                title: 'Réduisez la demande.',
+                body: 'Un processus, une intégration, un trimestre. Une portée plus petite transforme souvent un non en oui.',
               },
               {
-                title: 'Ils séparent le conseil de l’ego.',
-                body: 'Se faire dire de ne pas bâtir, ce n’est pas se faire dire qu’on a tort. C’est apprendre où l’argent sera mieux employé.',
+                title: 'Essayez de ne pas le prendre personnellement.',
+                body: 'Le conseil porte sur l’endroit où votre argent sera le mieux employé. Il ne veut pas dire que l’idée était mauvaise.',
               },
               {
-                title: 'Ils demandent à qui d’autre parler.',
-                body: 'Parfois, la bonne réponse est un autre genre de partenaire. Nous le disons volontiers quand c’est le cas.',
+                title: 'Demandez à qui d’autre parler.',
+                body: 'Un autre genre de partenaire peut mieux vous convenir. Nous le disons volontiers quand c’est le cas.',
               },
             ],
           },
@@ -222,22 +222,22 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Si vous achetez un logiciel sur mesure, vous devriez vouloir un partenaire qui vous contredira au besoin. Voici quelques signes que vous en avez trouvé un.',
+            text: 'Si vous achetez un logiciel sur mesure, cherchez un partenaire qui vous contredira au besoin. Voici de bons signes.',
           },
           {
             type: 'list',
             items: [
               {
                 title: 'Il pose des questions sur le SaaS avant d’en poser sur les technologies.',
-                body: 'La curiosité pour ce que vous avez déjà essayé est un bon signe.',
+                body: 'Il veut savoir ce que vous avez déjà essayé.',
               },
               {
                 title: 'Il nomme les risques dès la première rencontre.',
-                body: 'Les intégrations, l’adoption, les données, l’entretien. Il ne parle pas seulement des avantages.',
+                body: 'Les intégrations, l’adoption, les données et l’entretien sont abordés en même temps que les avantages.',
               },
               {
                 title: 'Il lie ses soumissions à une portée que vous pouvez vérifier.',
-                body: 'Des critères d’acceptation, ce qui est exclu, la passation. Des planches d’ambiance ne suffisent pas.',
+                body: 'Les critères d’acceptation, ce qui est exclu et la passation figurent dans la soumission.',
               },
               {
                 title: 'Il peut nommer des projets qu’il refuserait.',
@@ -245,7 +245,7 @@ const article: ArticleText = {
               },
               {
                 title: 'Il est prêt à perdre le contrat pour garder la confiance.',
-                body: 'C’est tout l’intérêt.',
+                body: 'Il vous parlera d’une option moins chère même si quelqu’un d’autre la vend.',
               },
             ],
           },
@@ -253,8 +253,8 @@ const article: ArticleText = {
       },
     ],
     closing: [
-      'Bien faire ce travail, c’est aussi savoir ce qu’il ne faut pas bâtir. Un logiciel sur mesure devrait mériter sa place dans votre entreprise : là où le processus vous est propre, là où les outils loués vous font plier dans le mauvais sens, là où la propriété et le coût sur cinq ans favorisent une réalisation. Partout ailleurs, la bonne réponse est plus simple et moins chère.',
-      'Nous sommes une coopérative de solidarité de Montréal qui bâtit des logiciels sur mesure pour les PME. Si vous voulez des conseils qui incluent un non quand un non s’impose, nous commencerons volontiers par le travail que vous avez en tête et vous dirons ce que nous ferions à votre place. Prenez rendez-vous. La première conversation est sans frais, sans obligation, et nous vous dirons clairement ce que nous en pensons.',
+      'Un logiciel sur mesure a du sens là où le processus vous est propre, là où les outils loués vous font plier dans le mauvais sens, et là où la propriété et le coût sur cinq ans favorisent une réalisation. Partout ailleurs, achetez quelque chose de plus simple et de moins cher.',
+      'Nous sommes une coopérative de solidarité de Montréal qui bâtit des logiciels sur mesure pour les PME. Dites-nous le travail que vous avez en tête, et nous vous dirons si nous le bâtirions. La première conversation est sans frais et sans obligation.',
     ],
   },
 };

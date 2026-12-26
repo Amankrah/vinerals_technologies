@@ -11,7 +11,7 @@ export const GENERAL_FR: ContactTopic = {
   heading: 'Quoi mettre dans votre message',
   nextStep:
     'Des réponses approximatives suffisent, et vous pouvez en sauter. La première conversation est sans frais et sans obligation.',
-  subject: 'Consultation – Vinerals Technologies',
+  subject: 'Consultation avec Vinerals Technologies',
   greeting: GREETING,
   opening: 'J’aimerais prendre rendez-vous pour discuter d’un projet.',
   prompts: [
@@ -51,7 +51,7 @@ export const CAHIER_FR: ContactTopic = {
   heading: 'Quoi mettre dans votre message',
   nextStep:
     'Ce sera un abonnement annuel unique, selon la taille de votre entreprise et les modules utilisés, plus des frais de démarrage payables une seule fois pour raccorder vos données. La première conversation est sans frais, et vous pourrez y poser vos questions sur le prix.',
-  subject: 'Accès anticipé à Cahier – Vinerals Technologies',
+  subject: 'Accès anticipé à Cahier',
   greeting: GREETING,
   opening: 'J’aimerais discuter d’un accès anticipé à Cahier.',
   prompts: [
@@ -92,7 +92,7 @@ export const PARTNER_FR: ContactTopic = {
   lead: 'Pour les bailleurs de fonds, les programmes gouvernementaux et les consortiums. Vous parlez aux personnes qui dirigent la coopérative.',
   heading: 'Quoi mettre dans votre message',
   nextStep: 'Quelques lignes sur votre mandat suffisent pour commencer.',
-  subject: 'Partenariat – Vinerals Technologies',
+  subject: 'Partenariat avec Vinerals Technologies',
   greeting: GREETING,
   opening: 'J’aimerais discuter d’une collaboration.',
   prompts: [

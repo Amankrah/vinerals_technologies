@@ -25,12 +25,12 @@ const SERVICE_FAQS = [
   {
     question: 'Travaillez-vous avec des clients à l’extérieur de Montréal?',
     answer:
-      'Oui. Nous sommes à Montréal et pouvons travailler avec des clients partout au Canada et ailleurs. La collaboration à distance fait partie de nos habitudes, et nous avons les façons de faire qui la rendent efficace.',
+      'Oui. Nous sommes à Montréal et pouvons travailler avec des clients partout au Canada et ailleurs. La collaboration à distance fait partie de nos habitudes.',
   },
   {
     question: 'Quelles technologies utilisez-vous?',
     answer:
-      'Des outils modernes que nous connaissons bien : React, Next.js, Node.js, Python, PostgreSQL et les grands services infonuagiques (AWS, GCP, Vercel). Nous choisissons l’outil qui convient au travail.',
+      'Des outils que nous connaissons bien : React, Next.js, Node.js, Python, PostgreSQL et les grands services infonuagiques (AWS, GCP, Vercel). Nous choisissons l’outil qui convient au travail.',
   },
   {
     question: 'Le code que vous écrivez m’appartiendra-t-il?',

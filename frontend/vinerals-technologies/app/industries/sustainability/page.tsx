@@ -14,23 +14,23 @@ import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 const SUSTAINABILITY_FAQS = [
   {
     question: 'What is carbon footprint tracking and how does it work?',
-    answer: 'Carbon footprint tracking measures greenhouse gas emissions from your operations, including direct emissions (Scope 1), energy use (Scope 2), and supply chain activities (Scope 3). Our software automates data collection from utility bills, fleet tracking, and supplier data to calculate emissions using standard methodologies like the GHG Protocol.',
+    answer: 'Carbon footprint tracking measures greenhouse gas emissions from your operations, including direct emissions (Scope 1), energy use (Scope 2), and supply chain activities (Scope 3). We can build software that collects data from utility bills, fleet tracking, and suppliers, then calculates emissions with standard methods such as the GHG Protocol.',
   },
   {
     question: 'Can you help with ESG reporting for investors and stakeholders?',
-    answer: 'Yes. We build ESG dashboards that track environmental, social, and governance metrics aligned with frameworks like GRI, SASB, and TCFD. Our systems generate reports for investors, annual sustainability reports, and CDP disclosures with audit-ready data trails.',
+    answer: 'Yes. We can build dashboards that track environmental, social, and governance metrics under frameworks such as GRI, SASB, and TCFD. They can produce investor reports, annual sustainability reports, and CDP disclosures, with a record of where each figure came from.',
   },
   {
     question: 'Do you work with small businesses or only large corporations?',
-    answer: 'We can work with organizations of all sizes committed to sustainability. We set no minimum price and can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.',
+    answer: 'We can work with organizations of all sizes. We set no minimum price and can phase larger work into smaller commitments. We have no subsidy to offer right now. If an outside programme looks like a fit for your project, we will point you to it.',
   },
   {
     question: 'How do circular economy platforms reduce waste?',
-    answer: 'Circular economy platforms track material flows, identify reuse opportunities, connect waste streams to users who need those materials, and measure waste reduction impact. This helps businesses move from linear "take-make-dispose" models to circular systems where materials maintain value.',
+    answer: 'Circular economy platforms track material flows, identify reuse opportunities, connect waste streams to users who need those materials, and measure waste reduction impact. The aim is to keep materials in use, where they would otherwise be thrown away.',
   },
   {
     question: 'Can you integrate with renewable energy systems and IoT sensors?',
-    answer: 'Yes. We can integrate with solar monitoring systems, smart meters, environmental sensors, and building management systems to provide real-time tracking of energy generation, consumption, emissions, and environmental conditions for comprehensive sustainability monitoring.',
+    answer: 'Yes. We can integrate with solar monitoring systems, smart meters, environmental sensors, and building management systems to track energy generation, consumption, emissions, and environmental conditions in real time.',
   },
 ];
 
@@ -43,7 +43,7 @@ export default function SustainabilityPage() {
   const faqSchema = createFAQSchema(SUSTAINABILITY_FAQS);
   const serviceDetails = {
     whatWeOffer: {
-      title: 'Sustainability Solutions',
+      title: 'What we can build',
       items: [
         'Carbon footprint tracking and reporting',
         'ESG (Environmental, Social, Governance) dashboards',
@@ -54,7 +54,7 @@ export default function SustainabilityPage() {
       ],
     },
     technologies: {
-      title: 'CleanTech Stack',
+      title: 'Technologies',
       items: [
         'IoT sensor integration (energy, waste, emissions)',
         'Geospatial data and mapping',
@@ -65,7 +65,7 @@ export default function SustainabilityPage() {
       ],
     },
     deliverables: {
-      title: 'What You Get',
+      title: 'What you get',
       items: [
         'Automated data collection',
         'Real-time sustainability dashboards',
@@ -80,27 +80,27 @@ export default function SustainabilityPage() {
   const processSteps = [
     {
       number: 1,
-      title: 'Impact Assessment',
+      title: 'Metrics and requirements',
       subtitle: 'Week 1',
-      description: 'We identify your key environmental metrics, data sources, and reporting requirements (GRI, CDP, TCFD, B Corp).',
+      description: 'We list your main environmental metrics, data sources, and reporting requirements (GRI, CDP, TCFD, B Corp).',
     },
     {
       number: 2,
-      title: 'Data Architecture',
+      title: 'Data architecture',
       subtitle: 'Weeks 2-3',
-      description: 'Design systems to collect, validate, and aggregate sustainability data from operations, supply chain, and third parties.',
+      description: 'We design how data will be collected, checked, and combined from your operations, your supply chain, and third parties.',
     },
     {
       number: 3,
-      title: 'Dashboard Development',
+      title: 'Dashboard development',
       subtitle: 'Weeks 4-8',
-      description: 'Build real-time dashboards for internal teams and stakeholder-facing reports with visualization and storytelling.',
+      description: 'We build real-time dashboards for your own teams, and reports for people outside the company.',
     },
     {
       number: 4,
       title: 'Keep improving',
       subtitle: 'Ongoing',
-      description: 'Automated reporting, anomaly detection, and goal tracking that turns the system into a feedback loop instead of a once-a-year exercise.',
+      description: 'Automated reports, anomaly detection, and goal tracking let you act on the numbers during the year, before the annual report.',
     },
   ] as const;
 
@@ -155,10 +155,10 @@ export default function SustainabilityPage() {
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Carbon Footprint Tracking</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Carbon footprint tracking</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Automated carbon accounting across Scope 1, 2, and 3 emissions with energy data
-                  imports, supplier emission factors, and GHG Protocol compliance.
+                  imports, supplier emission factors, and calculations designed to follow the GHG Protocol.
                 </p>
                 <p className="text-[0.95rem] text-secondary-700">
                   Could look like: carbon accounting for a manufacturer
@@ -166,7 +166,7 @@ export default function SustainabilityPage() {
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">ESG Reporting Dashboards</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">ESG reporting dashboards</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Centralized ESG data collection and reporting aligned with GRI, SASB, TCFD,
                   or B Corp standards for investors and stakeholders.
@@ -177,7 +177,7 @@ export default function SustainabilityPage() {
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Circular Economy Platforms</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Circular economy platforms</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Material flow tracking, waste diversion measurement, product lifecycle
                   management, and reuse/recycling marketplaces.
@@ -188,7 +188,7 @@ export default function SustainabilityPage() {
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Renewable Energy Monitoring</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Renewable energy monitoring</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Real-time solar/wind production monitoring, energy storage optimization,
                   grid integration, and renewable energy credit (REC) tracking.
@@ -212,7 +212,7 @@ export default function SustainabilityPage() {
             className="max-w-3xl"
           >
             <motion.h2 variants={fadeInUp} className="section-headline mb-6">
-              Standards & Frameworks We Support
+              Standards and frameworks we can build for
             </motion.h2>
             <motion.div variants={fadeInUp} className="mb-6">
               <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Reporting standards</h3>

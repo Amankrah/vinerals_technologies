@@ -46,7 +46,7 @@ export default function FrenchHealthcarePage() {
   const faqSchema = createFAQSchema(HEALTHCARE_FAQS);
   const serviceDetails = {
     whatWeOffer: {
-      title: 'Solutions pour la santé',
+      title: 'Ce que nous pouvons bâtir',
       items: [
         'Portails patients et systèmes de gestion des patients',
         'Plateformes de télésanté et de soins virtuels',
@@ -57,7 +57,7 @@ export default function FrenchHealthcarePage() {
       ],
     },
     technologies: {
-      title: 'Technologies pour la santé',
+      title: 'Technologies',
       items: [
         'FHIR (Fast Healthcare Interoperability Resources)',
         'Normes de messagerie HL7',

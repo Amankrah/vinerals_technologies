@@ -28,7 +28,7 @@ export const GENERAL: ContactTopic = {
   heading: 'What to put in your message',
   nextStep:
     'Rough answers are fine, and you can skip any of these. The first conversation has no fee and no obligation.',
-  subject: 'Consultation — Vinerals Technologies',
+  subject: 'Consultation with Vinerals Technologies',
   greeting: 'Hello,',
   opening: "I'd like to book a consultation about a potential project.",
   prompts: [
@@ -68,7 +68,7 @@ export const CAHIER: ContactTopic = {
   heading: 'What to put in your message',
   nextStep:
     'It will be one annual subscription, sized to your company and the modules you use, plus a one-time onboarding fee to connect your data. The first conversation has no fee, and you can ask about price there.',
-  subject: 'Cahier early access — Vinerals Technologies',
+  subject: 'Cahier early access',
   greeting: 'Hello,',
   opening: "I'd like to talk about early access to Cahier.",
   prompts: [
@@ -109,7 +109,7 @@ export const PARTNER: ContactTopic = {
   lead: 'For funders, government programmes, and consortiums. You talk to the people who run the cooperative.',
   heading: 'What to put in your message',
   nextStep: 'A few lines about your mandate are enough to begin.',
-  subject: 'Partnership — Vinerals Technologies',
+  subject: 'Partnership with Vinerals Technologies',
   greeting: 'Hello,',
   opening: "I'd like to talk about working together.",
   prompts: [

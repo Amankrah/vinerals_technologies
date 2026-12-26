@@ -16,26 +16,11 @@ export const metadata: Metadata = frenchMetadata(
 );
 
 const TOPICS = [
-  {
-    title: 'Planification de projet',
-    body: 'une démarche pas à pas pour définir la portée d’un logiciel sur mesure et le planifier',
-  },
-  {
-    title: 'Mise en place de l’IA',
-    body: 'des guides pratiques pour repérer où l’IA peut aider et la mettre en œuvre',
-  },
-  {
-    title: 'Choix des technologies',
-    body: 'comment choisir les outils qui conviennent aux besoins de votre organisation',
-  },
-  {
-    title: 'Entretien',
-    body: 'des stratégies pour que votre logiciel continue de bien fonctionner après le lancement',
-  },
-  {
-    title: 'Choix d’un fournisseur',
-    body: 'les questions à poser et les signaux d’alarme à surveiller au moment de choisir une équipe de développement',
-  },
+  'Comment définir la portée d’un logiciel sur mesure et le planifier, étape par étape',
+  'Comment trouver une tâche qui convient à l’IA, et comment la mettre à l’essai',
+  'Comment choisir des technologies qui conviennent à votre organisation',
+  'Comment entretenir un logiciel après le lancement',
+  'Les questions à poser et les signaux d’alarme à surveiller au moment de choisir une équipe de développement',
 ];
 
 export default function FrenchGuidesPage() {
@@ -60,12 +45,12 @@ export default function FrenchGuidesPage() {
             <h2 className="section-headline mb-10">Ce que les guides couvriront</h2>
             <ul className="space-y-4 text-gray-700">
               {TOPICS.map((topic) => (
-                <li key={topic.title} className="flex items-start gap-3">
+                <li key={topic} className="flex items-start gap-3">
                   <span aria-hidden className="mt-1 text-xl text-secondary-600">
                     ✓
                   </span>
                   <span>
-                    <strong>{topic.title} :</strong> {topic.body}
+                    {topic}
                   </span>
                 </li>
               ))}

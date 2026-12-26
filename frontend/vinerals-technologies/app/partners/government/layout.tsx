@@ -4,7 +4,7 @@ import { languageAlternates } from '@/lib/i18n';
 export const metadata: Metadata = {
   title: 'For Government | Delivery for Digital & SME Mandates',
   description:
-    'Government technology partner: Vinerals Technologies delivers software for Québec and Canadian digital-economy and SME programmes. Social procurement fit, clear milestones, reporting you can stand behind.',
+    'Government technology partner: Vinerals Technologies delivers software for Québec and Canadian digital-economy and SME programmes. Social procurement, clear milestones, and reporting that fits your framework.',
   keywords: [
     'government technology partner quebec',
     'solidarity cooperative procurement',

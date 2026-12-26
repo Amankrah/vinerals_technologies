@@ -46,9 +46,9 @@ export const articles: Article[] = [
     slug: 'what-custom-software-actually-costs-sme',
     title: 'What custom software actually costs for an SME',
     description:
-      'A plain-spoken guide to what custom software costs an SME in 2026, with CAD ranges, cost drivers, and how to read a quote.',
+      'What custom software costs an SME in 2026: CAD ranges by size of project, what drives the price, and how to read a quote.',
     excerpt:
-      'Custom software pricing is mostly scope, risk, and ownership added up. Here is a working budget frame with 2026 CAD ranges, and the parts of a quote worth ignoring.',
+      'Scope, risk, and ownership set most of the price. This note gives 2026 ranges in CAD and shows what to look for in a quote.',
     category: 'Decisions',
     tags: [
       'custom software',
@@ -73,13 +73,13 @@ export const articles: Article[] = [
     slateId: 'custom-software-cost',
     content: {
       intro: [
-        'Asking what custom software costs can make anyone flinch. You get one quote for $40,000 and another for $300,000 for what sounds like the same thing, and now you do not trust either number. That reaction is fair. The problem is usually that “custom software” can mean a garden shed or an apartment building. Same two words. Very different builds.',
-        'Price is not a formula we keep in a drawer. It is mostly three things: how much you are asking the software to do, how much can go wrong if it breaks, and who owns the result when the dust settles. Everything below unpacks those three ideas.',
-        'A note on the numbers: the ranges here are directional. They reflect what Canadian and North American SMEs typically paid for custom builds in 2025 and 2026, across agencies, boutique studios, and senior freelancers. Your project will land somewhere on the band. It will not land on a magic exact figure.',
+        'Ask two shops what your project will cost and you may get one quote for $40,000 and another for $300,000, for what sounds like the same thing. It is reasonable to distrust both. The trouble is that “custom software” covers projects as far apart in size as a garden shed and an apartment building.',
+        'Three things set most of the price: how much you are asking the software to do, how much can go wrong if it breaks, and who owns the result. The rest of this note explains how each one shows up in a quote.',
+        'The ranges here are directional. They reflect what Canadian and North American SMEs typically paid for custom builds in 2025 and 2026, across agencies, boutique studios, and senior freelancers. Use them to place your project in a band, and get the exact figure from a quote.',
       ],
       sections: [
         {
-          heading: 'What actually moves the price',
+          heading: 'What moves the price',
           blocks: [
             {
               type: 'p',
@@ -90,49 +90,49 @@ export const articles: Article[] = [
               items: [
                 {
                   title: 'Scope.',
-                  body: 'How many distinct jobs the software has to do. Logging and approving expense reports is small. That same tool with budgeting, forecasting, multi-currency, and a manager dashboard is four tools wearing one name. Scope is the biggest lever, and the one people underestimate most, because features feel free when you describe them out loud.',
+                  body: 'How many distinct jobs the software has to do. Logging and approving expense reports is small. Add budgeting, forecasting, multi-currency, and a manager dashboard, and you are paying for four tools. Scope moves the price more than anything else here, and people underestimate it because features feel free when you describe them out loud.',
                 },
                 {
                   title: 'Integrations.',
-                  body: 'Software rarely lives alone. The moment it has to talk to your accounting system, your CRM, a payment processor, or a supplier’s ancient API, cost climbs. On a good day the connection is simple to write. On a normal day, someone else’s system behaves in ways nobody documented, and someone has to sit with that. Every integration is a small negotiation with a system you do not control.',
+                  body: 'The cost climbs as soon as the software has to talk to your accounting system, your CRM, a payment processor, or a supplier’s old API. Sometimes the connection is simple to write. More often the other system behaves in ways nobody documented, and a developer has to work out why.',
                 },
                 {
                   title: 'Compliance and data sensitivity.',
-                  body: 'Names and emails are one kind of work. Health records, payment data, or anything under Québec’s Law 25 is another. Compliance shapes how the whole thing is built: where data lives, who can see it, how it is logged. That work is real, and it is invisible in a demo, which is why thin quotes tend to skip it.',
+                  body: 'Names and emails are one kind of work. Health records, payment data, or anything under Québec’s Law 25 is another. Compliance shapes how the whole thing is built: where data lives, who can see it, how it is logged. None of that work is visible in a demo, which is why thin quotes tend to skip it.',
                 },
                 {
                   title: 'Data.',
-                  body: 'Starting clean is great. Migrating fifteen years of records out of a spreadsheet graveyard, or out of a system nobody has admin access to anymore, is a project of its own. Messy data is one of the most reliably underquoted line items in this business.',
+                  body: 'Migrating fifteen years of records out of old spreadsheets, or out of a system nobody has admin access to anymore, is a project of its own. Messy data is one of the most commonly underquoted items in a custom build.',
                 },
                 {
                   title: 'Polish.',
-                  body: 'Empty states, error messages that make sense, the thing that still works on a phone at 11pm: that last stretch often takes more effort than people expect. You can decide how much polish you are buying. Decide it on purpose, before you discover it missing later.',
+                  body: 'Empty states, error messages that make sense, screens that still work on a phone at 11pm: this last stretch often takes more effort than people expect. Decide how much of it you are paying for before the build starts.',
                 },
               ],
             },
           ],
         },
         {
-          heading: 'What it typically costs, by shape of project',
+          heading: 'What it typically costs, by size of project',
           blocks: [
             {
               type: 'p',
-              text: 'Think in shapes, not feature lists. Here is roughly where things land in 2026, in CAD, for a genuinely custom build done by senior people.',
+              text: 'Here is roughly where prices land in 2026, in CAD, for a custom build done by senior people.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'An internal tool or focused MVP: roughly $15,000 to $50,000.',
-                  body: 'One clear job, a handful of users, light or no integrations. A booking system, an inventory tracker, a proof-of-concept before you commit. Often four to ten weeks of work. A lot of good SME software lives here, and it is fine to start here on purpose.',
+                  body: 'One clear job, a handful of users, light or no integrations: a booking system, an inventory tracker, a proof of concept before you commit. Often four to ten weeks of work. Many SMEs never need more than this.',
                 },
                 {
-                  title: 'A real business application: roughly $50,000 to $150,000.',
-                  body: 'Multiple user types, a few integrations, dashboards, workflows, some reporting. The system a part of your operation genuinely runs on. This is the most common band for SMEs, and it is wide because “a few integrations” hides a lot.',
+                  title: 'A full business application: roughly $50,000 to $150,000.',
+                  body: 'Multiple user types, a few integrations, dashboards, workflows, some reporting. Part of your operation runs on it. This is the most common band for SMEs, and it is wide because “a few integrations” can mean very different amounts of work.',
                 },
                 {
                   title: 'A larger or multi-part platform: roughly $150,000 to $330,000+.',
-                  body: 'Several connected modules, deeper integrations, more users, real reliability expectations. You are no longer building a tool. You are building the thing the tool plugs into.',
+                  body: 'Several connected modules, deeper integrations, more users, and firm expectations about reliability. Other tools in the company start to depend on it.',
                 },
                 {
                   title: 'A regulated or high-stakes system: $330,000 and up, sometimes well past it.',
@@ -142,23 +142,23 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'For reference on the inputs: senior Canadian developers typically bill around $100 to $160 per hour. Local agencies commonly land around $125 to $250. Experienced freelancers roughly $50 to $120. Offshore rates often look like $25 to $80 on paper. You usually pay some of that gap back in coordination, timezone drag, and the question of who owns the code and still understands it a year later.',
+              text: 'Hourly rates help explain those figures. Senior Canadian developers typically bill around $100 to $160 per hour. Local agencies commonly land around $125 to $250, and experienced freelancers roughly $50 to $120. Offshore rates often look like $25 to $80 on paper. You usually pay some of that gap back in coordination and time-zone delays, and a year later it may be unclear who owns the code or still understands it.',
             },
           ],
         },
         {
-          heading: 'The cost after launch that nobody quotes you',
+          heading: 'The cost after launch',
           blocks: [
             {
               type: 'p',
-              text: 'The build is the down payment. Software you use keeps costing money. A quote that pretends otherwise is doing you no favours.',
+              text: 'Software keeps costing money after it launches. A quote that leaves this out is incomplete.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'Maintenance.',
-                  body: 'Libraries get security patches. Browsers change. Integrations shift under you. A common rule of thumb is 15 to 20 percent of the build cost per year to keep things healthy. It is directional, and it is still a better planning number than zero, which is what most people budget.',
+                  body: 'Libraries need security patches, browsers change, and so do the systems you connect to. A common rule of thumb is 15 to 20 percent of the build cost per year to keep things healthy. That is directional, but most people budget zero, and this is a better number to plan with.',
                 },
                 {
                   title: 'Hosting and services.',
@@ -166,7 +166,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Change.',
-                  body: 'Your business will change, and good software should change with it. The team that built it can usually make that change in a day. A team learning it from scratch needs a week. That is the quiet argument for owning your code and keeping a relationship with people who understand it.',
+                  body: 'Your business will change, and good software should change with it. The team that built it can usually make a change in a day. A team learning it from scratch needs a week. That is a good reason to own your code and stay in touch with people who understand it.',
                 },
               ],
             },
@@ -177,55 +177,55 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'A quote is a document about how someone thinks. Read it that way, alongside the price.',
+              text: 'A quote shows how a shop thinks about your project, so read the text as closely as the price.',
             },
             {
               type: 'p',
-              text: 'A good quote names assumptions. It says what is in, what is out, what happens when scope changes, and who owns the code and the accounts at the end. It talks about testing, handoff, and what maintenance looks like. It is specific about integrations, because that is where the surprises live.',
+              text: 'A good quote names assumptions. It says what is in, what is out, what happens when scope changes, and who owns the code and the accounts at the end. It talks about testing, handoff, and what maintenance looks like. It is specific about integrations, because most surprises come from there.',
             },
             {
               type: 'p',
-              text: 'A worrying quote is a single number, a short feature list, and a confident tone. Specificity takes work to fake. Confidence does not.',
+              text: 'A worrying quote is a single number, a short feature list, and a confident tone. Anyone can sound confident. The detail that comes from understanding the work is much harder to fake.',
             },
             {
               type: 'p',
-              text: 'When one number sits dramatically below the others, it usually means one of a few things. They have quietly cut the scope you will actually need. They are planning to make it up in change requests later. They do not yet understand the integrations. Or you do not own what they build. The cheapest quote often gets expensive once the corners start showing. You can find cheap work that is also good. Finding cheap work that is also complete, for genuinely custom builds, is rare.',
+              text: 'When one number sits far below the others, there are four usual explanations. The shop has cut scope you will need, plans to make the money back in change requests, does not yet understand the integrations, or will not be giving you ownership of what it builds. Any of these can make the cheapest quote an expensive one. Cheap work can be good, but a custom build that is cheap, good, and complete is rare.',
             },
             {
               type: 'p',
-              text: 'Ask for a few quotes. Then spend more time comparing what they understood about your problem than comparing their prices.',
+              text: 'Ask for a few quotes, then spend more time comparing what each shop understood about your problem than comparing prices.',
             },
           ],
         },
         {
-          heading: 'How to spend less without gutting the craft',
+          heading: 'How to spend less without lowering the quality',
           blocks: [
             {
               type: 'p',
-              text: 'You have real levers here. They do not require cutting quality. They require cutting ambition for a while.',
+              text: 'Most of the savings come from asking the first version to do less.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'Shrink the first version.',
-                  body: 'The single most effective move. Build the one workflow that hurts most today, ship it, use it, then decide what is next with real information. Half the features on most first specs turn out not to matter once the core is in your hands.',
+                  body: 'This saves more than anything else on the list. Build the one workflow that hurts most today, put it to use, then decide what comes next based on how people use it. Half the features on most first specs turn out not to matter once the core is in your hands.',
                 },
                 {
                   title: 'Use boring, proven tools.',
-                  body: 'You do not need a novel architecture. Standard, well-understood technology is cheaper to build, cheaper to hire for, and cheaper to maintain. Save the clever stuff for the part of your business that is actually unique.',
+                  body: 'Standard, well-understood technology is cheaper to build with, hire for, and maintain. Save unusual engineering for the part of your business that is unlike anyone else’s.',
                 },
                 {
                   title: 'Bring clean inputs.',
-                  body: 'Sorting out your own data, deciding your own rules, and being available for quick answers cuts more cost than any technical trick. Ambiguity is a lot of what you are paying to resolve.',
+                  body: 'Sorting out your own data, deciding your own rules, and being available for quick answers cuts more cost than any technical trick. Much of what you pay for is time spent resolving ambiguity.',
                 },
                 {
                   title: 'Defer the integrations you do not need yet.',
-                  body: 'A manual export on day one. An automated sync in month six. That is often the right sequence, and it moves real money out of the initial build.',
+                  body: 'You can often start with a manual export and add an automated sync in month six. That takes a meaningful amount out of the initial build.',
                 },
                 {
                   title: 'Own the code.',
-                  body: 'This will not cut cost on day one. It keeps future changes on terms you control. Owned code means you are never held hostage on the second project by whoever did the first.',
+                  body: 'This will not cut the cost of the first build. It keeps future changes on terms you control, because any shop can quote on the second project.',
                 },
               ],
             },
@@ -233,18 +233,18 @@ export const articles: Article[] = [
         },
       ],
       closing: [
-        'If you take one thing from this: the number on a quote is downstream of decisions you can influence. Scope, risk, and ownership are the dials. Turn them on purpose and the price stops feeling arbitrary.',
-        'We build custom software for SMEs: senior people, code you own, and counsel that includes telling you when a smaller build is the smarter move. If you are staring at two quotes that do not agree and you would like a plain read on what you are looking at, that is a conversation we are glad to have. No pressure to build anything at the end of it.',
+        'The number on a quote follows from choices about scope, risk, and ownership, and you have a say in all three. Settle them before you ask for quotes, and the prices that come back will be easier to understand.',
+        'We are a Montréal solidarity cooperative that builds custom software for SMEs. If you have two quotes that do not agree, show us both and we will tell you what we think explains the gap. The first conversation has no fee, and you do not have to build anything at the end of it.',
       ],
     },
   },
   {
     slug: 'build-buy-or-hybrid-software-decision',
-    title: 'Build, buy, or hybrid: a decision framework that holds',
+    title: 'Build, buy, or both: how to decide',
     description:
-      'A practical build, buy, or hybrid framework for SMEs, with a five-year TCO sketch in CAD and a short checklist so custom stops being the default answer.',
+      'How an SME can decide what to buy off the shelf and what to build, with a five-year cost sketch in CAD and a short checklist.',
     excerpt:
-      'Custom software is the right call less often than founders think. Here is a simple way to decide where to buy off the shelf, where to build, and how to stitch the two together without regret.',
+      'Custom software is the right call less often than founders think. Here is how to decide what to buy off the shelf, what to build, and how to connect the two.',
     category: 'Decisions',
     tags: [
       'build vs buy',
@@ -269,12 +269,12 @@ export const articles: Article[] = [
     slateId: 'build-vs-buy',
     content: {
       intro: [
-        'A founder decides the company needs custom software. Usually the reason is real. Sometimes a demo went badly, or a competitor mentioned their in-house tool at a conference, and “we need our own system” became the plan overnight. The first useful move is to slow down and ask what the software is actually for.',
-        'Most of the time, some of the work should live in tools you rent, and a small slice deserves something you own. The trick is knowing which slice. This framework will not hand you a single number that ends the debate. It will give you better questions, and a clearer picture of what you are signing up for over five years.',
+        'A founder decides the company needs custom software. Usually there is a good reason. Sometimes a demo went badly, or a competitor mentioned their in-house tool at a conference, and “we need our own system” became the plan overnight. Before going further, ask what the software is for.',
+        'Most companies should rent the greater part of their tools and own a small slice. This note helps you work out which slice, and what each choice is likely to cost over five years.',
       ],
       sections: [
         {
-          heading: 'Start by naming what the software actually does',
+          heading: 'Start by naming what the software does',
           blocks: [
             {
               type: 'p',
@@ -282,11 +282,11 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'Once the job is on paper, most of them sort into two piles. There is work that thousands of companies do in nearly the same way: payroll, email, accounting, scheduling a call, storing files. Then there is the work that is specific to how your business wins: the way you price a job, route a delivery, qualify a lead, or run the process your customers actually pay you for.',
+              text: 'Most jobs then fall into one of two groups. Some work is done in nearly the same way by thousands of companies: payroll, email, accounting, scheduling a call, storing files. Other work is specific to how your business wins: the way you price a job, route a delivery, qualify a lead, or run the process your customers pay you for.',
             },
             {
               type: 'p',
-              text: 'Keep that sentence handy. You will use it in every section below.',
+              text: 'Keep that sentence handy, because the questions below all refer back to it.',
             },
           ],
         },
@@ -295,7 +295,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'SaaS wins more often than founders expect, and that is fine. If a category has ten mature products and a crowd of happy users, that problem is largely solved. Someone has already spent years on the edge cases you have not thought of yet.',
+              text: 'SaaS is the right answer more often than founders expect. If a category has ten mature products and plenty of satisfied users, someone has already spent years on edge cases you have not thought of yet.',
             },
             {
               type: 'p',
@@ -310,7 +310,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Your process fits the tool around 80 percent or more.',
-                  body: 'If you can adapt your habits to the software without real pain, do that.',
+                  body: 'If you can adapt your habits to the software without much trouble, do that.',
                 },
                 {
                   title: 'You are under about 20 people.',
@@ -324,24 +324,24 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'The quiet benefit of SaaS is that maintenance is somebody else’s job. Security patches, uptime, a support line at 2 a.m.: you pay a monthly fee and stop thinking about it. For most of what a growing company touches, that is exactly the deal you want.',
+              text: 'With SaaS, maintenance is somebody else’s job. You pay a monthly fee, and the vendor looks after security patches, uptime, and a support line at 2 a.m. For most of what a growing company uses, that is a good deal.',
             },
             {
               type: 'p',
-              text: 'Where SaaS starts to hurt is subtler. Per-seat pricing compounds as you hire. A tool that costs a little at eight people costs real money at sixty. You bolt on connectors to make three products talk to each other, and those connectors become their own fragile system that breaks on a Tuesday. When the vendor ships a feature you did not ask for, or retires one you relied on, you adjust. That does not make SaaS the wrong choice. It means you should watch the meter.',
+              text: 'The drawbacks of SaaS show up later. Per-seat pricing compounds as you hire, so a tool that costs a little at eight people costs a lot at sixty. You add connectors so that three products can talk to each other, and the connectors become a fragile system of their own. When the vendor ships a feature you did not ask for, or retires one you relied on, you adjust. SaaS can still be the right choice, but keep an eye on the total.',
             },
           ],
         },
         {
-          heading: 'When custom software earns its keep',
+          heading: 'When custom software is worth it',
           blocks: [
             {
               type: 'p',
-              text: 'Custom becomes worth it when the process is the thing customers pay you for, and no product on the market runs that process the way you do.',
+              text: 'Custom makes sense when customers pay you for the process itself, and no product on the market runs that process the way you do.',
             },
             {
               type: 'p',
-              text: 'Picture a logistics company whose margin lives in how they sequence pickups. An off-the-shelf routing tool gets them most of the way, and quietly caps their advantage at “as good as everyone else who bought the same tool.” The last stretch, the part that is genuinely theirs, is where a custom build can pay back. You are paying to keep the thing that makes you money out of a template.',
+              text: 'Picture a logistics company whose margin depends on how it sequences pickups. An off-the-shelf routing tool gets it most of the way, and does the same for every competitor who buys it. A custom build can pay back on the last stretch, the part of the process that only this company does.',
             },
             {
               type: 'p',
@@ -351,7 +351,7 @@ export const articles: Article[] = [
               type: 'list',
               items: [
                 {
-                  title: 'The process is your actual advantage.',
+                  title: 'The process is your advantage.',
                   body: 'Matching a competitor’s tooling would flatten what makes you different.',
                 },
                 {
@@ -370,7 +370,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'Two honest cautions. First, custom keeps costing after launch. Plan on annual maintenance somewhere around 15 to 25 percent of the build cost, plus hosting and the internal time to decide what gets built next. Software you own needs tending. Second, “we could build it” is almost always true. The real question is whether building it is the best use of the money and attention you have this year.',
+              text: 'There are two cautions. Custom keeps costing after launch: plan on annual maintenance somewhere around 15 to 25 percent of the build cost, plus hosting and the internal time to decide what gets built next. And while “we could build it” is almost always true, you still have to ask whether building it is the best use of the money and attention you have this year.',
             },
           ],
         },
@@ -379,49 +379,49 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Here is where most companies land once the emotion drains out of the decision. You buy the commodity layer. You build the thin, specific piece that is yours. Then you connect them cleanly.',
+              text: 'Most companies end up with a mix. They buy the tools everyone needs, build the small piece that is specific to them, and connect the two.',
             },
             {
               type: 'p',
-              text: 'In practice that looks like keeping accounting, email, payroll, and calendars in mature products you would never want to maintain. Around them, you build a small system that owns the one workflow that defines you, and you let it read from and write to the rented tools through their APIs.',
+              text: 'In practice, accounting, email, payroll, and calendars stay in mature products you would never want to maintain. Beside them you build a small system for the one workflow that sets you apart, and it reads from and writes to the rented tools through their APIs.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'Keep the custom surface small on purpose.',
-                  body: 'The more of it you build, the more of it you maintain. Build the part that is genuinely yours and rent the rest without guilt.',
+                  body: 'The more you build, the more you maintain. Build the part that only you do, and rent the rest.',
                 },
                 {
                   title: 'Own your data model.',
                   body: 'Even when the tools are rented, the record of who your customers are and what they did should live somewhere you control and can export.',
                 },
                 {
-                  title: 'Treat the connectors as real software.',
-                  body: 'The integration layer is where hybrid systems rot. Give it the same care as the rest.',
+                  title: 'Maintain the connectors too.',
+                  body: 'Hybrid systems usually break at the connections between products. Test and maintain them like the rest of the system.',
                 },
                 {
                   title: 'Write down why each piece is build or buy.',
-                  body: 'In two years someone will ask. The reasoning is worth more than the decision.',
+                  body: 'In two years someone will ask, and by then the reasons will be hard to reconstruct.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'Done well, the custom part is the smallest thing that captures your advantage, and everything else is a subscription you can reconsider each year.',
+              text: 'The custom part should stay small, with everything else on a subscription you can reconsider each year.',
             },
           ],
         },
         {
-          heading: 'A five-year cost sketch, without pretending it is precise',
+          heading: 'A rough five-year cost comparison',
           blocks: [
             {
               type: 'p',
-              text: 'People often compare the monthly SaaS bill to the upfront build price and conclude custom is absurd. Look at both over five years, with every real cost included. The numbers below are directional. Your real spread depends on scale, complexity, and how much your process bends.',
+              text: 'People often compare the monthly SaaS bill with the upfront build price and conclude that custom is absurd. Look at both over five years, with every cost included. The numbers below are directional. Yours will depend on scale, complexity, and how far your process can bend.',
             },
             {
               type: 'p',
-              text: 'A fair five-year SaaS total is more than the sticker. Count the subscription with a yearly increase of roughly 5 to 8 percent, the adjacent tools you buy to fill gaps, the connectors wiring them together, onboarding and training, and the eventual cost of migrating off when you leave. For a mid-sized team, the visible license is often a third to a half of what the stack actually costs once you add it all up.',
+              text: 'A fair five-year SaaS total is more than the sticker price. Count the subscription with a yearly increase of roughly 5 to 8 percent, the adjacent tools you buy to fill gaps, the connectors wiring them together, onboarding and training, and the eventual cost of migrating off when you leave. For a mid-sized team, the licence fee is often a third to a half of what the whole stack costs.',
             },
             {
               type: 'p',
@@ -446,11 +446,11 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'Do not treat those as promises. Treat them as a shape. SaaS is usually cheaper in years one through three, and for commodity work at moderate scale it often stays cheaper. Custom tends to look better over five years at higher seat counts, or where the process is genuinely your advantage and the SaaS bill keeps climbing. Below about 20 staff, the build rarely amortizes before your needs move. The interesting range is 50 seats and up, where the gap at year five is often much smaller than it looked at year one.',
+              text: 'These figures are illustrations, and yours will differ. SaaS is usually cheaper in years one through three, and for commodity work at moderate scale it often stays cheaper. Custom tends to look better over five years at higher seat counts, or where the process is your advantage and the SaaS bill keeps climbing. Below about 20 staff, the build rarely amortizes before your needs move. From about 50 seats up, compare carefully, because the gap at year five is often much smaller than it looked at year one.',
             },
             {
               type: 'p',
-              text: 'Build the spreadsheet before you build the software. If a rough five-year model does not clearly favour custom, that is usually your answer, and it is a good one.',
+              text: 'Build the spreadsheet before you build the software. If a rough five-year model does not clearly favour custom, that usually settles it.',
             },
           ],
         },
@@ -465,15 +465,15 @@ export const articles: Article[] = [
               type: 'list',
               items: [
                 {
-                  title: '1. Is this process one of the few things customers actually pay us for?',
+                  title: '1. Is this process one of the few things customers pay us for?',
                   body: 'If it is background work, buy it.',
                 },
                 {
-                  title: '2. Did we honestly try to buy it?',
+                  title: '2. Have we tried to buy it?',
                   body: 'Do the good options force us to work in ways that hurt how we serve customers?',
                 },
                 {
-                  title: '3. Is our five-year SaaS cost for this job real money and still climbing?',
+                  title: '3. Is our five-year SaaS cost for this job high, and still climbing?',
                   body: 'As a rough signal: past about CAD $80,000 to $100,000 a year.',
                 },
                 {
@@ -488,14 +488,14 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'Most companies that run this end up hybrid, with a short list of build items and a longer list of things they were relieved not to build.',
+              text: 'Most companies will come out of this with a short list of things to build and a longer list of things to rent.',
             },
           ],
         },
       ],
       closing: [
-        'We build custom software for small and mid-sized companies. If the SaaS product does the job, we will tell you to buy it and save your money for the piece that actually matters.',
-        'If you are staring at this decision and want someone senior to sketch the five-year picture with you, without a sales pitch attached, we are happy to sit down and work through it. Bring the one-sentence description of the job. We will start there.',
+        'We build custom software for small and mid-sized companies. If a SaaS product does the job, we will tell you to buy it and keep your money for the part no product covers.',
+        'If you are weighing this up, book a consultation and bring the one-sentence description of the job. We can sketch the five-year comparison with you.',
       ],
     },
   },
@@ -503,7 +503,7 @@ export const articles: Article[] = [
     slug: 'do-you-need-ai-or-better-software',
     title: 'Do you need AI, or better software?',
     description:
-      'How SMEs can tell real AI opportunities from workflow, data, and clarity problems in disguise, plus a calm one-quarter plan to start.',
+      'How SMEs can tell a job for AI from a workflow or data problem, with a one-quarter plan to test it.',
     excerpt:
       'A lot of “we need AI” turns out to be a workflow that never got fixed, data scattered across six places, or a product nobody has defined yet. Here is how to tell the difference before you spend anything.',
     category: 'Using AI',
@@ -530,21 +530,21 @@ export const articles: Article[] = [
     slateId: 'ai-or-better-software',
     content: {
       intro: [
-        'Right now a lot of owners are getting the same message from a board member, a competitor’s LinkedIn post, or a nephew who is very online: you need AI. The pressure is real, and it is not stupid. Some of it will matter. The trouble is that “we need AI” is a wish with a budget attached, arriving before anyone has said what the AI is actually for.',
-        'There is a pattern worth knowing. A good share of the time, the thing being described as an AI problem is a workflow that never got fixed, data that lives in six places, or a product nobody has defined clearly. AI does not fix those. It usually just runs them faster, and charges you more for the privilege.',
-        'So this is a piece about slowing down for one afternoon. Where AI genuinely helps a small or mid-sized company today, where it quietly does not, and how to spend a first quarter finding out without lighting money on fire.',
+        'Many owners are hearing the same message from a board member, a competitor’s LinkedIn post, or a nephew who is very online: you need AI. Some of it will matter to your business. The difficulty is that “we need AI” usually arrives before anyone has said what the AI is for.',
+        'Often the thing described as an AI problem is a workflow that never got fixed, data that lives in six places, or a product nobody has defined clearly. Adding AI to any of those usually makes the same problem run faster and cost more.',
+        'This note covers where AI helps a small or mid-sized company today, where it does not, and how to spend a first quarter finding out without spending much.',
       ],
       sections: [
         {
-          heading: 'The gap between the hype and what actually helps',
+          heading: 'What a demo shows, and what AI can do in your office',
           blocks: [
             {
               type: 'p',
-              text: 'The demos are built to look like magic. A system that reads any document, answers any question, runs the business while you sleep. In a controlled demo, with clean inputs and a friendly question, it works. In your office, with a supplier PDF that someone scanned crooked in 2019, it is a different afternoon.',
+              text: 'A demo shows a system that reads any document and answers any question. With clean inputs and a friendly question, it works. Give it a supplier PDF that someone scanned crooked in 2019 and it may not.',
             },
             {
               type: 'p',
-              text: 'Here is the frame we find useful. Broad, do-everything AI is still unreliable for anything you would stake real money on. Narrow AI, pointed at one well-defined task, is quietly good and getting better every few months. The wins at SMEs are almost always narrow.',
+              text: 'Broad, do-everything AI is still too unreliable for decisions that put money at risk. Narrow AI, pointed at one well-defined task, works well and is getting better every few months. The gains at SMEs are almost always narrow.',
             },
             {
               type: 'list',
@@ -569,16 +569,16 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'None of that replaces a department. All of it saves a few hours a week on work people already resent doing. That is a genuine return, and it is the return worth chasing first.',
+              text: 'None of this replaces a department. It saves a few hours a week on work people already resent doing, and that is the return to look for first.',
             },
           ],
         },
         {
-          heading: 'When “we need AI” is really something else',
+          heading: 'When “we need AI” means something else',
           blocks: [
             {
               type: 'p',
-              text: 'A fair chunk of AI requests are another problem in costume. Nobody is being dishonest. AI is the word in the air, so every ache gets that name. A few common ones.',
+              text: 'Many AI requests describe a different problem. AI is the word everyone is using, so it gets attached to all sorts of trouble. These four are common.',
             },
             {
               type: 'list',
@@ -589,21 +589,21 @@ export const articles: Article[] = [
                 },
                 {
                   title: '“We need AI to predict demand.”',
-                  body: 'Sometimes you do. Often you have never plotted last year’s sales in a single view. A clear dashboard answers the question you actually have this week, for far less.',
+                  body: 'Sometimes you do. Often nobody has ever plotted last year’s sales in a single view. A clear dashboard can answer this week’s question for far less.',
                 },
                 {
                   title: '“AI should automate our intake.”',
-                  body: 'Frequently the intake is three forms, two inboxes, and a spreadsheet that four people edit at once. Get that into one path first. Then decide whether a model needs to sit anywhere in it.',
+                  body: 'Frequently the intake is three forms, two inboxes, and a spreadsheet that four people edit at once. Get that into one path first, then decide whether a model belongs in it.',
                 },
                 {
                   title: '“We want AI to understand our data.”',
-                  body: 'That one is usually a data problem wearing an AI hat. If your records are scattered and inconsistent, no model saves you. It just gives you confident answers that happen to be wrong.',
+                  body: 'This is usually a data problem. If your records are scattered and inconsistent, a model will give you confident answers that happen to be wrong.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'The tell is simple. If a mid-level employee with a clear process and a decent tool could do the job, you have a software or workflow problem. Reach for AI when the task genuinely needs judgment over language or images, at a volume a person cannot keep up with.',
+              text: 'Here is a simple test. If a mid-level employee with a clear process and a decent tool could do the job, you have a software or workflow problem. AI suits tasks that need judgment over language or images, at a volume a person cannot keep up with.',
             },
           ],
         },
@@ -612,7 +612,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'When AI does earn its place at an SME, the first project tends to share a shape. Small, measurable, low stakes if it goes wrong, and sitting on top of data you already have.',
+              text: 'First AI projects that pay back at an SME have a few things in common. They are small and measurable, little is lost if they go wrong, and they use data you already have.',
             },
             {
               type: 'list',
@@ -623,7 +623,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Drafting inside a tool people already use.',
-                  body: 'First-draft replies in the support inbox, first-draft summaries of long threads. The person stays in the loop, so a bad draft costs a delete, not a customer.',
+                  body: 'First-draft replies in the support inbox, first-draft summaries of long threads. A person reads each one before it goes out, so a bad draft costs only the time to delete it.',
                 },
                 {
                   title: 'Internal search over your own documents.',
@@ -633,18 +633,18 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'And a few that usually do not pay yet.',
+              text: 'These usually do not pay yet.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'Customer-facing automation with no human in the loop, early on.',
-                  body: 'The failure is public, and it is your brand wearing it.',
+                  body: 'When it fails, it fails in public, under your name.',
                 },
                 {
-                  title: 'Predictions that move real money.',
-                  body: 'Dispatch, pricing, inventory. Not before you have clean history and someone who can sanity-check the output.',
+                  title: 'Predictions that move money.',
+                  body: 'Dispatch, pricing, inventory. Wait until you have clean history and someone who can sanity-check the output.',
                 },
                 {
                   title: 'A big internal platform with AI wired through every screen as version one.',
@@ -654,7 +654,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'A pattern worth stealing: keep a person in the loop for the first version of anything. It is cheaper, it is safer, and it teaches you where the model actually breaks before you trust it on its own.',
+              text: 'Keep a person in the loop for the first version of anything. It is cheaper and safer, and it shows you where the model breaks before you rely on it.',
             },
           ],
         },
@@ -663,11 +663,11 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Most AI projects that stall do not stall on the model. They stall on the data underneath. The models are close to a commodity now. Your data is the part that is yours, and the part that decides whether any of this works.',
+              text: 'Most AI projects that stall do so because of the data underneath. Models are close to a commodity now. Your data is specific to you, and it decides whether any of this works.',
             },
             {
               type: 'p',
-              text: 'Before you start, you want honest answers to a few plain questions.',
+              text: 'Answer four questions before you start.',
             },
             {
               type: 'list',
@@ -678,11 +678,11 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Is it consistent?',
-                  body: 'The same customer spelled four ways, dates in three formats, fields people fill in when they feel like it. A model grounded on that will be confidently inconsistent.',
+                  body: 'The same customer spelled four ways, dates in three formats, fields people fill in when they feel like it. A model working from that will repeat the inconsistencies.',
                 },
                 {
                   title: 'Do you have enough of it?',
-                  body: 'For pulling fields out of documents, you need a real pile of examples, including the ugly ones. For anything predictive, you usually need more than a year of genuine history.',
+                  body: 'For pulling fields out of documents, you need plenty of examples, including the ugly ones. For anything predictive, you usually need more than a year of history.',
                 },
                 {
                   title: 'Are you allowed to use it?',
@@ -692,16 +692,16 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'You do not need perfect data. You need to know the shape of what you have. Half of what looks like an AI project turns out to be a month of quietly cleaning up records, and that month is often worth more than the model that sits on top of it.',
+              text: 'Your data does not have to be perfect, but you need to know what state it is in. Half of what looks like an AI project turns out to be a month of cleaning up records, and that month is often worth more than the model that follows.',
             },
           ],
         },
         {
-          heading: 'A calm plan for the first quarter',
+          heading: 'A plan for the first quarter',
           blocks: [
             {
               type: 'p',
-              text: 'If you want to start without betting the year, here is a shape that holds up. Thirteen weeks, roughly, in three moves. Bend the weeks to your reality.',
+              text: 'This plan takes roughly thirteen weeks and keeps the first step small. Adjust the weeks to suit your business.',
             },
             {
               type: 'list',
@@ -711,8 +711,8 @@ export const articles: Article[] = [
                   body: 'Choose a single annoying, repetitive job. Write down how long it takes today and how often it goes wrong. Without that baseline, you will never know whether the project helped.',
                 },
                 {
-                  title: 'Weeks 4 to 6: get the data honest.',
-                  body: 'Pull the relevant records into one place. Clean the obvious mess. Settle the rules and the privacy constraints. This is the unglamorous part, and it is where most of the value hides.',
+                  title: 'Weeks 4 to 6: clean the data.',
+                  body: 'Pull the relevant records into one place, clean the obvious mess, and settle the rules and the privacy constraints. It is dull work, and most of the value comes from it.',
                 },
                 {
                   title: 'Weeks 7 to 11: build a small pilot with a person in the loop.',
@@ -726,14 +726,14 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'A quarter is enough to learn whether AI helps this specific corner of your business. It is short enough that being wrong stays cheap. And it usually surfaces the workflow and data fixes that were the real work all along.',
+              text: 'A quarter is enough to learn whether AI helps with this one job, and short enough that being wrong stays cheap. It also tends to bring out the workflow and data fixes the business needed anyway.',
             },
           ],
         },
       ],
       closing: [
-        'If the honest answer at the end of the quarter is “the workflow was the problem, and now it is fixed,” that is a win, even when no model ships. You will have spent a little to avoid spending a lot on the wrong thing.',
-        'We build custom software for SMEs, and part of that work is saying so when the thing you need is better software, cleaner data, or a clearer process before any AI enters the picture. If you are under pressure to do AI and you would like a plain read on which parts are real for you, we are glad to sit down and work through it. Bring the task that annoys you most. We will start there.',
+        'If you finish the quarter and find that the workflow was the problem, and it is now fixed, that is a good result even when no model ships. You will have spent a little and avoided spending a lot on the wrong thing.',
+        'We build custom software for SMEs, and we will tell you when you need better software, cleaner data, or a clearer process before any AI. If you are under pressure to “do AI,” book a consultation and tell us which task annoys you most. We can begin with that one.',
       ],
     },
   },
@@ -741,9 +741,9 @@ export const articles: Article[] = [
     slug: 'what-you-own-the-code-actually-means',
     title: 'What “you own the code” actually means',
     description:
-      'What software ownership really includes for SMEs: source code, credentials, documentation, contracts, and a clean handover path without hostage fees.',
+      'What owning your software should include: the source code, accounts, documentation, contract terms, and a handover you can test.',
     excerpt:
-      '“You own the code” is easy to say in a proposal and hard to cash in when you want to leave. Ownership is a package. Here is what should be in it, and what to watch for in the fine print.',
+      '“You own the code” is easy to write in a proposal. It only helps you if the accounts, the documentation, and the contract come with it. Here is what to ask for, and what to watch for in the fine print.',
     category: 'Owning your code',
     tags: [
       'code ownership',
@@ -768,9 +768,9 @@ export const articles: Article[] = [
     slateId: 'you-own-the-code',
     content: {
       intro: [
-        '“You own the code” shows up in almost every custom software proposal. It sounds reassuring. It is also vague enough to mean almost nothing until you try to use it.',
-        'A company can discover, two years in, that it owns a zip file it cannot deploy, or a GitHub repo it cannot log into, or a system that only runs on a server whose credentials live with the agency. The words were there. The package was not.',
-        'Ownership is not a single checkbox. It is a bundle: the source, the accounts, the documentation, and a contract that lets you walk away without paying a ransom to keep your own business running. This piece unpacks that bundle so you know what to ask for before you sign, and what to insist on before you pay the final invoice.',
+        '“You own the code” shows up in almost every custom software proposal. It is vague enough that you may not find out what it covers until you try to leave.',
+        'A company can discover, two years in, that it owns a zip file it cannot deploy, or a GitHub repo it cannot log into, or a system that only runs on a server whose credentials live with the agency.',
+        'To be worth anything, ownership has to cover the source, the accounts, the documentation, and a contract that lets you leave without paying extra to keep your own business running. This note goes through each of those, so you know what to ask for before you sign and what to check before you pay the final invoice.',
       ],
       sections: [
         {
@@ -778,7 +778,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'When a vendor says you own the software, they might mean any of three quite different arrangements. They are not interchangeable.',
+              text: 'When a vendor says you own the software, they might mean any of three quite different arrangements.',
             },
             {
               type: 'list',
@@ -789,7 +789,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'A hosted product you rent.',
-                  body: 'You pay monthly for access. The vendor runs it, updates it, and holds the code. You get an account, not an asset. Fine for commodity tools. A poor fit if the software is supposed to be your competitive edge.',
+                  body: 'You pay monthly for access. The vendor runs it, updates it, and holds the code. That is fine for commodity tools, and a poor fit if the software is supposed to be your competitive edge.',
                 },
                 {
                   title: 'A license to use.',
@@ -799,7 +799,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'The confusion usually lives in the third bucket. A system can feel bespoke while the underlying platform stays the vendor’s property. Ask plainly: if we stop paying you, what still works, and what stops? The answer tells you which bucket you are in.',
+              text: 'The third arrangement causes most of the confusion. A system can feel bespoke while the underlying platform stays the vendor’s property. Ask this: if we stop paying you, what still works, and what stops? The answer tells you which arrangement you have.',
             },
           ],
         },
@@ -808,18 +808,18 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Source code in a repo you cannot access is a souvenir. For ownership to be real, you need control of the infrastructure around it.',
+              text: 'Source code is of little use in a repository you cannot access. You also need control of the infrastructure around it.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'Source control.',
-                  body: 'GitHub, GitLab, Bitbucket, or equivalent. The repository should live in an organization you own, with your admins, not buried inside the vendor’s account with you as a guest.',
+                  body: 'GitHub, GitLab, Bitbucket, or equivalent. The repository should live in an organization you own, with your own people as admins. Avoid a setup where it sits in the vendor’s account and you are a guest.',
                 },
                 {
                   title: 'Hosting and cloud.',
-                  body: 'AWS, Azure, Google Cloud, or your own servers. Root or admin access to the environments where production runs. Billing in your name, not theirs.',
+                  body: 'AWS, Azure, Google Cloud, or your own servers. Root or admin access to the environments where production runs, with the billing in your name.',
                 },
                 {
                   title: 'Domains and DNS.',
@@ -831,13 +831,13 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Databases and backups.',
-                  body: 'You should be able to pull a backup without filing a ticket. If the only copy of your data lives on a server you cannot SSH into, you do not own the system. You rent it.',
+                  body: 'You should be able to pull a backup without filing a ticket. If the only copy of your data lives on a server you cannot reach, you depend on the vendor for it.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'A practical test: could a competent developer you hire next month deploy the application from scratch using only what you hold? If the honest answer is no, close the gap before the project ends, not after a dispute starts.',
+              text: 'Here is a practical test: could a competent developer you hire next month deploy the application from scratch using only what you hold? If not, close the gap before the project ends, while everyone is still on good terms.',
             },
           ],
         },
@@ -846,18 +846,18 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Code without context is a puzzle box. The documentation is what turns a repository into something your next team can actually run.',
+              text: 'Good documentation lets your next team run the code without guessing.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'How to build and deploy.',
-                  body: 'Step-by-step setup for local development and production deployment. Which commands, which environment variables, which branches map to which environments. Not a novel. Enough that someone new is not guessing.',
+                  body: 'Step-by-step setup for local development and production deployment: which commands, which environment variables, which branches map to which environments.',
                 },
                 {
                   title: 'Architecture in plain language.',
-                  body: 'What the main pieces are, how data flows, where the fragile parts live. A diagram helps. A one-page narrative helps more than a diagram nobody updates.',
+                  body: 'What the main pieces are, how data flows, and which parts are fragile. A diagram helps, but a one-page description that someone keeps up to date helps more.',
                 },
                 {
                   title: 'Integration map.',
@@ -865,17 +865,17 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Operational runbook.',
-                  body: 'How backups run, how to restore, where logs live, who gets paged when something fails at 2am. Boring until you need it.',
+                  body: 'How backups run, how to restore one, where logs live, and who gets paged when something fails at 2am.',
                 },
                 {
                   title: 'Known debt and shortcuts.',
-                  body: 'Every project has them. The part that was rushed for launch, the integration that needs replacing. Honest notes here save the next team months of archaeology.',
+                  body: 'Every project has them: the part that was rushed for launch, the integration that needs replacing. Writing them down saves the next team months of digging.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'You do not need encyclopedic docs on day one. You need enough that leaving the vendor is a project, not a crisis. If handover documentation is not in the statement of work, add it.',
+              text: 'You need enough documentation that changing vendors is an ordinary project. If handover documentation is not in the statement of work, add it.',
             },
           ],
         },
@@ -884,14 +884,14 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'The friendly sales conversation and the contract are sometimes written by different people. Read the contract. A few patterns we treat as warnings.',
+              text: 'The sales conversation and the contract are sometimes written by different people, so read the contract. We treat these six things as warnings.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: '“License to use” instead of assignment.',
-                  body: 'If the IP clause grants you a license rather than ownership of the custom work, you are renting your own build. For genuinely custom code, you want assignment of copyright in the work product you paid to create, with a carve-out for the vendor’s pre-existing tools and open-source components.',
+                  body: 'If the intellectual property (IP) clause grants you a license rather than ownership of the custom work, you are renting your own build. You want assignment of copyright in the work product you paid to create, with a carve-out for the vendor’s pre-existing tools and open-source components.',
                 },
                 {
                   title: 'Hosting bundled with no export clause.',
@@ -903,21 +903,21 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Transfer fees on exit.',
-                  body: 'Some contracts charge to “migrate” you off their platform, or withhold credentials until a fee is paid. That is lock-in with paperwork. Walk away from those terms.',
+                  body: 'Some contracts charge to “migrate” you off their platform, or withhold credentials until a fee is paid. Walk away from those terms.',
                 },
                 {
                   title: 'Vague definitions of “custom.”',
-                  body: 'If the SOW does not separate custom code from the vendor’s reusable framework, you may own the paint job while they keep the engine. Ask which files are yours outright and which are licensed.',
+                  body: 'If the statement of work does not separate custom code from the vendor’s reusable framework, you may own only the surface of the system. Ask which files are yours outright and which are licensed.',
                 },
                 {
                   title: 'No milestone tied to handover.',
-                  body: 'Final payment should not be due until you have repo access, credentials, and a walkthrough you understand. Tie money to the package, not just to a demo.',
+                  body: 'Final payment should not be due until you have repo access, credentials, and a walkthrough you understand.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'None of this means the vendor is acting in bad faith. Often it is just their default template, written for their convenience. Your job is to make the template match what you are actually buying.',
+              text: 'None of this means the vendor is acting in bad faith. Often it is their default template, written for their convenience. Ask them to change it to match what you are buying.',
             },
           ],
         },
@@ -926,14 +926,14 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'We are a solidarity cooperative that builds custom software for SMEs. Ownership is not a footnote in our proposals. It is how we think the work should end.',
+              text: 'We are a solidarity cooperative that builds custom software for SMEs. This is how we set up ownership.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'Your repo from the start.',
-                  body: 'We work in a repository inside your organization. You see progress as it happens. There is no big reveal at the end.',
+                  body: 'We work in a repository inside your organization, so you can see progress as it happens.',
                 },
                 {
                   title: 'Your cloud accounts.',
@@ -941,21 +941,21 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'IP assignment in writing.',
-                  body: 'Custom code we write for you is yours, with standard exclusions for our internal tooling and open-source libraries everyone uses.',
+                  body: 'Custom code we write for you is yours once it is paid for, with standard exclusions for our internal tooling and the open-source libraries everyone uses.',
                 },
                 {
                   title: 'Handover as a deliverable.',
-                  body: 'Deployment guide, architecture notes, credential inventory, and a recorded walkthrough. Final invoice ties to that package, not just to a feature list.',
+                  body: 'A deployment guide, architecture notes, a credential inventory, and a recorded walkthrough. The final invoice is tied to that package.',
                 },
                 {
-                  title: 'No hostage maintenance.',
-                  body: 'We want ongoing work because the system is worth improving, not because you cannot log in without us. If you hire another shop, they should be able to pick it up.',
+                  title: 'Maintenance you can stop.',
+                  body: 'If you hire another shop, they should be able to pick the system up without us.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'That structure is not generosity. It is what custom software is supposed to mean. You paid for the craft. You should leave with the thing.',
+              text: 'Any shop you pay for custom software should be able to offer you the same.',
             },
           ],
         },
@@ -975,7 +975,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: '2. Where does the repo live, and who is admin?',
-                  body: 'Your organization, your admins.',
+                  body: 'In your organization, with your own people as admins.',
                 },
                 {
                   title: '3. Who pays the cloud bill and holds root access?',
@@ -991,20 +991,20 @@ export const articles: Article[] = [
                 },
                 {
                   title: '6. Is final payment tied to that handover?',
-                  body: 'Not just to a demo on the vendor’s laptop.',
+                  body: 'A demo on the vendor’s laptop should not be enough to trigger it.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'If you get clear answers to all six, “you own the code” is probably true in the way you mean it. If several answers are fuzzy, fix the contract before you fix the software.',
+              text: 'If you get clear answers to all six, “you own the code” is probably true in the way you mean it. If several answers are vague, fix the contract before work starts.',
             },
           ],
         },
       ],
       closing: [
-        'Custom software is worth the premium when it becomes an asset your company holds, not a subscription you cannot escape. The phrase “you own the code” is only as good as the repo, the credentials, the docs, and the contract behind it.',
-        'We build custom software for SMEs, and we treat handover as part of the craft, not an afterthought. If you are comparing proposals and want a second pair of eyes on what “ownership” actually means in each one, we are glad to read them with you. Bring the SOW. We will start there.',
+        'Custom software costs more up front, and part of what you pay for is an asset your company holds. Check that the repo, the credentials, the docs, and the contract all back that up.',
+        'If you are comparing proposals and want a second opinion on what “ownership” covers in each one, we are glad to read them with you. Book a consultation and bring the statement of work.',
       ],
     },
   },
@@ -1012,9 +1012,9 @@ export const articles: Article[] = [
     slug: 'how-to-brief-a-software-shop',
     title: 'How to brief a software shop so quotes mean something',
     description:
-      'How SMEs can write a one-page software brief that produces comparable, honest quotes: users, jobs, constraints, integrations, and success metrics that matter.',
+      'How SMEs can write a one-page software brief that gets comparable quotes: users, jobs, constraints, integrations, and ways to measure success.',
     excerpt:
-      'Vague briefs get vague quotes. A clear one-page brief gives a shop enough to estimate honestly, and gives you a way to compare proposals that are actually talking about the same job.',
+      'Vague briefs get vague quotes. One clear page gives a shop enough to estimate from, and lets you compare proposals for the same job.',
     category: 'Working together',
     tags: [
       'project brief',
@@ -1040,8 +1040,8 @@ export const articles: Article[] = [
     content: {
       intro: [
         'Most first-time buyers of custom software send the same thing: a paragraph in an email, a slide deck from a strategy session, or a feature list copied from a competitor’s website. Then they wonder why one shop quotes $45,000 and another quotes $280,000 for what sounds like the same project.',
-        'The quotes are usually both sincere. They are just answering different questions. A vague brief forces every shop to guess at the parts you left out, and guessing is where the spread comes from.',
-        'A good brief does not need to be long. One page, maybe two if integrations are messy, is enough to get estimates you can compare. This piece walks through what belongs in that page, and ends with an outline you can copy and fill in before your next conversation.',
+        'Both quotes are usually sincere. They answer different questions, because a vague brief forces every shop to guess at the parts you left out.',
+        'One page, or two if integrations are messy, is enough to get estimates you can compare. This note covers what belongs on that page and ends with an outline you can copy.',
       ],
       sections: [
         {
@@ -1049,11 +1049,11 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'The brief is not a contract and not a specification. It is a shared picture of the job: who uses it, what they need to get done, what cannot change, and what success looks like. Enough detail that a senior person can estimate without inventing your business.',
+              text: 'The brief is a shared picture of the job: who uses it, what they need to get done, what cannot change, and what success looks like. It should hold enough detail that a senior developer can estimate without guessing how your business works.',
             },
             {
               type: 'p',
-              text: 'You are not trying to design the software. You are trying to describe the problem clearly enough that someone else can propose a shape for the solution. The best briefs read like a letter from a thoughtful operator, not like a requirements document written by committee.',
+              text: 'Describe the problem and leave the design to the shop. Write it the way you would explain the work to a new manager.',
             },
             {
               type: 'list',
@@ -1064,15 +1064,15 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'The job in one sentence.',
-                  body: 'Not a product name. The work the software has to make easier. “Help our field team log inspections and sync them to billing” is a job. “We need an app” is not.',
+                  body: 'The work the software has to make easier. “Help our field team log inspections and sync them to billing” is a job. “We need an app” is not.',
                 },
                 {
                   title: 'Who touches it.',
-                  body: 'Roles, not org chart titles. How many people, how often, on what devices, in what language.',
+                  body: 'Each role that will use it: how many people, how often, on what devices, in what language.',
                 },
                 {
                   title: 'What you already have.',
-                  body: 'Spreadsheets, SaaS tools, paper forms, a half-finished prototype. Include the good, the bad, and the thing everyone secretly uses instead of the official system.',
+                  body: 'Spreadsheets, SaaS tools, paper forms, a half-finished prototype. Include the thing everyone uses instead of the official system.',
                 },
                 {
                   title: 'Timeline and budget range.',
@@ -1087,7 +1087,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'This is the heart of the brief. Get specific here and the rest of the quote gets honest.',
+              text: 'This part affects the estimate most, so be specific.',
             },
             {
               type: 'lead',
@@ -1095,7 +1095,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'List the people who will use the system and the main thing each group needs to accomplish. Two or three groups is normal. More than five usually means the project is actually three projects wearing one coat.',
+              text: 'List the people who will use the system and the main thing each group needs to accomplish. Two or three groups is normal. More than five usually means you are describing more than one project.',
             },
             {
               type: 'list',
@@ -1116,7 +1116,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'That level of plain detail changes an estimate. Gloves on a tablet means bigger touch targets. Sunday phone use means a simple summary view matters more than a dense dashboard.',
+              text: 'Details like these change an estimate. Gloves on a tablet mean bigger touch targets. Sunday phone use means a simple summary view matters more than a dense dashboard.',
             },
             {
               type: 'lead',
@@ -1124,7 +1124,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'Constraints are the walls of the room. They are not complaints. They are facts the software has to live inside.',
+              text: 'Constraints are facts the software has to work within. Four kinds come up often.',
             },
             {
               type: 'list',
@@ -1153,7 +1153,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'Non-goals are underrated. They stop scope from swelling in the first meeting. Be explicit about what this project is not trying to solve.',
+              text: 'Say what this project will not try to solve. It keeps the scope from growing in the first meeting.',
             },
             {
               type: 'list',
@@ -1174,7 +1174,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'Shops that read non-goals breathe easier. It signals you have thought about phasing, which is one of the strongest signs a project will go well.',
+              text: 'Non-goals also show a shop that you have thought about phasing, which is one of the strongest signs a project will go well.',
             },
           ],
         },
@@ -1183,7 +1183,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Integrations are where estimates go to die, usually because nobody described them until week three. Put them in the brief upfront, warts and all.',
+              text: 'Integrations are the hardest part to estimate, usually because nobody described them until week three. Put them in the brief from the start, problems included.',
             },
             {
               type: 'list',
@@ -1202,11 +1202,11 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Note access you already have.',
-                  body: 'API keys, admin logins, vendor contacts. Or say honestly that you will need help getting access.',
+                  body: 'API keys, admin logins, vendor contacts. If you will need help getting access, say so.',
                 },
                 {
-                  title: 'Call out the scary one.',
-                  body: 'Every project has a system nobody wants to touch. Name it. The shop would rather know before quoting.',
+                  title: 'Name the system nobody wants to touch.',
+                  body: 'Most projects have one, and the shop would rather know before quoting.',
                 },
               ],
             },
@@ -1217,11 +1217,11 @@ export const articles: Article[] = [
           ],
         },
         {
-          heading: 'Success metrics that are not vanity',
+          heading: 'Success metrics you can check',
           blocks: [
             {
               type: 'p',
-              text: '“We want it to be user-friendly” is not a success metric. Neither is “modern” or “scalable.” Those words are fine in conversation. They do not help anyone estimate.',
+              text: '“User-friendly,” “modern,” and “scalable” are fine in conversation, but they do not help anyone estimate.',
             },
             {
               type: 'p',
@@ -1250,11 +1250,11 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'You do not need perfect baselines. Rough is fine. “We think it takes about two hours per batch now” is enough for a shop to understand whether the project is worth the investment.',
+              text: 'Rough baselines are fine. “We think it takes about two hours per batch now” is enough for a shop to understand whether the project is worth the investment.',
             },
             {
               type: 'p',
-              text: 'Metrics also protect you later. When scope creep shows up dressed as a small request, you can ask whether it moves the number you cared about. If it does not, it waits for phase two.',
+              text: 'Metrics also help later. When someone asks for a small addition, you can check whether it moves the number you cared about. If it does not, it waits for phase two.',
             },
           ],
         },
@@ -1274,7 +1274,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Different definitions of “launch.”',
-                  body: 'A demo on a laptop is not launch. Launch is users doing real work on production data.',
+                  body: 'One shop may mean a demo on a laptop. You probably mean your staff doing their work on production data. Ask which.',
                 },
                 {
                   title: 'Different phase boundaries.',
@@ -1282,13 +1282,13 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Different risk buffers.',
-                  body: 'A low quote sometimes means optimism. A high quote sometimes means someone has seen your messy data and priced honestly. Ask what would push the number up or down.',
+                  body: 'A low quote sometimes means optimism. A high quote sometimes means someone has seen your messy data and priced for it. Ask what would push the number up or down.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'Send the same brief to every shop. Ask each to answer the same five questions: what is in scope, what is out, what they need from you, what they are unsure about, and what happens after launch. That alone eliminates a lot of theatre.',
+              text: 'Send the same brief to every shop. Ask each to answer the same five questions: what is in scope, what is out, what they need from you, what they are unsure about, and what happens after launch. Then compare the answers side by side.',
             },
           ],
         },
@@ -1304,7 +1304,7 @@ export const articles: Article[] = [
               items: [
                 {
                   title: '1. Company and context',
-                  body: '[What you do] · [Why this project now] · [Cost of waiting another year]',
+                  body: '[What you do], [Why this project now], [Cost of waiting another year]',
                 },
                 {
                   title: '2. The job (one sentence)',
@@ -1312,7 +1312,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: '3. Users and what each needs to do',
-                  body: '[Role] · [Main tasks] · [Device / environment] · [How often]',
+                  body: '[Role], [Main tasks], [Device / environment], [How often]',
                 },
                 {
                   title: '4. What exists today',
@@ -1320,11 +1320,11 @@ export const articles: Article[] = [
                 },
                 {
                   title: '5. Integrations and data',
-                  body: '[Systems to connect] · [Direction of data flow] · [Data quality and volume] · [Access you have or need]',
+                  body: '[Systems to connect], [Direction of data flow], [Data quality and volume], [Access you have or need]',
                 },
                 {
                   title: '6. Constraints',
-                  body: '[Legal / technical / organizational walls the build must respect]',
+                  body: '[Legal, technical, and organizational limits the build must respect]',
                 },
                 {
                   title: '7. Non-goals (v1)',
@@ -1336,24 +1336,24 @@ export const articles: Article[] = [
                 },
                 {
                   title: '9. Timeline and budget band',
-                  body: '[Hard dates if any] · [Rough CAD range you are prepared to discuss]',
+                  body: '[Hard dates if any], [Rough CAD range you are prepared to discuss]',
                 },
                 {
                   title: '10. Questions for the shop',
-                  body: '[What you are unsure about and want honest counsel on]',
+                  body: '[What you are unsure about and want advice on]',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'Attach screenshots, a sample export, or a photo of the paper form if you have them. Visual context saves a round of questions.',
+              text: 'Attach screenshots, a sample export, or a photo of the paper form if you have them. It saves a round of questions.',
             },
           ],
         },
       ],
       closing: [
-        'A brief will not get you identical quotes. Projects have unknowns, and good shops price risk differently. What it will get you is proposals that describe the same job, so you can compare craft and honesty instead of comparing guesses.',
-        'We build custom software for SMEs, and a clear brief makes the first conversation far more useful. If you have a draft and want a plain read on what is missing before you send it out, we are glad to look it over. Bring the one-pager. We will start there.',
+        'Quotes will still differ, because projects have unknowns and good shops price risk differently. With a clear brief, they will at least describe the same job.',
+        'If you have a draft and want to know what is missing before you send it out, we are glad to look it over. Bring it to a first conversation, which has no fee.',
       ],
     },
   },
@@ -1361,9 +1361,9 @@ export const articles: Article[] = [
     slug: 'scoping-mvp-without-painting-into-corner',
     title: 'Scoping an MVP without painting yourself into a corner',
     description:
-      'How SMEs can scope an MVP that ships a useful first slice without disposable code: MVP vs prototype vs pilot, what to protect, phasing, and honest acceptance criteria.',
+      'How SMEs can scope a first version that is useful and can grow: MVP, prototype, or pilot, what to cut, what to protect, and how to agree on “done.”',
     excerpt:
-      'An MVP should be the smallest honest version of the real system, not a throwaway demo. Here is how to cut scope without cutting the foundations you will need in six months.',
+      'An MVP should be the smallest version of the system you intend to keep. Here is how to cut features without cutting the foundations you will need in six months.',
     category: 'Owning your code',
     tags: [
       'MVP',
@@ -1388,9 +1388,9 @@ export const articles: Article[] = [
     slateId: 'mvp-without-corner',
     content: {
       intro: [
-        'MVP has become one of the most abused words in software. It gets used to justify half-built products, ugly shortcuts, and demos that never become systems. Then, a year later, the company is told it needs a full rewrite because “we were just doing an MVP.”',
-        'That is not what an MVP is for. A good MVP is the smallest honest version of the real system: enough to put in front of real users, doing real work, on production data. Small does not mean disposable. Small means you chose what to defer, on purpose, without lying to yourself about what you are building.',
-        'This piece is for product and ops leads with a limited budget who need something useful soon, and who cannot afford to throw away the first version six months from now.',
+        '“MVP,” short for minimum viable product, gets used to justify half-built products, ugly shortcuts, and demos that never become systems. A year later, the company is told it needs a full rewrite because “we were just doing an MVP.”',
+        'A good MVP is the smallest version of the system you intend to keep: enough to put in front of users doing their daily work, on production data. You choose on purpose what to leave for later, and everyone knows what has been left out.',
+        'This note is for product and operations leads with a limited budget who need something useful soon, and who cannot afford to throw away the first version six months from now.',
       ],
       sections: [
         {
@@ -1398,28 +1398,28 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'People mix these three up constantly. Each has a different job. Picking the wrong one is how you end up with the wrong estimate, the wrong timeline, and the wrong argument in month four.',
+              text: 'People mix these three up, and each has a different job. Pick the wrong one and you get the wrong estimate and the wrong timeline.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'Prototype.',
-                  body: 'Built to answer a question: will this workflow feel right, will this integration work, will anyone use it on a phone in a cold warehouse? A prototype can be rough. It can run on fake data. It is allowed to be thrown away once you have the answer.',
+                  body: 'Built to answer a question: will this workflow feel right, will this integration work, will anyone use it on a phone in a cold warehouse? A prototype can be rough and run on fake data, and you can throw it away once you have the answer.',
                 },
                 {
                   title: 'Pilot.',
-                  body: 'A controlled run with a small group on real data for a fixed period. You are testing adoption and failure modes before you widen the rollout. A pilot can be built on MVP-quality code, but the goal is learning, not permanence.',
+                  body: 'A controlled run with a small group on real data for a fixed period. You are testing adoption and failure modes before you widen the rollout. A pilot can run on MVP-quality code, but its purpose is to learn.',
                 },
                 {
                   title: 'MVP.',
-                  body: 'The first production slice of the system you intend to keep. Real users, real data, real hosting. You cut features, not foundations. What ships should be extendable without a rewrite if phase two goes ahead.',
+                  body: 'The first production slice of the system you intend to keep, with your own users, data, and hosting. You cut features and keep the foundations, so it can be extended without a rewrite if phase two goes ahead.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'If you only need to learn whether an idea works, say prototype. If you need something your team will run the business on next quarter, say MVP and scope accordingly. Mixing the words mixes the expectations, and that is where trust breaks down.',
+              text: 'If you only need to learn whether an idea works, ask for a prototype. If your team will run the business on it next quarter, ask for an MVP and scope accordingly. When the two sides use the same word for different things, the disagreement surfaces months later.',
             },
           ],
         },
@@ -1428,7 +1428,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Cutting scope is the whole game. The mistake is cutting the wrong layer. Polish, reports, and edge cases are fair game. Architecture, data model, and auth are usually not.',
+              text: 'The usual mistake is cutting the wrong layer. Polish, reports, and edge cases can wait. Architecture, the data model, and authentication usually cannot.',
             },
             {
               type: 'lead',
@@ -1451,7 +1451,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Cosmetic perfection.',
-                  body: 'Clean and clear beats flashy. You are not launching a marketing site.',
+                  body: 'Clean and clear is enough for v1.',
                 },
                 {
                   title: 'Automations you have not validated.',
@@ -1480,17 +1480,17 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Audit trail for anything regulated or financial.',
-                  body: 'If you will need it eventually, design for it now. Retrofitting logs is miserable.',
+                  body: 'If you will need it eventually, design for it now. Adding logs afterwards is slow and error-prone.',
                 },
                 {
                   title: 'Deployment and environments.',
-                  body: 'Staging, backups, a path to production that does not live on someone’s laptop. Boring infrastructure is part of the MVP if the MVP is real.',
+                  body: 'Staging, backups, and a path to production that does not live on someone’s laptop. These belong in the MVP too.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'A useful question in every scoping meeting: if we never get phase two funding, would we still be glad we built v1 this way? If the answer is no, you are building a prototype and should price and plan it as one.',
+              text: 'Ask this in every scoping meeting: if we never get phase two funding, would we still be glad we built v1 this way? If the answer is no, you are building a prototype and should price and plan it as one.',
             },
           ],
         },
@@ -1499,51 +1499,51 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Good phasing feels like uncovering layers, not throwing away floors. Each phase should add capability to the same core, not fork into a parallel system nobody maintains.',
+              text: 'Each phase should add to the same core system, so that you never end up maintaining two.',
             },
             {
               type: 'list',
               items: [
                 {
-                  title: 'Slice by user job, not by screen count.',
-                  body: 'Phase one: field tech logs an inspection. Phase two: manager approves and billing pulls from it. Same record, new views and rules. Not a second app.',
+                  title: 'Divide the work by user job.',
+                  body: 'In phase one, a field tech logs an inspection. In phase two, a manager approves it and billing pulls from it. Both phases use the same record in the same app, with new views and rules.',
                 },
                 {
-                  title: 'Name what each phase unlocks.',
-                  body: '“Phase two” should mean a specific outcome, not “everything we ran out of time for.”',
+                  title: 'Name what each phase delivers.',
+                  body: '“Phase two” should mean a specific outcome. “Everything we ran out of time for” is not one.',
                 },
                 {
                   title: 'Keep one database, one auth system, one deployment.',
-                  body: 'Multiple stacks for multiple phases is how SMEs end up paying twice.',
+                  body: 'With a separate stack for each phase, you end up paying twice.',
                 },
                 {
                   title: 'Budget phase two before you start phase one.',
-                  body: 'Not the exact dollars. The rough shape. If there is no credible path to phase two, scope phase one as a complete product that stands alone.',
+                  body: 'You need only a rough size. If there is no credible path to phase two, scope phase one as a complete product that stands alone.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'Draw a simple diagram: boxes for user groups, arrows for data flow, shaded areas for “this phase” vs “later.” If the diagram needs a second diagram to explain phase two, the phasing is probably fantasy.',
+              text: 'Draw a simple diagram: boxes for user groups, arrows for data flow, shading for “this phase” and “later.” If phase two needs a diagram of its own, the phasing probably needs more work.',
             },
           ],
         },
         {
-          heading: 'Acceptance criteria that prevent scope fog',
+          heading: 'Acceptance criteria anyone can check',
           blocks: [
             {
               type: 'p',
-              text: '“Done” is where MVPs go to argue. Write acceptance criteria before build starts, in language a non-developer can verify in an afternoon.',
+              text: 'People disagree about what “done” means. Write acceptance criteria before the build starts, in language a non-developer can verify in an afternoon.',
             },
             {
               type: 'list',
               items: [
                 {
-                  title: 'Behaviour, not adjectives.',
+                  title: 'Describe behaviour.',
                   body: '“User can submit a form offline and it syncs when back on Wi-Fi” beats “works well on mobile.”',
                 },
                 {
-                  title: 'Real data volumes.',
+                  title: 'Your own data volumes.',
                   body: '“Handles last month’s actual export file without timing out” beats “performant.”',
                 },
                 {
@@ -1552,37 +1552,37 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Failure cases.',
-                  body: 'What happens when the integration is down, when validation fails, when someone duplicates a record. Silence is not acceptance.',
+                  body: 'What happens when the integration is down, when validation fails, or when someone duplicates a record.',
                 },
                 {
                   title: 'Out of scope, listed explicitly.',
-                  body: 'The features you are not shipping in v1 should appear in the same document as the ones you are. That is how you stop “I thought that was included.”',
+                  body: 'The features you are not shipping in v1 should appear in the same document as the ones you are. It prevents “I thought that was included.”',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'Attach the criteria to the brief and the quote. When scope creep arrives dressed as a small tweak, you have a shared reference that is not memory.',
+              text: 'Attach the criteria to the brief and the quote. When someone asks for a small change, both sides can check it against the same document.',
             },
           ],
         },
         {
-          heading: 'When “phase 2” is a lie',
+          heading: 'When “phase two” will not happen',
           blocks: [
             {
               type: 'p',
-              text: 'Phase two is sometimes a polite fiction: a way to win the deal now and defer the hard conversation about money until everyone is emotionally invested. A few signs the phasing story will not hold.',
+              text: 'Phase two is sometimes a way to win the deal now and put off the hard conversation about money. These are signs that the phasing will not hold.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'Phase one is unusable without phase two.',
-                  body: 'If v1 does not deliver value on its own, it is not an MVP. It is a down payment on a gamble.',
+                  body: 'If v1 does not deliver value on its own, it is not an MVP. You are paying now for something that depends on money you may not have.',
                 },
                 {
                   title: 'Nobody has budget authority for phase two.',
-                  body: '“We will find the money later” is not a plan. Later arrives with new priorities.',
+                  body: '“We will find the money later” is not a plan, because later brings new priorities.',
                 },
                 {
                   title: 'Phase two scope is “everything else.”',
@@ -1590,17 +1590,17 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'The technical foundation assumes phase two that may never come.',
-                  body: 'Over-building for a future that is uncertain is its own failure mode. Build extendable, not empty.',
+                  body: 'Building heavily for a future that may not arrive wastes money too. Make v1 easy to extend and stop there.',
                 },
                 {
                   title: 'Success metrics only exist for the full vision.',
-                  body: 'If you cannot measure whether phase one worked, you will not get an honest yes for phase two.',
+                  body: 'If you cannot measure whether phase one worked, nobody will have a good reason to approve phase two.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'Honest phasing sounds smaller. “We will ship logging and billing export in nine weeks. If adoption hits X, we scope approvals next.” That is a plan you can fund and defend.',
+              text: 'A plan you can fund sounds smaller: “We will ship logging and billing export in nine weeks. If adoption hits X, we scope approvals next.”',
             },
           ],
         },
@@ -1609,30 +1609,30 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Run this with your shop before the contract is inked. It takes an hour and saves a season of regret.',
+              text: 'Go through this with your shop before you sign. It takes about an hour.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: '1. Are we building an MVP, a prototype, or a pilot?',
-                  body: 'One word. Agreed definition.',
+                  body: 'Agree on one word and what it means.',
                 },
                 {
-                  title: '2. What job does v1 complete for a real user?',
+                  title: '2. What job does v1 complete for a user?',
                   body: 'In one sentence, without mentioning future phases.',
                 },
                 {
                   title: '3. What foundations are protected in the estimate?',
-                  body: 'Data model, auth, integrations, ops. Named explicitly.',
+                  body: 'Data model, authentication, integrations, and operations, each one named.',
                 },
                 {
                   title: '4. What is explicitly out of v1?',
-                  body: 'Written down, not implied.',
+                  body: 'Get the list in writing.',
                 },
                 {
                   title: '5. What are the acceptance criteria?',
-                  body: 'Testable by you, not only by the dev team.',
+                  body: 'You should be able to test them yourself.',
                 },
                 {
                   title: '6. If phase two never happens, is v1 still worth what we paid?',
@@ -1642,24 +1642,24 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'A shop that pushes back on fuzzy scope is doing you a favour. A shop that says yes to everything and cuts foundations is selling you a prototype at MVP prices.',
+              text: 'A shop that pushes back on vague scope is doing you a favour. If it says yes to everything and cuts the foundations, you are buying a prototype at MVP prices.',
             },
           ],
         },
       ],
       closing: [
-        'The point of an MVP is not to be small for its own sake. It is to be honest: about what users need first, about what must last, and about what you are willing to defer without fooling yourself.',
-        'We build custom software for SMEs, and the best projects often start with a tight first slice that still feels like the real thing. If you are scoping an MVP and want a plain read on what to cut and what to protect, we are glad to walk through it with you. Bring the one-sentence job and the list of what you are tempted to defer. We will start there.',
+        'A small first version works when everyone agrees on what users need first, what has to last, and what can wait.',
+        'If you are scoping an MVP and want help deciding what to cut, book a consultation. Bring the job in one sentence and the list of things you are tempted to leave for later.',
       ],
     },
   },
   {
     slug: 'food-systems-traceability-software-sme',
-    title: 'Food systems software: traceability without the enterprise theatre',
+    title: 'Food traceability software that fits a smaller operation',
     description:
-      'Practical traceability for food-sector SMEs: what it means on the floor, data you already have, common failures, and where to start before enterprise software or AI.',
+      'Traceability for food-sector SMEs: what it means on the floor, the data you already have, why projects fail, and what to build first.',
     excerpt:
-      'Traceability fails when it is bolted on at the end. For processors and agrifood SMEs, it works when it matches how product actually moves from field to buyer.',
+      'Traceability works when the system follows the way product moves from field to buyer. Here is what that looks like for processors and agrifood SMEs.',
     category: 'Sector',
     tags: [
       'food systems',
@@ -1685,8 +1685,8 @@ export const articles: Article[] = [
     content: {
       intro: [
         'Traceability in food systems sounds like something only large exporters need. Then a buyer asks where a batch came from, a regulator asks for records you cannot produce in one afternoon, or a recall forces you to trace a lot through three spreadsheets and a WhatsApp thread.',
-        'At that point, traceability stops being a buzzword and becomes a Tuesday. The question is not whether you need it. The question is whether your system matches how product actually moves through your operation, or whether you are trying to tape an enterprise portal onto a process that still runs on paper and memory.',
-        'This piece is for food processors, co-ops, and agrifood SMEs who need practical chain-of-custody without buying a platform built for a company ten times their size.',
+        'By then you need the answer that day. What matters then is whether your system follows the way product moves through your operation. An enterprise portal taped onto a process that still runs on paper and memory will not.',
+        'This note is for food processors, co-ops, and agrifood SMEs who need chain-of-custody records without buying a platform built for a company ten times their size.',
       ],
       sections: [
         {
@@ -1694,7 +1694,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Traceability is the ability to follow a product, or a lot, backward and forward through your chain: where inputs came from, what happened to them on your floor, and where shipments went. That is it. Everything else is packaging.',
+              text: 'Traceability is the ability to follow a product, or a lot, backward and forward through your chain: where inputs came from, what happened to them on your floor, and where shipments went.',
             },
             {
               type: 'p',
@@ -1709,30 +1709,30 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Batch or lot identity that holds together.',
-                  body: 'A code on the label ties to a record in your system. Mixing, splitting, and repacking create new lots with clear parentage, not mystery blends.',
+                  body: 'A code on the label ties to a record in your system. Mixing, splitting, and repacking create new lots, each linked to the lots it came from.',
                 },
                 {
-                  title: 'Events, not just inventory counts.',
-                  body: 'Received, washed, cut, packed, held, shipped. The story matters as much as the quantity.',
+                  title: 'Events as well as inventory counts.',
+                  body: 'Received, washed, cut, packed, held, shipped. You need to know what happened to a lot as well as how much of it there is.',
                 },
                 {
-                  title: 'Records you can pull in hours, not weeks.',
-                  body: 'When a buyer or inspector asks, you are not reconstructing the month from three people’s notebooks.',
+                  title: 'Records you can pull within hours.',
+                  body: 'When a buyer or inspector asks, you should not have to rebuild the month from three people’s notebooks.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'Export rules, buyer audits, and sector programmes may ask for more depth over time. Start with the chain you actually run today. Software that does not match that chain will be fought every day until someone goes back to the spreadsheet.',
+              text: 'Export rules, buyer audits, and sector programmes may ask for more depth over time. Start with the chain you run today. If the software does not match it, people will work around it until someone goes back to the spreadsheet.',
             },
           ],
         },
         {
-          heading: 'Data you already have vs data you invent',
+          heading: 'Data you already have, and data you cannot rely on',
           blocks: [
             {
               type: 'p',
-              text: 'Most agrifood SMEs already generate traceability data. It just lives in the wrong shape: harvest tags, receiving slips, production logs, cold-room sheets, packing lists, invoices. The work is often collecting and linking, not inventing information from nothing.',
+              text: 'Most agrifood SMEs already generate traceability data. It sits on harvest tags, receiving slips, production logs, cold-room sheets, packing lists, and invoices. The work is mostly collecting and linking it.',
             },
             {
               type: 'lead',
@@ -1761,7 +1761,7 @@ export const articles: Article[] = [
             },
             {
               type: 'lead',
-              text: 'Data people invent because the process is broken',
+              text: 'Data you cannot rely on',
             },
             {
               type: 'list',
@@ -1780,18 +1780,18 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Narrative traceability.',
-                  body: '“Ask Marie, she was on shift that week.” Marie is invaluable. She is not a system.',
+                  body: '“Ask Marie, she was on shift that week.” That works until Marie is away.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'Good software starts by mirroring the honest path product takes, then makes that path easier to record. Bad software asks you to describe an ideal process you do not run, then blames the floor when adoption fails.',
+              text: 'Good software starts from the path product takes today and makes it easier to record. Trouble starts when the software describes an ideal process you do not run, and the floor gets blamed for not using it.',
             },
           ],
         },
         {
-          heading: 'Common failure modes',
+          heading: 'Why these projects fail',
           blocks: [
             {
               type: 'p',
@@ -1801,30 +1801,30 @@ export const articles: Article[] = [
               type: 'list',
               items: [
                 {
-                  title: 'The spreadsheet cathedral.',
-                  body: 'Years of tabs, macros, and colour codes only one person understands. It works until that person is on vacation or the file corrupts. Then traceability is whatever can be reconstructed.',
+                  title: 'The spreadsheet only one person understands.',
+                  body: 'Years of tabs, macros, and colour codes. It works until that person is on vacation or the file corrupts, and then you can trace only what someone manages to reconstruct.',
                 },
                 {
-                  title: 'The buyer portal bolt-on.',
-                  body: 'A large customer demands their format. Someone builds a one-off export or a separate portal just for them. Then a second buyer wants a different format. You are maintaining three truths.',
+                  title: 'A separate portal for each buyer.',
+                  body: 'A large customer demands their format, so someone builds a one-off export or a portal just for them. Then a second buyer wants a different format, and you are maintaining three versions of the same records.',
                 },
                 {
-                  title: 'Enterprise software, SME operation.',
-                  body: 'A platform built for global traceability, sold with a demo that skips the part where someone scans every crate on a wet loading dock at 6am. Licence fees match the brochure. Adoption matches reality.',
+                  title: 'Enterprise software in a small operation.',
+                  body: 'A platform built for global traceability, sold with a demo that skips the part where someone scans every crate on a wet loading dock at 6am. You pay the full licence fees, and few people use it.',
                 },
                 {
-                  title: 'Barcode theatre.',
-                  body: 'Labels printed, scanners bought, then used for the first week because the workflow around them is slower than pen and paper.',
+                  title: 'Scanners nobody uses.',
+                  body: 'Labels are printed and scanners bought, then used for a week, because the workflow around them is slower than pen and paper.',
                 },
                 {
-                  title: 'Traceability as a reporting layer only.',
-                  body: 'Pretty dashboards built on data nobody enters at the source. The report exists. The chain does not.',
+                  title: 'Reports without records.',
+                  body: 'Good-looking dashboards built on data nobody enters at the source.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'The failure is rarely technology alone. It is a mismatch between how product moves and how the system expects people to record it. Fix the match first. Tools second.',
+              text: 'The cause is rarely the technology alone. The system expects people to record things in a way that does not match how product moves. Fix that before you choose tools.',
             },
           ],
         },
@@ -1833,41 +1833,41 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'A sensible first version for most SMEs is smaller than the RFP template suggests, and more useful than a pilot that only works in the office.',
+              text: 'A sensible first version for most SMEs is smaller than an RFP template suggests, and it has to work on the floor as well as in the office.',
             },
             {
               type: 'list',
               items: [
                 {
-                  title: 'Lot identity at the moments that matter.',
-                  body: 'Receiving, transformation, and shipping. Capture there, not in a separate “traceability module” at the end of the day.',
+                  title: 'Lot identity at receiving, transformation, and shipping.',
+                  body: 'Capture it at those three points, as the work happens. A separate “traceability module” filled in at the end of the day will have gaps.',
                 },
                 {
                   title: 'Simple parent-child rules.',
-                  body: 'When lots combine or split, the system records what went into what. No black-box blending.',
+                  body: 'When lots combine or split, the system records what went into what.',
                 },
                 {
-                  title: 'One export shape that answers most questions.',
+                  title: 'One export that answers most questions.',
                   body: 'A standard report or file you can send to buyers and regulators, with filters by date, lot, and customer.',
                 },
                 {
-                  title: 'Search that works for ops, not only for auditors.',
+                  title: 'Search the operations team can use.',
                   body: '“Where did this lot go?” and “What came in on Tuesday?” answered in under a minute.',
                 },
                 {
                   title: 'Offline or low-friction capture where the work happens.',
-                  body: 'Cold rooms, fields, loading bays. If recording is harder than the task, the task wins.',
+                  body: 'Cold rooms, fields, loading bays. If recording is harder than the task, people will skip it.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'Defer the glossy customer portal, the blockchain slide, and the multi-year integration map until the internal chain is solid. Buyers care that you can answer accurately, not that you bought the most impressive noun.',
+              text: 'Leave the customer portal, the blockchain, and the multi-year integration map until the internal chain is solid. What buyers need from you is an accurate answer.',
             },
           ],
         },
         {
-          heading: 'Where AI helps later, not first',
+          heading: 'Where AI can help later',
           blocks: [
             {
               type: 'p',
@@ -1886,13 +1886,13 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'The order of operations.',
-                  body: 'First: one reliable internal record per lot. Second: clean enough exports for the buyers you serve. Third: assistive reading and search where volume justifies it.',
+                  body: 'First, one reliable internal record per lot. Second, clean exports for the buyers you serve. Third, assisted reading and search where volume justifies it.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'If your traceability problem is really a data capture problem, AI will automate confusion. Fix capture first. Models are seasoning, not the meal.',
+              text: 'If the records are not being captured, AI has nothing reliable to work from. Fix capture first.',
             },
           ],
         },
@@ -1901,26 +1901,26 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'We are a Montréal solidarity cooperative that builds custom software. Our founders come from food systems research and food processing. We are not a traceability vendor with a single product to fit every chain. We are a shop that listens to how product moves, then builds the smallest honest system that makes that movement legible.',
+              text: 'We are a Montréal solidarity cooperative that builds custom software. Our founders come from food systems research and food processing. On a custom project, we look at how your product moves and build the smallest system that can show it. We are also developing our own product for food processors, called Cahier.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'Walk the floor first.',
-                  body: 'Receiving, processing, packing, shipping. We want to see where labels are applied, where data is invented, and where people already cheat the official process.',
+                  body: 'Receiving, processing, packing, shipping. We want to see where labels are applied, where records are filled in afterwards, and where people work around the official process.',
                 },
                 {
                   title: 'Start from existing records.',
-                  body: 'Tags, forms, exports. Software should reduce double entry, not add a parallel universe.',
+                  body: 'Tags, forms, exports. The software should reduce double entry, so it has to begin with what you already record.',
                 },
                 {
                   title: 'Ship something the ops team will use in week one.',
-                  body: 'Traceability that only exists for audits is traceability that fails audits under pressure.',
+                  body: 'Records that are only kept for audits tend not to hold up in one.',
                 },
                 {
-                  title: 'Leave room for buyer-specific formats without forking the truth.',
-                  body: 'One internal chain, many export views.',
+                  title: 'Keep one set of records and many export formats.',
+                  body: 'Each buyer can have their own format without a separate copy of the data.',
                 },
                 {
                   title: 'Say when custom is the wrong answer.',
@@ -1930,7 +1930,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'We do not promise compliance on your behalf. Rules change, buyers differ, and inspectors ask their own questions. We promise software that makes your actual chain easier to show, without enterprise theatre you have to hire a team to maintain.',
+              text: 'We do not promise compliance on your behalf. Rules change, buyers differ, and inspectors ask their own questions. Our aim is software that makes your own chain easier to show, and that you can maintain without hiring a team for it.',
             },
           ],
         },
@@ -1945,24 +1945,24 @@ export const articles: Article[] = [
               type: 'list',
               items: [
                 {
-                  title: '1. Can we trace one real lot today, on paper, end to end?',
-                  body: 'If not, software will not fix the gap. Process might.',
+                  title: '1. Can we trace one lot today, on paper, end to end?',
+                  body: 'If not, look at the process first, because software will not fix that gap.',
                 },
                 {
-                  title: '2. Where are lots born, split, and buried in our operation?',
-                  body: 'Those moments are where capture must live.',
+                  title: '2. Where are lots created, split, and combined in our operation?',
+                  body: 'Those are the points where data has to be captured.',
                 },
                 {
-                  title: '3. What do our top three buyers actually ask for?',
-                  body: 'Build to that, not to a generic global standard.',
+                  title: '3. What do our top three buyers ask for?',
+                  body: 'Build for those requests before any general global standard.',
                 },
                 {
                   title: '4. Who will enter data at the source, and what will we remove to make room?',
-                  body: 'Adoption is a headcount and habit question.',
+                  body: 'Recording takes time, so something else has to go.',
                 },
                 {
                   title: '5. What is v1 success?',
-                  body: '“Pull a chain-of-custody report in ten minutes” beats “full digital transformation.”',
+                  body: '“Pull a chain-of-custody report in ten minutes” is specific enough to test. “Full digital transformation” is not.',
                 },
               ],
             },
@@ -1970,8 +1970,8 @@ export const articles: Article[] = [
         },
       ],
       closing: [
-        'Traceability is not a luxury feature for food-sector SMEs anymore. It is part of selling, operating, and sleeping at night when something goes wrong. It does not require an enterprise platform. It requires a chain that matches reality, recorded where the work happens.',
-        'If you are in food systems and trying to figure out whether to fix the spreadsheet, buy a platform, or build something that fits your chain, we are glad to walk through it with you. Bring one lot you shipped last month and how you traced it. We will start there.',
+        'Traceability is now part of selling food, for small businesses as well as large ones. You can do it without an enterprise platform if the system matches your chain and data is recorded where the work happens.',
+        'If you are deciding whether to fix the spreadsheet, buy a platform, or build something of your own, book a consultation. Bring one lot you shipped last month and show us how you traced it.',
       ],
     },
   },
@@ -1979,9 +1979,9 @@ export const articles: Article[] = [
     slug: 'is-your-data-ready-for-ai-checklist',
     title: 'Is your data ready for AI? A pre-flight checklist',
     description:
-      'A practical pre-flight checklist for SMEs before AI projects: data sources, quality, volume, privacy under Law 25, pipelines vs exports, and clear go/no-go signals.',
+      'A checklist for SMEs to run before an AI project: data sources, quality, volume, privacy under Law 25, pipelines, and when to go ahead.',
     excerpt:
-      'Models amplify whatever you feed them. Before you buy models or hype retainers, run this plain checklist on sources, quality, access, privacy, and whether your data is a pipeline or a pile of exports.',
+      'A model repeats whatever mess you feed it. Before you pay for one, run this checklist on your data sources, quality, access, and privacy.',
     category: 'Using AI',
     tags: [
       'AI',
@@ -2008,8 +2008,8 @@ export const articles: Article[] = [
     content: {
       intro: [
         'A lot of AI projects fail before the model does anything interesting. They fail in the data: scattered exports, inconsistent labels, access nobody can get, privacy rules nobody checked until legal saw the proposal.',
-        'Vendors will sell you a pilot anyway. Some will wrap the data cleanup inside a large retainer and call it “AI transformation.” The model is the easy part now. Your data is the part that is yours, and the part that decides whether any of this works.',
-        'This is a pre-flight checklist for ops leads and founders who have a specific AI use case in mind and want to know, honestly, whether the ground is solid enough to spend money. No fake thresholds. No magic numbers. Just questions worth answering on paper before anyone trains anything.',
+        'Vendors will sell you a pilot anyway. Some will wrap the data cleanup inside a large retainer and call it “AI transformation.” Models are easy to buy now. Whether one works for you depends mostly on your own data.',
+        'This checklist is for operations leads and founders who have a specific AI use case in mind and want to know whether their data can support it. There is no universal threshold to meet, only questions to answer on paper before you spend money.',
       ],
       sections: [
         {
@@ -2017,7 +2017,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Start with a simple inventory. Not a data lake strategy. A list on one page of where the information for this project actually lives today.',
+              text: 'Start with a one-page list of where the information for this project lives today.',
             },
             {
               type: 'list',
@@ -2032,11 +2032,11 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Confirm you can get it out.',
-                  body: 'API, scheduled export, manual download, screenshot. Be honest about manual steps. They have a labour cost and an error cost.',
+                  body: 'API, scheduled export, manual download, screenshot. Count the manual steps, because they have a labour cost and an error cost.',
                 },
                 {
                   title: 'Check admin access.',
-                  body: 'If the only person who can pull the export is leaving in April, that is a blocker, not a detail.',
+                  body: 'If the only person who can pull the export is leaving in April, sort that out first.',
                 },
                 {
                   title: 'Write down what “one record” means.',
@@ -2055,7 +2055,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'People want a magic minimum: ten thousand rows, six months of history, 95 percent accuracy. Real projects are messier. What matters is whether the data fits the job you are asking the model to do.',
+              text: 'People want a minimum: ten thousand rows, six months of history, 95 percent accuracy. Projects rarely work that way. Ask whether the data fits the job you are giving the model.',
             },
             {
               type: 'lead',
@@ -2078,17 +2078,17 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Is there a human-verified answer to learn from?',
-                  body: 'For classification or extraction, you need examples where someone already decided the right label or the right fields. Without that, you have text, not training data.',
+                  body: 'For classification or extraction, you need examples where someone already decided the right label or the right fields. Without those, there is nothing to train on or check against.',
                 },
               ],
             },
             {
               type: 'lead',
-              text: 'Volume without fake thresholds',
+              text: 'Volume questions',
             },
             {
               type: 'p',
-              text: 'Ask relative to the task, not against a blog post.',
+              text: 'How much you need depends on the task.',
             },
             {
               type: 'list',
@@ -2103,11 +2103,11 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Search over your material.',
-                  body: 'Less about row count, more about whether the content is indexed, current, and permissioned.',
+                  body: 'Row count matters less here. Check that the content is indexed, current, and permissioned.',
                 },
                 {
                   title: 'Anything predictive.',
-                  body: 'Usually needs longer, cleaner history than people expect. If you have three months of patchy records, you are not ready for forecasting. You are ready for a data cleanup project.',
+                  body: 'Usually needs longer, cleaner history than people expect. If you have three months of patchy records, start with a data cleanup project and leave forecasting for later.',
                 },
               ],
             },
@@ -2118,7 +2118,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'This section is boring until it is the reason legal shuts the project down. For Québec SMEs, Law 25 is part of the pre-flight, not a launch-day checkbox.',
+              text: 'For Québec SMEs, Law 25 belongs in the planning stage. Leave it until launch day and legal may shut the project down.',
             },
             {
               type: 'list',
@@ -2137,7 +2137,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Will data leave your environment?',
-                  body: 'Third-party APIs, hosted fine-tuning, support staff at the vendor reading samples. Each path needs a decision, not a shrug.',
+                  body: 'Third-party APIs, hosted fine-tuning, support staff at the vendor reading samples. Decide on each of these separately.',
                 },
                 {
                   title: 'Sector-specific rules.',
@@ -2160,7 +2160,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'A pile of CSV files on a drive is data. It is not a system. AI that needs fresh input every day cannot run on a monthly export someone forgets to run.',
+              text: 'A folder of CSV files is enough to test an idea. AI that needs fresh input every day cannot depend on a monthly export that someone has to remember to run.',
             },
             {
               type: 'list',
@@ -2175,11 +2175,11 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'APIs and event streams.',
-                  body: 'Data arrives when things happen. More engineering upfront, less heroics later.',
+                  body: 'Data arrives when things happen. This takes more engineering upfront and causes fewer emergencies later.',
                 },
                 {
                   title: 'Human-in-the-loop capture.',
-                  body: 'Sometimes the right “pipeline” is a simple internal tool where people confirm labels as they work. That is valid if you count the labour honestly.',
+                  body: 'Sometimes the right “pipeline” is a simple internal tool where people confirm labels as they work. That works if you count the labour.',
                 },
               ],
             },
@@ -2198,7 +2198,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Before you go live, you need a way to know when the model is wrong and who catches it. This is part of data readiness because the evaluation set is data too.',
+              text: 'Before you go live, you need a way to know when the model is wrong and who catches it. The examples you test it with are data too, so they belong on this checklist.',
             },
             {
               type: 'list',
@@ -2213,11 +2213,11 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Human review path.',
-                  body: 'Who sees low-confidence outputs? How fast? What do they do with them? A model without a review path is a liability.',
+                  body: 'Who sees low-confidence outputs, how fast, and what do they do with them? Without a review path, the model is a liability.',
                 },
                 {
                   title: 'Rollback.',
-                  body: 'If quality drops next month, can you turn it off without breaking the workflow? Readiness includes an exit ramp.',
+                  body: 'If quality drops next month, can you turn it off without breaking the workflow?',
                 },
               ],
             },
@@ -2228,26 +2228,26 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Score each line yes or no. A few nos does not always kill the project. It tells you what to fix first and what to stop pretending is ready.',
+              text: 'Score each line yes or no. A few nos do not always kill the project. They tell you what to fix first.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: '1. We named the specific task the model will do.',
-                  body: 'One job, not a platform vision.',
+                  body: 'Name one job.',
                 },
                 {
                   title: '2. We listed every data source and can pull a sample this week.',
-                  body: 'Without heroics.',
+                  body: 'Nobody has to work a weekend to get it.',
                 },
                 {
                   title: '3. We have labeled or verifiable examples for that task.',
                   body: 'Or we budgeted time to create them.',
                 },
                 {
-                  title: '4. The messy real-world variants are in the sample.',
-                  body: 'Not only the clean ones.',
+                  title: '4. The messy variants are in the sample.',
+                  body: 'Blurry scans and odd formats as well as the clean ones.',
                 },
                 {
                   title: '5. Privacy and sector rules are reviewed for this use.',
@@ -2263,13 +2263,13 @@ export const articles: Article[] = [
                 },
                 {
                   title: '8. We measured the baseline without AI.',
-                  body: 'Time, errors, cost. So we can tell if the project helped.',
+                  body: 'Time, errors, and cost, so that we can tell if the project helped.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'Eight yes answers: you are in pilot territory. Five to seven: fix the gaps or narrow the task. Below five: you likely have a data and operations project wearing an AI hat. That project may be worth doing. It is probably not worth buying models yet.',
+              text: 'Eight yes answers: you are ready for a pilot. Five to seven: fix the gaps or narrow the task. Below five: this is mainly a data and operations project. It may be worth doing, but it is probably too early to buy models.',
             },
           ],
         },
@@ -2278,7 +2278,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Not ready is a normal result. It is better than a pilot that teaches you the same thing for ten times the price.',
+              text: '“Not ready” is a normal result, and it is much cheaper to learn it from a checklist than from a pilot.',
             },
             {
               type: 'list',
@@ -2293,11 +2293,11 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Run a labeling sprint.',
-                  body: 'Two weeks of structured human labeling on past cases. Unglamorous, often enough to unlock the pilot.',
+                  body: 'Two weeks of structured human labeling on past cases is often enough to make the pilot possible.',
                 },
                 {
                   title: 'Improve search before chat.',
-                  body: 'If the real problem is finding answers in existing docs, structured search plus good metadata may solve it without a model.',
+                  body: 'If the problem is finding answers in existing docs, structured search plus good metadata may solve it without a model.',
                 },
                 {
                   title: 'Postpone predictive work.',
@@ -2307,24 +2307,24 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'Saying “not yet” is not anti-AI. It is how you avoid paying model prices for spreadsheet work.',
+              text: 'Waiting until the data is ready keeps you from paying model prices for spreadsheet work.',
             },
           ],
         },
       ],
       closing: [
-        'Data readiness is not a one-time certification. Systems change, vendors change fields, and last year’s clean export becomes this year’s mixed-up CSV. The checklist is worth rerunning whenever the use case, the source, or the privacy context shifts.',
-        'We build custom software for SMEs, and good AI work often starts with no model at all: inventories, pipelines, labeling, and the quiet fixes that make a pilot worth running. If you have a use case in mind and want a plain pre-flight read on the data side, we are glad to walk through this list with you. Bring your source list and one messy sample. We will start there.',
+        'Run this checklist again whenever the use case, the source, or the privacy context changes. Vendors change fields, and last year’s clean export can be this year’s mess.',
+        'Good AI work often starts with inventories, pipelines, and labeling, before any model. If you have a use case in mind, book a consultation and bring your source list and one messy sample. We will go through this list with you.',
       ],
     },
   },
   {
     slug: 'five-year-cost-saas-vs-custom',
-    title: 'Five-year cost: SaaS vs custom (without the spreadsheet fantasy)',
+    title: 'SaaS or custom software: comparing the cost over five years',
     description:
-      'How SMEs can compare five-year SaaS and custom software TCO with honest ranges: hidden costs, creep patterns, post-launch maintenance, and when the expensive option wins.',
+      'How SMEs can compare SaaS and custom software over five years: hidden costs, how SaaS bills grow, maintenance after launch, and a worked example in CAD.',
     excerpt:
-      'Monthly SaaS feels cheap until workarounds, seats, and lock-in show up on the bill. Here is how to think in five-year totals without pretending the spreadsheet is precise.',
+      'Monthly SaaS feels cheap until workarounds, extra seats, and lock-in show up on the bill. Here is how to compare it with a custom build over five years.',
     category: 'Decisions',
     tags: [
       'TCO',
@@ -2350,9 +2350,9 @@ export const articles: Article[] = [
     slateId: 'saas-vs-custom-tco',
     content: {
       intro: [
-        'The SaaS pitch is monthly. The custom quote is upfront. So the meeting ends with someone multiplying the subscription by twelve, comparing it to the build price, and declaring custom insane before lunch is over.',
-        'That math leaves out most of what you will actually pay. SaaS stacks grow seats, add-ons, connectors, and workarounds. Custom software has a bill after launch too. Five years is where the picture gets honest, if you count everything and stop pretending one decimal place means certainty.',
-        'This piece is a TCO frame for finance-aware operators: what to include, how SaaS creeps, what custom really costs after go-live, a worked example in ranges, and when the line that looks expensive on day one is cheaper by year five.',
+        'The SaaS price is monthly and the custom quote is upfront. So someone multiplies the subscription by twelve, compares it to the build price, and rules custom out before lunch.',
+        'That math leaves out most of what you will pay. SaaS stacks grow seats, add-ons, connectors, and workarounds, and custom software has a bill after launch too. Five years is long enough to see both, as long as you count everything and work in ranges.',
+        'This note covers what to include in the total cost of ownership (TCO), how SaaS bills grow, what custom costs after launch, and a worked example in ranges.',
       ],
       sections: [
         {
@@ -2360,7 +2360,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Total cost of ownership is not a vendor invoice. It is every dollar and every hour the choice costs you over the period you care about. For most SMEs comparing SaaS and custom, five years is a useful horizon: long enough for subscriptions to compound, short enough that you are not forecasting fiction.',
+              text: 'Total cost of ownership is every dollar and every hour the choice costs you over the period you care about. For most SMEs comparing SaaS and custom, five years is a useful horizon: long enough for subscriptions to compound, short enough to forecast.',
             },
             {
               type: 'lead',
@@ -2395,7 +2395,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Exit cost.',
-                  body: 'Export fees, migration to the next tool, double-running systems during cutover. Lock-in is a line item, just often paid late.',
+                  body: 'Export fees, migration to the next tool, and double-running systems during cutover.',
                 },
               ],
             },
@@ -2416,30 +2416,30 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Maintenance and change.',
-                  body: 'Security patches, dependency updates, small feature requests. Budget fifteen to twenty-five percent of the original build per year as a planning band, not a promise.',
+                  body: 'Security patches, dependency updates, small feature requests. As a planning band, budget fifteen to twenty-five percent of the original build per year.',
                 },
                 {
                   title: 'Internal product ownership.',
-                  body: 'Someone steers priorities, accepts work, tests releases. It can be a fraction of a role, but zero is how systems rot.',
+                  body: 'Someone steers priorities, accepts work, tests releases. It can be a fraction of a role, but somebody has to hold it.',
                 },
                 {
                   title: 'Major enhancements.',
-                  body: 'New modules, new integrations, regulatory changes. Phase two is real money. Decide upfront whether it is funded or deferred.',
+                  body: 'New modules, new integrations, regulatory changes. Decide upfront whether phase two is funded or deferred.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'If an item is unknown, use a range and note the assumption. Ranges are honest. False precision is how bad decisions get stamped with a spreadsheet.',
+              text: 'If an item is unknown, use a range and note the assumption.',
             },
           ],
         },
         {
-          heading: 'How SaaS cost creep actually happens',
+          heading: 'How SaaS costs creep up',
           blocks: [
             {
               type: 'p',
-              text: 'SaaS rarely jumps in one dramatic line item. It creeps through a dozen small yeses.',
+              text: 'SaaS costs rarely jump all at once. They grow through a dozen small approvals.',
             },
             {
               type: 'list',
@@ -2450,11 +2450,11 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Tier upgrades.',
-                  body: 'The report you need sits in the next plan. So does the API access. So does SSO.',
+                  body: 'The report you need sits in the next plan. So does the API access, and so does single sign-on (SSO).',
                 },
                 {
                   title: 'Module sprawl.',
-                  body: 'Inventory module, field service module, advanced analytics. Each reasonable alone. Together they are a second software budget.',
+                  body: 'Inventory module, field service module, advanced analytics. Each is reasonable alone, and together they are a second software budget.',
                 },
                 {
                   title: 'Integration tax.',
@@ -2462,7 +2462,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Storage and usage fees.',
-                  body: 'Documents, photos, API calls, automated jobs. Fine at low volume. Surprising at operational scale.',
+                  body: 'Documents, photos, API calls, automated jobs. These cost little at low volume and can surprise you as you grow.',
                 },
                 {
                   title: 'Professional services.',
@@ -2472,7 +2472,7 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'Creep is not a moral failure. It is the business model. Your defence is to model year three and year five explicitly, not just year one’s introductory price.',
+              text: 'SaaS pricing is designed to work this way. Work out year three and year five as well as year one’s introductory price.',
             },
           ],
         },
@@ -2481,7 +2481,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Custom software is not free once it ships. The difference is where the money goes: you are paying for change you choose, not for seats on someone else’s roadmap.',
+              text: 'Custom software is not free once it ships. You pay for the changes you choose, where a subscription charges you for seats on someone else’s roadmap.',
             },
             {
               type: 'list',
@@ -2496,7 +2496,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Evolving the product.',
-                  body: 'New rules, new buyer requirements, new internal process. Custom shines when the change is yours. It still costs labour.',
+                  body: 'New rules, new buyer requirements, new internal process. You choose the changes and when to make them, and each one costs labour.',
                 },
                 {
                   title: 'Knowledge continuity.',
@@ -2506,12 +2506,12 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'A useful planning split: separate “run” from “improve.” Run is non-negotiable. Improve is where ROI lives. If you cannot fund run, custom is a bad bet no matter how good the build.',
+              text: 'When you plan, separate “run” from “improve.” Run is non-negotiable, and improve is where you get the return. If you cannot fund run, custom is a bad bet no matter how good the build.',
             },
           ],
         },
         {
-          heading: 'A worked example in ranges, not false precision',
+          heading: 'A worked example, in ranges',
           blocks: [
             {
               type: 'p',
@@ -2569,11 +2569,11 @@ export const articles: Article[] = [
             },
             {
               type: 'p',
-              text: 'In this shape, custom looks higher in year one and often lower by year five. SaaS looks cheaper early and climbs with seats and modules. On these numbers the crossover comes around year three, assuming the custom build stays focused. The totals also overlap: custom at the top of its range costs more over five years than SaaS at the bottom of its range.',
+              text: 'In this example, custom costs more in year one and often less by year five. SaaS looks cheaper early and climbs with seats and modules. On these numbers the crossover comes around year three, assuming the custom build stays focused. The totals also overlap: custom at the top of its range costs more over five years than SaaS at the bottom of its range.',
             },
             {
               type: 'p',
-              text: 'Change one assumption and the picture moves. Thirty staff instead of fifty narrows the gap. Heavy compliance widens custom’s run costs. A SaaS product that fits eighty percent out of the box flattens the SaaS curve. That is why the ranges matter more than the example.',
+              text: 'Change one assumption and the picture moves. Thirty staff instead of fifty narrows the gap. Heavy compliance widens custom’s run costs. A SaaS product that fits eighty percent out of the box flattens the SaaS curve. Put in your own numbers before you rely on it.',
             },
           ],
         },
@@ -2582,14 +2582,14 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Upfront price is a storytelling tool. Five-year TCO is closer to economics. Custom tends to win on total cost when several of these are true.',
+              text: 'Custom tends to win on total cost when several of these are true.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'The workflow is your advantage.',
-                  body: 'Software that encodes how you win in the market, not how you file expenses.',
+                  body: 'The software runs the part of the business that wins you customers.',
                 },
                 {
                   title: 'Seat count climbs but value per seat does not.',
@@ -2597,7 +2597,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'The SaaS stack is already crowded.',
-                  body: 'Three subscriptions and middleware to do one job is a tax.',
+                  body: 'You pay for three subscriptions and middleware to do one job.',
                 },
                 {
                   title: 'Integrations are fragile and frequent.',
@@ -2609,22 +2609,22 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'The process is stable enough to amortize a build.',
-                  body: 'You will use the same core workflow for years, not pivot quarterly.',
+                  body: 'You will use the same core workflow for years.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'SaaS tends to win on total cost when the job is commodity, the team is small, requirements change constantly, or a mature product already fits without heroic workarounds. That is a good outcome. TCO thinking should make SaaS the honest choice sometimes, not always push custom.',
+              text: 'SaaS tends to win on total cost when the job is commodity, the team is small, requirements change constantly, or a mature product already fits without heavy workarounds. In those cases, choose SaaS.',
             },
           ],
         },
         {
-          heading: 'How to build the comparison without fantasy',
+          heading: 'How to build the comparison',
           blocks: [
             {
               type: 'p',
-              text: 'You do not need a forty-tab model. You need the same horizon, the same scope, and visible assumptions.',
+              text: 'A short spreadsheet is enough, as long as every option covers the same five years and the same scope, and the assumptions are visible.',
             },
             {
               type: 'list',
@@ -2635,15 +2635,15 @@ export const articles: Article[] = [
                 },
                 {
                   title: '2. Use three columns.',
-                  body: 'SaaS, custom, hybrid. Hybrid is often the real answer.',
+                  body: 'SaaS, custom, and hybrid. Hybrid is often the answer.',
                 },
                 {
                   title: '3. Model low and high bands.',
-                  body: 'Not one number per line. Show what moves the total.',
+                  body: 'Put a range on each line, and show what moves the total.',
                 },
                 {
                   title: '4. Separate one-time and recurring.',
-                  body: 'So year-one cash flow is visible, not buried.',
+                  body: 'That keeps year-one cash flow visible.',
                 },
                 {
                   title: '5. Include internal hours.',
@@ -2655,32 +2655,32 @@ export const articles: Article[] = [
                 },
                 {
                   title: '7. Ask what has to be true for each path to win.',
-                  body: 'If the SaaS win requires a product that does not exist yet, that is a risk flag, not a plan.',
+                  body: 'If the SaaS win requires a product that does not exist yet, write that down as a risk.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'A spreadsheet that survives contact with leadership is one where anyone can point at a line and say “we assumed X.” If nobody can, the number is decoration.',
+              text: 'Anyone on the leadership team should be able to point at a line and see which assumption it rests on.',
             },
           ],
         },
         {
-          heading: 'A short decision lens after the math',
+          heading: 'Questions to ask after the math',
           blocks: [
             {
               type: 'p',
-              text: 'TCO tells you cost. It does not tell you fit. After the bands, run these questions.',
+              text: 'The totals tell you about cost. These questions are about fit.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'Can we fund run costs for the winner?',
-                  body: 'SaaS or custom, the recurring line has to be real.',
+                  body: 'SaaS or custom, the recurring cost has to be in the budget.',
                 },
                 {
-                  title: 'Does either path depend on heroics?',
+                  title: 'Does either path depend on something fragile?',
                   body: 'One person’s spreadsheet, one brittle integration, one vendor feature on the roadmap.',
                 },
                 {
@@ -2689,7 +2689,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Are we comparing a product to a project?',
-                  body: 'SaaS is renting a product. Custom is commissioning one. The economics differ because the asset differs.',
+                  body: 'With SaaS you rent a product. With custom you pay for one to be built, and you keep it.',
                 },
               ],
             },
@@ -2697,8 +2697,8 @@ export const articles: Article[] = [
         },
       ],
       closing: [
-        'Five-year TCO will not give you a single correct answer. It will give you a clearer argument: what you are paying for, what creeps, what you own, and where the crossover might live if your assumptions hold.',
-        'We build custom software for SMEs, and we spend a fair amount of time telling people to keep the SaaS stack when the math and the fit say so. If you are weighing custom against subscriptions and want someone to stress-test the assumptions without selling you a build, we are glad to walk through the bands with you. Bring the monthly invoices and the quote. We will start there.',
+        'Five-year totals will not give you a single correct answer. They will show what you are paying for, which costs grow, what you own at the end, and roughly where the two lines cross if your assumptions hold.',
+        'We build custom software for SMEs, and if the numbers and the fit favour SaaS, we will tell you to keep it. If you want someone to test your assumptions, book a consultation and bring the monthly invoices and the quote.',
       ],
     },
   },
@@ -2706,13 +2706,13 @@ export const articles: Article[] = [
     slug: 'when-not-to-build-custom-software',
     title: 'When we will tell you not to build custom',
     description:
-      'When a software shop should say no to custom work: SaaS wins, org problems, budget mismatches, and what honest counsel looks like instead of selling hours.',
+      'When a software shop should say no to custom work: a product already fits, the problem is organizational, or the budget does not match the job.',
     excerpt:
-      'A shop that always says yes is selling hours, not counsel. Here is when we tell SMEs not to build custom, what we offer instead, and what good clients do with a no.',
+      'Sometimes custom software is the wrong purchase. Here is when we will tell you not to build, what we suggest instead, and what to do after a no.',
     category: 'Owning your code',
     tags: [
       'custom software',
-      'honest counsel',
+      'advice',
       'build vs buy',
       'SaaS',
       'project fit',
@@ -2734,9 +2734,9 @@ export const articles: Article[] = [
     slateId: 'when-not-to-build',
     content: {
       intro: [
-        'Custom software is what we do. Saying no to it is part of the job.',
-        'That sounds like bad business until you have watched a company spend six figures on software that solved the wrong problem, or rebuilt something that already existed as a subscription, or launched a system nobody inside the company would own after the agency left.',
-        'A shop that always says yes is selling hours, not counsel. This piece is about when we decline custom work, what we say instead, and what buyers who want an honest partner should expect from a good no.',
+        'We build custom software for a living, and sometimes we will advise you against it.',
+        'That can sound like bad business. But companies do spend six figures on software that solves the wrong problem, rebuild something they could have rented, or launch a system nobody inside the company will own after the agency leaves.',
+        'This note covers when we decline custom work, what we suggest instead, and what you should expect from a shop that says no.',
       ],
       sections: [
         {
@@ -2744,45 +2744,45 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'The simplest reason for us to say no: the job is already well served by software you can rent, and custom would be ego, not advantage.',
+              text: 'The simplest reason to say no is that software you can rent already does the job well.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'Commodity back-office work.',
-                  body: 'Payroll, basic accounting, standard CRM, email marketing. Mature products exist. Buy them and spend your craft budget where you are different.',
+                  body: 'Payroll, basic accounting, standard CRM, email marketing. Mature products exist. Buy them and keep your budget for the work that sets you apart.',
                 },
                 {
-                  title: 'A good vertical fit you have not tried hard enough.',
-                  body: 'Sometimes the right answer is two more weeks evaluating existing tools, not six months building.',
+                  title: 'An existing product you have not fully tried.',
+                  body: 'Two more weeks evaluating existing tools may save you six months of building.',
                 },
                 {
-                  title: 'The pain is process, not software.',
+                  title: 'The problem is the process.',
                   body: 'Four approvals for a two-minute task will hurt in any system. Fix the steps first, then see what tool fits.',
                 },
                 {
                   title: 'The team is tiny and the need is generic.',
-                  body: 'Below a certain scale, subscriptions win on total cost and speed. Custom earns its keep when the workflow is specific and stable.',
+                  body: 'Below a certain scale, subscriptions win on total cost and speed. Custom makes sense when the workflow is specific and stable.',
                 },
                 {
                   title: 'You need speed this quarter more than fit next year.',
-                  body: 'Renting a close-enough tool while you learn is valid. Custom is a commitment.',
+                  body: 'Renting a close-enough tool while you learn is a sound choice, because a custom build is a commitment.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'Sometimes the right answer is to go back to the off-the-shelf product with a short list of configuration choices. That is a successful meeting.',
+              text: 'Sometimes the right answer is to go back to the off-the-shelf product with a short list of configuration choices, and that is a good result.',
             },
           ],
         },
         {
-          heading: 'Projects that are really org problems',
+          heading: 'When the problem is organizational',
           blocks: [
             {
               type: 'p',
-              text: 'Software gets requested when the real issue is ownership, incentives, or departments that do not agree on what “the process” is.',
+              text: 'Companies sometimes ask for software when the trouble is about ownership, incentives, or departments that do not agree on what “the process” is.',
             },
             {
               type: 'list',
@@ -2793,25 +2793,25 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'Competing definitions of success.',
-                  body: 'Operations wants speed. Finance wants control. Sales wants flexibility. Until leadership aligns on one primary job, software becomes a battlefield.',
+                  body: 'Operations wants speed, finance wants control, and sales wants flexibility. Until leadership aligns on one primary job, the software will not satisfy any of them.',
                 },
                 {
                   title: 'Change resistance treated as a UI problem.',
-                  body: 'If the floor will not use the current tool because they were never consulted, a prettier custom app repeats the same story.',
+                  body: 'If the floor will not use the current tool because they were never consulted, a prettier custom app will meet the same response.',
                 },
                 {
                   title: 'Data nobody will maintain.',
                   body: 'Custom systems need someone who cares about master data. Without that, you get an expensive empty database.',
                 },
                 {
-                  title: 'Politics dressed as requirements.',
+                  title: 'Requirements nobody has ranked.',
                   body: 'When every stakeholder adds a veto and nobody ranks priorities, the project is not ready for a build quote.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'In these cases we might suggest facilitated process work, a smaller pilot, or fixing ownership before code. Building through organizational fog is how budgets die.',
+              text: 'In these cases we might suggest facilitated process work, a smaller pilot, or naming an owner before any code is written.',
             },
           ],
         },
@@ -2820,18 +2820,18 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'Sometimes the idea is sound and the company is not in a position to carry it honestly yet.',
+              text: 'Sometimes the idea is sound and the company is not yet in a position to carry it.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'Budget below the real job.',
-                  body: 'We would rather say so than deliver a cut scope that fails in production and poisons the well for later.',
+                  body: 'We would rather say so than deliver a cut scope that fails in production and puts everyone off trying again.',
                 },
                 {
                   title: 'Timeline that only works if nothing goes wrong.',
-                  body: 'Fixed dates without room for discovery, integration surprises, or user testing are a prototype timeline, not an MVP timeline.',
+                  body: 'Fixed dates without room for discovery, integration surprises, or user testing suit a prototype. They do not suit an MVP.',
                 },
                 {
                   title: 'No plan for run costs.',
@@ -2842,14 +2842,14 @@ export const articles: Article[] = [
                   body: 'If you need full code ownership, your repo, and clean handover but the budget assumes a hosted white-label product, we should stop before both sides are unhappy.',
                 },
                 {
-                  title: 'AI scope with data readiness nowhere in sight.',
-                  body: 'We will not sell a model project when the pre-flight checklist fails and nobody wants to fund the boring fixes first.',
+                  title: 'An AI project without usable data.',
+                  body: 'We will not sell a model project when the data is not ready and nobody wants to fund the cleanup first.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'Mismatch is not moral judgment. It is fit. A no now can be a yes in twelve months when the budget, owner, and data catch up.',
+              text: 'A no now can be a yes in twelve months, when the budget, the owner, and the data catch up.',
             },
           ],
         },
@@ -2858,18 +2858,18 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'A useful no is specific, early, and leaves you with a path. Not a vague “we are not a good fit” email.',
+              text: 'A useful no is specific and early, and it leaves you with something to do next.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'We name the reason plainly.',
-                  body: 'SaaS fit, org readiness, budget, data, timeline. No corporate fog.',
+                  body: 'It might be SaaS fit, organizational readiness, budget, data, or timeline.',
                 },
                 {
                   title: 'We say it before you pay anything.',
-                  body: 'First conversations are free for a reason. The no should land there when it is obvious.',
+                  body: 'The first conversation has no fee, and when the answer is clearly no, you should hear it then.',
                 },
                 {
                   title: 'We point to alternatives.',
@@ -2877,49 +2877,49 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'We offer a narrower yes when it exists.',
-                  body: 'Sometimes the answer is not “no custom” but “not that custom.” A brief audit, a prototype, an integration fix, a data cleanup sprint.',
+                  body: 'Sometimes a smaller piece of work makes sense: a brief audit, a prototype, an integration fix, a data cleanup sprint.',
                 },
                 {
                   title: 'We stay willing to revisit.',
-                  body: 'Circumstances change. A no today is not a blacklist. It is a snapshot.',
+                  body: 'Circumstances change, and you are welcome back when yours do.',
                 },
               ],
             },
             {
               type: 'p',
-              text: 'You should leave the conversation understanding what would need to change for custom to make sense. If you do not, ask. Clarity is the product.',
+              text: 'You should leave the conversation understanding what would need to change for custom to make sense. If you do not, ask.',
             },
           ],
         },
         {
-          heading: 'What good clients do after a no',
+          heading: 'What to do after a no',
           blocks: [
             {
               type: 'p',
-              text: 'The best response to a no is curiosity, not argument.',
+              text: 'If a shop tells you not to build, here is what helps.',
             },
             {
               type: 'list',
               items: [
                 {
-                  title: 'They test the alternative.',
-                  body: 'Actually run the SaaS trial, tighten the process, assign an owner. See if the no was right.',
+                  title: 'Test the alternative.',
+                  body: 'Run the SaaS trial, tighten the process, assign an owner. See if the no was right.',
                 },
                 {
-                  title: 'They fix the named blocker.',
-                  body: 'Data cleanup, executive alignment, budget for run costs. Then they come back with evidence.',
+                  title: 'Fix the named blocker.',
+                  body: 'Data cleanup, executive alignment, budget for run costs. Then come back with evidence.',
                 },
                 {
-                  title: 'They narrow the ask.',
-                  body: 'One workflow, one integration, one quarter. Smaller honest scope often turns a no into a yes.',
+                  title: 'Narrow the request.',
+                  body: 'One workflow, one integration, one quarter. A smaller scope often turns a no into a yes.',
                 },
                 {
-                  title: 'They keep counsel separate from ego.',
-                  body: 'Being told not to build is not being told you are wrong. It is being told where the money works harder.',
+                  title: 'Try not to take it personally.',
+                  body: 'The advice is about where your money will do more. It does not mean the idea was bad.',
                 },
                 {
-                  title: 'They ask who else to talk to.',
-                  body: 'Sometimes the right answer is a different kind of partner. We are glad to say so when it is true.',
+                  title: 'Ask who else to talk to.',
+                  body: 'A different kind of partner may suit you better. We are glad to say so when it is true.',
                 },
               ],
             },
@@ -2934,22 +2934,22 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'If you are buying custom software, you should want a partner who will push back. A few signals that you are talking to one.',
+              text: 'If you are buying custom software, look for a partner who will push back. These are good signs.',
             },
             {
               type: 'list',
               items: [
                 {
                   title: 'They ask about SaaS before they ask about stack.',
-                  body: 'Curiosity about what you tried is a good sign.',
+                  body: 'They want to know what you have already tried.',
                 },
                 {
                   title: 'They name risks in the first meeting.',
-                  body: 'Integrations, adoption, data, maintenance. Not only upside.',
+                  body: 'Integrations, adoption, data, and maintenance come up alongside the benefits.',
                 },
                 {
                   title: 'They tie quotes to scope you can verify.',
-                  body: 'Acceptance criteria, non-goals, handover. Not mood boards.',
+                  body: 'Acceptance criteria, non-goals, and handover are in the quote.',
                 },
                 {
                   title: 'They can name work they would turn down.',
@@ -2957,7 +2957,7 @@ export const articles: Article[] = [
                 },
                 {
                   title: 'They are willing to lose the deal to keep trust.',
-                  body: 'That is the whole point.',
+                  body: 'They will tell you about a cheaper option even when someone else sells it.',
                 },
               ],
             },
@@ -2965,8 +2965,8 @@ export const articles: Article[] = [
         },
       ],
       closing: [
-        'Craft includes knowing what not to make. Custom software should earn its place in your business: where the workflow is yours, where rented tools bend you the wrong way, where ownership and five-year cost favour a build. Everywhere else, the honest answer is simpler and cheaper.',
-        'We are a Montréal solidarity cooperative that builds custom software for SMEs. If you want counsel that includes a no when a no is right, we are glad to start with the job you have in mind and tell you what we would actually do. Book a consultation. No fee for the first conversation. Honest counsel, no obligation.',
+        'Custom software makes sense where the workflow is yours, where rented tools bend you the wrong way, and where ownership and five-year cost favour a build. Everywhere else, buy something simpler and cheaper.',
+        'We are a Montréal solidarity cooperative that builds custom software for SMEs. Tell us the job you have in mind, and we will tell you whether we would build it. The first conversation has no fee and no obligation.',
       ],
     },
   },

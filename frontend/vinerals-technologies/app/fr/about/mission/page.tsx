@@ -44,8 +44,8 @@ const VALUES = [
     body: 'Nous améliorons notre démarche entre les projets et apportons de meilleurs outils au suivant.',
   },
   {
-    title: 'Les retombées avant la facture',
-    body: 'La réussite se mesure en temps gagné, en coûts réduits et en communautés mieux servies. Si un projet ne doit rien y changer, nous vous le disons avant que vous signiez.',
+    title: 'Des résultats visibles',
+    body: 'La réussite se mesure en temps gagné, en coûts réduits et en communautés mieux servies. Si nous ne pensons pas qu’un projet y contribuera, nous vous le disons avant que vous signiez.',
   },
   {
     title: 'Partie prenante de l’économie sociale',
@@ -56,8 +56,8 @@ const VALUES = [
 const GOALS = [
   {
     value: '50+',
-    title: 'PME outillées',
-    body: 'Des petites et moyennes entreprises dotées d’un logiciel solide d’ici 2027.',
+    title: 'PME avec leur propre logiciel',
+    body: 'Des petites et moyennes entreprises qui utilisent un logiciel que nous avons bâti pour elles d’ici 2027.',
   },
   {
     value: '10+',
@@ -77,16 +77,16 @@ const MEASURES = [
     body: 'Le temps gagné, les coûts réduits, les revenus accrus et les communautés mieux servies grâce aux logiciels que nous avons livrés.',
   },
   {
-    title: 'La portée, avec la qualité',
+    title: 'La portée',
     body: 'Le nombre de PME et d’organisations à mission qui ont un logiciel dont elles sont propriétaires.',
   },
   {
-    title: 'Des conditions qui tiennent',
+    title: 'Des conditions adaptées',
     body: 'Nous vérifions si les projets ont été divisés en étapes selon le budget du client.',
   },
   {
     title: 'Le bien-être des travailleurs',
-    body: 'Des salaires équitables, une charge de travail soutenable, du temps pour apprendre et une gouvernance démocratique qui se voit dans les décisions.',
+    body: 'Des salaires équitables, une charge de travail soutenable, du temps pour apprendre et une voix dans les décisions.',
   },
   {
     title: 'La contribution à l’écosystème',
@@ -116,13 +116,13 @@ export default function FrenchMissionPage() {
                 Nous existons pour mettre des développeurs d’expérience à la portée des petites et moyennes entreprises partout au Canada, avec une attention particulière à l’économie sociale du Québec.
               </p>
               <p className="mb-6 leading-relaxed text-[var(--ink-muted)]">
-                Un bon logiciel a un coût, parce qu’il demande des personnes compétentes, une architecture adéquate, de la sécurité et des tests. Des débutants et des gabarits ne donnent pas le même résultat.
+                Un bon logiciel demande des personnes compétentes, une architecture adéquate, de la sécurité et des tests. Des débutants et des gabarits ne donnent pas le même résultat.
               </p>
               <p className="mb-6 leading-relaxed text-[var(--ink-muted)]">
                 Comme coopérative de solidarité, nous divisons les projets en étapes pour qu’une entreprise en croissance puisse se les permettre, sans baisser la qualité ni sous-payer les personnes qui font le travail.
               </p>
               <p className="leading-relaxed text-[var(--ink-muted)]">
-                Avant d’écrire du code, nous vous aidons à comprendre ce qui est possible avec l’IA et les logiciels. C’est souvent plus important que le budget.
+                Avant d’écrire du code, nous vous aidons à comprendre ce qui est possible avec l’IA et les logiciels. Pour bien des entreprises, cela compte plus que le budget.
               </p>
             </div>
           </div>
@@ -132,7 +132,7 @@ export default function FrenchMissionPage() {
           <div className="max-w-3xl">
             <h2 className="section-headline mb-6">Ce que nous voulons rendre possible</h2>
             <p className="max-w-[52ch] leading-relaxed text-[var(--ink-muted)]">
-              Qu’une clinique communautaire ait un portail patient digne du réseau hospitalier. Qu’une ferme familiale dispose de la traçabilité que la grande industrie agroalimentaire tient pour acquise. Qu’un OBNL mette en service l’outil de mesure d’impact que son mandat réclame, fait sur mesure et qui lui appartient entièrement une fois payé.
+              Nous voulons qu’une clinique communautaire ait un portail patient aussi bon que celui du réseau hospitalier, qu’une ferme familiale ait la traçabilité que la grande industrie agroalimentaire tient pour acquise et qu’un OBNL ait un outil de mesure d’impact conçu selon son mandat. Dans chaque cas, le code leur appartient une fois payé.
             </p>
           </div>
         </Section>

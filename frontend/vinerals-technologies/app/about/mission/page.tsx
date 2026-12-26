@@ -41,8 +41,8 @@ const VALUES = [
     body: 'We refine the process between projects and bring better tools to the next one.',
   },
   {
-    title: 'Impact over invoice',
-    body: 'Success is time saved, costs cut, and communities better served. If a project will not move that needle, we say so before you sign.',
+    title: 'Results you can see',
+    body: 'Success is time saved, costs cut, and communities better served. If we do not expect a project to do any of that, we say so before you sign.',
   },
   {
     title: 'Part of the social economy',
@@ -53,8 +53,8 @@ const VALUES = [
 const GOALS = [
   {
     value: '50+',
-    title: 'SMEs unlocked',
-    body: 'Small and mid-sized businesses with serious software in their hands by 2027.',
+    title: 'SMEs with their own software',
+    body: 'Small and mid-sized businesses running software we built for them by 2027.',
   },
   
   {
@@ -64,7 +64,7 @@ const GOALS = [
   },
   {
     value: '20+',
-    title: 'Mission-driven ships',
+    title: 'Mission-driven projects',
     body: 'Completed projects by 2027, across healthcare, food systems, sustainability, and social enterprise.',
   },
 ] as const;
@@ -75,16 +75,16 @@ const MEASURES = [
     body: 'Time saved, costs cut, revenue lifted, communities better served by the software we shipped.',
   },
   {
-    title: 'Reach with quality',
+    title: 'Reach',
     body: 'How many SMEs and mission-driven organisations have software that they own.',
   },
   {
-    title: 'Terms that hold',
+    title: 'Terms that fit',
     body: 'Whether projects were phased to fit the budget the client had.',
   },
   {
     title: 'Worker wellbeing',
-    body: 'Fair wages, sustainable workload, room to learn, and democratic governance that shows up in decisions.',
+    body: 'Fair wages, sustainable workload, room to learn, and a say in decisions.',
   },
   {
     title: 'Ecosystem contribution',
@@ -125,14 +125,14 @@ export default function MissionPage() {
                 economy.
               </p>
               <p className="mb-6 leading-relaxed text-[var(--ink-muted)]">
-                Good software costs what it costs, because it takes skilled people, proper architecture, security, and testing. Juniors and templates do not deliver the same thing.
+                Good software takes skilled people, sound architecture, security, and testing. Juniors and templates do not deliver the same thing.
               </p>
               
               <p className="mb-6 leading-relaxed text-[var(--ink-muted)]">
                 As a solidarity cooperative, we phase projects so that a growing business can afford them, without lowering the quality or underpaying the people doing the work.
               </p>
               <p className="leading-relaxed text-[var(--ink-muted)]">
-                Before any code is written, we help you understand what is possible with AI and software. That often matters more than the budget.
+                Before any code is written, we help you understand what is possible with AI and software. For many businesses, that matters more than the budget.
               </p>
             </motion.div>
           </motion.div>
@@ -151,9 +151,7 @@ export default function MissionPage() {
               variants={fadeInUp}
               className="max-w-[52ch] leading-relaxed text-[var(--ink-muted)]"
             >
-              A community clinic runs a patient portal worthy of the hospital network. A family farm
-              gets the traceability agribusiness takes for granted. A non-profit ships the impact
-              tool its mandate has been asking for: cut to fit, owned outright.
+              We want a community clinic to have a patient portal as good as the hospital network’s, a family farm to have the traceability that agribusiness takes for granted, and a non-profit to have an impact tool built around its mandate. In each case, they own the code once it is paid for.
             </motion.p>
           </motion.div>
         </Section>

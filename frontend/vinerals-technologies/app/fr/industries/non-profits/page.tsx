@@ -17,15 +17,15 @@ export const metadata: Metadata = frenchMetadata(
 const NON_PROFITS_FAQS = [
   {
     question: 'En quoi la technologie pour les OBNL diffère-t-elle des logiciels d’entreprise?',
-    answer: 'La technologie pour les OBNL doit concilier des budgets limités et de grandes attentes en matière d’impact, servir des parties prenantes variées (donateurs, bénévoles, bénéficiaires, membres du conseil d’administration) et mesurer l’impact social, pas seulement les revenus. Elle demande souvent des fonctions spécialisées comme la reddition de comptes sur les subventions, la gestion des dons et la coordination des bénévoles.',
+    answer: 'Les budgets sont plus petits, et plus de types de personnes utilisent le système : donateurs, bénévoles, bénéficiaires et membres du conseil d’administration. Il doit aussi mesurer l’impact social en plus des revenus, et il faut souvent y prévoir la reddition de comptes sur les subventions, la gestion des dons et la coordination des bénévoles.',
   },
   {
     question: 'Pouvez-vous aider les coopératives à gérer les parts des membres et la gouvernance?',
-    answer: 'Oui. Nous bâtissons des systèmes de gestion de coopératives qui prennent en charge les répertoires de membres, les processus de vote et de prise de décision, le suivi des parts et de la propriété, le calcul des ristournes, la documentation de gouvernance et des outils de participation démocratique conçus expressément pour les structures coopératives.',
+    answer: 'Oui. Nous pouvons bâtir des systèmes pour le répertoire des membres, le vote, les parts des membres, le calcul des ristournes et les documents de gouvernance, conçus selon la façon dont une coopérative prend ses décisions.',
   },
   {
     question: 'Comment mesurez-vous l’impact social, et comment en rendez-vous compte?',
-    answer: 'Nous créons des systèmes de mesure d’impact qui suivent les résultats des programmes, les données sur les bénéficiaires, le retour social sur investissement (SROI) et l’alignement sur les Objectifs de développement durable des Nations Unies. Nos tableaux de bord vous aident à présenter votre impact aux bailleurs de fonds, aux conseils d’administration et au public avec des visualisations de données convaincantes.',
+    answer: 'Nous pouvons bâtir des systèmes qui suivent les résultats des programmes, les données sur les bénéficiaires, le retour social sur investissement (SROI) et les progrès vers les Objectifs de développement durable des Nations Unies. Des tableaux de bord présentent ensuite les résultats à vos bailleurs de fonds, à votre conseil d’administration et au public.',
   },
   {
     question: 'Offrez-vous des tarifs réduits aux OBNL?',
@@ -33,7 +33,7 @@ const NON_PROFITS_FAQS = [
   },
   {
     question: 'Pouvez-vous intégrer des systèmes de gestion des donateurs et des CRM existants?',
-    answer: 'Oui. Nous pouvons intégrer des plateformes répandues chez les OBNL, comme Salesforce Non-Profit Cloud, Blackbaud, CanaDon (CanadaHelps) et d’autres systèmes de gestion des donateurs. Nous pouvons aussi bâtir des portails de donateurs sur mesure, des outils de gestion des bénévoles et un suivi d’impact qui complètent vos systèmes existants.',
+    answer: 'Oui. Nous pouvons intégrer des plateformes répandues chez les OBNL, comme Salesforce Non-Profit Cloud, Blackbaud, CanaDon (CanadaHelps) et d’autres systèmes de gestion des donateurs. Nous pouvons aussi bâtir des portails de donateurs sur mesure, des outils de gestion des bénévoles et un suivi d’impact qui fonctionnent avec vos systèmes existants.',
   },
 ];
 
@@ -46,7 +46,7 @@ export default function FrenchNonProfitsPage() {
   const faqSchema = createFAQSchema(NON_PROFITS_FAQS);
   const serviceDetails = {
     whatWeOffer: {
-      title: 'Solutions pour le secteur social',
+      title: 'Ce que nous pouvons bâtir',
       items: [
         'Systèmes de gestion de coopératives',
         'Mesure d’impact et rapports',
@@ -57,7 +57,7 @@ export default function FrenchNonProfitsPage() {
       ],
     },
     technologies: {
-      title: 'Technologies pour les OBNL',
+      title: 'Technologies',
       items: [
         'Portail des membres et authentification',
         'Traitement des paiements (dons, cotisations)',
@@ -83,27 +83,27 @@ export default function FrenchNonProfitsPage() {
   const processSteps = [
     {
       number: 1,
-      title: 'Alignement sur la mission',
+      title: 'Mission et gouvernance',
       subtitle: 'Semaine 1',
-      description: 'Nous commençons par comprendre votre mission, votre structure de gouvernance et la façon dont la technologie peut amplifier votre impact.',
+      description: 'Nous commençons par votre mission, votre gouvernance et les endroits où un logiciel pourrait vous épargner du travail.',
     },
     {
       number: 2,
-      title: 'Conception avec les parties prenantes',
+      title: 'Conception avec vos gens',
       subtitle: 'Semaines 2 et 3',
-      description: 'Le personnel, les membres du conseil d’administration, les bénévoles et les bénéficiaires participent à la conception de solutions qui conviennent à tout le monde.',
+      description: 'Le personnel, les membres du conseil d’administration, les bénévoles et les bénéficiaires participent à la conception du système qu’ils utiliseront.',
     },
     {
       number: 3,
-      title: 'Mise en œuvre par étapes',
+      title: 'Réalisation par étapes',
       subtitle: 'Semaines 4 à 10',
-      description: 'Nous bâtissons par étapes pour respecter les contraintes budgétaires et laisser place à l’apprentissage et aux ajustements.',
+      description: 'Nous bâtissons par étapes, pour que vous respectiez votre budget et puissiez changer de direction en cours de route.',
     },
     {
       number: 4,
-      title: 'Renforcement des capacités',
+      title: 'Formation',
       subtitle: 'Dernière étape',
-      description: 'Nous formons votre équipe à gérer le système et à le faire évoluer, ce qui réduit la dépendance à long terme envers les consultants.',
+      description: 'Nous formons votre équipe à exploiter et à modifier le système, pour que vous dépendiez moins de consultants.',
     },
   ] as const;
 

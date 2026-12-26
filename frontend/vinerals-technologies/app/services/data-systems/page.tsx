@@ -23,7 +23,7 @@ const serviceSchema = createServiceSchema({
 export default function DataSystemsPage() {
   const serviceDetails = {
     whatWeOffer: {
-      title: 'Data Solutions',
+      title: 'What we can build',
       items: [
         'Database design and optimization',
         'ETL pipelines and data integration',
@@ -34,7 +34,7 @@ export default function DataSystemsPage() {
       ],
     },
     technologies: {
-      title: 'Data Technologies',
+      title: 'Technologies',
       items: [
         'PostgreSQL, MySQL, MongoDB',
         'Snowflake, BigQuery, Redshift',
@@ -45,7 +45,7 @@ export default function DataSystemsPage() {
       ],
     },
     deliverables: {
-      title: 'What You Get',
+      title: 'What you get',
       items: [
         'Clean, normalized data architecture',
         'Automated data pipelines',
@@ -68,7 +68,7 @@ export default function DataSystemsPage() {
       number: 2,
       title: 'Architecture design',
       subtitle: 'Planning',
-      description: 'Schema, pipelines, and dashboard sketches lined up against those questions, not a vendor feature list.',
+      description: 'Schema, pipelines, and dashboard sketches that answer those questions.',
     },
     {
       number: 3,
@@ -80,7 +80,7 @@ export default function DataSystemsPage() {
       number: 4,
       title: 'Tuning',
       subtitle: 'Ongoing',
-      description: 'We watch what gets used, add metrics that earn their place, and drop the ones that do not.',
+      description: 'We watch what gets used, add the metrics people ask for, and drop the ones nobody opens.',
     },
   ];
 
@@ -99,7 +99,7 @@ export default function DataSystemsPage() {
         <Section background="gray" paddingY="lg">
           <div className="max-w-5xl">
             <h2 className="section-headline mb-6">
-              The data problems we keep seeing
+              Common data problems
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="border-t border-[var(--ink-hairline)] pt-5">

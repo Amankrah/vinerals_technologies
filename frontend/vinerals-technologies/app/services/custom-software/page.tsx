@@ -18,9 +18,9 @@ export const metadata: Metadata = {
 export default function CustomSoftwarePage() {
   const serviceDetails = {
     whatWeOffer: {
-      title: 'What We Build',
+      title: 'What we can build',
       items: [
-        'Custom web applications tailored to your workflow',
+        'Custom web applications',
         'Internal business tools and dashboards',
         'Client portals and customer-facing platforms',
         'Enterprise resource planning (ERP) systems',
@@ -29,7 +29,7 @@ export default function CustomSoftwarePage() {
       ],
     },
     technologies: {
-      title: 'Technologies We Use',
+      title: 'Technologies we use',
       items: [
         'React, Next.js, TypeScript',
         'Node.js, Python, Go',
@@ -40,10 +40,10 @@ export default function CustomSoftwarePage() {
       ],
     },
     deliverables: {
-      title: 'What You Get',
+      title: 'What you get',
       items: [
         'Ownership of the code once it is paid for',
-        'Comprehensive documentation',
+        'Documentation',
         'Automated testing suite',
         'CI/CD pipeline setup',
         'Training for your team',
@@ -57,11 +57,11 @@ export default function CustomSoftwarePage() {
       number: 1,
       title: 'Discovery',
       subtitle: 'No charge',
-      description: 'We sit with your team, walk the process end to end, and map the system that solves it. You leave with clarity, regardless of whether you hire us.',
+      description: 'We sit with your team, walk the process end to end, and map the system that would fit it. You are under no obligation to hire us afterwards.',
     },
     {
       number: 2,
-      title: 'Design & Planning',
+      title: 'Design and planning',
       subtitle: 'Transparent',
       description: 'Wireframes, a technical spec, and a timeline with the milestones marked.',
     },

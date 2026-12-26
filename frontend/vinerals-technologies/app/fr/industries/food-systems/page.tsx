@@ -18,11 +18,11 @@ export const metadata: Metadata = frenchMetadata(
 const FOOD_SYSTEMS_FAQS = [
   {
     question: 'Qu’est-ce que la traçabilité de la chaîne d’approvisionnement, et pourquoi est-elle importante?',
-    answer: 'La traçabilité de la chaîne d’approvisionnement permet de suivre les produits alimentaires de la ferme à la table, en consignant chaque étape de la production, de la transformation et de la distribution. Elle est essentielle pour la salubrité des aliments, la conformité réglementaire, la transparence envers les consommateurs et une réaction rapide en cas de contamination ou de rappel.',
+    answer: 'La traçabilité de la chaîne d’approvisionnement permet de suivre les produits alimentaires de la ferme à la table, en consignant chaque étape de la production, de la transformation et de la distribution. Elle vous aide à respecter les règles de salubrité, à répondre aux questions des acheteurs et à retrouver vite les lots touchés en cas de contamination ou de rappel.',
   },
   {
     question: 'Vos logiciels peuvent-ils aider à la conformité en salubrité des aliments?',
-    answer: 'Oui. Nous bâtissons des systèmes qui vous aident à répondre aux exigences de l’Agence canadienne d’inspection des aliments (ACIA), aux protocoles HACCP et à la réglementation provinciale sur la salubrité des aliments. Nos outils automatisent la documentation de conformité, la surveillance des températures et la production de pistes d’audit.',
+    answer: 'Oui. Nous bâtissons des systèmes qui vous aident à répondre aux exigences de l’Agence canadienne d’inspection des aliments (ACIA), aux protocoles HACCP et à la réglementation provinciale sur la salubrité des aliments. Il peut s’agir d’automatiser les documents de conformité, la surveillance des températures et les pistes d’audit.',
   },
   {
     question: 'Travaillez-vous avec de petites fermes ou seulement avec de grands transformateurs alimentaires?',
@@ -30,11 +30,11 @@ const FOOD_SYSTEMS_FAQS = [
   },
   {
     question: 'Pouvez-vous intégrer des capteurs IdO pour surveiller la température et l’humidité?',
-    answer: 'Oui. Nous pouvons intégrer des capteurs de l’Internet des objets (IdO) pour surveiller en temps réel les conditions d’entreposage, envoyer des alertes automatiques quand une lecture sort des limites et produire la documentation de conformité pour les audits de salubrité des aliments. C’est particulièrement important pour la gestion de la chaîne du froid.',
+    answer: 'Oui. Nous pouvons raccorder des capteurs de l’Internet des objets (IdO) qui suivent en temps réel les conditions d’entreposage, envoyer une alerte quand une lecture sort des limites et conserver les registres pour les audits de salubrité des aliments. C’est surtout utile pour l’entreposage au froid et le transport réfrigéré.',
   },
   {
     question: 'Comment soutenez-vous les pratiques d’agriculture durable?',
-    answer: 'Notre technologie aide l’agriculture durable de plusieurs façons : elle permet un suivi précis des ressources, réduit le gaspillage alimentaire par une meilleure gestion des stocks, soutient les réseaux alimentaires locaux au moyen de plateformes de vente directe de la ferme au consommateur et fournit des données pour les rapports de développement durable et les certifications.',
+    answer: 'Nous pouvons bâtir un logiciel qui suit l’eau, l’énergie et les intrants, réduit le gaspillage alimentaire par une meilleure gestion des stocks, permet aux fermes de vendre directement aux consommateurs et recueille les données que demandent les rapports de développement durable et les certifications.',
   },
 ];
 
@@ -47,7 +47,7 @@ export default function FrenchFoodSystemsPage() {
   const faqSchema = createFAQSchema(FOOD_SYSTEMS_FAQS);
   const serviceDetails = {
     whatWeOffer: {
-      title: 'Solutions pour l’agroalimentaire',
+      title: 'Ce que nous pouvons bâtir',
       items: [
         'Plateformes de traçabilité de la chaîne d’approvisionnement',
         'Systèmes de gestion agricole',
@@ -58,7 +58,7 @@ export default function FrenchFoodSystemsPage() {
       ],
     },
     technologies: {
-      title: 'Technologies agricoles et alimentaires',
+      title: 'Technologies',
       items: [
         'Intégration de capteurs IdO (température, humidité)',
         'Chaîne de blocs pour la traçabilité (facultatif)',
@@ -86,25 +86,25 @@ export default function FrenchFoodSystemsPage() {
       number: 1,
       title: 'Cartographie de la chaîne d’approvisionnement',
       subtitle: 'Semaines 1 et 2',
-      description: 'Nous cartographions votre chaîne d’approvisionnement actuelle, de la ferme à la table, et repérons les données manquantes et les exigences de traçabilité.',
+      description: 'Nous cartographions votre chaîne d’approvisionnement actuelle, de la ferme à la table, et notons où il manque des données et ce que vous devez pouvoir retracer.',
     },
     {
       number: 2,
       title: 'Conception du système',
       subtitle: 'Semaine 3',
-      description: 'Nous concevons des modèles de données pour les cultures, les lots, les fournisseurs et la logistique qui correspondent à la réalité de vos opérations.',
+      description: 'Nous concevons des modèles de données pour les cultures, les lots, les fournisseurs et la logistique qui correspondent à votre façon de travailler.',
     },
     {
       number: 3,
       title: 'Essais sur le terrain',
       subtitle: 'Semaines 4 à 6',
-      description: 'Nous menons un projet pilote avec une partie des agriculteurs ou des fournisseurs pour valider la facilité d’utilisation en conditions réelles.',
+      description: 'Nous menons un projet pilote avec une partie de vos agriculteurs ou de vos fournisseurs pour voir si le logiciel est utilisable sur le terrain.',
     },
     {
       number: 4,
       title: 'Déploiement et soutien',
       subtitle: 'En continu',
-      description: 'Nous déployons le système dans tout le réseau, avec un soutien continu pour les agriculteurs, les distributeurs et les clients finaux.',
+      description: 'Nous déployons le système dans tout le réseau et soutenons les agriculteurs, les distributeurs et les clients qui l’utilisent.',
     },
   ] as const;
 

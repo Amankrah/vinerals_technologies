@@ -288,7 +288,7 @@ export default function TeamPage() {
                 Book a consultation
               </Button>
               <a
-                href="mailto:contact@vineralstechnologies.com?subject=Consultation%20-%20Vinerals%20Technologies"
+                href="mailto:contact@vineralstechnologies.com?subject=Consultation%20with%20Vinerals%20Technologies"
                 className="inline-flex max-w-full items-center gap-2 py-2 text-[0.95rem] text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 transition-colors hover:text-secondary-600"
               >
                 <Mail className="h-4 w-4 shrink-0" />

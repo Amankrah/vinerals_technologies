@@ -3,7 +3,7 @@ import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: 'AI Integration Services Montreal | Machine Learning for SMEs',
-  description: 'Practical AI and machine learning integration for businesses. Document processing, chatbots, automation, and predictive analytics. Serving Montreal, Quebec, and all of Canada.',
+  description: 'AI and machine learning for specific jobs in small businesses: document processing, support triage, automation, and forecasting. Based in Montréal, working across Canada.',
   keywords: [
     'ai integration montreal',
     'machine learning services',
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'AI & Machine Learning Integration | Vinerals Technologies',
-    description: 'Put AI to work in your business with practical, ROI-focused implementations. From automation to analytics, built for SMEs with measurable outcomes.',
+    description: 'AI for the few jobs where a model saves you time or money, and clear advice when it is the wrong tool.',
     url: 'https://vineralstechnologies.com/services/ai-integration',
     type: 'website',
     images: [
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'AI Integration Services | Vinerals Technologies',
-    description: 'Practical AI and machine learning integration for businesses. Document processing, chatbots, automation, and predictive analytics.',
+    description: 'AI for the few jobs where a model saves you time or money, and clear advice when it is the wrong tool.',
     images: ['https://vineralstechnologies.com/og-image.jpg'],
   },
   alternates: languageAlternates('en', '/services/ai-integration'),

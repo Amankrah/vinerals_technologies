@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'Mobile App Development | Vinerals Technologies',
-    description: 'Reach your customers and team wherever they are with cross-platform mobile solutions. iOS, Android, and Progressive Web Apps.',
+    description: 'Apps for field teams and customers on iOS, Android, and the web.',
     url: 'https://vineralstechnologies.com/services/mobile-apps',
     type: 'website',
     images: [

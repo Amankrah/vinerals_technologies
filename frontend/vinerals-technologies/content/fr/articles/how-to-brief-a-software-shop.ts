@@ -3,9 +3,9 @@ import type { ArticleText } from './types';
 const article: ArticleText = {
   title: 'Comment décrire votre projet de logiciel pour obtenir des soumissions utiles',
   description:
-    'Décrire un projet de logiciel en une page pour obtenir des soumissions claires et comparables : utilisateurs, tâches, contraintes, intégrations et mesures de succès utiles.',
+    'Comment décrire un projet de logiciel en une page pour obtenir des soumissions comparables : utilisateurs, tâches, contraintes, intégrations et mesures de succès.',
   excerpt:
-    'Une description vague donne des soumissions vagues. Une page claire suffit pour qu’une firme fasse une estimation sérieuse, et pour que vous puissiez comparer des propositions qui parlent bien du même travail.',
+    'Une description vague donne des soumissions vagues. Une page claire suffit pour qu’une firme fasse une estimation, et pour que vous puissiez comparer des propositions qui portent sur le même travail.',
   category: 'Travailler ensemble',
   tags: [
     'description de projet',
@@ -23,8 +23,8 @@ const article: ArticleText = {
   content: {
     intro: [
       'La plupart des gens qui achètent un logiciel sur mesure pour la première fois envoient la même chose : un paragraphe dans un courriel, la présentation d’une séance de stratégie ou une liste de fonctions copiée du site Web d’un concurrent. Ils se demandent ensuite pourquoi une firme propose 45 000 $ et une autre 280 000 $ pour ce qui semble être le même projet.',
-      'Les deux soumissions sont généralement sincères. Elles répondent simplement à des questions différentes. Une description vague oblige chaque firme à deviner ce que vous avez laissé de côté, et c’est de là que vient l’écart.',
-      'Une bonne description n’a pas besoin d’être longue. Une page, peut-être deux si les intégrations sont compliquées, suffit pour obtenir des estimations que vous pouvez comparer. Cet article passe en revue ce que cette page doit contenir et se termine par un plan à copier et à remplir avant votre prochaine conversation.',
+      'Les deux soumissions sont généralement sincères. Elles répondent à des questions différentes, parce qu’une description vague oblige chaque firme à deviner ce que vous avez laissé de côté.',
+      'Une page, ou deux si les intégrations sont compliquées, suffit pour obtenir des estimations que vous pouvez comparer. Cet article passe en revue ce que cette page doit contenir et se termine par un plan à copier.',
     ],
     sections: [
       {
@@ -32,11 +32,11 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Cette description n’est ni un contrat ni un devis technique. C’est une compréhension commune du travail : qui utilise le logiciel, ce que ces personnes doivent accomplir, ce qui ne peut pas changer et à quoi ressemble la réussite. Il faut assez de détails pour qu’une personne d’expérience puisse faire une estimation sans avoir à inventer le fonctionnement de votre entreprise.',
+            text: 'Cette description donne à tous la même image du travail : qui utilise le logiciel, ce que ces personnes doivent accomplir, ce qui ne peut pas changer et à quoi ressemble la réussite. Il faut assez de détails pour qu’un développeur d’expérience puisse faire une estimation sans deviner le fonctionnement de votre entreprise.',
           },
           {
             type: 'p',
-            text: 'Vous n’avez pas à concevoir le logiciel. Vous cherchez à décrire le problème assez clairement pour que quelqu’un d’autre puisse proposer une forme de solution. Les meilleures descriptions se lisent comme la lettre d’un gestionnaire réfléchi, et non comme un document d’exigences rédigé par un comité.',
+            text: 'Décrivez le problème et laissez la conception à la firme. Écrivez comme si vous expliquiez le travail à un nouveau gestionnaire.',
           },
           {
             type: 'list',
@@ -47,15 +47,15 @@ const article: ArticleText = {
               },
               {
                 title: 'Le travail en une phrase.',
-                body: 'Il ne s’agit pas d’un nom de produit, mais du travail que le logiciel doit faciliter. « Aider notre équipe de terrain à consigner les inspections et à les synchroniser avec la facturation » décrit un travail. « Il nous faut une application » n’en décrit pas un.',
+                body: 'Le travail que le logiciel doit faciliter. « Aider notre équipe de terrain à consigner les inspections et à les synchroniser avec la facturation » décrit un travail. « Il nous faut une application » n’en décrit pas un.',
               },
               {
                 title: 'Qui s’en sert.',
-                body: 'Les rôles, plutôt que les titres de l’organigramme. Combien de personnes, à quelle fréquence, sur quels appareils, dans quelle langue.',
+                body: 'Chaque rôle qui l’utilisera : combien de personnes, à quelle fréquence, sur quels appareils, dans quelle langue.',
               },
               {
                 title: 'Ce que vous avez déjà.',
-                body: 'Des chiffriers, des outils SaaS (logiciels-services), des formulaires papier, un prototype à moitié terminé. Indiquez ce qui va bien, ce qui va mal, et l’outil que tout le monde utilise en secret à la place du système officiel.',
+                body: 'Des chiffriers, des outils SaaS (logiciels-services), des formulaires papier, un prototype à moitié terminé. Indiquez aussi l’outil que tout le monde utilise à la place du système officiel.',
               },
               {
                 title: 'L’échéancier et la fourchette de budget.',
@@ -70,7 +70,7 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'C’est le cœur de la description. Si vous êtes précis ici, le reste de la soumission sera plus juste.',
+            text: 'C’est la partie qui influence le plus l’estimation, alors soyez précis.',
           },
           {
             type: 'lead',
@@ -78,7 +78,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Énumérez les personnes qui utiliseront le système et la principale chose que chaque groupe doit accomplir. Deux ou trois groupes, c’est normal. S’il y en a plus de cinq, il s’agit généralement de trois projets réunis sous un même nom.',
+            text: 'Énumérez les personnes qui utiliseront le système et la principale chose que chaque groupe doit accomplir. Deux ou trois groupes, c’est normal. S’il y en a plus de cinq, vous décrivez généralement plus d’un projet.',
           },
           {
             type: 'list',
@@ -99,7 +99,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Ce genre de détail simple change une estimation. Une tablette utilisée avec des gants demande des zones tactiles plus grandes. Un téléphone consulté le dimanche veut dire qu’un résumé simple compte plus qu’un tableau de bord chargé.',
+            text: 'Des détails comme ceux-là changent une estimation. Une tablette utilisée avec des gants demande des zones tactiles plus grandes. Un téléphone consulté le dimanche veut dire qu’un résumé simple compte plus qu’un tableau de bord chargé.',
           },
           {
             type: 'lead',
@@ -107,7 +107,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Les contraintes sont les murs de la pièce. Ce ne sont pas des plaintes, ce sont des faits avec lesquels le logiciel doit composer.',
+            text: 'Les contraintes sont des faits avec lesquels le logiciel doit composer. On en rencontre souvent quatre types.',
           },
           {
             type: 'list',
@@ -136,7 +136,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'On sous-estime l’utilité des éléments exclus. Ils empêchent la portée de gonfler dès la première rencontre. Dites explicitement ce que ce projet ne cherche pas à résoudre.',
+            text: 'Dites ce que ce projet ne cherchera pas à résoudre. Cela empêche la portée de grossir dès la première rencontre.',
           },
           {
             type: 'list',
@@ -157,7 +157,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Les firmes qui lisent une liste d’éléments exclus respirent mieux. Elle montre que vous avez réfléchi aux phases, et c’est l’un des signes les plus sûrs qu’un projet ira bien.',
+            text: 'Une liste d’éléments exclus montre aussi à la firme que vous avez réfléchi aux phases, et c’est l’un des signes les plus sûrs qu’un projet ira bien.',
           },
         ],
       },
@@ -166,7 +166,7 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'C’est sur les intégrations que les estimations déraillent, généralement parce que personne ne les a décrites avant la troisième semaine. Mettez-les dans la description dès le départ, avec tous leurs défauts.',
+            text: 'Les intégrations sont la partie la plus difficile à estimer, généralement parce que personne ne les a décrites avant la troisième semaine. Mettez-les dans la description dès le départ, problèmes compris.',
           },
           {
             type: 'list',
@@ -185,11 +185,11 @@ const article: ArticleText = {
               },
               {
                 title: 'Notez les accès que vous avez déjà.',
-                body: 'Clés d’API, comptes d’administration, personnes-ressources chez les fournisseurs. Sinon, dites simplement que vous aurez besoin d’aide pour obtenir les accès.',
+                body: 'Clés d’API, comptes d’administration, personnes-ressources chez les fournisseurs. Si vous aurez besoin d’aide pour obtenir les accès, dites-le.',
               },
               {
-                title: 'Signalez le système qui fait peur.',
-                body: 'Chaque projet a un système auquel personne ne veut toucher. Nommez-le. La firme préfère le savoir avant de préparer sa soumission.',
+                title: 'Nommez le système auquel personne ne veut toucher.',
+                body: 'La plupart des projets en ont un, et la firme préfère le savoir avant de préparer sa soumission.',
               },
             ],
           },
@@ -200,11 +200,11 @@ const article: ArticleText = {
         ],
       },
       {
-        heading: 'Des mesures de succès qui servent à quelque chose',
+        heading: 'Des mesures de succès que vous pouvez vérifier',
         blocks: [
           {
             type: 'p',
-            text: '« Nous voulons que ce soit convivial » n’est pas une mesure de succès. « Moderne » et « évolutif » non plus. Ces mots conviennent dans une conversation, mais ils n’aident personne à faire une estimation.',
+            text: '« Convivial », « moderne » et « évolutif » conviennent dans une conversation, mais ces mots n’aident personne à faire une estimation.',
           },
           {
             type: 'p',
@@ -233,11 +233,11 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Vous n’avez pas besoin de valeurs de départ parfaites. Une approximation convient. « Nous pensons qu’il faut environ deux heures par lot en ce moment » suffit pour qu’une firme comprenne si le projet vaut l’investissement.',
+            text: 'Des valeurs de départ approximatives conviennent. « Nous pensons qu’il faut environ deux heures par lot en ce moment » suffit pour qu’une firme comprenne si le projet vaut l’investissement.',
           },
           {
             type: 'p',
-            text: 'Les mesures vous protègent aussi plus tard. Quand un élargissement de la portée se présente comme une petite demande, vous pouvez demander s’il fait bouger le chiffre qui comptait pour vous. Si ce n’est pas le cas, il attend la phase 2.',
+            text: 'Les mesures servent aussi plus tard. Quand quelqu’un demande un petit ajout, vous pouvez vérifier s’il fait bouger le chiffre qui comptait pour vous. Si ce n’est pas le cas, il attend la phase 2.',
           },
         ],
       },
@@ -257,7 +257,7 @@ const article: ArticleText = {
               },
               {
                 title: 'Des définitions différentes du « lancement ».',
-                body: 'Une démonstration sur un ordinateur portable n’est pas un lancement. Il y a lancement quand des utilisateurs font leur travail réel avec des données de production.',
+                body: 'Une firme peut penser à une démonstration sur un ordinateur portable. Vous pensez probablement à vos employés qui font leur travail avec des données de production. Demandez de quoi il s’agit.',
               },
               {
                 title: 'Des limites de phases différentes.',
@@ -271,7 +271,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Envoyez la même description à chaque firme. Demandez à chacune de répondre aux cinq mêmes questions : ce qui est inclus, ce qui est exclu, ce dont elle a besoin de votre part, ce dont elle n’est pas certaine et ce qui se passe après le lancement. Cela suffit à éliminer une bonne part de la mise en scène.',
+            text: 'Envoyez la même description à chaque firme. Demandez à chacune de répondre aux cinq mêmes questions : ce qui est inclus, ce qui est exclu, ce dont elle a besoin de votre part, ce dont elle n’est pas certaine et ce qui se passe après le lancement. Comparez ensuite les réponses côte à côte.',
           },
         ],
       },
@@ -287,7 +287,7 @@ const article: ArticleText = {
             items: [
               {
                 title: '1. Entreprise et contexte',
-                body: '[Ce que vous faites] · [Pourquoi ce projet maintenant] · [Ce que coûterait une année d’attente de plus]',
+                body: '[Ce que vous faites], [Pourquoi ce projet maintenant], [Ce que coûterait une année d’attente de plus]',
               },
               {
                 title: '2. Le travail (une phrase)',
@@ -295,7 +295,7 @@ const article: ArticleText = {
               },
               {
                 title: '3. Les utilisateurs et ce que chacun doit faire',
-                body: '[Rôle] · [Tâches principales] · [Appareil / environnement] · [Fréquence]',
+                body: '[Rôle], [Tâches principales], [Appareil / environnement], [Fréquence]',
               },
               {
                 title: '4. Ce qui existe aujourd’hui',
@@ -303,11 +303,11 @@ const article: ArticleText = {
               },
               {
                 title: '5. Intégrations et données',
-                body: '[Systèmes à connecter] · [Sens de circulation des données] · [Qualité et volume des données] · [Accès que vous avez ou qu’il vous faut]',
+                body: '[Systèmes à connecter], [Sens de circulation des données], [Qualité et volume des données], [Accès que vous avez ou qu’il vous faut]',
               },
               {
                 title: '6. Contraintes',
-                body: '[Limites légales / techniques / organisationnelles que le projet doit respecter]',
+                body: '[Limites légales, techniques et organisationnelles que le projet doit respecter]',
               },
               {
                 title: '7. Éléments exclus (v1)',
@@ -319,24 +319,24 @@ const article: ArticleText = {
               },
               {
                 title: '9. Échéancier et fourchette de budget',
-                body: '[Dates fermes, s’il y en a] · [Fourchette approximative en dollars canadiens dont vous êtes prêt à discuter]',
+                body: '[Dates fermes, s’il y en a], [Fourchette approximative en dollars canadiens dont vous êtes prêt à discuter]',
               },
               {
                 title: '10. Questions pour la firme',
-                body: '[Ce dont vous n’êtes pas certain et sur quoi vous voulez un avis franc]',
+                body: '[Ce dont vous n’êtes pas certain et sur quoi vous voulez un avis]',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Joignez des captures d’écran, un exemple d’exportation ou une photo du formulaire papier si vous en avez. Le contexte visuel évite une série de questions.',
+            text: 'Joignez des captures d’écran, un exemple d’exportation ou une photo du formulaire papier si vous en avez. Cela évite une série de questions.',
           },
         ],
       },
     ],
     closing: [
-      'Une bonne description ne vous donnera pas des soumissions identiques. Les projets comportent des inconnues, et les bonnes firmes n’évaluent pas toutes le risque de la même façon. Vous obtiendrez par contre des propositions qui décrivent le même travail, ce qui vous permet de comparer la qualité et la transparence plutôt que des suppositions.',
-      'Nous bâtissons des logiciels sur mesure pour les PME, et une description claire rend la première conversation beaucoup plus utile. Si vous avez une ébauche et voulez un avis clair sur ce qui manque avant de l’envoyer, nous la lirons avec plaisir. Apportez votre page. Nous partirons de là.',
+      'Les soumissions seront quand même différentes, parce que les projets comportent des inconnues et que les bonnes firmes n’évaluent pas toutes le risque de la même façon. Avec une description claire, elles décriront au moins le même travail.',
+      'Si vous avez une ébauche et voulez savoir ce qui manque avant de l’envoyer, nous la lirons avec plaisir. Apportez-la à une première conversation, qui est sans frais.',
     ],
   },
 };

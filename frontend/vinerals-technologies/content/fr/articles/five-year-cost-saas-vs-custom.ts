@@ -1,11 +1,11 @@
 import type { ArticleText } from './types';
 
 const article: ArticleText = {
-  title: 'Coût sur cinq ans : SaaS ou sur mesure (sans chiffrier fantaisiste)',
+  title: 'SaaS ou logiciel sur mesure : comparer le coût sur cinq ans',
   description:
-    'Comment une PME peut comparer le coût total sur cinq ans d’un SaaS et d’un logiciel sur mesure, avec des fourchettes réalistes : coûts cachés, hausses graduelles, entretien après le lancement et cas où l’option chère l’emporte.',
+    'Comment une PME peut comparer un SaaS et un logiciel sur mesure sur cinq ans : coûts cachés, hausses du SaaS, entretien après le lancement et un exemple en dollars canadiens.',
   excerpt:
-    'Un SaaS payé au mois semble bon marché jusqu’à ce que les contournements, les licences et la dépendance envers le fournisseur apparaissent sur la facture. Voici comment raisonner en totaux sur cinq ans sans prétendre que le chiffrier est précis.',
+    'Un SaaS payé au mois semble bon marché jusqu’à ce que les contournements, les licences de plus et la dépendance envers le fournisseur apparaissent sur la facture. Voici comment le comparer à un projet sur mesure sur cinq ans.',
   category: 'Décisions',
   tags: [
     'coût total de possession',
@@ -22,9 +22,9 @@ const article: ArticleText = {
   navTitle: 'Coût total : SaaS ou sur mesure',
   content: {
     intro: [
-      'Le logiciel-service (SaaS) se vend au mois. Le logiciel sur mesure se paie au départ. La réunion se termine donc avec quelqu’un qui multiplie l’abonnement par douze, compare le résultat au prix de réalisation et déclare le sur-mesure insensé avant la fin du dîner.',
-      'Ce calcul laisse de côté la plus grande partie de ce que vous paierez. Avec le SaaS, les licences, les modules complémentaires, les connecteurs et les contournements s’accumulent. Le sur-mesure a lui aussi une facture après le lancement. C’est sur cinq ans que le portrait devient fidèle, à condition de tout compter et de ne plus prendre une décimale pour une certitude.',
-      'Cet article propose un cadre de coût total de possession aux gestionnaires qui suivent leurs finances : quoi inclure, comment le coût d’un SaaS grimpe, ce que le sur-mesure coûte après la mise en service, un exemple en fourchettes, et les cas où l’option qui semble chère le premier jour revient moins cher à la cinquième année.',
+      'Le logiciel-service (SaaS) se paie au mois, et la soumission pour le sur-mesure se paie au départ. Quelqu’un multiplie donc l’abonnement par douze, compare le résultat au prix de réalisation et écarte le sur-mesure avant l’heure du dîner.',
+      'Ce calcul laisse de côté la plus grande partie de ce que vous paierez. Avec le SaaS, les licences, les modules complémentaires, les connecteurs et les contournements s’accumulent, et le sur-mesure a lui aussi une facture après le lancement. Cinq ans suffisent pour voir les deux, à condition de tout compter et de travailler en fourchettes.',
+      'Cet article explique quoi inclure dans le coût total de possession, comment les factures de SaaS augmentent et ce que le sur-mesure coûte après le lancement, avec un exemple en fourchettes.',
     ],
     sections: [
       {
@@ -32,7 +32,7 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Le coût total de possession ne se résume pas à la facture d’un fournisseur. C’est chaque dollar et chaque heure que votre choix vous coûte pendant la période qui vous intéresse. Pour la plupart des PME qui comparent un SaaS et un logiciel sur mesure, cinq ans est un horizon utile : assez long pour que les abonnements s’accumulent, assez court pour que vos prévisions ne relèvent pas de la fiction.',
+            text: 'Le coût total de possession comprend chaque dollar et chaque heure que votre choix vous coûte pendant la période qui vous intéresse. Pour la plupart des PME qui comparent un SaaS et un logiciel sur mesure, cinq ans est un horizon utile : assez long pour que les abonnements s’accumulent, assez court pour faire des prévisions.',
           },
           {
             type: 'lead',
@@ -67,7 +67,7 @@ const article: ArticleText = {
               },
               {
                 title: 'Coût de sortie.',
-                body: 'Frais d’exportation, migration vers l’outil suivant, deux systèmes exploités en parallèle pendant la transition. La dépendance envers un fournisseur est un poste de dépense, mais on le paie souvent tard.',
+                body: 'Frais d’exportation, migration vers l’outil suivant, deux systèmes exploités en parallèle pendant la transition.',
               },
             ],
           },
@@ -88,30 +88,30 @@ const article: ArticleText = {
               },
               {
                 title: 'Entretien et changements.',
-                body: 'Correctifs de sécurité, mises à jour des dépendances, petites demandes de fonctions. Prévoyez de 15 % à 25 % du coût initial par an. Cette fourchette sert à planifier et ne constitue pas une promesse.',
+                body: 'Correctifs de sécurité, mises à jour des dépendances, petites demandes de fonctions. Pour planifier, prévoyez de 15 % à 25 % du coût initial par an.',
               },
               {
                 title: 'Responsabilité du produit à l’interne.',
-                body: 'Quelqu’un fixe les priorités, accepte le travail et teste les nouvelles versions. Une fraction de poste peut suffire, mais sans personne, un système se dégrade.',
+                body: 'Quelqu’un fixe les priorités, accepte le travail et teste les nouvelles versions. Une fraction de poste peut suffire, mais quelqu’un doit s’en charger.',
               },
               {
                 title: 'Améliorations majeures.',
-                body: 'Nouveaux modules, nouvelles intégrations, changements réglementaires. La phase 2 représente une somme importante. Décidez dès le départ si elle est financée ou reportée.',
+                body: 'Nouveaux modules, nouvelles intégrations, changements réglementaires. Décidez dès le départ si la phase 2 est financée ou reportée.',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Si un élément est inconnu, utilisez une fourchette et notez l’hypothèse. Une fourchette dit ce que vous savez et ce que vous ne savez pas. La fausse précision, elle, permet à de mauvaises décisions de recevoir la caution d’un chiffrier.',
+            text: 'Si un élément est inconnu, utilisez une fourchette et notez l’hypothèse.',
           },
         ],
       },
       {
-        heading: 'Comment le coût d’un SaaS grimpe en pratique',
+        heading: 'Comment le coût d’un SaaS grimpe',
         blocks: [
           {
             type: 'p',
-            text: 'Le coût d’un SaaS bondit rarement d’un seul coup. Il grimpe au fil d’une douzaine de petits oui.',
+            text: 'Le coût d’un SaaS bondit rarement d’un seul coup. Il grimpe au fil d’une douzaine de petites approbations.',
           },
           {
             type: 'list',
@@ -122,11 +122,11 @@ const article: ArticleText = {
               },
               {
                 title: 'Passage au forfait supérieur.',
-                body: 'Le rapport dont vous avez besoin se trouve dans le forfait suivant. L’accès à l’API aussi. L’authentification unique (SSO) aussi.',
+                body: 'Le rapport dont vous avez besoin se trouve dans le forfait suivant, tout comme l’accès à l’API et l’authentification unique (SSO).',
               },
               {
                 title: 'Multiplication des modules.',
-                body: 'Module d’inventaire, module de service sur le terrain, analytique avancée. Chacun est raisonnable pris seul. Ensemble, ils forment un deuxième budget de logiciels.',
+                body: 'Module d’inventaire, module de service sur le terrain, analytique avancée. Chacun est raisonnable pris seul, et ensemble ils forment un deuxième budget de logiciels.',
               },
               {
                 title: 'Coût des intégrations.',
@@ -134,7 +134,7 @@ const article: ArticleText = {
               },
               {
                 title: 'Frais de stockage et d’utilisation.',
-                body: 'Documents, photos, appels d’API, tâches automatisées. Rien d’inquiétant à faible volume, mais des surprises à l’échelle de vos opérations.',
+                body: 'Documents, photos, appels d’API, tâches automatisées. Ils coûtent peu à faible volume et peuvent vous surprendre à mesure que vous grandissez.',
               },
               {
                 title: 'Services professionnels.',
@@ -144,7 +144,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Cette hausse graduelle n’est pas une faute morale. C’est le modèle d’affaires. Pour vous protéger, chiffrez explicitement la troisième et la cinquième année, au lieu de vous arrêter au prix de lancement de la première.',
+            text: 'La tarification du SaaS est conçue pour fonctionner ainsi. Chiffrez la troisième et la cinquième année en plus du prix de lancement de la première.',
           },
         ],
       },
@@ -153,7 +153,7 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Un logiciel sur mesure continue de coûter de l’argent une fois livré. La différence tient à la destination de cet argent : vous payez pour des changements que vous choisissez, plutôt que pour des licences liées à la feuille de route de quelqu’un d’autre.',
+            text: 'Un logiciel sur mesure continue de coûter de l’argent une fois livré. Vous payez pour les changements que vous choisissez, alors qu’un abonnement vous facture des licences liées à la feuille de route de quelqu’un d’autre.',
           },
           {
             type: 'list',
@@ -168,7 +168,7 @@ const article: ArticleText = {
               },
               {
                 title: 'Évolution du produit.',
-                body: 'Nouvelles règles, nouvelles exigences d’acheteurs, nouveau processus interne. Le sur-mesure est à son meilleur quand le changement vient de vous. Il demande quand même des heures de travail.',
+                body: 'Nouvelles règles, nouvelles exigences d’acheteurs, nouveau processus interne. Vous choisissez les changements et leur moment, et chacun coûte des heures de travail.',
               },
               {
                 title: 'Continuité des connaissances.',
@@ -178,12 +178,12 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Une division utile pour planifier : séparez « exploiter » et « améliorer ». L’exploitation n’est pas négociable. C’est dans l’amélioration que se trouve le rendement. Si vous ne pouvez pas financer l’exploitation, le sur-mesure est un mauvais pari, aussi bonne que soit la réalisation.',
+            text: 'Pour planifier, séparez « exploiter » et « améliorer ». L’exploitation n’est pas négociable, et c’est l’amélioration qui rapporte. Si vous ne pouvez pas financer l’exploitation, le sur-mesure est un mauvais pari, aussi bonne que soit la réalisation.',
           },
         ],
       },
       {
-        heading: 'Un exemple en fourchettes, sans fausse précision',
+        heading: 'Un exemple chiffré, en fourchettes',
         blocks: [
           {
             type: 'p',
@@ -241,11 +241,11 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Dans ce scénario, le sur-mesure paraît plus cher la première année et l’est souvent moins à la cinquième. Le SaaS paraît moins cher au début, puis grimpe avec les licences et les modules. Avec ces chiffres, le croisement arrive autour de la troisième année, à condition que le projet sur mesure reste ciblé. Les totaux se chevauchent aussi : un projet sur mesure au haut de sa fourchette coûte plus cher sur cinq ans qu’un SaaS au bas de la sienne.',
+            text: 'Dans cet exemple, le sur-mesure coûte plus cher la première année et souvent moins à la cinquième. Le SaaS paraît moins cher au début, puis grimpe avec les licences et les modules. Avec ces chiffres, le croisement arrive autour de la troisième année, à condition que le projet sur mesure reste ciblé. Les totaux se chevauchent aussi : un projet sur mesure au haut de sa fourchette coûte plus cher sur cinq ans qu’un SaaS au bas de la sienne.',
           },
           {
             type: 'p',
-            text: 'Changez une hypothèse et le portrait bouge. Avec trente employés au lieu de cinquante, l’écart se réduit. De lourdes exigences de conformité augmentent les coûts d’exploitation du sur-mesure. Un produit SaaS qui convient à 80 % dès le départ aplatit la courbe du SaaS. C’est pourquoi les fourchettes comptent plus que l’exemple.',
+            text: 'Changez une hypothèse et le portrait bouge. Avec trente employés au lieu de cinquante, l’écart se réduit. De lourdes exigences de conformité augmentent les coûts d’exploitation du sur-mesure. Un produit SaaS qui convient à 80 % dès le départ aplatit la courbe du SaaS. Mettez-y vos propres chiffres avant de vous y fier.',
           },
         ],
       },
@@ -254,14 +254,14 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Le prix de départ sert à raconter une histoire. Le coût total sur cinq ans se rapproche davantage de la réalité économique. Le sur-mesure tend à l’emporter sur le coût total quand plusieurs des énoncés suivants sont vrais.',
+            text: 'Le sur-mesure tend à l’emporter sur le coût total quand plusieurs des énoncés suivants sont vrais.',
           },
           {
             type: 'list',
             items: [
               {
                 title: 'Le processus est votre avantage.',
-                body: 'Le logiciel traduit ce qui vous fait gagner sur votre marché, plutôt que votre façon de traiter les notes de frais.',
+                body: 'Le logiciel fait tourner la partie de l’entreprise qui vous amène des clients.',
               },
               {
                 title: 'Le nombre de licences monte, mais pas la valeur de chacune.',
@@ -269,7 +269,7 @@ const article: ArticleText = {
               },
               {
                 title: 'Vos outils SaaS sont déjà nombreux.',
-                body: 'Trois abonnements et un intergiciel pour faire un seul travail, c’est une taxe.',
+                body: 'Vous payez trois abonnements et un intergiciel pour faire un seul travail.',
               },
               {
                 title: 'Les intégrations sont fragiles et fréquentes.',
@@ -281,22 +281,22 @@ const article: ArticleText = {
               },
               {
                 title: 'Le processus est assez stable pour amortir une réalisation.',
-                body: 'Vous garderez le même processus central pendant des années, sans changer de cap chaque trimestre.',
+                body: 'Vous garderez le même processus central pendant des années.',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Le SaaS tend à l’emporter sur le coût total quand le travail est courant, que l’équipe est petite, que les exigences changent constamment ou qu’un produit bien établi convient déjà sans contournements laborieux. C’est un bon résultat. Un raisonnement en coût total devrait parfois mener au SaaS, au lieu de toujours pousser vers le sur-mesure.',
+            text: 'Le SaaS tend à l’emporter sur le coût total quand le travail est courant, que l’équipe est petite, que les exigences changent constamment ou qu’un produit bien établi convient déjà sans contournements laborieux. Dans ces cas, choisissez le SaaS.',
           },
         ],
       },
       {
-        heading: 'Comment bâtir la comparaison sans fantaisie',
+        heading: 'Comment bâtir la comparaison',
         blocks: [
           {
             type: 'p',
-            text: 'Vous n’avez pas besoin d’un modèle à quarante onglets. Il vous faut le même horizon, la même portée et des hypothèses visibles.',
+            text: 'Un court chiffrier suffit, pourvu que chaque option couvre les mêmes cinq ans et la même portée, et que les hypothèses soient visibles.',
           },
           {
             type: 'list',
@@ -307,15 +307,15 @@ const article: ArticleText = {
               },
               {
                 title: '2. Utilisez trois colonnes.',
-                body: 'SaaS, sur mesure, hybride. L’hybride est souvent la bonne réponse.',
+                body: 'SaaS, sur mesure et hybride. L’hybride est souvent la bonne réponse.',
               },
               {
                 title: '3. Chiffrez le bas et le haut de la fourchette.',
-                body: 'Ne vous limitez pas à un seul chiffre par ligne. Montrez ce qui fait bouger le total.',
+                body: 'Mettez une fourchette à chaque ligne et montrez ce qui fait bouger le total.',
               },
               {
                 title: '4. Séparez les coûts uniques et les coûts récurrents.',
-                body: 'Les flux de trésorerie de la première année restent ainsi visibles au lieu d’être enfouis.',
+                body: 'Les flux de trésorerie de la première année restent ainsi visibles.',
               },
               {
                 title: '5. Incluez les heures internes.',
@@ -326,33 +326,33 @@ const article: ArticleText = {
                 body: 'Effectif, hausse au renouvellement, pourcentage d’entretien, phase 2 ou non.',
               },
               {
-                title: '7. Demandez ce qui doit être vrai pour que chaque voie l’emporte.',
-                body: 'Si la victoire du SaaS exige un produit qui n’existe pas encore, c’est un signal de risque, et non un plan.',
+                title: '7. Demandez-vous ce qui doit être vrai pour que chaque voie l’emporte.',
+                body: 'Si l’option SaaS ne l’emporte qu’avec un produit qui n’existe pas encore, inscrivez-le comme un risque.',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Un chiffrier qui résiste à l’examen de la direction est un chiffrier où n’importe qui peut montrer une ligne et dire « nous avons supposé X ». Si personne ne peut le faire, le chiffre est décoratif.',
+            text: 'N’importe quel membre de la direction devrait pouvoir montrer une ligne du doigt et voir sur quelle hypothèse elle repose.',
           },
         ],
       },
       {
-        heading: 'Quelques questions pour décider après le calcul',
+        heading: 'Questions à se poser après le calcul',
         blocks: [
           {
             type: 'p',
-            text: 'Le coût total de possession vous donne le coût. Il ne vous dit pas si la solution convient. Après les fourchettes, posez-vous ces questions.',
+            text: 'Les totaux vous renseignent sur le coût. Ces questions portent sur ce qui convient à votre entreprise.',
           },
           {
             type: 'list',
             items: [
               {
                 title: 'Pouvons-nous financer l’exploitation de l’option gagnante?',
-                body: 'SaaS ou sur mesure, la dépense récurrente doit être réellement prévue.',
+                body: 'SaaS ou sur mesure, la dépense récurrente doit figurer au budget.',
               },
               {
-                title: 'L’une des voies dépend-elle d’un tour de force?',
+                title: 'L’une des voies dépend-elle de quelque chose de fragile?',
                 body: 'Le chiffrier d’une seule personne, une intégration fragile, une fonction encore sur la feuille de route d’un fournisseur.',
               },
               {
@@ -361,7 +361,7 @@ const article: ArticleText = {
               },
               {
                 title: 'Comparons-nous un produit à un projet?',
-                body: 'Avec le SaaS, vous louez un produit. Avec le sur-mesure, vous en commandez un. La logique économique diffère parce que l’actif diffère.',
+                body: 'Avec le SaaS, vous louez un produit. Avec le sur-mesure, vous payez pour en faire bâtir un, et vous le gardez.',
               },
             ],
           },
@@ -369,8 +369,8 @@ const article: ArticleText = {
       },
     ],
     closing: [
-      'Le coût total sur cinq ans ne vous donnera pas une seule bonne réponse. Il vous donnera un argument plus clair : ce que vous payez, ce qui grimpe, ce qui vous appartient et l’endroit où le croisement pourrait se situer si vos hypothèses tiennent.',
-      'Nous bâtissons des logiciels sur mesure pour les PME, et nous passons pas mal de temps à dire aux gens de garder leurs outils SaaS quand le calcul et les besoins vont dans ce sens. Si vous hésitez entre le sur-mesure et des abonnements et voulez que quelqu’un mette vos hypothèses à l’épreuve sans chercher à vous vendre un projet, nous parcourrons volontiers les fourchettes avec vous. Apportez les factures mensuelles et la soumission. Nous partirons de là.',
+      'Un total sur cinq ans ne vous donnera pas une seule bonne réponse. Il vous montrera ce que vous payez, quels coûts augmentent, ce qui vous appartient à la fin et à peu près où les deux courbes se croisent si vos hypothèses tiennent.',
+      'Nous bâtissons des logiciels sur mesure pour les PME, et si les chiffres et vos besoins favorisent le SaaS, nous vous dirons de le garder. Si vous voulez que quelqu’un vérifie vos hypothèses, prenez rendez-vous et apportez les factures mensuelles et la soumission.',
     ],
   },
 };

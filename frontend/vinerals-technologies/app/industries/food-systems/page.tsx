@@ -15,11 +15,11 @@ import { fadeInUp, staggerContainer } from '@/hooks/useScrollAnimation';
 const FOOD_SYSTEMS_FAQS = [
   {
     question: 'What is supply chain traceability and why is it important?',
-    answer: 'Supply chain traceability allows you to track food products from farm to table, recording every step of production, processing, and distribution. This is critical for food safety, regulatory compliance, consumer transparency, and quickly responding to contamination incidents or recalls.',
+    answer: 'Supply chain traceability allows you to track food products from farm to table, recording every step of production, processing, and distribution. It helps you meet food safety rules, answer buyers’ questions, and find the affected lots quickly when there is a contamination or a recall.',
   },
   {
     question: 'Can your software help with food safety compliance?',
-    answer: 'Yes. We build systems that help you meet Canadian Food Inspection Agency (CFIA) requirements, HACCP protocols, and provincial food safety regulations. Our tools automate compliance documentation, temperature monitoring, and audit trail generation.',
+    answer: 'Yes. We build systems that help you meet Canadian Food Inspection Agency (CFIA) requirements, HACCP protocols, and provincial food safety regulations. That can include automating compliance documents, temperature monitoring, and audit trails.',
   },
   {
     question: 'Do you work with small farms or only large food processors?',
@@ -27,11 +27,11 @@ const FOOD_SYSTEMS_FAQS = [
   },
   {
     question: 'Can you integrate with IoT sensors for temperature and humidity monitoring?',
-    answer: 'Yes. We can integrate with IoT sensors to provide real-time monitoring of storage conditions, automated alerts for out-of-range readings, and compliance documentation for food safety audits. This is especially important for cold chain management.',
+    answer: 'Yes. We can connect sensors that track storage conditions in real time, send an alert when a reading goes out of range, and keep the records for food safety audits. It is most useful for cold storage and refrigerated transport.',
   },
   {
     question: 'How do you support sustainable agriculture practices?',
-    answer: 'Our technology helps sustainable agriculture by enabling precise resource tracking, reducing food waste through better inventory management, supporting local food networks through direct farm-to-consumer platforms, and providing data for sustainability reporting and certifications.',
+    answer: 'We can build software that tracks water, energy, and inputs, cuts food waste through better inventory management, lets farms sell directly to consumers, and collects the data that sustainability reports and certifications ask for.',
   },
 ];
 
@@ -44,7 +44,7 @@ export default function FoodSystemsPage() {
   const faqSchema = createFAQSchema(FOOD_SYSTEMS_FAQS);
   const serviceDetails = {
     whatWeOffer: {
-      title: 'Food Systems Solutions',
+      title: 'What we can build',
       items: [
         'Supply chain traceability platforms',
         'Farm management systems',
@@ -55,7 +55,7 @@ export default function FoodSystemsPage() {
       ],
     },
     technologies: {
-      title: 'AgTech & FoodTech Stack',
+      title: 'Technologies',
       items: [
         'IoT sensor integration (temperature, humidity)',
         'Blockchain for traceability (optional)',
@@ -66,7 +66,7 @@ export default function FoodSystemsPage() {
       ],
     },
     deliverables: {
-      title: 'What You Get',
+      title: 'What you get',
       items: [
         'Real-time tracking dashboards',
         'Mobile apps for field use',
@@ -81,27 +81,27 @@ export default function FoodSystemsPage() {
   const processSteps = [
     {
       number: 1,
-      title: 'Supply Chain Mapping',
+      title: 'Supply chain mapping',
       subtitle: 'Week 1-2',
-      description: 'We map your current supply chain, from farm to fork, identifying data gaps and traceability requirements.',
+      description: 'We map your current supply chain from farm to fork, and note where data is missing and what you need to trace.',
     },
     {
       number: 2,
-      title: 'System Design',
+      title: 'System design',
       subtitle: 'Week 3',
-      description: 'Design data models for crops, batches, suppliers, and logistics that match your operational reality.',
+      description: 'We design data models for crops, batches, suppliers, and logistics that match how you work.',
     },
     {
       number: 3,
-      title: 'Field Testing',
+      title: 'Field testing',
       subtitle: 'Weeks 4-6',
-      description: 'Pilot with a subset of farmers or suppliers to validate usability in real-world conditions.',
+      description: 'We run a pilot with some of your farmers or suppliers to see whether the software is usable in the field.',
     },
     {
       number: 4,
-      title: 'Scale & Support',
+      title: 'Rollout and support',
       subtitle: 'Ongoing',
-      description: 'Roll out to full network with ongoing support for farmers, distributors, and end customers.',
+      description: 'We roll the system out to the full network and support the farmers, distributors, and customers who use it.',
     },
   ] as const;
 
@@ -161,7 +161,7 @@ export default function FoodSystemsPage() {
             </motion.h2>
             <motion.div variants={staggerContainer} className="grid md:grid-cols-2 gap-6">
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Supply Chain Traceability</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Supply chain traceability</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Track products from farm to consumer with batch codes, origin data, handling
                   records, and recall management for food safety compliance.
@@ -172,7 +172,7 @@ export default function FoodSystemsPage() {
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Farm Management Software</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Farm management software</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Crop planning, planting schedules, harvest tracking, labor management, and
                   field-level data collection for small to mid-size farms.
@@ -183,7 +183,7 @@ export default function FoodSystemsPage() {
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Farmer Marketplace Platforms</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Farmer marketplace platforms</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Online ordering for wholesale buyers, direct-to-consumer sales, payment
                   processing, and logistics coordination for local food networks.
@@ -194,7 +194,7 @@ export default function FoodSystemsPage() {
               </motion.div>
 
               <motion.div variants={fadeInUp} className="border-t border-gray-400/60 pt-6">
-                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Nutrition & Recipe Platforms</h3>
+                <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">Nutrition and recipe platforms</h3>
                 <p className="leading-relaxed text-[var(--ink-muted)] mb-4">
                   Recipe databases, nutritional analysis, meal planning, allergen tracking,
                   and ingredient sourcing for food producers and institutions.
@@ -218,7 +218,7 @@ export default function FoodSystemsPage() {
             className="max-w-3xl"
           >
             <motion.h2 variants={fadeInUp} className="section-headline mb-6">
-              Food Safety & Compliance
+              Food safety and compliance
             </motion.h2>
             <motion.div variants={fadeInUp} className="mb-6">
               <h3 className="mb-2 font-display text-2xl leading-tight text-[var(--ink)]">HACCP, GAP, and organic certification</h3>

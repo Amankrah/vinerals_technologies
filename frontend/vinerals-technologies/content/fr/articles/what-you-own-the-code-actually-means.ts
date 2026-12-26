@@ -3,9 +3,9 @@ import type { ArticleText } from './types';
 const article: ArticleText = {
   title: 'Ce que veut réellement dire « le code vous appartient »',
   description:
-    'Ce que comprend la propriété d’un logiciel pour une PME : le code source, les accès, la documentation, les contrats et une passation sans accroc, sans frais pour récupérer ce qui est à vous.',
+    'Ce que devrait comprendre la propriété de votre logiciel : le code source, les comptes, la documentation, les clauses du contrat et une passation que vous pouvez vérifier.',
   excerpt:
-    '« Le code vous appartient » est facile à écrire dans une proposition et difficile à faire valoir le jour où vous voulez partir. La propriété est un ensemble. Voici ce qu’il devrait contenir, et ce qu’il faut surveiller dans les petits caractères.',
+    '« Le code vous appartient » est facile à écrire dans une proposition. La phrase ne vous sert que si les comptes, la documentation et le contrat l’accompagnent. Voici quoi demander, et ce qu’il faut surveiller dans les petits caractères.',
   category: 'Propriété du code',
   tags: [
     'propriété du code',
@@ -22,9 +22,9 @@ const article: ArticleText = {
   navTitle: 'Ce que veut dire la propriété du code',
   content: {
     intro: [
-      '« Le code vous appartient » figure dans presque toutes les propositions de logiciels sur mesure. La phrase est rassurante. Elle est aussi assez vague pour ne presque rien vouloir dire, jusqu’au jour où vous essayez de vous en servir.',
-      'Une entreprise peut découvrir, au bout de deux ans, qu’elle possède un fichier zip qu’elle ne peut pas déployer, un dépôt GitHub auquel elle ne peut pas se connecter, ou un système qui ne fonctionne que sur un serveur dont l’agence détient les identifiants. Les mots y étaient, mais pas l’ensemble qui devait les accompagner.',
-      'La propriété ne se résume pas à une case à cocher. C’est un ensemble : le code source, les comptes, la documentation et un contrat qui vous permet de partir sans payer de rançon pour continuer à faire tourner votre propre entreprise. Cet article détaille cet ensemble, pour que vous sachiez quoi demander avant de signer et quoi exiger avant de payer la dernière facture.',
+      '« Le code vous appartient » figure dans presque toutes les propositions de logiciels sur mesure. La phrase est assez vague pour que vous ne découvriez ce qu’elle couvre qu’au moment de partir.',
+      'Une entreprise peut découvrir, au bout de deux ans, qu’elle possède un fichier zip qu’elle ne peut pas déployer, un dépôt GitHub auquel elle ne peut pas se connecter, ou un système qui ne fonctionne que sur un serveur dont l’agence détient les identifiants.',
+      'Pour valoir quelque chose, la propriété doit couvrir le code source, les comptes, la documentation et un contrat qui vous permet de partir sans payer de supplément pour continuer à faire tourner votre propre entreprise. Cet article passe chacun de ces éléments en revue, pour que vous sachiez quoi demander avant de signer et quoi vérifier avant de payer la dernière facture.',
     ],
     sections: [
       {
@@ -32,7 +32,7 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Quand un fournisseur dit que le logiciel vous appartient, il peut parler de l’une de ces trois ententes bien différentes. Elles ne sont pas interchangeables.',
+            text: 'Quand un fournisseur dit que le logiciel vous appartient, il peut parler de l’une de ces trois ententes bien différentes.',
           },
           {
             type: 'list',
@@ -43,7 +43,7 @@ const article: ArticleText = {
               },
               {
                 title: 'Un produit hébergé que vous louez.',
-                body: 'Vous payez chaque mois pour y accéder. Le fournisseur l’exploite, le met à jour et détient le code. Vous obtenez un compte, et non un actif. C’est très bien pour des outils courants, mais cela convient mal si le logiciel est censé être votre avantage concurrentiel.',
+                body: 'Vous payez chaque mois pour y accéder. Le fournisseur l’exploite, le met à jour et détient le code. C’est très bien pour des outils courants, mais cela convient mal si le logiciel est censé être votre avantage concurrentiel.',
               },
               {
                 title: 'Une licence d’utilisation.',
@@ -53,7 +53,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'La confusion vient généralement de la troisième catégorie. Un système peut sembler fait pour vous alors que la plateforme sous-jacente reste la propriété du fournisseur. Demandez-le simplement : si nous cessons de vous payer, qu’est-ce qui fonctionne encore, et qu’est-ce qui s’arrête? La réponse vous dira dans quelle catégorie vous êtes.',
+            text: 'La troisième entente est celle qui cause le plus de confusion. Un système peut sembler fait pour vous alors que la plateforme sous-jacente reste la propriété du fournisseur. Demandez ceci : si nous cessons de vous payer, qu’est-ce qui fonctionne encore, et qu’est-ce qui s’arrête? La réponse vous dira quelle entente vous avez.',
           },
         ],
       },
@@ -62,18 +62,18 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Du code source dans un dépôt auquel vous n’avez pas accès n’est qu’un bibelot. Pour que la propriété soit effective, vous devez contrôler l’infrastructure qui l’entoure.',
+            text: 'Du code source est peu utile dans un dépôt auquel vous n’avez pas accès. Il vous faut aussi le contrôle de l’infrastructure qui l’entoure.',
           },
           {
             type: 'list',
             items: [
               {
                 title: 'La gestion du code source.',
-                body: 'GitHub, GitLab, Bitbucket ou l’équivalent. Le dépôt devrait se trouver dans une organisation qui vous appartient, avec vos administrateurs, et non au fond du compte du fournisseur, où vous seriez un simple invité.',
+                body: 'GitHub, GitLab, Bitbucket ou l’équivalent. Le dépôt devrait se trouver dans une organisation qui vous appartient, administrée par des gens de chez vous. Évitez qu’il se trouve dans le compte du fournisseur et que vous n’y soyez qu’un invité.',
               },
               {
                 title: 'L’hébergement et l’infonuagique.',
-                body: 'AWS, Azure, Google Cloud ou vos propres serveurs. Il vous faut un accès racine ou administrateur aux environnements où tourne la production, et une facturation à votre nom plutôt qu’à celui du fournisseur.',
+                body: 'AWS, Azure, Google Cloud ou vos propres serveurs. Il vous faut un accès racine ou administrateur aux environnements où tourne la production, et une facturation à votre nom.',
               },
               {
                 title: 'Les noms de domaine et le DNS.',
@@ -85,13 +85,13 @@ const article: ArticleText = {
               },
               {
                 title: 'Les bases de données et les sauvegardes.',
-                body: 'Vous devriez pouvoir récupérer une sauvegarde sans ouvrir de demande de soutien. Si la seule copie de vos données se trouve sur un serveur auquel vous ne pouvez pas vous connecter en SSH, le système ne vous appartient pas. Vous le louez.',
+                body: 'Vous devriez pouvoir récupérer une sauvegarde sans ouvrir de demande de soutien. Si la seule copie de vos données se trouve sur un serveur auquel vous n’avez pas accès, vous dépendez du fournisseur pour l’obtenir.',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Un test pratique : un développeur compétent que vous engageriez le mois prochain pourrait-il déployer l’application à partir de zéro, uniquement avec ce que vous détenez? Si la réponse est non, comblez l’écart avant la fin du projet, sans attendre qu’un différend éclate.',
+            text: 'Voici un test pratique : un développeur compétent que vous engageriez le mois prochain pourrait-il déployer l’application à partir de zéro, uniquement avec ce que vous détenez? Si la réponse est non, comblez l’écart avant la fin du projet, pendant que tout le monde est encore en bons termes.',
           },
         ],
       },
@@ -100,18 +100,18 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Du code sans contexte est un casse-tête. C’est la documentation qui transforme un dépôt en quelque chose que votre prochaine équipe peut réellement exploiter.',
+            text: 'Une bonne documentation permet à votre prochaine équipe d’exploiter le code sans deviner.',
           },
           {
             type: 'list',
             items: [
               {
                 title: 'Comment compiler et déployer.',
-                body: 'La marche à suivre, étape par étape, pour le développement local et le déploiement en production : quelles commandes, quelles variables d’environnement, quelles branches correspondent à quels environnements. Il ne s’agit pas d’écrire un roman, mais d’en dire assez pour qu’une nouvelle personne n’ait pas à deviner.',
+                body: 'La marche à suivre, étape par étape, pour le développement local et le déploiement en production : quelles commandes, quelles variables d’environnement, quelles branches correspondent à quels environnements.',
               },
               {
                 title: 'L’architecture en langage clair.',
-                body: 'Quels sont les principaux éléments, comment circulent les données, où se trouvent les parties fragiles. Un schéma aide. Une description d’une page aide davantage qu’un schéma que personne ne met à jour.',
+                body: 'Quels sont les principaux éléments, comment circulent les données et quelles parties sont fragiles. Un schéma aide, mais une description d’une page que quelqu’un tient à jour aide davantage.',
               },
               {
                 title: 'La carte des intégrations.',
@@ -119,17 +119,17 @@ const article: ArticleText = {
               },
               {
                 title: 'Le guide d’exploitation.',
-                body: 'Comment se font les sauvegardes, comment restaurer, où se trouvent les journaux, qui est appelé quand quelque chose flanche à 2 h du matin. C’est ennuyeux jusqu’au jour où vous en avez besoin.',
+                body: 'Comment se font les sauvegardes, comment en restaurer une, où se trouvent les journaux et qui est appelé quand quelque chose flanche à 2 h du matin.',
               },
               {
                 title: 'La dette technique et les raccourcis connus.',
-                body: 'Chaque projet en a : la partie faite à la hâte pour le lancement, l’intégration à remplacer. Des notes franches à ce sujet épargnent à l’équipe suivante des mois de fouilles archéologiques.',
+                body: 'Chaque projet en a : la partie faite à la hâte pour le lancement, l’intégration à remplacer. En dresser la liste épargne à l’équipe suivante des mois de recherche.',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Vous n’avez pas besoin d’une documentation encyclopédique au premier jour. Il vous en faut assez pour que quitter le fournisseur soit un projet plutôt qu’une crise. Si la documentation de passation ne figure pas dans l’énoncé des travaux, ajoutez-la.',
+            text: 'Il vous faut assez de documentation pour que changer de fournisseur soit un projet ordinaire. Si la documentation de passation ne figure pas dans l’énoncé des travaux, ajoutez-la.',
           },
         ],
       },
@@ -138,14 +138,14 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Les échanges cordiaux avant la vente et le contrat sont parfois l’œuvre de personnes différentes. Lisez le contrat. Voici quelques cas de figure que nous considérons comme des avertissements.',
+            text: 'Les échanges avant la vente et le contrat sont parfois l’œuvre de personnes différentes, alors lisez le contrat. Nous considérons ces six éléments comme des avertissements.',
           },
           {
             type: 'list',
             items: [
               {
                 title: 'Une « licence d’utilisation » au lieu d’une cession.',
-                body: 'Si la clause de propriété intellectuelle vous accorde une licence plutôt que la propriété du travail sur mesure, vous louez votre propre logiciel. Pour du code réellement sur mesure, vous voulez une cession du droit d’auteur sur le travail que vous avez payé, avec une exception pour les outils préexistants du fournisseur et les composants à code source ouvert.',
+                body: 'Si la clause de propriété intellectuelle vous accorde une licence plutôt que la propriété du travail sur mesure, vous louez votre propre logiciel. Vous voulez une cession du droit d’auteur sur le travail que vous avez payé, avec une exception pour les outils préexistants du fournisseur et les composants à code source ouvert.',
               },
               {
                 title: 'Un hébergement inclus sans clause d’exportation.',
@@ -157,21 +157,21 @@ const article: ArticleText = {
               },
               {
                 title: 'Des frais de transfert à la sortie.',
-                body: 'Certains contrats prévoient des frais pour vous « migrer » hors de la plateforme, ou la retenue des identifiants jusqu’au paiement de ces frais. C’est de la dépendance avec de la paperasse. Refusez ces conditions.',
+                body: 'Certains contrats prévoient des frais pour vous « migrer » hors de la plateforme, ou la retenue des identifiants jusqu’au paiement de ces frais. Refusez ces conditions.',
               },
               {
                 title: 'Une définition floue de « sur mesure ».',
-                body: 'Si l’énoncé des travaux ne distingue pas le code sur mesure du cadriciel réutilisable du fournisseur, la peinture est peut-être à vous, mais le moteur reste à lui. Demandez quels fichiers vous appartiennent entièrement et lesquels sont sous licence.',
+                body: 'Si l’énoncé des travaux ne distingue pas le code sur mesure du cadriciel réutilisable du fournisseur, il se peut que seule la surface du système vous appartienne. Demandez quels fichiers vous appartiennent entièrement et lesquels sont sous licence.',
               },
               {
                 title: 'Aucun jalon lié à la passation.',
-                body: 'Le paiement final ne devrait pas être exigible avant que vous ayez l’accès au dépôt, les identifiants et une présentation guidée que vous comprenez. Liez l’argent à l’ensemble complet, et pas seulement à une démonstration.',
+                body: 'Le paiement final ne devrait pas être exigible avant que vous ayez l’accès au dépôt, les identifiants et une présentation guidée que vous comprenez.',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Rien de cela ne veut dire que le fournisseur est de mauvaise foi. Souvent, il s’agit simplement de son modèle de contrat habituel, rédigé à sa convenance. Votre rôle est de faire en sorte que ce modèle corresponde à ce que vous achetez réellement.',
+            text: 'Rien de cela ne veut dire que le fournisseur est de mauvaise foi. Souvent, il s’agit de son modèle de contrat habituel, rédigé à sa convenance. Demandez-lui de l’adapter à ce que vous achetez.',
           },
         ],
       },
@@ -180,14 +180,14 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Nous sommes une coopérative de solidarité qui bâtit des logiciels sur mesure pour les PME. Dans nos propositions, la propriété n’est pas une note de bas de page. Selon nous, c’est par elle que le travail devrait se terminer.',
+            text: 'Nous sommes une coopérative de solidarité qui bâtit des logiciels sur mesure pour les PME. Voici comment nous organisons la propriété.',
           },
           {
             type: 'list',
             items: [
               {
                 title: 'Votre dépôt dès le départ.',
-                body: 'Nous travaillons dans un dépôt qui se trouve dans votre organisation. Vous voyez les progrès au fur et à mesure. Il n’y a pas de grand dévoilement à la fin.',
+                body: 'Nous travaillons dans un dépôt qui se trouve dans votre organisation, et vous voyez donc les progrès au fur et à mesure.',
               },
               {
                 title: 'Vos comptes infonuagiques.',
@@ -199,17 +199,17 @@ const article: ArticleText = {
               },
               {
                 title: 'La passation comme livrable.',
-                body: 'Un guide de déploiement, des notes d’architecture, un inventaire des identifiants et une présentation guidée enregistrée. La facture finale est liée à cet ensemble, et pas seulement à une liste de fonctions.',
+                body: 'Un guide de déploiement, des notes d’architecture, un inventaire des identifiants et une présentation guidée enregistrée. La facture finale est liée à cet ensemble.',
               },
               {
-                title: 'Un entretien sans prise d’otage.',
-                body: 'Nous voulons que le travail continue parce que le système mérite d’être amélioré, et non parce que vous ne pouvez pas vous connecter sans nous. Si vous engagez une autre firme, elle devrait pouvoir prendre la relève.',
+                title: 'Un entretien que vous pouvez arrêter.',
+                body: 'Si vous engagez une autre firme, elle devrait pouvoir prendre la relève sans nous.',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Cette façon de faire n’est pas de la générosité. C’est ce que « logiciel sur mesure » est censé vouloir dire. Vous avez payé le travail, vous devriez repartir avec le résultat.',
+            text: 'Toute firme que vous payez pour un logiciel sur mesure devrait pouvoir vous en offrir autant.',
           },
         ],
       },
@@ -229,7 +229,7 @@ const article: ArticleText = {
               },
               {
                 title: '2. Où se trouve le dépôt, et qui l’administre?',
-                body: 'Dans votre organisation, avec vos administrateurs.',
+                body: 'Dans votre organisation, administrée par des gens de chez vous.',
               },
               {
                 title: '3. Qui paie la facture infonuagique et détient l’accès racine?',
@@ -245,20 +245,20 @@ const article: ArticleText = {
               },
               {
                 title: '6. Le paiement final est-il lié à cette passation?',
-                body: 'Et pas seulement à une démonstration sur l’ordinateur portable du fournisseur.',
+                body: 'Une démonstration sur l’ordinateur portable du fournisseur ne devrait pas suffire à le déclencher.',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Si vous obtenez des réponses claires aux six questions, « le code vous appartient » est probablement vrai au sens où vous l’entendez. Si plusieurs réponses sont floues, corrigez le contrat avant de corriger le logiciel.',
+            text: 'Si vous obtenez des réponses claires aux six questions, « le code vous appartient » est probablement vrai au sens où vous l’entendez. Si plusieurs réponses sont floues, corrigez le contrat avant le début des travaux.',
           },
         ],
       },
     ],
     closing: [
-      'Un logiciel sur mesure vaut son prix plus élevé quand il devient un actif que votre entreprise détient, et non un abonnement dont elle ne peut pas se défaire. La phrase « le code vous appartient » ne vaut que ce que valent le dépôt, les identifiants, la documentation et le contrat qui l’appuient.',
-      'Nous bâtissons des logiciels sur mesure pour les PME, et la passation fait partie de notre travail dès le début. Si vous comparez des propositions et que vous voulez un deuxième regard sur ce que « propriété » veut réellement dire dans chacune, nous les lirons volontiers avec vous. Apportez l’énoncé des travaux. Nous partirons de là.',
+      'Un logiciel sur mesure coûte plus cher au départ, et une partie de ce que vous payez est un actif que votre entreprise détient. Vérifiez que le dépôt, les identifiants, la documentation et le contrat le confirment tous.',
+      'Si vous comparez des propositions et que vous voulez un deuxième avis sur ce que « propriété » couvre dans chacune, nous les lirons volontiers avec vous. Prenez rendez-vous et apportez l’énoncé des travaux.',
     ],
   },
 };

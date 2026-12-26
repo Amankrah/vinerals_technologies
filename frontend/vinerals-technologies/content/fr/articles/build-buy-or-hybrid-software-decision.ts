@@ -1,11 +1,11 @@
 import type { ArticleText } from './types';
 
 const article: ArticleText = {
-  title: 'Bâtir, acheter ou combiner les deux : un cadre de décision qui tient la route',
+  title: 'Bâtir, acheter ou combiner les deux : comment décider',
   description:
-    'Bâtir, acheter ou combiner : un cadre pratique pour les PME, avec une esquisse du coût total sur cinq ans en dollars canadiens et une courte liste de vérification, pour que le sur-mesure cesse d’être la réponse par défaut.',
+    'Comment une PME peut décider quoi acheter tout fait et quoi bâtir, avec une esquisse des coûts sur cinq ans en dollars canadiens et une courte liste de vérification.',
   excerpt:
-    'Le logiciel sur mesure est le bon choix moins souvent que les fondateurs ne le pensent. Voici une façon simple de décider où acheter un produit prêt à l’emploi, où bâtir, et comment relier les deux sans regret.',
+    'Le logiciel sur mesure est le bon choix moins souvent que les fondateurs ne le pensent. Voici comment décider quoi acheter tout fait, quoi bâtir et comment relier les deux.',
   category: 'Décisions',
   tags: [
     'bâtir ou acheter',
@@ -22,12 +22,12 @@ const article: ArticleText = {
   navTitle: 'Bâtir, acheter ou combiner',
   content: {
     intro: [
-      'Une entreprise décide qu’il lui faut un logiciel sur mesure. En général, la raison est fondée. Parfois, une démonstration s’est mal passée, ou un concurrent a parlé de son outil maison dans un congrès, et « il nous faut notre propre système » est devenu le plan du jour au lendemain. La première chose utile à faire est de ralentir et de se demander à quoi le logiciel doit réellement servir.',
-      'La plupart du temps, une partie du travail devrait se faire dans des outils que vous louez, et une petite part mérite un outil qui vous appartient. La difficulté est de savoir laquelle. Ce cadre ne vous donnera pas un chiffre unique qui clôt le débat. Il vous donnera de meilleures questions et une idée plus claire de ce à quoi vous vous engagez sur cinq ans.',
+      'Une entreprise décide qu’il lui faut un logiciel sur mesure. En général, la raison est bonne. Parfois, une démonstration s’est mal passée, ou un concurrent a parlé de son outil maison dans un congrès, et « il nous faut notre propre système » est devenu le plan du jour au lendemain. Avant d’aller plus loin, demandez-vous à quoi le logiciel doit servir.',
+      'La plupart des entreprises devraient louer la plus grande partie de leurs outils et en posséder une petite part. Cet article vous aide à déterminer laquelle, et ce que chaque choix risque de coûter sur cinq ans.',
     ],
     sections: [
       {
-        heading: 'Commencez par nommer ce que le logiciel fait réellement',
+        heading: 'Commencez par nommer ce que le logiciel fait',
         blocks: [
           {
             type: 'p',
@@ -35,11 +35,11 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Une fois les tâches sur papier, la plupart se classent en deux piles. Il y a le travail que des milliers d’entreprises font presque de la même façon : la paie, les courriels, la comptabilité, la planification d’un appel, le stockage de fichiers. Puis il y a le travail propre à la façon dont votre entreprise se démarque : votre manière d’établir le prix d’un contrat, de planifier une livraison, de qualifier un client potentiel ou de mener le processus pour lequel vos clients vous paient réellement.',
+            text: 'La plupart des tâches entrent ensuite dans l’un de deux groupes. Des milliers d’entreprises font une partie du travail presque de la même façon : la paie, les courriels, la comptabilité, la planification d’un appel, le stockage de fichiers. Le reste est propre à la façon dont votre entreprise se démarque : votre manière d’établir le prix d’un contrat, de planifier une livraison, de qualifier un client potentiel ou de mener le processus pour lequel vos clients vous paient.',
           },
           {
             type: 'p',
-            text: 'Gardez cette phrase à portée de main. Elle vous servira dans chacune des sections qui suivent.',
+            text: 'Gardez cette phrase à portée de main, car les questions qui suivent y reviennent toutes.',
           },
         ],
       },
@@ -48,7 +48,7 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Le logiciel-service (SaaS) l’emporte plus souvent que les fondateurs ne s’y attendent, et c’est très bien ainsi. Si une catégorie compte dix produits bien établis et une foule d’utilisateurs satisfaits, ce problème est en grande partie résolu. Quelqu’un a déjà passé des années sur les cas particuliers auxquels vous n’avez pas encore pensé.',
+            text: 'Le logiciel-service (SaaS) est la bonne réponse plus souvent que les fondateurs ne s’y attendent. Si une catégorie compte dix produits bien établis et beaucoup d’utilisateurs satisfaits, quelqu’un a déjà passé des années sur les cas particuliers auxquels vous n’avez pas encore pensé.',
           },
           {
             type: 'p',
@@ -78,11 +78,11 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'L’avantage discret du SaaS, c’est que l’entretien est l’affaire de quelqu’un d’autre. Les correctifs de sécurité, la disponibilité, une ligne de soutien à 2 h du matin : vous payez des frais mensuels et vous n’y pensez plus. Pour la plupart des outils qu’utilise une entreprise en croissance, c’est exactement l’entente que vous voulez.',
+            text: 'Avec le SaaS, l’entretien est l’affaire de quelqu’un d’autre. Vous payez des frais mensuels, et le fournisseur s’occupe des correctifs de sécurité, de la disponibilité et d’une ligne de soutien à 2 h du matin. Pour la plupart des outils qu’utilise une entreprise en croissance, c’est une bonne entente.',
           },
           {
             type: 'p',
-            text: 'Les inconvénients du SaaS sont plus subtils. Le prix par licence s’accumule à mesure que vous embauchez. Un outil qui coûte peu pour huit personnes représente une somme importante pour soixante. Vous ajoutez des connecteurs pour faire communiquer trois produits, et ces connecteurs deviennent à leur tour un système fragile, qui tombe en panne un mardi. Quand le fournisseur lance une fonction que vous n’avez pas demandée, ou en retire une dont vous dépendiez, vous vous adaptez. Le SaaS n’est pas un mauvais choix pour autant, mais il faut surveiller le compteur.',
+            text: 'Les inconvénients du SaaS apparaissent plus tard. Le prix par licence s’accumule à mesure que vous embauchez : un outil qui coûte peu pour huit personnes coûte cher pour soixante. Vous ajoutez des connecteurs pour faire communiquer trois produits, et ces connecteurs deviennent à leur tour un système fragile. Quand le fournisseur lance une fonction que vous n’avez pas demandée, ou en retire une dont vous dépendiez, vous vous adaptez. Le SaaS peut rester le bon choix, mais surveillez le total.',
           },
         ],
       },
@@ -91,11 +91,11 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Le sur-mesure en vaut la peine quand le processus est ce pour quoi les clients vous paient, et qu’aucun produit sur le marché ne le mène comme vous.',
+            text: 'Le sur-mesure a du sens quand les clients vous paient pour le processus lui-même, et qu’aucun produit sur le marché ne le mène comme vous.',
           },
           {
             type: 'p',
-            text: 'Imaginez une entreprise de logistique dont la marge tient à l’ordre dans lequel elle organise ses ramassages. Un outil de planification d’itinéraires prêt à l’emploi couvre la plus grande partie du besoin, mais il plafonne discrètement son avantage à « aussi bon que tous ceux qui ont acheté le même outil ». C’est dans le dernier bout, la partie qui n’appartient qu’à elle, qu’un projet sur mesure peut être rentable. Vous payez pour que ce qui vous rapporte de l’argent ne soit pas coulé dans un modèle standard.',
+            text: 'Imaginez une entreprise de logistique dont la marge tient à l’ordre dans lequel elle organise ses ramassages. Un outil de planification d’itinéraires prêt à l’emploi couvre la plus grande partie du besoin, et en fait autant pour chaque concurrent qui l’achète. Un projet sur mesure peut être rentable pour le dernier bout, la partie du processus que cette entreprise est seule à faire.',
           },
           {
             type: 'p',
@@ -126,7 +126,7 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Deux mises en garde. Premièrement, le sur-mesure continue de coûter après le lancement. Prévoyez un entretien annuel d’environ 15 à 25 % du coût de réalisation, en plus de l’hébergement et du temps qu’il faut à l’interne pour décider de la suite. Un logiciel qui vous appartient demande de l’entretien. Deuxièmement, « nous pourrions le bâtir » est presque toujours vrai. La question est plutôt de savoir si c’est la meilleure façon d’employer l’argent et l’attention dont vous disposez cette année.',
+            text: 'Il y a deux mises en garde. Le sur-mesure continue de coûter après le lancement : prévoyez un entretien annuel d’environ 15 à 25 % du coût de réalisation, en plus de l’hébergement et du temps qu’il faut à l’interne pour décider de la suite. Et même si « nous pourrions le bâtir » est presque toujours vrai, il reste à savoir si c’est la meilleure façon d’employer l’argent et l’attention dont vous disposez cette année.',
           },
         ],
       },
@@ -135,49 +135,49 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Voici où la plupart des entreprises aboutissent une fois l’émotion retombée. Vous achetez les outils courants. Vous bâtissez la partie mince et précise qui vous est propre. Puis vous reliez les deux proprement.',
+            text: 'La plupart des entreprises finissent par combiner les deux. Elles achètent les outils dont tout le monde a besoin, bâtissent la petite partie qui leur est propre et relient le tout.',
           },
           {
             type: 'p',
-            text: 'En pratique, cela revient à garder la comptabilité, les courriels, la paie et les calendriers dans des produits bien établis que vous ne voudriez jamais entretenir vous-même. Autour d’eux, vous bâtissez un petit système qui prend en charge le seul flux de travail qui vous définit, et vous le laissez lire et écrire dans les outils loués au moyen de leurs API.',
+            text: 'En pratique, la comptabilité, les courriels, la paie et les calendriers restent dans des produits bien établis que vous ne voudriez jamais entretenir vous-même. À côté, vous bâtissez un petit système pour le flux de travail qui vous distingue, et il lit et écrit dans les outils loués au moyen de leurs API.',
           },
           {
             type: 'list',
             items: [
               {
                 title: 'Gardez volontairement la partie sur mesure petite.',
-                body: 'Plus vous en bâtissez, plus vous en entretenez. Bâtissez la partie qui vous est propre et louez le reste sans culpabilité.',
+                body: 'Plus vous en bâtissez, plus vous en entretenez. Bâtissez la partie que vous êtes seuls à faire, et louez le reste.',
               },
               {
                 title: 'Soyez propriétaire de votre modèle de données.',
                 body: 'Même quand les outils sont loués, l’information sur l’identité de vos clients et sur ce qu’ils ont fait devrait se trouver dans un endroit que vous contrôlez et d’où vous pouvez l’exporter.',
               },
               {
-                title: 'Traitez les connecteurs comme des logiciels à part entière.',
-                body: 'C’est dans la couche d’intégration que les systèmes hybrides se dégradent. Accordez-lui la même attention qu’au reste.',
+                title: 'Entretenez aussi les connecteurs.',
+                body: 'Les systèmes hybrides se brisent généralement aux points de connexion entre les produits. Testez-les et entretenez-les comme le reste du système.',
               },
               {
                 title: 'Notez pourquoi chaque élément est bâti ou acheté.',
-                body: 'Dans deux ans, quelqu’un posera la question. Le raisonnement vaut plus que la décision.',
+                body: 'Dans deux ans, quelqu’un posera la question, et il sera alors difficile de reconstituer les raisons.',
               },
             ],
           },
           {
             type: 'p',
-            text: 'Quand c’est bien fait, la partie sur mesure est le plus petit élément qui préserve votre avantage, et tout le reste est un abonnement que vous pouvez réévaluer chaque année.',
+            text: 'La partie sur mesure devrait rester petite, et tout le reste, un abonnement que vous pouvez réévaluer chaque année.',
           },
         ],
       },
       {
-        heading: 'Une esquisse des coûts sur cinq ans, sans prétendre à la précision',
+        heading: 'Une comparaison approximative des coûts sur cinq ans',
         blocks: [
           {
             type: 'p',
-            text: 'Les gens comparent souvent la facture mensuelle du SaaS au prix initial d’un projet sur mesure et concluent que le sur-mesure est absurde. Examinez les deux sur cinq ans, en incluant tous les coûts réels. Les chiffres ci-dessous sont indicatifs. L’écart, dans votre cas, dépend de l’échelle, de la complexité et de la souplesse de votre processus.',
+            text: 'Les gens comparent souvent la facture mensuelle du SaaS au prix initial d’un projet sur mesure et concluent que le sur-mesure est absurde. Examinez les deux sur cinq ans, en incluant tous les coûts. Les chiffres ci-dessous sont indicatifs. Les vôtres dépendront de l’échelle, de la complexité et de la souplesse de votre processus.',
           },
           {
             type: 'p',
-            text: 'Un total juste pour cinq ans de SaaS dépasse le prix affiché. Comptez l’abonnement, avec une hausse annuelle d’environ 5 à 8 %, les outils complémentaires que vous achetez pour combler les lacunes, les connecteurs qui les relient, l’intégration des utilisateurs et la formation, ainsi que le coût de la migration le jour où vous partirez. Pour une équipe de taille moyenne, la licence visible représente souvent du tiers à la moitié de ce que l’ensemble coûte réellement, une fois tout additionné.',
+            text: 'Un total juste pour cinq ans de SaaS dépasse le prix affiché. Comptez l’abonnement, avec une hausse annuelle d’environ 5 à 8 %, les outils complémentaires que vous achetez pour combler les lacunes, les connecteurs qui les relient, l’intégration des utilisateurs et la formation, ainsi que le coût de la migration le jour où vous partirez. Pour une équipe de taille moyenne, les frais de licence représentent souvent du tiers à la moitié de ce que l’ensemble coûte.',
           },
           {
             type: 'p',
@@ -202,11 +202,11 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'Ne prenez pas ces chiffres pour des promesses, mais pour un ordre de grandeur. Le SaaS est généralement moins cher de la première à la troisième année, et pour du travail courant à échelle modérée, il le reste souvent. Le sur-mesure tend à être plus avantageux sur cinq ans quand le nombre de licences est élevé, ou quand le processus est réellement votre avantage et que la facture du SaaS continue de grimper. En dessous d’environ 20 employés, le projet s’amortit rarement avant que vos besoins évoluent. La zone intéressante commence à 50 licences, où l’écart à la cinquième année est souvent beaucoup plus petit qu’il ne le semblait à la première.',
+            text: 'Ces chiffres sont des exemples, et les vôtres seront différents. Le SaaS est généralement moins cher de la première à la troisième année, et pour du travail courant à échelle modérée, il le reste souvent. Le sur-mesure tend à être plus avantageux sur cinq ans quand le nombre de licences est élevé, ou quand le processus est votre avantage et que la facture du SaaS continue de grimper. En dessous d’environ 20 employés, le projet s’amortit rarement avant que vos besoins évoluent. À partir d’environ 50 licences, comparez avec soin, car l’écart à la cinquième année est souvent beaucoup plus petit qu’il ne le semblait à la première.',
           },
           {
             type: 'p',
-            text: 'Bâtissez le chiffrier avant de bâtir le logiciel. Si un modèle approximatif sur cinq ans ne favorise pas clairement le sur-mesure, vous avez généralement votre réponse, et c’est une bonne réponse.',
+            text: 'Bâtissez le chiffrier avant de bâtir le logiciel. Si un modèle approximatif sur cinq ans ne favorise pas clairement le sur-mesure, la question est généralement réglée.',
           },
         ],
       },
@@ -222,16 +222,16 @@ const article: ArticleText = {
             items: [
               {
                 title:
-                  '1. Ce processus est-il l’une des rares choses pour lesquelles les clients nous paient réellement?',
+                  '1. Ce processus est-il l’une des rares choses pour lesquelles les clients nous paient?',
                 body: 'Si c’est du travail d’arrière-plan, achetez.',
               },
               {
-                title: '2. Avons-nous sérieusement essayé d’acheter?',
+                title: '2. Avons-nous essayé d’acheter?',
                 body: 'Les bonnes options nous obligent-elles à travailler d’une façon qui nuit au service à nos clients?',
               },
               {
                 title:
-                  '3. Notre coût SaaS sur cinq ans pour cette tâche est-il important, et continue-t-il d’augmenter?',
+                  '3. Notre coût SaaS sur cinq ans pour cette tâche est-il élevé, et continue-t-il d’augmenter?',
                 body: 'À titre de repère approximatif : au-delà d’environ 80 000 $ à 100 000 $ CA par année.',
               },
               {
@@ -247,14 +247,14 @@ const article: ArticleText = {
           },
           {
             type: 'p',
-            text: 'La plupart des entreprises qui font cet exercice aboutissent à un modèle hybride, avec une courte liste d’éléments à bâtir et une liste plus longue de choses qu’elles sont soulagées de ne pas avoir à bâtir.',
+            text: 'La plupart des entreprises en ressortiront avec une courte liste d’éléments à bâtir et une liste plus longue d’éléments à louer.',
           },
         ],
       },
     ],
     closing: [
-      'Nous bâtissons des logiciels sur mesure pour les petites et moyennes entreprises. Si le produit SaaS fait le travail, nous vous dirons de l’acheter et de garder votre argent pour la partie qui compte réellement.',
-      'Si vous êtes devant cette décision et que vous souhaitez esquisser le portrait sur cinq ans avec une personne d’expérience, sans argumentaire de vente, nous prendrons volontiers le temps d’y travailler avec vous. Apportez la description de la tâche en une phrase. Nous partirons de là.',
+      'Nous bâtissons des logiciels sur mesure pour les petites et moyennes entreprises. Si un produit SaaS fait le travail, nous vous dirons de l’acheter et de garder votre argent pour la partie qu’aucun produit ne couvre.',
+      'Si vous êtes devant cette décision, prenez rendez-vous et apportez la description de la tâche en une phrase. Nous pouvons esquisser avec vous la comparaison sur cinq ans.',
     ],
   },
 };

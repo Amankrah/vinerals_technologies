@@ -55,11 +55,11 @@ const WHY_STRUCTURE = [
   },
   {
     title: 'It protects the people doing the work',
-    body: 'Good software costs what it costs. We phase the work to fit your budget, without cutting wages or quality.',
+    body: 'We phase the work to fit your budget, without cutting wages or quality.',
   },
   {
     title: 'Workers own it',
-    body: 'The people writing the code help decide how the company is run. That means clearer decisions, stronger work, and workloads that do not burn out the team shipping your project.',
+    body: 'The people writing the code help decide how the company is run. They also have a say in the workload, so the team on your project is not burned out.',
   },
   {
     title: 'It lets us think long term',

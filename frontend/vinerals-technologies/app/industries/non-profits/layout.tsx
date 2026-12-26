@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
-  title: 'Non-Profit & Social Enterprise Technology Montreal | Cooperative & Impact-Driven Software',
-  description: 'Technology solutions for non-profits, cooperatives, social enterprises, and mission-driven organizations in Montreal, Quebec, and Canada. Donor management systems, volunteer platforms, impact tracking, member management for cooperatives, grant reporting tools, and community engagement technology.',
+  title: 'Non-Profit & Social Enterprise Technology Montreal | Donor, Member & Grant Software',
+  description: 'Software for non-profits, cooperatives, and social enterprises in Montreal, Quebec, and across Canada: donor, volunteer, and member management, impact tracking, and grant reporting.',
   keywords: [
     'non-profit software montreal',
     'social enterprise technology',
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'Non-Profit & Social Enterprise Technology | Vinerals Technologies',
-    description: 'Build technology that amplifies social impact. Donor management, volunteer coordination, impact tracking, cooperative platforms, and community engagement tools for Canadian non-profits and social enterprises.',
+    description: 'Donor, volunteer, and member management, impact tracking, and grant reporting for Canadian non-profits, cooperatives, and social enterprises.',
     url: 'https://vineralstechnologies.com/industries/non-profits',
     type: 'website',
     images: [
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Non-Profit & Social Enterprise Technology | Vinerals Technologies',
-    description: 'Donor management, volunteer platforms, impact tracking, and cooperative software for Canadian non-profits and social enterprises.',
+    description: 'Donor, volunteer, and member management, impact tracking, and grant reporting for Canadian non-profits, cooperatives, and social enterprises.',
     images: ['https://vineralstechnologies.com/og-image.jpg'],
   },
   alternates: languageAlternates('en', '/industries/non-profits'),
