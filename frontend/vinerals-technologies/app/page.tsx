@@ -5,8 +5,8 @@ import Footer from '@/components/layout/Footer';
 import Hero from '@/components/sections/Hero';
 import BuildOrSubscribe from '@/components/sections/BuildOrSubscribe';
 import Services from '@/components/sections/Services';
-import IndustriesGrid from '@/components/sections/IndustriesGrid';
 import OwnProducts from '@/components/sections/OwnProducts';
+import Sectors from '@/components/sections/Sectors';
 import WhyUs from '@/components/sections/WhyUs';
 import StructuredData, { organizationSchema, localBusinessSchema } from '@/components/shared/StructuredData';
 
@@ -22,7 +22,7 @@ export default function Home() {
         <Hero />
         <Services />
         <OwnProducts locale="en" />
-        <IndustriesGrid />
+        <Sectors locale="en" />
         <BuildOrSubscribe locale="en" />
         <WhyUs />
       </main>

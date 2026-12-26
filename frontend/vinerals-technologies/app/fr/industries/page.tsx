@@ -99,7 +99,6 @@ export default function FrenchIndustriesPage() {
         </Section>
 
         <IndustriesGrid
-          photos
           title="Nos quatre secteurs"
           description="Chaque page présente ce que nous pouvons bâtir pour le secteur, ainsi que la réglementation et les données qui l’accompagnent."
         />

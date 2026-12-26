@@ -131,9 +131,9 @@ interface SiteCopy {
     all: string;
   };
   servicesGrid: Heading;
-  industries: Heading & {
+  industries: {
     list: readonly {
-      id: string;
+      id: (typeof INDUSTRIES)[number]['id'];
       slug: string;
       name: string;
       description: string;
@@ -189,8 +189,6 @@ const EN: SiteCopy = {
   },
   servicesGrid: { title: 'What we build', body: 'New software, connected to the tools you already use.' },
   industries: {
-    title: 'Sectors we build for',
-    body: 'Each has its own regulations, data, and constraints. Our founders’ own background is deepest in food systems.',
     list: INDUSTRIES,
   },
   projectStatus: { live: 'live', beta: 'beta', 'in-development': 'in development' },
@@ -246,8 +244,6 @@ const FR: SiteCopy = {
     body: 'De nouveaux logiciels, reliés aux outils que vous utilisez déjà.',
   },
   industries: {
-    title: 'Les secteurs auxquels nous nous adressons',
-    body: 'Chacun a sa réglementation, ses données et ses contraintes. C’est en agroalimentaire que nos fondateurs ont le plus d’expérience.',
     list: INDUSTRIES_FR,
   },
   projectStatus: { live: 'en service', beta: 'bêta', 'in-development': 'en développement' },

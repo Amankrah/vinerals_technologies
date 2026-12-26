@@ -112,7 +112,6 @@ export default function IndustriesPage() {
         </Section>
 
         <IndustriesGrid
-          photos
           title="Our four sectors"
           description="Each page covers what we can build for that sector, and the regulations and data that come with it."
         />
