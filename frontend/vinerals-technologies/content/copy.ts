@@ -173,7 +173,7 @@ interface SiteCopy {
 const EN: SiteCopy = {
   navigation: NAVIGATION,
   book: 'Book a consultation',
-  seeWork: 'See past projects',
+  seeWork: 'See our work',
   header: {
     primary: 'Primary',
     submenu: (name) => `${name} menu`,
@@ -245,7 +245,7 @@ const EN: SiteCopy = {
     body: 'Each has its own regulations, data, and constraints. Our founders’ own background is deepest in food systems.',
     list: INDUSTRIES,
   },
-  projectStatus: { live: 'live', beta: 'beta', 'in-development': 'in-development' },
+  projectStatus: { live: 'live', beta: 'beta', 'in-development': 'in development' },
   cahier: {
     title: 'Cahier, our own product for food processors',
     body: [
@@ -271,7 +271,7 @@ const EN: SiteCopy = {
 const FR: SiteCopy = {
   navigation: NAVIGATION_FR,
   book: 'Prendre rendez-vous',
-  seeWork: 'Voir les projets passés',
+  seeWork: 'Voir nos travaux',
   header: {
     primary: 'Menu principal',
     submenu: (name) => `Sous-menu ${name}`,

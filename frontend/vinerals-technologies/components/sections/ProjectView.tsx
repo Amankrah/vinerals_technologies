@@ -22,6 +22,8 @@ interface ProjectText {
   lab: string;
   fullPage: string;
   more: string;
+  /** Used in place of the labels above when the project is our own product. */
+  product: { view: string; challenge: string; approach: string; features: string };
 }
 
 const TEXT: Record<Locale, ProjectText> = {
@@ -33,15 +35,21 @@ const TEXT: Record<Locale, ProjectText> = {
     challenge: 'Challenge',
     approach: 'Approach',
     features: 'What it does',
-    founderTitle: 'Built by the founder',
+    founderTitle: 'Work experience at McGill',
     founder: [
-      'Engineered by',
+      'Research work, not a Vinerals project. Designed and developed by',
       ', founder and CTO of Vinerals Technologies, at',
       ', with academic and industry partners across Canada, Europe, and Africa.',
     ],
     lab: 'SASEL Lab, McGill University',
     fullPage: 'Full technology page at SASEL',
-    more: 'More platforms',
+    more: 'More work at McGill',
+    product: {
+      view: 'Play Morphink',
+      challenge: 'The game',
+      approach: 'How it is built',
+      features: 'What is in it',
+    },
   },
   fr: {
     back: 'Retour aux travaux',
@@ -51,19 +59,25 @@ const TEXT: Record<Locale, ProjectText> = {
     challenge: 'Problème',
     approach: 'Approche',
     features: 'Ce que fait la plateforme',
-    founderTitle: 'Une plateforme bâtie avant Vinerals',
+    founderTitle: 'Expérience de travail à McGill',
     founder: [
-      'Conçue et développée par',
+      'Un travail de recherche, et non un projet de Vinerals. Plateforme conçue et développée par',
       ', qui a cofondé Vinerals Technologies et en dirige la technologie, au',
       ', avec des partenaires universitaires et industriels du Canada, d’Europe et d’Afrique.',
     ],
     lab: 'SASEL Lab de l’Université McGill',
     fullPage: 'Page complète de la technologie au SASEL Lab (en anglais)',
-    more: 'Autres plateformes',
+    more: 'Autres travaux à McGill',
+    product: {
+      view: 'Jouer à Morphink',
+      challenge: 'Le jeu',
+      approach: 'Comment il est bâti',
+      features: 'Ce qu’il contient',
+    },
   },
 };
 
-/** The brief for one research platform. */
+/** The brief for one project: a product of ours, or a research platform from McGill. */
 export default function ProjectView({
   project,
   related,
@@ -73,7 +87,8 @@ export default function ProjectView({
   related: readonly Project[];
   locale: Locale;
 }) {
-  const text = TEXT[locale];
+  const isProduct = project.kind === 'product';
+  const text = isProduct ? { ...TEXT[locale], ...TEXT[locale].product } : TEXT[locale];
   const status = COPY[locale].projectStatus;
 
   return (
@@ -100,7 +115,7 @@ export default function ProjectView({
               <span>{project.year}</span>
             </div>
 
-            <h1 className="mb-6 font-display text-[clamp(2.25rem,6vw,4.5rem)] font-medium leading-[0.96] tracking-[-0.022em] text-[var(--ink)]">
+            <h1 className="mb-6 font-display text-[clamp(min(2.25rem,12vw),6vw,4.5rem)] font-medium leading-[0.96] tracking-[-0.022em] text-[var(--ink)]">
               {project.title}
             </h1>
 
@@ -133,7 +148,21 @@ export default function ProjectView({
           </div>
         </Section>
 
-        {project.image && (
+        {/* A screen of our own product is shown whole. The research photographs fill a band. */}
+        {project.image && isProduct && (
+          <div className="bg-[var(--cream)] px-5 pb-16 md:px-10 md:pb-24 lg:px-14">
+            <Image
+              src={project.image}
+              alt={project.imageAlt || project.title}
+              width={1600}
+              height={1000}
+              priority
+              sizes="(max-width: 1024px) 100vw, 1024px"
+              className="mx-auto h-auto w-full max-w-5xl border border-gray-400/45"
+            />
+          </div>
+        )}
+        {project.image && !isProduct && (
           <section className="relative h-[42vh] min-h-[280px] overflow-hidden bg-primary-950 md:h-[52vh]">
             <Image
               src={project.image}
@@ -187,45 +216,47 @@ export default function ProjectView({
           </Section>
         )}
 
-        <Section background="white" paddingY="lg">
-          <div className="mx-auto max-w-5xl">
-            <h2 className="mb-4 font-display text-3xl text-[var(--ink)]">
-              {text.founderTitle}
-            </h2>
-            <p className="mb-6 max-w-[54ch] leading-relaxed text-[var(--ink-muted)]">
-              {text.founder[0]}{' '}
-              <a
-                href="https://www.eakwofie.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
-              >
-                Emmanuel Amankrah Kwofie
-              </a>
-              {text.founder[1]}{' '}
-              <a
-                href={project.partnerUrl || 'https://www.sasellab.com/technologies'}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
-              >
-                {text.lab}
-              </a>
-              {text.founder[2]}
-            </p>
-            {project.externalUrl && (
-              <a
-                href={project.externalUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-[0.95rem] text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
-              >
-                {text.fullPage}
-                <ArrowUpRight className="h-4 w-4" />
-              </a>
-            )}
-          </div>
-        </Section>
+        {!isProduct && (
+          <Section background="white" paddingY="lg">
+            <div className="mx-auto max-w-5xl">
+              <h2 className="mb-4 font-display text-3xl text-[var(--ink)]">
+                {text.founderTitle}
+              </h2>
+              <p className="mb-6 max-w-[54ch] leading-relaxed text-[var(--ink-muted)]">
+                {text.founder[0]}{' '}
+                <a
+                  href="https://www.eakwofie.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
+                >
+                  Emmanuel Amankrah Kwofie
+                </a>
+                {text.founder[1]}{' '}
+                <a
+                  href={project.partnerUrl || 'https://www.sasellab.com/technologies'}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
+                >
+                  {text.lab}
+                </a>
+                {text.founder[2]}
+              </p>
+              {project.externalUrl && (
+                <a
+                  href={project.externalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-[0.95rem] text-primary-700 underline decoration-[var(--ink-hairline)] underline-offset-4 hover:text-secondary-600"
+                >
+                  {text.fullPage}
+                  <ArrowUpRight className="h-4 w-4" />
+                </a>
+              )}
+            </div>
+          </Section>
+        )}
 
         {related.length > 0 && (
           <Section background="gray" paddingY="lg">

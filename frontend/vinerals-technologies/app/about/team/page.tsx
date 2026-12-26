@@ -19,7 +19,7 @@ const CAPACITY = [
   },
   {
     title: 'Research turned into software',
-    body: 'We come from Bioresource Engineering at McGill. Our CTO’s earlier research platforms were built with partners across Canada, Europe, and Africa.',
+    body: 'We come from Bioresource Engineering at McGill, where we built sustainable digital infrastructure for food systems on research-funded projects, with partners across Canada, Europe, and Africa.',
   },
   {
     title: 'Data protection from the start',

@@ -6,16 +6,12 @@ import Hero from '@/components/sections/Hero';
 import ProblemSolution from '@/components/sections/ProblemSolution';
 import Services from '@/components/sections/Services';
 import IndustriesGrid from '@/components/sections/IndustriesGrid';
-import ProjectsGrid from '@/components/sections/ProjectsGrid';
+import MorphinkPromo from '@/components/sections/MorphinkPromo';
 import BlueprintPromo from '@/components/sections/BlueprintPromo';
 import WhyUs from '@/components/sections/WhyUs';
 import StructuredData, { organizationSchema, localBusinessSchema } from '@/components/shared/StructuredData';
-import { getFeaturedProjects } from '@/content/projects';
 
 export const metadata: Metadata = { alternates: languageAlternates('en', '/') };
-
-// An even number keeps the two-column grid square.
-const homeProjects = getFeaturedProjects().slice(0, 2);
 
 export default function Home() {
   return (
@@ -27,12 +23,7 @@ export default function Home() {
         <Hero />
         <ProblemSolution />
         <Services />
-        <ProjectsGrid
-          title="What our CTO built before Vinerals"
-          description="Emmanuel Amankrah Kwofie designed and engineered these two platforms at McGill’s SASEL Lab. They are earlier research work, not Vinerals client projects."
-          projects={homeProjects}
-          moreLink={{ label: 'See all seven McGill platforms', href: '/work' }}
-        />
+        <MorphinkPromo locale="en" />
         <BlueprintPromo />
         <IndustriesGrid />
         <WhyUs />

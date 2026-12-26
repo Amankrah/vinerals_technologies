@@ -15,7 +15,7 @@ interface ProjectsGridProps {
   moreLink?: { label: string; href: string };
 }
 
-/** Platforms built at McGill's SASEL Lab. Each card opens a brief on this site. */
+/** Vinerals' own projects. A card opens the project's page on this site. */
 const ProjectsGrid = ({ title, description, projects, moreLink }: ProjectsGridProps) => {
   const locale = useLocale();
   const { projectStatus } = COPY[locale];
@@ -29,7 +29,11 @@ const ProjectsGrid = ({ title, description, projects, moreLink }: ProjectsGridPr
 
       <PhotoCardGrid
         cards={projects.map((project) => ({
-          href: localHref(locale, `/work/${project.slug}`),
+          // Cahier has a full page of its own. Other projects have a brief under /work.
+          href: localHref(
+            locale,
+            project.externalUrl?.startsWith('/') ? project.externalUrl : `/work/${project.slug}`
+          ),
           title: project.title,
           description: project.description,
           image: project.image,

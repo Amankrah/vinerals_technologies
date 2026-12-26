@@ -1,6 +1,8 @@
 export interface Project {
   slug: string;
   title: string;
+  /** 'product' is a Vinerals project. 'research' is earlier work experience at McGill. */
+  kind: 'product' | 'research';
   client: string;
   industry: 'healthcare' | 'food-systems' | 'sustainability' | 'non-profit' | 'other';
   services: string[];
@@ -22,5 +24,4 @@ export interface Project {
   technologies?: string[];
   features?: string[];
   tags?: string[];
-  featured: boolean;
 }

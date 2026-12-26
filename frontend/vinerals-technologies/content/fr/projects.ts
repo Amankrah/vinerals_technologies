@@ -16,6 +16,24 @@ const MOBILE = 'application mobile';
 const LAB = 'SASEL Lab, Université McGill';
 
 const TEXT: Record<string, ProjectText> = {
+  morphink: {
+    client: 'Vinerals Technologies',
+    services: [MOBILE, SOFTWARE],
+    imageAlt: 'Le jeu Morphink : le mot FOLD à l’encre sur du papier, au-dessus d’un clavier',
+    description:
+      'Un jeu de mots quotidien pour iPhone, Android et le navigateur. On change une lettre à la fois pour passer d’un mot au suivant.',
+    challenge:
+      'Un mot est posé sur la page. Ajoutez une lettre, retirez-en une ou remplacez-en une, et il devient un autre mot. Recommencez avant que l’encre sèche. Tout le monde reçoit le même mot de départ chaque jour.',
+    solution:
+      'Le dictionnaire, le calcul des points et le mot du jour font tous partie du téléchargement. C’est pourquoi l’application fonctionne hors ligne et sans compte. Le jeu et sa liste de mots sont offerts en français et en anglais.',
+    tags: ['jeu de mots', 'application hors ligne', 'français et anglais'],
+    features: [
+      'Cinq façons de jouer, avec ou sans chronomètre',
+      '331 758 mots français et 172 772 mots anglais',
+      'Aucune publicité et aucun compte',
+      'Mouvement réduit, police adaptée à la dyslexie et mode nuit',
+    ],
+  },
   ecodish365: {
     client: LAB,
     services: [SOFTWARE, DATA, AI],
@@ -179,3 +197,7 @@ export const PROJECTS_FR: Project[] = projects.map((project) => {
   if (!text) throw new Error(`No French text for the project ${project.slug}`);
   return { ...project, ...text };
 });
+
+export const OWN_PROJECTS_FR = PROJECTS_FR.filter((project) => project.kind === 'product');
+
+export const RESEARCH_PROJECTS_FR = PROJECTS_FR.filter((project) => project.kind === 'research');

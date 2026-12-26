@@ -49,8 +49,9 @@ export default async function ProjectPage({ params }: PageProps) {
     notFound();
   }
 
-  const related = projects
-    .filter((p) => p.slug !== project.slug && p.status !== 'in-development')
+  // Only the research platforms have more of their kind to read.
+  const related = (project.kind === 'research' ? projects : [])
+    .filter((p) => p.slug !== project.slug && p.kind === 'research')
     .slice(0, 3);
 
   return <ProjectView project={project} related={related} locale="en" />;

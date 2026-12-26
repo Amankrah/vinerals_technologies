@@ -28,6 +28,9 @@ export default async function FrenchProjectPage({ params }: PageProps) {
   const project = withBrief.find((item) => item.slug === slug);
   if (!project) notFound();
 
-  const related = withBrief.filter((item) => item.slug !== slug).slice(0, 3);
+  const related =
+    project.kind === 'research'
+      ? withBrief.filter((item) => item.kind === 'research' && item.slug !== slug).slice(0, 3)
+      : [];
   return <ProjectView project={project} related={related} locale="fr" />;
 }

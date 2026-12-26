@@ -2,10 +2,12 @@ import type { Metadata } from 'next';
 import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
-  title: 'Past Projects | Research Platforms by Our Founder',
+  title: 'Our Work | Morphink, Cahier, and Research at McGill',
   description:
-    'Platforms built at McGill’s SASEL Lab by founder and CTO Emmanuel Amankrah Kwofie: EcoDish365, ProteinProcessIO, SoyaFlow, FSFI Rwanda, and more. Partners across Canada, Europe, and Africa.',
+    'Vinerals projects: Morphink, a daily word game, and Cahier, for food processors. Plus our work experience at McGill, on research-funded projects in food systems.',
   keywords: [
+    'Morphink',
+    'Cahier',
     'SASEL Lab',
     'McGill software',
     'Emmanuel Amankrah Kwofie',
@@ -17,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Our Work | Vinerals Technologies',
     description:
-      'Platforms built at McGill by our founder. Food systems, sustainability, and research software.',
+      'Morphink, a daily word game, and Cahier, for food processors. Plus our work experience on research-funded projects at McGill.',
     type: 'website',
     url: 'https://vineralstechnologies.com/work',
     images: ['/og-image.jpg'],
@@ -25,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     title: 'Our Work | Vinerals Technologies',
     description:
-      'McGill SASEL platforms by Vinerals founder Emmanuel Amankrah Kwofie.',
+      'Morphink, a daily word game, and Cahier, for food processors. Plus our work experience on research-funded projects at McGill.',
   },
   alternates: languageAlternates('en', '/work'),
 };

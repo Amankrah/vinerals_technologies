@@ -1,6 +1,8 @@
 // Site-wide constants for Vinerals Technologies
 
 // Clickable prototype. Runs on a fictional cheese plant, not a client.
+export const MORPHINK_URL = 'https://morphink.app/';
+
 export const CAHIER_PROTOTYPE_URL = 'https://prototype-nine-ivory.vercel.app/';
 
 export const COST_ARTICLE_HREF = '/resources/what-custom-software-actually-costs-sme';

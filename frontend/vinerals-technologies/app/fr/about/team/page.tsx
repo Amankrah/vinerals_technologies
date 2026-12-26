@@ -22,7 +22,7 @@ const CAPACITY = [
   },
   {
     title: 'De la recherche au logiciel',
-    body: 'Nous venons du génie des bioressources à McGill. Les plateformes de recherche qu’Emmanuel Amankrah Kwofie a conçues avant Vinerals ont été bâties avec des partenaires au Canada, en Europe et en Afrique.',
+    body: 'Nous venons du génie des bioressources à McGill. Nous y avons bâti une infrastructure numérique durable pour les systèmes alimentaires, dans des projets de recherche financés, avec des partenaires au Canada, en Europe et en Afrique.',
   },
   {
     title: 'La protection des données dès le départ',

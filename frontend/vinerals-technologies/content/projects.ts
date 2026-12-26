@@ -1,16 +1,42 @@
+import { MORPHINK_URL } from '@/lib/constants';
 import { Project } from '@/types/project';
 
 /**
- * Portfolio: platforms built at McGill’s SASEL Lab by Vinerals founder
- * and CTO Emmanuel Amankrah Kwofie, with academic and industry partners
- * across Canada, Europe, and Africa.
- * Source: https://www.sasellab.com/technologies
- * Founder: https://www.eakwofie.com/
+ * Two kinds of work. `product`: Vinerals' own projects, Morphink and Cahier.
+ * `research`: work experience at McGill's SASEL Lab, on research-funded projects.
+ * Sources: https://morphink.app/ and https://www.sasellab.com/technologies
  */
 export const projects: Project[] = [
   {
+    slug: 'morphink',
+    title: 'Morphink',
+    kind: 'product',
+    client: 'Vinerals Technologies',
+    industry: 'other',
+    services: ['Mobile Apps', 'Custom Software'],
+    year: '2026',
+    status: 'live',
+    externalUrl: MORPHINK_URL,
+    image: '/work-morphink.jpg',
+    imageAlt: 'The Morphink game: the word FOLD in ink on paper, above a keyboard',
+    description:
+      'A daily word game for iPhone, Android, and the browser. You change one letter at a time to turn one word into the next.',
+    challenge:
+      'A word sits on the page. Add a letter, take one away, or swap one, and it becomes another word. Then do it again before the ink dries. Everyone gets the same starting word each day.',
+    solution:
+      'The dictionary, the scoring, and the daily word are all part of the download. That is why the app works offline and needs no account. The game and its word list are in English and French.',
+    tags: ['Word Game', 'Offline App', 'English and French'],
+    features: [
+      'Five ways to play, with or without a clock',
+      '172,772 English words and 331,758 French words',
+      'No ads and no account',
+      'Reduced motion, a dyslexia-friendly typeface, and a night mode',
+    ],
+  },
+  {
     slug: 'ecodish365',
     title: 'EcoDish365',
+    kind: 'research',
     client: 'SASEL Lab, McGill University',
     industry: 'food-systems',
     services: ['Custom Software', 'Data Systems', 'AI Integration'],
@@ -35,12 +61,12 @@ export const projects: Project[] = [
       'ReCiPe 2016 midpoint LCA with Canadian factors',
       'Custom meal planning with multi-dimension scores',
     ],
-    featured: true,
   },
   {
     slug: 'proteinprocessio',
     title: 'ProteinProcessIO',
-    client: 'SASEL Lab · NRC Canada partnership',
+    kind: 'research',
+    client: 'SASEL Lab, with NRC Canada',
     industry: 'food-systems',
     services: ['Custom Software', 'Data Systems'],
     year: '2025',
@@ -64,12 +90,12 @@ export const projects: Project[] = [
       'Mass-balance tracking with multi-pass recirculation',
       'Available for research and academic use',
     ],
-    featured: true,
   },
   {
     slug: 'soyaflow',
     title: 'SoyaFlow',
-    client: 'SASEL Lab · Soya Excel',
+    kind: 'research',
+    client: 'SASEL Lab, with Soya Excel',
     industry: 'food-systems',
     services: ['AI Integration', 'Custom Software', 'Data Systems'],
     year: '2024',
@@ -93,12 +119,12 @@ export const projects: Project[] = [
       'Inventory control across product types',
       'Scope 3 emissions tracking for the fleet',
     ],
-    featured: true,
   },
   {
     slug: 'fsfi-rwanda',
     title: 'FSFI (Rwanda)',
-    client: 'Government of Rwanda · AKADEMIYA2063 · IFPRI · McGill',
+    kind: 'research',
+    client: 'Government of Rwanda, AKADEMIYA2063, IFPRI, and McGill',
     industry: 'food-systems',
     services: ['Data Systems', 'Custom Software'],
     year: '2024',
@@ -122,11 +148,11 @@ export const projects: Project[] = [
       'Scenario stress-testing for policy trade-offs',
       'Role-scoped government dashboards',
     ],
-    featured: true,
   },
   {
     slug: 'fsvc',
     title: 'Food System Value Analytics',
+    kind: 'research',
     client: 'SASEL Lab, McGill University',
     industry: 'food-systems',
     services: ['Mobile Apps', 'Data Systems', 'Custom Software'],
@@ -151,11 +177,11 @@ export const projects: Project[] = [
       'Drag-and-drop form builder with conditional logic',
       'Built-in analytics microservice',
     ],
-    featured: true,
   },
   {
     slug: 'defensefood',
     title: 'DefenseFood',
+    kind: 'research',
     client: 'SASEL Lab, McGill University',
     industry: 'food-systems',
     services: ['Data Systems', 'AI Integration', 'Custom Software'],
@@ -180,11 +206,11 @@ export const projects: Project[] = [
       'Corridor and network vulnerability scoring',
       'Unit-tested against worked calculation examples',
     ],
-    featured: true,
   },
   {
     slug: 'green-means-go',
     title: 'Green Means Go',
+    kind: 'research',
     client: 'SASEL Lab, McGill University',
     industry: 'sustainability',
     services: ['Data Systems', 'Custom Software'],
@@ -209,11 +235,11 @@ export const projects: Project[] = [
       'Africa-specific impact factors with global fallbacks',
       'Designed for EU CBAM, EUDR, and AfCFTA alignment',
     ],
-    featured: false,
   },
   {
     slug: 'cahier',
     title: 'Cahier',
+    kind: 'product',
     client: 'Vinerals Technologies',
     industry: 'food-systems',
     services: ['Data Systems', 'Custom Software', 'AI Integration'],
@@ -236,7 +262,6 @@ export const projects: Project[] = [
       'Exposure scores, tariff scenarios, and playbooks',
       'Rule changes matched to your products and routes',
     ],
-    featured: false,
   },
 ];
 
@@ -244,9 +269,11 @@ export function getProjectBySlug(slug: string): Project | undefined {
   return projects.find((project) => project.slug === slug);
 }
 
-export function getFeaturedProjects(): Project[] {
-  return projects.filter((project) => project.featured);
-}
+/** Vinerals' own projects, in the order they are shown. */
+export const ownProjects = projects.filter((project) => project.kind === 'product');
+
+/** The McGill platforms, shown as work experience. */
+export const researchProjects = projects.filter((project) => project.kind === 'research');
 
 export function getProjectsByIndustry(industry: Project['industry']): Project[] {
   return projects.filter((project) => project.industry === industry);
