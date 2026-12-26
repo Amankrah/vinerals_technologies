@@ -17,21 +17,21 @@ const CONCEPTS: {
     id: 'ink',
     letter: 'A',
     name: 'Ink V',
-    feel: 'Calligraphic V — uneven weight, atelier pen, literary craft.',
+    feel: 'A V drawn as if with a pen, with a heavy left stroke and a thin right one. Not used.',
     Monogram: MonogramInkV,
   },
   {
     id: 'stamp',
     letter: 'B',
-    name: 'Workshop stamp',
-    feel: 'Press plate with hairline double edge — cooperative imprint / colophon.',
+    name: 'Stamp',
+    feel: 'A V inside a plate with a fine double edge, like a printer’s mark. Not used.',
     Monogram: MonogramStamp,
   },
   {
     id: 'grain',
     letter: 'C',
-    name: 'Grain join',
-    feel: 'Two hand-cut rails locking at a notch — joinery for “made by hand.”',
+    name: 'Fitted join',
+    feel: 'Two strokes shaped to fit each other. One stands for the business, the other for the software built around it, and the clay dot marks where they meet. This is our logo.',
     Monogram: MonogramGrainJoin,
   },
 ];
@@ -73,15 +73,12 @@ export default function DesignLogoPage() {
         <header className="mb-12 max-w-2xl border-b border-gray-400/40 pb-8">
           <p className="eyebrow mb-4">Design · Internal · noindex</p>
           <h1 className="section-headline mb-4">
-            Logo concepts —
-            <br />
-            <em>craft monogram.</em>
+            The Vinerals logo and the two concepts we set aside
           </h1>
           <p className="lead-text max-w-[48ch]">
-            Three monograms, one wordmark spine. Compare on cream and forest at
-            header and footer scale, then reply with A, B, C, or a hybrid.
-            Header/Footer now use Concept C. Favicons updated. Keep this page
-            as a reference archive.
+            Concept C is our logo. Its two strokes fit together to make the V, the
+            way our software should fit the business that owns it. A and B stay here
+            for reference, shown on light and dark at the sizes the site uses.
           </p>
         </header>
 
@@ -121,7 +118,7 @@ export default function DesignLogoPage() {
               <div className="mb-6 flex flex-wrap items-baseline gap-x-4 gap-y-2">
                 <h2 className="font-display text-3xl text-[var(--ink)]">
                   <span className="text-secondary-600">{letter}</span>
-                  {' — '}
+                  {'. '}
                   {name}
                 </h2>
                 <p className="max-w-[48ch] text-[var(--ink-muted)]">{feel}</p>
@@ -180,8 +177,7 @@ export default function DesignLogoPage() {
 
         <footer className="mt-16 border-t border-gray-400/40 pt-8">
           <p className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-[var(--ink-muted)]">
-            Shipped · Concept C (Grain join) is live in Logo, Header, Footer, and
-            favicons.
+            Concept C is used in the header, the footer and the browser tab icon.
           </p>
         </footer>
       </div>

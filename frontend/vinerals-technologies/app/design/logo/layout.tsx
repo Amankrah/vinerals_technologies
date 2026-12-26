@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Logo concepts (internal)',
-  description: 'Internal review of craft monogram logo concepts. Not for public indexing.',
+  description: 'Internal reference for the Vinerals logo and the concepts we set aside. Not for public indexing.',
   robots: {
     index: false,
     follow: false,

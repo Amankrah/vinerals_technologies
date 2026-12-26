@@ -75,7 +75,7 @@ const FUNDERS_FAQS = [
   {
     question: 'Which programmes do you work with?',
     answer:
-      'We look for programmes that fit craft work for SMEs, including health, innovation, cleantech, agtech, and social-enterprise streams (for example CIHR, ISED, NRC IRAP, MAPAQ, Community Futures, foundations). Fit depends on the project. We do not claim a blanket list of active awards.',
+      'We look for programmes that fit custom software for SMEs, including health, innovation, cleantech, agtech, and social-enterprise streams (for example CIHR, ISED, NRC IRAP, MAPAQ, Community Futures, foundations). Fit depends on the project. We do not claim a blanket list of active awards.',
   },
   {
     question: 'How do you measure impact?',

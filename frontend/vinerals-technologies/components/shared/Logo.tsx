@@ -20,8 +20,8 @@ const sizeClasses: Record<NonNullable<LogoProps['size']>, string> = {
 };
 
 /**
-  * Logo: monogram (Grain join) and wordmark.
- * Software made by hand: two rails locking at a carved notch.
+ * Logo: monogram and wordmark.
+ * Two strokes shaped to fit each other: the business, and the software built around it.
  */
 export default function Logo({ className, variant = 'default', size = 'md' }: LogoProps) {
   const locale = useLocale();

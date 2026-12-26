@@ -2,9 +2,8 @@ import { cn } from '@/lib/utils';
 import { MONOGRAM_PX, type MonogramProps } from './types';
 
 /**
- * Grain join monogram — production mark.
- * Two hand-cut strokes meeting at a carved notch;
- * woodworking / joinery metaphor for “software made by hand.”
+ * Concept C, “Fitted join”: the logo in use.
+ * Two strokes shaped to fit each other: the business, and the software built around it.
  */
 export default function MonogramGrainJoin({
   className,
@@ -23,7 +22,7 @@ export default function MonogramGrainJoin({
       className={cn('shrink-0', className)}
       aria-hidden
     >
-      {/* Left rail — thick timber with a stepped tenon at the base */}
+      {/* Left stroke: the thicker one, stepped near the base */}
       <path
         d="M7 5.5
            L 11.2 5.5
@@ -37,7 +36,7 @@ export default function MonogramGrainJoin({
            L 7 5.5 Z"
         fill="currentColor"
       />
-      {/* Right rail — thinner timber locking into the step */}
+      {/* Right stroke: thinner, stepped to fit the left */}
       <path
         d="M25.2 5.5
            L 21.1 5.5
@@ -51,7 +50,7 @@ export default function MonogramGrainJoin({
            L 25.2 5.5 Z"
         fill="currentColor"
       />
-      {/* Grain ticks — subtle hand-tool texture on left rail */}
+      {/* Fine ticks on the left stroke */}
       <path
         d="M8.4 8.2 L 10.1 8.0 M8.7 11.0 L 10.5 10.7 M9.1 13.8 L 11.0 13.4"
         stroke="currentColor"
@@ -59,7 +58,7 @@ export default function MonogramGrainJoin({
         strokeLinecap="round"
         opacity="0.35"
       />
-      {/* Clay peg at the join */}
+      {/* Clay dot where the two meet */}
       {accent && (
         <circle cx="16" cy="20.2" r="1.45" className="fill-secondary-500" />
       )}

@@ -2,7 +2,7 @@ import { cn } from '@/lib/utils';
 import { MONOGRAM_PX, type MonogramProps } from './types';
 
 /**
- * Concept B — Workshop stamp
+ * Concept B, “Stamp”
  * Soft rounded plate with a hairline “press” double edge;
  * compact ink V inside. Cooperative imprint / colophon feel.
  */
