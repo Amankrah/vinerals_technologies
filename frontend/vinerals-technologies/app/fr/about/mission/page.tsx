@@ -182,7 +182,7 @@ export default function FrenchMissionPage() {
             {VALUES.map((value, index) => (
               <div
                 key={value.title}
-                className={`grid gap-3 p-6 md:grid-cols-12 md:items-baseline md:gap-x-8 md:p-8 ${
+                className={`grid gap-3 p-[min(1.5rem,7.5vw)] md:grid-cols-12 md:items-baseline md:gap-x-8 md:p-8 ${
                   index > 0 ? 'border-t border-gray-400/40' : ''
                 }`}
               >

@@ -5,7 +5,7 @@ const path = require('path');
 let sharp;
 try {
   sharp = require('sharp');
-} catch (error) {
+} catch {
   console.error('❌ Sharp is not installed. Please run: npm install --save-dev sharp');
   process.exit(1);
 }

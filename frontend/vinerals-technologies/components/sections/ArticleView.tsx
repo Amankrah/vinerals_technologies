@@ -53,7 +53,7 @@ export default function ArticleView({
               </time>
             </div>
 
-            <h1 className="mb-6 font-display text-[clamp(2.25rem,5.5vw,3.75rem)] font-medium leading-[1.02] tracking-[-0.022em] text-[var(--ink)]">
+            <h1 className="mb-6 font-display text-[clamp(min(2.25rem,12vw),5.5vw,3.75rem)] font-medium leading-[1.02] tracking-[-0.022em] text-[var(--ink)]">
               {article.title}
             </h1>
 

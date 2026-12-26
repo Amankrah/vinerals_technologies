@@ -190,7 +190,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .section-headline {
   font-family: var(--font-display), 'Cormorant Garamond', Georgia, serif;
-  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  font-size: clamp(min(2rem, 11vw), 4.5vw, 3.25rem);
   font-weight: 500;
   line-height: 1.05;
   letter-spacing: -0.018em;
@@ -310,18 +310,18 @@ main:focus { outline: none; }
    ============================================================ */
 .container {
   width: 100%;
-  /* 1320px of content plus the side padding, the same measure as Section. */
-  max-width: calc(1320px + 2.5rem);
+  /* 82.5rem (1320px at the usual font size) of content plus the side padding, the same measure as Section. */
+  max-width: calc(82.5rem + 2.5rem);
   margin-left: auto;
   margin-right: auto;
   padding-left: 1.25rem;
   padding-right: 1.25rem;
 }
 @media (min-width: 48rem) {
-  .container { max-width: calc(1320px + 5rem); padding-left: 2.5rem; padding-right: 2.5rem; }
+  .container { max-width: calc(82.5rem + 5rem); padding-left: 2.5rem; padding-right: 2.5rem; }
 }
 @media (min-width: 64rem) {
-  .container { max-width: calc(1320px + 7rem); padding-left: 3.5rem; padding-right: 3.5rem; }
+  .container { max-width: calc(82.5rem + 7rem); padding-left: 3.5rem; padding-right: 3.5rem; }
 }
 
 /* ============================================================

@@ -50,7 +50,7 @@ const Section: React.FC<SectionProps> = ({
             : 'bg-gray-400/45'
         )}
       />
-      <div className="relative max-w-[1320px] mx-auto">{children}</div>
+      <div className="relative max-w-[82.5rem] mx-auto">{children}</div>
     </section>
   );
 };

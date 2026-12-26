@@ -297,7 +297,7 @@ const FR: SiteCopy = {
   hero: {
     imageAlt:
       'Un employé d’entrepôt, une tablette entre les mains, entre de hautes étagères de marchandises',
-    title: 'Un logiciel à votre mesure, et qui vous appartient.',
+    title: 'Un logiciel à votre mesure, et qui vous appartient.',
     body: 'Vinerals est une coopérative montréalaise qui conçoit des logiciels sur mesure et des outils d’IA pour les petites et moyennes entreprises. Des développeurs d’expérience font le travail, il n’y a pas de prix minimum et le code vous appartient une fois payé.',
     note: 'La première conversation est sans frais et sans obligation.',
   },

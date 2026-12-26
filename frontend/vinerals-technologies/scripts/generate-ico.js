@@ -8,13 +8,6 @@
 const fs = require('fs');
 const path = require('path');
 
-// PNG files to combine (in order of preference)
-const pngFiles = [
-  '../public/favicon-16x16.png',
-  '../public/favicon-32x32.png',
-  '../public/favicon-48x48.png'
-];
-
 const outputFile = '../public/favicon.ico';
 
 console.log('🔧 Generating favicon.ico from PNG files...\n');

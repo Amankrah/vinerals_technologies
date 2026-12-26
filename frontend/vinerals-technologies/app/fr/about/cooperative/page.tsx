@@ -227,7 +227,7 @@ export default function FrenchCooperativePage() {
             {PRINCIPLES.map((p, index) => (
               <li
                 key={p.n}
-                className={`grid gap-3 p-6 md:grid-cols-12 md:items-baseline md:gap-x-8 md:p-8 ${
+                className={`grid gap-3 p-[min(1.5rem,7.5vw)] md:grid-cols-12 md:items-baseline md:gap-x-8 md:p-8 ${
                   index > 0 ? 'border-t border-gray-400/40' : ''
                 }`}
               >

@@ -168,7 +168,7 @@ const Footer = () => {
                 <Link
                   key={link.href}
                   href={localHref(locale, link.href)}
-                  className="inline-block whitespace-nowrap py-1.5 text-white/70 hover:text-[var(--cream)] transition-colors"
+                  className="inline-block whitespace-nowrap [@media(max-width:18rem)]:whitespace-normal py-1.5 text-white/70 hover:text-[var(--cream)] transition-colors"
                 >
                   {link.name}
                 </Link>

@@ -50,7 +50,7 @@ const ServiceHero: React.FC<ServiceHeroProps> = ({
     <section className="bg-[var(--cream)] pt-20 md:pt-24">
       <div className="container mx-auto grid items-start gap-x-14 gap-y-12 py-14 md:py-20 lg:grid-cols-12">
         <div className={image ? 'lg:col-span-7' : 'lg:col-span-10'}>
-          <h1 className="mb-7 font-display text-[clamp(2.5rem,5.6vw,4.75rem)] font-medium leading-[1] tracking-[-0.022em] text-[var(--ink)]">
+          <h1 className="mb-7 font-display text-[clamp(min(2.5rem,12.5vw),5.6vw,4.75rem)] font-medium leading-[1] tracking-[-0.022em] text-[var(--ink)]">
             {title}
           </h1>
           <p className="lead-text mb-9 max-w-[54ch]">{description}</p>

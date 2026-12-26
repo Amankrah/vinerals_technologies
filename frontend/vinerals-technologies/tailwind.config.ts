@@ -24,6 +24,15 @@ const config: Config = {
       '2xl': '96rem',
     },
     extend: {
+      // Tailwind's own sizes, held to the screen width so that a long word in a heading
+      // still fits a phone when the browser font is large. Same as before at 320px and up.
+      fontSize: {
+        xl: ['min(1.25rem, 9vw)', 'min(1.75rem, 12.6vw)'],
+        '2xl': ['min(1.5rem, 10vw)', 'min(2rem, 13.3vw)'],
+        '3xl': ['min(1.875rem, 11vw)', 'min(2.25rem, 13.2vw)'],
+        '4xl': ['min(2.25rem, 12vw)', 'min(2.5rem, 13.3vw)'],
+        '5xl': ['min(3rem, 15vw)', '1'],
+      },
       colors: {
         // Paper surface — what was "white" is now warm paper, not sterile #fff.
         white: '#FCF8F0',

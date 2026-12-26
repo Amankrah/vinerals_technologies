@@ -17,11 +17,11 @@ const BlueprintPromo = () => {
       aria-labelledby="blueprint-promo-heading"
       className="bg-primary-900 px-5 py-16 text-[var(--cream)] md:px-10 md:py-24 lg:px-14"
     >
-      <div className="mx-auto grid max-w-[1320px] items-center gap-x-14 gap-y-12 lg:grid-cols-12">
+      <div className="mx-auto grid max-w-[82.5rem] items-center gap-x-14 gap-y-12 lg:grid-cols-12">
         <div className="lg:col-span-5">
           <h2
             id="blueprint-promo-heading"
-            className="mb-6 font-display text-[clamp(2.1rem,4.4vw,3.25rem)] font-medium leading-[1.02] tracking-[-0.018em] text-white"
+            className="mb-6 font-display text-[clamp(min(2.1rem,11vw),4.4vw,3.25rem)] font-medium leading-[1.02] tracking-[-0.018em] text-white"
           >
             {cahier.title}
           </h2>
