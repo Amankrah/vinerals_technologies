@@ -198,7 +198,7 @@ const EN: SiteCopy = {
   },
   hero: {
     imageAlt:
-      'Snow falling on a row of brick and pastel houses on the Plateau in Montréal, with a car buried under snow at the curb',
+      'Snow falling on a row of pastel brick houses with iron balconies on the Plateau in Montréal',
     title: 'Software, made by hand, for SMEs.',
     body: 'Vinerals is a Montréal solidarity cooperative. Our senior developers build custom software and AI around the way your business runs, with no minimum price.',
   },
@@ -294,7 +294,7 @@ const FR: SiteCopy = {
   },
   hero: {
     imageAlt:
-      'Neige sur une rangée de maisons de brique et de façades pastel du Plateau à Montréal, une voiture ensevelie au bord du trottoir',
+      'Neige tombant sur une rangée de maisons de brique aux façades pastel et aux balcons de fer, sur le Plateau à Montréal',
     title: 'Des logiciels faits à la main, pour les PME.',
     body: 'Vinerals est une coopérative de solidarité de Montréal. Nos développeurs d’expérience conçoivent des logiciels sur mesure et des solutions d’IA selon le fonctionnement de votre entreprise, sans prix minimum.',
   },

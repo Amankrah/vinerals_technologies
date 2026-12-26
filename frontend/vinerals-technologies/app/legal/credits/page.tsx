@@ -33,8 +33,8 @@ export default function CreditsPage() {
                 Creative Commons works
               </h2>
               <p className="leading-relaxed text-[var(--ink-muted)]">
-                We cropped and resized the files below for layout. Those adaptations remain under
-                the same licence as the original.
+                We cropped and resized the files below for layout, and lightly sharpened the homepage
+                photo. Those adaptations remain under the same licence as the original.
               </p>
               <ul className="list-disc space-y-3 pl-6 text-[var(--ink-muted)]">
                 <li>

@@ -21,8 +21,9 @@ export default function FrenchCreditsPage() {
     >
       <Clause title="Œuvres Creative Commons">
         <P>
-          Nous avons recadré et redimensionné les fichiers ci-dessous pour la mise en page. Ces
-          adaptations restent sous la même licence que l’original.
+          Nous avons recadré et redimensionné les fichiers ci-dessous pour la mise en page, et
+          légèrement accentué la netteté de la photo d’accueil. Ces adaptations restent sous la même
+          licence que l’original.
         </P>
         <List
           items={[
