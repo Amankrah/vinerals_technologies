@@ -14,8 +14,8 @@ import { frenchMetadata } from '@/lib/french-metadata';
 
 export const metadata: Metadata = frenchMetadata(
   '/',
-  'Logiciels faits à la main pour les PME',
-  'Coopérative montréalaise qui bâtit à la main des logiciels sur mesure et des solutions d’IA pour les PME. Le code vous appartient une fois payé.'
+  'Logiciels sur mesure et IA pour les PME',
+  'Coopérative montréalaise qui bâtit des logiciels sur mesure et des solutions d’IA pour les PME. Le code vous appartient une fois payé.'
 );
 
 const homeProjects = PROJECTS_FR.filter((project) => project.featured).slice(0, 2);

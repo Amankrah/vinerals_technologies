@@ -25,10 +25,10 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://vineralstechnologies.com/og-sustainability.jpg',
+        url: 'https://vineralstechnologies.com/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Sustainability & Cleantech Technology Solutions - Vinerals Technologies',
+        alt: 'Vinerals Technologies. Software that fits your business, and belongs to it.',
       },
     ],
   },
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Sustainability & Cleantech Technology | Vinerals Technologies',
     description: 'Carbon tracking, ESG reporting, circular economy platforms, and climate action technology for Canadian sustainability organizations.',
-    images: ['https://vineralstechnologies.com/og-sustainability.jpg'],
+    images: ['https://vineralstechnologies.com/og-image.jpg'],
   },
   alternates: languageAlternates('en', '/industries/sustainability'),
   robots: {

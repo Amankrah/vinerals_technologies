@@ -8,8 +8,8 @@ import { frenchMetadata } from '@/lib/french-metadata';
 
 export const metadata: Metadata = frenchMetadata(
   '/about',
-  'À propos | Logiciels faits à la main à Montréal',
-  'Une coopérative de solidarité de Montréal. Nous faisons à la main des logiciels sur mesure et de l’IA pour les PME, et le code appartient au client une fois payé.'
+  'À propos | Une coopérative de logiciels à Montréal',
+  'Une coopérative de solidarité de Montréal. Nous bâtissons des logiciels sur mesure et des outils d’IA pour les PME, et le code appartient au client une fois payé.'
 );
 
 const PAGES = [
@@ -86,7 +86,7 @@ export default function FrenchAboutPage() {
       <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
           title="Une coopérative de développement logiciel à Montréal"
-          description="Vinerals est une coopérative de solidarité. Nous faisons des logiciels à la main pour les petites et moyennes entreprises, et le code vous appartient une fois payé."
+          description="Vinerals est une coopérative de solidarité. Nous bâtissons des logiciels sur mesure pour les petites et moyennes entreprises, et le code vous appartient une fois payé."
           image="/about-vignette.jpg"
           imageAlt="Quatre collègues examinant une tablette et un ordinateur portable autour d’une table en bois"
           primaryCTA={{ label: 'Lire la suite', href: '#who-we-are' }}

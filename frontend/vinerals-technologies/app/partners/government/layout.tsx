@@ -21,10 +21,10 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://vineralstechnologies.com/og-partners-government.jpg',
+        url: 'https://vineralstechnologies.com/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Government Technology Partners - Vinerals Technologies',
+        alt: 'Vinerals Technologies. Software that fits your business, and belongs to it.',
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: 'For Government | Vinerals Technologies',
     description:
       'Delivery partner for digital-economy and SME mandates. Québec solidarity cooperative.',
-    images: ['https://vineralstechnologies.com/og-partners-government.jpg'],
+    images: ['https://vineralstechnologies.com/og-image.jpg'],
   },
   alternates: languageAlternates('en', '/partners/government'),
   robots: {

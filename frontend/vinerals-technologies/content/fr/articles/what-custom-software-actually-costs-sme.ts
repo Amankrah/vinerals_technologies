@@ -185,7 +185,7 @@ const article: ArticleText = {
     ],
     closing: [
       'S’il y a une chose à retenir, c’est que le chiffre au bas d’une soumission découle de décisions sur lesquelles vous pouvez agir. La portée, le risque et la propriété sont les réglages. Ajustez-les délibérément, et le prix cesse de paraître arbitraire.',
-      'Nous bâtissons des logiciels à la main pour les PME, avec des gens d’expérience, un code qui vous appartient une fois payé et des conseils qui consistent parfois à vous dire qu’un projet plus petit serait plus judicieux. Si vous avez devant vous deux soumissions qui ne concordent pas et que vous aimeriez un avis clair sur ce que vous regardez, nous en discuterons avec plaisir. Rien ne vous oblige à bâtir quoi que ce soit au bout du compte.',
+      'Nous bâtissons des logiciels sur mesure pour les PME, avec des gens d’expérience, un code qui vous appartient une fois payé et des conseils qui consistent parfois à vous dire qu’un projet plus petit serait plus judicieux. Si vous avez devant vous deux soumissions qui ne concordent pas et que vous aimeriez un avis clair sur ce que vous regardez, nous en discuterons avec plaisir. Rien ne vous oblige à bâtir quoi que ce soit au bout du compte.',
     ],
   },
 };

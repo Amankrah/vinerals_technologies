@@ -253,7 +253,7 @@ const article: ArticleText = {
       },
     ],
     closing: [
-      'Nous bâtissons des logiciels à la main pour les petites et moyennes entreprises. Si le produit SaaS fait le travail, nous vous dirons de l’acheter et de garder votre argent pour la partie qui compte réellement.',
+      'Nous bâtissons des logiciels sur mesure pour les petites et moyennes entreprises. Si le produit SaaS fait le travail, nous vous dirons de l’acheter et de garder votre argent pour la partie qui compte réellement.',
       'Si vous êtes devant cette décision et que vous souhaitez esquisser le portrait sur cinq ans avec une personne d’expérience, sans argumentaire de vente, nous prendrons volontiers le temps d’y travailler avec vous. Apportez la description de la tâche en une phrase. Nous partirons de là.',
     ],
   },

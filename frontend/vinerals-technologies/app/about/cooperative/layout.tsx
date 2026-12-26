@@ -4,13 +4,12 @@ import { languageAlternates } from '@/lib/i18n';
 export const metadata: Metadata = {
   title: 'Cooperative Model | How Ownership Shapes the Work',
   description:
-    'Vinerals is a Québec solidarity cooperative. Worker ownership, one member one vote, and surpluses that stay in the mission. Software made by hand for growing businesses.',
+    'Vinerals is a Québec solidarity cooperative. Worker ownership, one member one vote, and surpluses that stay in the mission. We build custom software for small and mid-sized businesses.',
   keywords: [
     'solidarity cooperative montreal',
     'worker cooperative technology',
     'social economy quebec',
     'cooperative software development',
-    'software made by hand',
     'worker ownership tech',
     'quebec cooperative network',
   ],
@@ -22,10 +21,10 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://vineralstechnologies.com/og-cooperative.jpg',
+        url: 'https://vineralstechnologies.com/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Vinerals Technologies solidarity cooperative model',
+        alt: 'Vinerals Technologies. Software that fits your business, and belongs to it.',
       },
     ],
   },
@@ -34,7 +33,7 @@ export const metadata: Metadata = {
     title: 'Cooperative Model | Vinerals Technologies',
     description:
       'Worker ownership. One member, one vote. Surpluses stay in the mission.',
-    images: ['https://vineralstechnologies.com/og-cooperative.jpg'],
+    images: ['https://vineralstechnologies.com/og-image.jpg'],
   },
   alternates: languageAlternates('en', '/about/cooperative'),
   robots: {

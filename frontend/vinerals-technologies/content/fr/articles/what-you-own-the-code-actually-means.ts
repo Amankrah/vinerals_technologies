@@ -180,7 +180,7 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Nous sommes une coopérative de solidarité qui bâtit des logiciels à la main pour les PME. Dans nos propositions, la propriété n’est pas une note de bas de page. Selon nous, c’est par elle que le travail devrait se terminer.',
+            text: 'Nous sommes une coopérative de solidarité qui bâtit des logiciels sur mesure pour les PME. Dans nos propositions, la propriété n’est pas une note de bas de page. Selon nous, c’est par elle que le travail devrait se terminer.',
           },
           {
             type: 'list',
@@ -258,7 +258,7 @@ const article: ArticleText = {
     ],
     closing: [
       'Un logiciel sur mesure vaut son prix plus élevé quand il devient un actif que votre entreprise détient, et non un abonnement dont elle ne peut pas se défaire. La phrase « le code vous appartient » ne vaut que ce que valent le dépôt, les identifiants, la documentation et le contrat qui l’appuient.',
-      'Nous bâtissons des logiciels à la main pour les PME, et la passation fait partie de notre travail dès le début. Si vous comparez des propositions et que vous voulez un deuxième regard sur ce que « propriété » veut réellement dire dans chacune, nous les lirons volontiers avec vous. Apportez l’énoncé des travaux. Nous partirons de là.',
+      'Nous bâtissons des logiciels sur mesure pour les PME, et la passation fait partie de notre travail dès le début. Si vous comparez des propositions et que vous voulez un deuxième regard sur ce que « propriété » veut réellement dire dans chacune, nous les lirons volontiers avec vous. Apportez l’énoncé des travaux. Nous partirons de là.',
     ],
   },
 };

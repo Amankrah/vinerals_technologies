@@ -238,7 +238,7 @@ const article: ArticleText = {
         blocks: [
           {
             type: 'p',
-            text: 'Nous sommes une coopérative de solidarité de Montréal qui bâtit des logiciels à la main. Les personnes qui ont fondé Vinerals viennent de la recherche sur les systèmes alimentaires et de la transformation alimentaire. Nous ne sommes pas un fournisseur de traçabilité avec un produit unique pour toutes les chaînes. Nous écoutons comment le produit circule, puis nous bâtissons le plus petit système fidèle à cette circulation et capable de la rendre lisible.',
+            text: 'Nous sommes une coopérative de solidarité de Montréal qui bâtit des logiciels sur mesure. Les personnes qui ont fondé Vinerals viennent de la recherche sur les systèmes alimentaires et de la transformation alimentaire. Nous ne sommes pas un fournisseur de traçabilité avec un produit unique pour toutes les chaînes. Nous écoutons comment le produit circule, puis nous bâtissons le plus petit système fidèle à cette circulation et capable de la rendre lisible.',
           },
           {
             type: 'list',

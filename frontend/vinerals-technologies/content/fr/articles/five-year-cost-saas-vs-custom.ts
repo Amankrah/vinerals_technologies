@@ -370,7 +370,7 @@ const article: ArticleText = {
     ],
     closing: [
       'Le coût total sur cinq ans ne vous donnera pas une seule bonne réponse. Il vous donnera un argument plus clair : ce que vous payez, ce qui grimpe, ce qui vous appartient et l’endroit où le croisement pourrait se situer si vos hypothèses tiennent.',
-      'Nous bâtissons des logiciels à la main pour les PME, et nous passons pas mal de temps à dire aux gens de garder leurs outils SaaS quand le calcul et les besoins vont dans ce sens. Si vous hésitez entre le sur-mesure et des abonnements et voulez que quelqu’un mette vos hypothèses à l’épreuve sans chercher à vous vendre un projet, nous parcourrons volontiers les fourchettes avec vous. Apportez les factures mensuelles et la soumission. Nous partirons de là.',
+      'Nous bâtissons des logiciels sur mesure pour les PME, et nous passons pas mal de temps à dire aux gens de garder leurs outils SaaS quand le calcul et les besoins vont dans ce sens. Si vous hésitez entre le sur-mesure et des abonnements et voulez que quelqu’un mette vos hypothèses à l’épreuve sans chercher à vous vendre un projet, nous parcourrons volontiers les fourchettes avec vous. Apportez les factures mensuelles et la soumission. Nous partirons de là.',
     ],
   },
 };

@@ -82,7 +82,7 @@ export default function AboutPage() {
       <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
           title="A Montréal software cooperative"
-          description="Vinerals is a solidarity cooperative. We make software by hand for small and mid-sized businesses, and you own the code once it is paid for."
+          description="Vinerals is a solidarity cooperative. We build custom software for small and mid-sized businesses, and you own the code once it is paid for."
           image="/about-vignette.jpg"
           imageAlt="Four colleagues reviewing a tablet and laptop around a wooden table"
           primaryCTA={{ label: 'Read on', href: '#who-we-are' }}

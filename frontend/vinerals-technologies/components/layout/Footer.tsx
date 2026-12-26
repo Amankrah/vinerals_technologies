@@ -54,7 +54,7 @@ const Footer = () => {
         <div className="relative container mx-auto py-20 md:py-28">
           <div className="max-w-4xl">
             <h2 lang="fr" className="mb-4 font-display text-5xl leading-[0.95] tracking-tight text-white [text-shadow:0_2px_24px_rgba(10,20,16,0.45)] md:text-7xl lg:text-[5.5rem]">
-              Et si votre logiciel était fait à la main?
+              Et si votre logiciel suivait votre façon de travailler?
             </h2>
             {footer.gloss && (
               <p className="mb-8 font-display text-xl text-white/85 md:text-2xl">

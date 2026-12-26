@@ -11,7 +11,7 @@ import StructuredData, { createServiceSchema, createBreadcrumbSchema } from '@/c
 
 export const metadata: Metadata = {
   title: 'Custom Software Development Montreal',
-  description: 'Bespoke web applications and business software made by hand for your exact needs. Full-stack development, and you own the code once it is paid for. Montréal-based, serving Canada.',
+  description: 'Custom web applications and business software built around how you work. Full-stack development, and you own the code once it is paid for. Montréal-based, serving Canada.',
   alternates: languageAlternates('en', '/services/custom-software'),
 };
 
@@ -81,7 +81,7 @@ export default function CustomSoftwarePage() {
 
   const serviceSchema = createServiceSchema({
     name: 'Custom Software Development',
-    description: 'Bespoke web applications and business software built for your exact needs. Full-stack development, and you own the code once it is paid for.',
+    description: 'Custom web applications and business software built around how you work. Full-stack development, and you own the code once it is paid for.',
   });
 
   const breadcrumbSchema = createBreadcrumbSchema([

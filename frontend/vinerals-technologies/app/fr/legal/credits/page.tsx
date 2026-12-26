@@ -21,28 +21,17 @@ export default function FrenchCreditsPage() {
     >
       <Clause title="Œuvres Creative Commons">
         <P>
-          Nous avons recadré et redimensionné les fichiers ci-dessous pour la mise en page, et
-          légèrement accentué la netteté de la photo d’accueil. Ces adaptations restent sous la même
-          licence que l’original.
+          Nous avons recadré et redimensionné les fichiers ci-dessous pour la mise en page. Ces
+          adaptations restent sous la même licence que l’original.
         </P>
         <List
           items={[
-            'Page d’accueil : Neige Plateau Mont Royal Montréal, par Tetro Smog, sous licence CC BY-SA 3.0.',
             'Étude de cas FSFI (Rwanda) : A hill with terraces, par Peace Batuma, sous licence CC BY-SA 4.0.',
             'Étude de cas Green Means Go : Ghana Maize Farm, par Fanti Salms, sous licence CC BY-SA 4.0.',
           ]}
         />
         <P>
           Sources :{' '}
-          <a
-            href="https://commons.wikimedia.org/wiki/File:Neige_Plateau_Mont_Royal_Montr%C3%A9al.jpg"
-            className={linkClassName}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            fichier du Plateau
-          </a>
-          ,{' '}
           <a
             href="https://commons.wikimedia.org/wiki/File:A_hill_with_terraces.jpg"
             className={linkClassName}

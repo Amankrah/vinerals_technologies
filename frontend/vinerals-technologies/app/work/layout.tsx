@@ -2,11 +2,10 @@ import type { Metadata } from 'next';
 import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
-  title: 'Our Work | Software Made by Hand',
+  title: 'Past Projects | Research Platforms by Our Founder',
   description:
     'Platforms built at McGill’s SASEL Lab by founder and CTO Emmanuel Amankrah Kwofie: EcoDish365, ProteinProcessIO, SoyaFlow, FSFI Rwanda, and more. Partners across Canada, Europe, and Africa.',
   keywords: [
-    'software made by hand',
     'SASEL Lab',
     'McGill software',
     'Emmanuel Amankrah Kwofie',
@@ -21,11 +20,12 @@ export const metadata: Metadata = {
       'Platforms built at McGill by our founder. Food systems, sustainability, and research software that ships.',
     type: 'website',
     url: 'https://vineralstechnologies.com/work',
+    images: ['/og-image.jpg'],
   },
   twitter: {
     title: 'Our Work | Vinerals Technologies',
     description:
-      'Software made by hand. McGill SASEL platforms by Vinerals founder Emmanuel Amankrah Kwofie.',
+      'McGill SASEL platforms by Vinerals founder Emmanuel Amankrah Kwofie.',
   },
   alternates: languageAlternates('en', '/work'),
 };

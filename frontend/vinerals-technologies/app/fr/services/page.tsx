@@ -13,7 +13,7 @@ import { frenchMetadata } from '@/lib/french-metadata';
 export const metadata: Metadata = frenchMetadata(
   '/services',
   'Services de développement logiciel',
-  'Logiciels sur mesure, IA, applications mobiles et systèmes de données faits à la main à Montréal. Une équipe d’expérience pour les PME. Le code vous appartient une fois payé.'
+  'Logiciels sur mesure, IA, applications mobiles et systèmes de données pour les PME. Une équipe d’expérience à Montréal. Le code vous appartient une fois payé.'
 );
 
 const SERVICE_FAQS = [

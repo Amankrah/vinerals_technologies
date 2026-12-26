@@ -14,7 +14,7 @@ import { frenchMetadata } from '@/lib/french-metadata';
 export const metadata: Metadata = frenchMetadata(
   '/partners/funders',
   'Bailleurs de fonds et fondations | Capital patient',
-  'Soutenez une coopérative de solidarité de Montréal et ses logiciels faits à la main pour les PME, avec un rendement social et une discipline financière.'
+  'Soutenez une coopérative de solidarité de Montréal et ses logiciels sur mesure pour les PME, avec un rendement social et une discipline financière.'
 );
 
 const THESIS = [
@@ -76,7 +76,7 @@ const FUNDERS_FAQS = [
   {
     question: 'Avec quels programmes pourriez-vous travailler?',
     answer:
-      'Nous cherchons des programmes qui conviennent à des logiciels faits à la main pour les PME, notamment en santé, en innovation, en technologies propres, en technologies agricoles et en entreprise sociale (par exemple les IRSC, ISDE, le PARI du CNRC, le MAPAQ, le Programme de développement des collectivités, des fondations). Tout dépend du projet. Nous ne prétendons pas avoir une liste de financements en cours.',
+      'Nous cherchons des programmes qui conviennent à des logiciels sur mesure pour les PME, notamment en santé, en innovation, en technologies propres, en technologies agricoles et en entreprise sociale (par exemple les IRSC, ISDE, le PARI du CNRC, le MAPAQ, le Programme de développement des collectivités, des fondations). Tout dépend du projet. Nous ne prétendons pas avoir une liste de financements en cours.',
   },
   {
     question: 'Comment mesurez-vous l’impact?',
@@ -105,7 +105,7 @@ export default function FrenchFundersPage() {
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
-          title="Du capital patient pour des logiciels faits à la main"
+          title="Du capital patient pour une coopérative de logiciels"
           description="Soutenez une coopérative de solidarité de Montréal qui bâtit des logiciels sur mesure pour les PME du Québec, avec des livres transparents et une reddition de comptes convenue d’avance."
           image="/partners-atelier.jpg"
           imageAlt="Mains examinant des graphiques imprimés sur une table en bois"

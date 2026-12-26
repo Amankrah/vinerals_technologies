@@ -23,10 +23,10 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://vineralstechnologies.com/og-mobile-apps.jpg',
+        url: 'https://vineralstechnologies.com/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Mobile App Development Services - Vinerals Technologies',
+        alt: 'Vinerals Technologies. Software that fits your business, and belongs to it.',
       },
     ],
   },
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Mobile App Development | Vinerals Technologies',
     description: 'Cross-platform mobile development for iOS, Android, and Progressive Web Apps. Built for SMEs.',
-    images: ['https://vineralstechnologies.com/og-mobile-apps.jpg'],
+    images: ['https://vineralstechnologies.com/og-image.jpg'],
   },
   alternates: languageAlternates('en', '/services/mobile-apps'),
   robots: {

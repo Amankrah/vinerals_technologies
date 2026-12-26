@@ -254,7 +254,7 @@ const article: ArticleText = {
     ],
     closing: [
       'Bien faire ce travail, c’est aussi savoir ce qu’il ne faut pas bâtir. Un logiciel sur mesure devrait mériter sa place dans votre entreprise : là où le processus vous est propre, là où les outils loués vous font plier dans le mauvais sens, là où la propriété et le coût sur cinq ans favorisent une réalisation. Partout ailleurs, la bonne réponse est plus simple et moins chère.',
-      'Nous sommes une coopérative de solidarité de Montréal qui bâtit des logiciels à la main pour les PME. Si vous voulez des conseils qui incluent un non quand un non s’impose, nous commencerons volontiers par le travail que vous avez en tête et vous dirons ce que nous ferions à votre place. Prenez rendez-vous. La première conversation est sans frais, sans obligation, et nous vous dirons clairement ce que nous en pensons.',
+      'Nous sommes une coopérative de solidarité de Montréal qui bâtit des logiciels sur mesure pour les PME. Si vous voulez des conseils qui incluent un non quand un non s’impose, nous commencerons volontiers par le travail que vous avez en tête et vous dirons ce que nous ferions à votre place. Prenez rendez-vous. La première conversation est sans frais, sans obligation, et nous vous dirons clairement ce que nous en pensons.',
     ],
   },
 };

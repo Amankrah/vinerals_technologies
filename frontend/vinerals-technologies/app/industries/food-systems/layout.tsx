@@ -25,10 +25,10 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://vineralstechnologies.com/og-food-systems.jpg',
+        url: 'https://vineralstechnologies.com/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Food & Agriculture Technology Solutions - Vinerals Technologies',
+        alt: 'Vinerals Technologies. Software that fits your business, and belongs to it.',
       },
     ],
   },
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Food & Agriculture Technology | Vinerals Technologies',
     description: 'Supply chain traceability, farm management, food safety compliance, and sustainable agriculture technology for Canadian food systems.',
-    images: ['https://vineralstechnologies.com/og-food-systems.jpg'],
+    images: ['https://vineralstechnologies.com/og-image.jpg'],
   },
   alternates: languageAlternates('en', '/industries/food-systems'),
   robots: {

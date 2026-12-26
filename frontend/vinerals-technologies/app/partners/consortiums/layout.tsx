@@ -21,10 +21,10 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://vineralstechnologies.com/og-partners-consortiums.jpg',
+        url: 'https://vineralstechnologies.com/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Technology Consortium Partnerships - Vinerals Technologies',
+        alt: 'Vinerals Technologies. Software that fits your business, and belongs to it.',
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: 'For Consortiums & Networks | Vinerals Technologies',
     description:
       'A technical partner for associations and sector networks that need a shared platform.',
-    images: ['https://vineralstechnologies.com/og-partners-consortiums.jpg'],
+    images: ['https://vineralstechnologies.com/og-image.jpg'],
   },
   alternates: languageAlternates('en', '/partners/consortiums'),
   robots: {

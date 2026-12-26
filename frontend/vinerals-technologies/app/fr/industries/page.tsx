@@ -13,7 +13,7 @@ import { frenchMetadata } from '@/lib/french-metadata';
 
 export const metadata: Metadata = frenchMetadata(
   '/industries',
-  'Logiciels faits à la main pour votre secteur',
+  'Logiciels sur mesure pour votre secteur',
   'Logiciels sur mesure pour la santé, l’agroalimentaire, le développement durable et les OBNL, adaptés aux règles de votre secteur. À Montréal, partout au Canada.'
 );
 

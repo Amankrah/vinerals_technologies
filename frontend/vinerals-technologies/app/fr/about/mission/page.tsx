@@ -7,7 +7,7 @@ import { frenchMetadata } from '@/lib/french-metadata';
 
 export const metadata: Metadata = frenchMetadata(
   '/about/mission',
-  'Mission et valeurs | Logiciels faits à la main',
+  'Mission et valeurs',
   'Pourquoi Vinerals existe : mettre des développeurs d’expérience à la portée des petites entreprises, au sein d’une coopérative de solidarité de Montréal.'
 );
 

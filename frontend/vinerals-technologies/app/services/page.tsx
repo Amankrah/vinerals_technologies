@@ -14,13 +14,11 @@ import StructuredData, { createFAQSchema, createBreadcrumbSchema } from '@/compo
 import { PROCESS_STEPS, ENGAGEMENT_MODELS } from '@/lib/constants';
 
 export const metadata: Metadata = {
-  title: 'Software Development Services | Made by Hand',
+  title: 'Software Development Services | Custom Software, AI, Mobile and Data',
   description:
-    'Custom software, AI, mobile, and data systems made by hand in Montréal. Senior engineering for SMEs. You own the code once it is paid for.',
+    'Custom software, AI, mobile, and data systems for small and mid-sized businesses. Senior developers in Montréal, and you own the code once it is paid for.',
   keywords: [
-    'software made by hand',
     'custom software development montreal',
-    'handcrafted software',
     'ai integration services',
     'mobile app development',
     'data systems',
@@ -30,9 +28,10 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Software Development Services | Vinerals Technologies',
     description:
-      'Custom software, AI, mobile, and data systems for SMEs, made by hand by senior developers. You own the code once it is paid for.',
+      'Custom software, AI, mobile, and data systems for small and mid-sized businesses, built by senior developers. You own the code once it is paid for.',
     url: 'https://vineralstechnologies.com/services',
     type: 'website',
+    images: ['/og-image.jpg'],
   },
   alternates: languageAlternates('en', '/services'),
 };

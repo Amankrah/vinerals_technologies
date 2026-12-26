@@ -172,7 +172,7 @@ interface SiteCopy {
 const EN: SiteCopy = {
   navigation: NAVIGATION,
   book: 'Book a consultation',
-  seeWork: 'See our work',
+  seeWork: 'See past projects',
   header: {
     primary: 'Primary',
     submenu: (name) => `${name} menu`,
@@ -181,8 +181,8 @@ const EN: SiteCopy = {
   },
   footer: {
     imageAlt: 'A team working together at laptops around a wooden table',
-    gloss: 'What if your software were made by hand?',
-    body: "It would fit the work you do, instead of bending you around someone else's product. The first conversation has no fee and no obligation.",
+    gloss: 'What if your software followed the way you work?',
+    body: 'Tell us what your current tools get wrong. The first conversation has no fee and no obligation.',
     ownership: 'Owned by its workers and community',
     founded: `Founded in Montréal in ${SITE_CONFIG.foundingYear}`,
     reach: 'Available across Canada',
@@ -198,9 +198,9 @@ const EN: SiteCopy = {
   },
   hero: {
     imageAlt:
-      'Snow falling on a row of pastel brick houses with iron balconies on the Plateau in Montréal',
-    title: 'Software, made by hand, for SMEs.',
-    body: 'Vinerals is a Montréal solidarity cooperative. Our senior developers build custom software and AI around the way your business runs, with no minimum price.',
+      'A warehouse worker holding a tablet between tall shelves of stock',
+    title: 'Software that fits your business, and belongs to it.',
+    body: 'Vinerals is a Montréal cooperative that builds custom software and AI tools for small and mid-sized businesses. Senior developers do the work, there is no minimum price, and you own the code once it is paid for.',
   },
   problem: {
     title: 'Why most small businesses go without custom software',
@@ -269,7 +269,7 @@ const EN: SiteCopy = {
 const FR: SiteCopy = {
   navigation: NAVIGATION_FR,
   book: 'Prendre rendez-vous',
-  seeWork: 'Voir nos travaux',
+  seeWork: 'Voir les projets passés',
   header: {
     primary: 'Menu principal',
     submenu: (name) => `Sous-menu ${name}`,
@@ -278,7 +278,7 @@ const FR: SiteCopy = {
   },
   footer: {
     imageAlt: 'Une équipe travaillant ensemble sur des ordinateurs portables autour d’une table en bois',
-    body: 'Il s’adapterait à votre travail, au lieu de vous plier au produit de quelqu’un d’autre. La première conversation est sans frais et sans obligation.',
+    body: 'Dites-nous ce qui cloche dans vos outils actuels. La première conversation est sans frais et sans obligation.',
     ownership: 'Propriété de ses travailleurs et de la communauté',
     founded: `Fondée à Montréal en ${SITE_CONFIG.foundingYear}`,
     reach: 'Services offerts partout au Canada',
@@ -294,9 +294,9 @@ const FR: SiteCopy = {
   },
   hero: {
     imageAlt:
-      'Neige tombant sur une rangée de maisons de brique aux façades pastel et aux balcons de fer, sur le Plateau à Montréal',
-    title: 'Des logiciels faits à la main, pour les PME.',
-    body: 'Vinerals est une coopérative de solidarité de Montréal. Nos développeurs d’expérience conçoivent des logiciels sur mesure et des solutions d’IA selon le fonctionnement de votre entreprise, sans prix minimum.',
+      'Un employé d’entrepôt, une tablette entre les mains, entre de hautes étagères de marchandises',
+    title: 'Un logiciel à votre mesure, et qui vous appartient.',
+    body: 'Vinerals est une coopérative montréalaise qui conçoit des logiciels sur mesure et des outils d’IA pour les petites et moyennes entreprises. Des développeurs d’expérience font le travail, il n’y a pas de prix minimum et le code vous appartient une fois payé.',
   },
   problem: {
     title: 'Pourquoi la plupart des petites entreprises se passent de logiciels sur mesure',

@@ -33,31 +33,10 @@ export default function CreditsPage() {
                 Creative Commons works
               </h2>
               <p className="leading-relaxed text-[var(--ink-muted)]">
-                We cropped and resized the files below for layout, and lightly sharpened the homepage
-                photo. Those adaptations remain under the same licence as the original.
+                We cropped and resized the files below for layout. Those adaptations remain under the same
+                licence as the original.
               </p>
               <ul className="list-disc space-y-3 pl-6 text-[var(--ink-muted)]">
-                <li>
-                  Homepage hero:{' '}
-                  <a
-                    href="https://commons.wikimedia.org/wiki/File:Neige_Plateau_Mont_Royal_Montr%C3%A9al.jpg"
-                    className={linkClassName}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Neige Plateau Mont Royal Montréal
-                  </a>
-                  , by Tetro Smog, licensed under{' '}
-                  <a
-                    href="https://creativecommons.org/licenses/by-sa/3.0/"
-                    className={linkClassName}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    CC BY-SA 3.0
-                  </a>
-                  .
-                </li>
                 <li>
                   FSFI (Rwanda) case study:{' '}
                   <a

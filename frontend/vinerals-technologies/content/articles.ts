@@ -234,7 +234,7 @@ export const articles: Article[] = [
       ],
       closing: [
         'If you take one thing from this: the number on a quote is downstream of decisions you can influence. Scope, risk, and ownership are the dials. Turn them on purpose and the price stops feeling arbitrary.',
-        'We build software by hand for SMEs: senior people, code you own, and counsel that includes telling you when a smaller build is the smarter move. If you are staring at two quotes that do not agree and you would like a plain read on what you are looking at, that is a conversation we are glad to have. No pressure to build anything at the end of it.',
+        'We build custom software for SMEs: senior people, code you own, and counsel that includes telling you when a smaller build is the smarter move. If you are staring at two quotes that do not agree and you would like a plain read on what you are looking at, that is a conversation we are glad to have. No pressure to build anything at the end of it.',
       ],
     },
   },
@@ -494,7 +494,7 @@ export const articles: Article[] = [
         },
       ],
       closing: [
-        'We build software by hand for small and mid-sized companies. If the SaaS product does the job, we will tell you to buy it and save your money for the piece that actually matters.',
+        'We build custom software for small and mid-sized companies. If the SaaS product does the job, we will tell you to buy it and save your money for the piece that actually matters.',
         'If you are staring at this decision and want someone senior to sketch the five-year picture with you, without a sales pitch attached, we are happy to sit down and work through it. Bring the one-sentence description of the job. We will start there.',
       ],
     },
@@ -733,7 +733,7 @@ export const articles: Article[] = [
       ],
       closing: [
         'If the honest answer at the end of the quarter is “the workflow was the problem, and now it is fixed,” that is a win, even when no model ships. You will have spent a little to avoid spending a lot on the wrong thing.',
-        'We build software by hand for SMEs, and part of that work is saying so when the thing you need is better software, cleaner data, or a clearer process before any AI enters the picture. If you are under pressure to do AI and you would like a plain read on which parts are real for you, we are glad to sit down and work through it. Bring the task that annoys you most. We will start there.',
+        'We build custom software for SMEs, and part of that work is saying so when the thing you need is better software, cleaner data, or a clearer process before any AI enters the picture. If you are under pressure to do AI and you would like a plain read on which parts are real for you, we are glad to sit down and work through it. Bring the task that annoys you most. We will start there.',
       ],
     },
   },
@@ -926,7 +926,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'We are a solidarity cooperative that builds software by hand for SMEs. Ownership is not a footnote in our proposals. It is how we think the work should end.',
+              text: 'We are a solidarity cooperative that builds custom software for SMEs. Ownership is not a footnote in our proposals. It is how we think the work should end.',
             },
             {
               type: 'list',
@@ -1004,7 +1004,7 @@ export const articles: Article[] = [
       ],
       closing: [
         'Custom software is worth the premium when it becomes an asset your company holds, not a subscription you cannot escape. The phrase “you own the code” is only as good as the repo, the credentials, the docs, and the contract behind it.',
-        'We build software by hand for SMEs, and we treat handover as part of the craft, not an afterthought. If you are comparing proposals and want a second pair of eyes on what “ownership” actually means in each one, we are glad to read them with you. Bring the SOW. We will start there.',
+        'We build custom software for SMEs, and we treat handover as part of the craft, not an afterthought. If you are comparing proposals and want a second pair of eyes on what “ownership” actually means in each one, we are glad to read them with you. Bring the SOW. We will start there.',
       ],
     },
   },
@@ -1353,7 +1353,7 @@ export const articles: Article[] = [
       ],
       closing: [
         'A brief will not get you identical quotes. Projects have unknowns, and good shops price risk differently. What it will get you is proposals that describe the same job, so you can compare craft and honesty instead of comparing guesses.',
-        'We build software by hand for SMEs, and a clear brief makes the first conversation far more useful. If you have a draft and want a plain read on what is missing before you send it out, we are glad to look it over. Bring the one-pager. We will start there.',
+        'We build custom software for SMEs, and a clear brief makes the first conversation far more useful. If you have a draft and want a plain read on what is missing before you send it out, we are glad to look it over. Bring the one-pager. We will start there.',
       ],
     },
   },
@@ -1649,7 +1649,7 @@ export const articles: Article[] = [
       ],
       closing: [
         'The point of an MVP is not to be small for its own sake. It is to be honest: about what users need first, about what must last, and about what you are willing to defer without fooling yourself.',
-        'We build software by hand for SMEs, and the best projects often start with a tight first slice that still feels like the real thing. If you are scoping an MVP and want a plain read on what to cut and what to protect, we are glad to walk through it with you. Bring the one-sentence job and the list of what you are tempted to defer. We will start there.',
+        'We build custom software for SMEs, and the best projects often start with a tight first slice that still feels like the real thing. If you are scoping an MVP and want a plain read on what to cut and what to protect, we are glad to walk through it with you. Bring the one-sentence job and the list of what you are tempted to defer. We will start there.',
       ],
     },
   },
@@ -1901,7 +1901,7 @@ export const articles: Article[] = [
           blocks: [
             {
               type: 'p',
-              text: 'We are a Montréal solidarity cooperative that builds software by hand. Our founders come from food systems research and food processing. We are not a traceability vendor with a single product to fit every chain. We are a shop that listens to how product moves, then builds the smallest honest system that makes that movement legible.',
+              text: 'We are a Montréal solidarity cooperative that builds custom software. Our founders come from food systems research and food processing. We are not a traceability vendor with a single product to fit every chain. We are a shop that listens to how product moves, then builds the smallest honest system that makes that movement legible.',
             },
             {
               type: 'list',
@@ -2314,7 +2314,7 @@ export const articles: Article[] = [
       ],
       closing: [
         'Data readiness is not a one-time certification. Systems change, vendors change fields, and last year’s clean export becomes this year’s mixed-up CSV. The checklist is worth rerunning whenever the use case, the source, or the privacy context shifts.',
-        'We build software by hand for SMEs, and good AI work often starts with no model at all: inventories, pipelines, labeling, and the quiet fixes that make a pilot worth running. If you have a use case in mind and want a plain pre-flight read on the data side, we are glad to walk through this list with you. Bring your source list and one messy sample. We will start there.',
+        'We build custom software for SMEs, and good AI work often starts with no model at all: inventories, pipelines, labeling, and the quiet fixes that make a pilot worth running. If you have a use case in mind and want a plain pre-flight read on the data side, we are glad to walk through this list with you. Bring your source list and one messy sample. We will start there.',
       ],
     },
   },
@@ -2698,7 +2698,7 @@ export const articles: Article[] = [
       ],
       closing: [
         'Five-year TCO will not give you a single correct answer. It will give you a clearer argument: what you are paying for, what creeps, what you own, and where the crossover might live if your assumptions hold.',
-        'We build software by hand for SMEs, and we spend a fair amount of time telling people to keep the SaaS stack when the math and the fit say so. If you are weighing custom against subscriptions and want someone to stress-test the assumptions without selling you a build, we are glad to walk through the bands with you. Bring the monthly invoices and the quote. We will start there.',
+        'We build custom software for SMEs, and we spend a fair amount of time telling people to keep the SaaS stack when the math and the fit say so. If you are weighing custom against subscriptions and want someone to stress-test the assumptions without selling you a build, we are glad to walk through the bands with you. Bring the monthly invoices and the quote. We will start there.',
       ],
     },
   },
@@ -2966,7 +2966,7 @@ export const articles: Article[] = [
       ],
       closing: [
         'Craft includes knowing what not to make. Custom software should earn its place in your business: where the workflow is yours, where rented tools bend you the wrong way, where ownership and five-year cost favour a build. Everywhere else, the honest answer is simpler and cheaper.',
-        'We are a Montréal solidarity cooperative that builds software by hand for SMEs. If you want counsel that includes a no when a no is right, we are glad to start with the job you have in mind and tell you what we would actually do. Book a consultation. No fee for the first conversation. Honest counsel, no obligation.',
+        'We are a Montréal solidarity cooperative that builds custom software for SMEs. If you want counsel that includes a no when a no is right, we are glad to start with the job you have in mind and tell you what we would actually do. Book a consultation. No fee for the first conversation. Honest counsel, no obligation.',
       ],
     },
   },

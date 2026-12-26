@@ -25,10 +25,10 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://vineralstechnologies.com/og-non-profits.jpg',
+        url: 'https://vineralstechnologies.com/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Non-Profit & Social Enterprise Technology Solutions - Vinerals Technologies',
+        alt: 'Vinerals Technologies. Software that fits your business, and belongs to it.',
       },
     ],
   },
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Non-Profit & Social Enterprise Technology | Vinerals Technologies',
     description: 'Donor management, volunteer platforms, impact tracking, and cooperative software for Canadian non-profits and social enterprises.',
-    images: ['https://vineralstechnologies.com/og-non-profits.jpg'],
+    images: ['https://vineralstechnologies.com/og-image.jpg'],
   },
   alternates: languageAlternates('en', '/industries/non-profits'),
   robots: {

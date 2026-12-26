@@ -104,7 +104,7 @@ export default function FundersPage() {
       <Header />
       <main id="main" tabIndex={-1} className="pt-16">
         <ServiceHero
-          title="Patient capital for software made by hand"
+          title="Patient capital for a software cooperative"
           description="Back a Montréal solidarity cooperative that builds custom software for Québec SMEs, with transparent books and reporting agreed up front."
           image="/partners-atelier.jpg"
           imageAlt="Hands reviewing printed charts and graphs on a wooden table"

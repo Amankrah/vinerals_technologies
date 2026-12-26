@@ -283,7 +283,7 @@ const article: ArticleText = {
     ],
     closing: [
       'Un MVP n’a pas à être petit pour le plaisir de l’être. Il doit être clair sur ce dont les utilisateurs ont besoin en premier, sur ce qui doit durer et sur ce que vous acceptez de reporter sans vous raconter d’histoires.',
-      'Nous bâtissons des logiciels à la main pour les PME, et les meilleurs projets commencent souvent par une première tranche bien délimitée qui donne déjà l’impression du produit final. Si vous définissez la portée d’un MVP et voulez un avis clair sur ce qu’il faut retrancher et ce qu’il faut protéger, nous en ferons volontiers le tour avec vous. Apportez la phrase qui décrit la tâche et la liste de ce que vous êtes tenté de reporter. Nous partirons de là.',
+      'Nous bâtissons des logiciels sur mesure pour les PME, et les meilleurs projets commencent souvent par une première tranche bien délimitée qui donne déjà l’impression du produit final. Si vous définissez la portée d’un MVP et voulez un avis clair sur ce qu’il faut retrancher et ce qu’il faut protéger, nous en ferons volontiers le tour avec vous. Apportez la phrase qui décrit la tâche et la liste de ce que vous êtes tenté de reporter. Nous partirons de là.',
     ],
   },
 };

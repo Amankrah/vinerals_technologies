@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { languageAlternates } from '@/lib/i18n';
 
 export const metadata: Metadata = {
-  title: 'For Funders & Foundations | Patient Capital for Software Made by Hand',
+  title: 'For Funders & Foundations | Patient Capital for a Software Cooperative',
   description:
     'Patient capital and foundation partnerships with Vinerals Technologies, a Montréal solidarity cooperative. Back hand-made software for growing businesses with social return and financial discipline.',
   keywords: [
@@ -21,10 +21,10 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://vineralstechnologies.com/og-partners-funders.jpg',
+        url: 'https://vineralstechnologies.com/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'For Funders & Foundations - Vinerals Technologies',
+        alt: 'Vinerals Technologies. Software that fits your business, and belongs to it.',
       },
     ],
   },
@@ -32,8 +32,8 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'For Funders & Foundations | Vinerals Technologies',
     description:
-      'Patient capital for software made by hand. Solidarity cooperative governance, transparent reporting.',
-    images: ['https://vineralstechnologies.com/og-partners-funders.jpg'],
+      'Patient capital for a software cooperative. Solidarity cooperative governance, transparent reporting.',
+    images: ['https://vineralstechnologies.com/og-image.jpg'],
   },
   alternates: languageAlternates('en', '/partners/funders'),
   robots: {

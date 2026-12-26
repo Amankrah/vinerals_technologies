@@ -336,7 +336,7 @@ const article: ArticleText = {
     ],
     closing: [
       'Une bonne description ne vous donnera pas des soumissions identiques. Les projets comportent des inconnues, et les bonnes firmes n’évaluent pas toutes le risque de la même façon. Vous obtiendrez par contre des propositions qui décrivent le même travail, ce qui vous permet de comparer la qualité et la transparence plutôt que des suppositions.',
-      'Nous bâtissons des logiciels à la main pour les PME, et une description claire rend la première conversation beaucoup plus utile. Si vous avez une ébauche et voulez un avis clair sur ce qui manque avant de l’envoyer, nous la lirons avec plaisir. Apportez votre page. Nous partirons de là.',
+      'Nous bâtissons des logiciels sur mesure pour les PME, et une description claire rend la première conversation beaucoup plus utile. Si vous avez une ébauche et voulez un avis clair sur ce qui manque avant de l’envoyer, nous la lirons avec plaisir. Apportez votre page. Nous partirons de là.',
     ],
   },
 };

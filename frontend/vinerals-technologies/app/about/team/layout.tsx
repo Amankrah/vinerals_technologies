@@ -23,10 +23,10 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://vineralstechnologies.com/og-team.jpg',
+        url: 'https://vineralstechnologies.com/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Vinerals Technologies co-founders',
+        alt: 'Vinerals Technologies. Software that fits your business, and belongs to it.',
       },
     ],
   },
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     title: 'Our Team | Vinerals Technologies',
     description:
       'Etornam Celestine Tsyawo, Emmanuel Amankrah Kwofie, and Joël Mongeon. Co-founders you will actually meet.',
-    images: ['https://vineralstechnologies.com/og-team.jpg'],
+    images: ['https://vineralstechnologies.com/og-image.jpg'],
   },
   alternates: languageAlternates('en', '/about/team'),
   robots: {

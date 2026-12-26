@@ -36,14 +36,12 @@ const dmMono = DM_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL('https://vineralstechnologies.com'),
   title: {
-    default: 'Vinerals Technologies | Software Made by Hand for SMEs',
+    default: 'Vinerals Technologies | Custom Software and AI for Small Businesses',
     template: '%s | Vinerals Technologies'
   },
-  description: 'A Montréal solidarity cooperative that makes custom software and AI by hand for SMEs. Senior developers, no minimum price, and you own the code once it is paid for.',
+  description: 'Custom software and AI tools for small and mid-sized businesses. Senior developers, no minimum price, and you own the code once it is paid for. A solidarity cooperative in Montréal.',
   keywords: [
-    'software made by hand',
     'custom software montreal',
-    'handcrafted software development',
     'software development montreal',
     'ai integration sme',
     'custom software quebec',
@@ -70,21 +68,21 @@ export const metadata: Metadata = {
     alternateLocale: 'fr_CA',
     url: 'https://vineralstechnologies.com',
     siteName: 'Vinerals Technologies',
-    title: 'Vinerals Technologies | Software Made by Hand for SMEs',
-    description: 'Custom software and AI, made by hand in Montréal. Senior developers, and you own the code once it is paid for.',
+    title: 'Vinerals Technologies | Custom Software and AI for Small Businesses',
+    description: 'Software that fits your business, and belongs to it. Senior developers, no minimum price, and you own the code once it is paid for.',
     images: [
       {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Vinerals Technologies. Software, made by hand, for SMEs',
+        alt: 'Vinerals Technologies. Software that fits your business, and belongs to it.',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Vinerals Technologies | Software Made by Hand for SMEs',
-    description: 'Custom software and AI, made by hand in Montréal. Senior engineering for growing businesses.',
+    title: 'Vinerals Technologies | Custom Software and AI for Small Businesses',
+    description: 'Software that fits your business, and belongs to it. Senior developers, no minimum price, and you own the code once it is paid for.',
     images: ['/og-image.jpg'],
   },
   icons: {
