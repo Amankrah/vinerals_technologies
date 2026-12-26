@@ -32,8 +32,9 @@ const TEXT: Record<
     morphink: {
       title: 'Morphink, a daily word game',
       body: [
-        'Change one letter at a time to turn one word into the next. Everyone gets the same starting word each day.',
-        'We build and run it ourselves, on iPhone, Android, and in the browser. It is in English and French, and the app works offline.',
+        // One answer: cold, cord, card, ward, warm. Four moves is the shortest there is.
+        'Can you turn COLD into WARM? Change one letter at a time, and every step has to be a word. It takes four moves.',
+        'Then try it against the clock, with ten seconds to find each word before the ink dries, and less as you go. It is free on iPhone, Android, and in the browser.',
       ],
       open: 'Play Morphink',
       about: 'About Morphink',
@@ -58,8 +59,9 @@ const TEXT: Record<
     morphink: {
       title: 'Morphink, un jeu de mots quotidien',
       body: [
-        'Changez une lettre à la fois pour passer d’un mot au suivant. Tout le monde reçoit le même mot de départ chaque jour.',
-        'Nous l’avons bâti et nous l’exploitons nous-mêmes, sur iPhone, Android et dans le navigateur. Il est offert en français et en anglais, et l’application fonctionne hors ligne.',
+        // One answer: peur, pour, jour, joue, joie. The shortest route in the game's French word list.
+        'Sauriez-vous passer de PEUR à JOIE? Changez une lettre à la fois, et chaque étape doit être un mot. Il faut quatre coups.',
+        'Essayez ensuite contre la montre, avec dix secondes pour trouver chaque mot avant que l’encre sèche, puis de moins en moins. C’est gratuit sur iPhone, Android et dans le navigateur.',
       ],
       open: 'Jouer à Morphink',
       about: 'À propos de Morphink',
