@@ -134,7 +134,7 @@ export default function SustainabilityPage() {
                 Organisations commit to net-zero targets, then struggle to measure their footprint. The data is spread across spreadsheets, utility bills, and supplier estimates, and the annual report takes months of manual work.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
-                Investors, customers, and regulators want ESG data they can check. The existing sustainability software is either too expensive ($50K-plus per year) or too generic to fit how your operations run.
+                Investors, customers, and regulators want ESG data they can check. Existing sustainability software is often too expensive, or too generic to fit how your operations run.
               </motion.p>
               <motion.p variants={fadeInUp} className="leading-relaxed">
                 We can build a system around your operations, whether you are a manufacturer tracking Scope 1, 2 and 3 emissions, a real estate portfolio monitoring building energy, or a retailer measuring supply chain impact.

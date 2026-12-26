@@ -287,7 +287,7 @@ export default function FrenchCooperativePage() {
           <div className="mb-10 max-w-3xl md:mb-14">
             <h2 className="section-headline mb-4">L’économie sociale du Québec</h2>
             <p className="lead-text max-w-[48ch]">
-              Plus de 11 000 entreprises qui accordent autant d’importance à leurs objectifs sociaux et environnementaux qu’à leurs résultats financiers. Voici des organisations qui soutiennent les coopératives et les entreprises sociales au Québec :
+              Les coopératives et les entreprises sociales accordent autant d’importance à leurs objectifs sociaux et environnementaux qu’à leurs résultats financiers. Voici des organisations qui les soutiennent au Québec :
             </p>
           </div>
 

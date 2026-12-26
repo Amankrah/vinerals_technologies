@@ -133,9 +133,8 @@ export default function FrenchSustainabilityPage() {
               </p>
               <p className="leading-relaxed">
                 Les investisseurs, les clients et les organismes de réglementation veulent des données ESG
-                qu’ils peuvent vérifier. Les logiciels de développement durable existants sont soit trop
-                chers (plus de 50 000 $ par année), soit trop génériques pour correspondre au
-                fonctionnement de vos activités.
+                qu’ils peuvent vérifier. Les logiciels de développement durable existants sont souvent trop
+                chers, ou trop génériques pour correspondre au fonctionnement de vos activités.
               </p>
               <p className="leading-relaxed">
                 Nous pouvons bâtir un système autour de vos activités, que vous soyez un fabricant qui suit

@@ -347,8 +347,8 @@ export default function CooperativePage() {
             <motion.div variants={fadeInUp} className="mb-10 max-w-3xl md:mb-14">
               <h2 className="section-headline mb-4">Québec&apos;s social economy</h2>
               <p className="lead-text max-w-[48ch]">
-                More than 11,000 enterprises that take social and environmental goals as seriously
-                as the P&amp;L. Organisations that support cooperatives and social enterprises in Québec:
+                Cooperatives and social enterprises take social and environmental goals as seriously
+                as the P&amp;L. These organizations support them in Québec:
               </p>
             </motion.div>
 
