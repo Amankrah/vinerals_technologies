@@ -1,3 +1,4 @@
+import { MORPHINK_ICON, MORPHINK_SCREENS } from '@/content/morphink';
 import { MORPHINK_URL } from '@/lib/constants';
 import { Project } from '@/types/project';
 
@@ -17,8 +18,10 @@ export const projects: Project[] = [
     year: '2026',
     status: 'live',
     externalUrl: MORPHINK_URL,
-    image: '/work-morphink.jpg',
-    imageAlt: 'The Morphink game: the word FOLD in ink on paper, above a keyboard',
+    image: '/morphink/card.jpg',
+    imageAlt: 'The Morphink icon, an ink letter M, beside the start screen and a game in progress',
+    icon: MORPHINK_ICON,
+    screens: MORPHINK_SCREENS.en,
     description:
       'A daily word game for iPhone, Android, and the browser. You change one letter at a time to turn one word into the next.',
     challenge:

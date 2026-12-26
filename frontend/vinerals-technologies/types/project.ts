@@ -1,3 +1,8 @@
+export interface ProjectScreen {
+  src: string;
+  alt: string;
+}
+
 export interface Project {
   slug: string;
   title: string;
@@ -13,6 +18,10 @@ export interface Project {
   externalUrl?: string;
   image?: string;
   imageAlt?: string;
+  /** App icon, shown beside the title. */
+  icon?: string;
+  /** Phone screens, shown whole on the project's page. */
+  screens?: readonly ProjectScreen[];
   description: string;
   challenge?: string;
   solution?: string;

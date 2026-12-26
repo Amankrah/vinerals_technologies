@@ -1,3 +1,4 @@
+import { MORPHINK_SCREENS } from '@/content/morphink';
 import { projects } from '@/content/projects';
 import type { Project } from '@/types/project';
 
@@ -7,7 +8,8 @@ type ProjectText = Required<
     Project,
     'client' | 'description' | 'imageAlt' | 'challenge' | 'solution' | 'services' | 'tags' | 'features'
   >
->;
+> &
+  Pick<Project, 'screens'>;
 
 const SOFTWARE = 'logiciel sur mesure';
 const DATA = 'système de données';
@@ -19,7 +21,8 @@ const TEXT: Record<string, ProjectText> = {
   morphink: {
     client: 'Vinerals Technologies',
     services: [MOBILE, SOFTWARE],
-    imageAlt: 'Le jeu Morphink : le mot FOLD à l’encre sur du papier, au-dessus d’un clavier',
+    imageAlt: 'L’icône de Morphink, un M à l’encre, à côté de l’écran d’accueil et d’une partie en cours',
+    screens: MORPHINK_SCREENS.fr,
     description:
       'Un jeu de mots quotidien pour iPhone, Android et le navigateur. On change une lettre à la fois pour passer d’un mot au suivant.',
     challenge:

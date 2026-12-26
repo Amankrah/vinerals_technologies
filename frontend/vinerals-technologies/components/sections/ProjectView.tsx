@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
+import PhoneScreens from '@/components/sections/PhoneScreens';
 import Section from '@/components/ui/Section';
 import { COPY } from '@/content/copy';
 import { localHref, type Locale } from '@/lib/i18n';
@@ -23,6 +24,7 @@ interface ProjectText {
   lab: string;
   fullPage: string;
   more: string;
+  screens: string;
   /** Used in place of the labels above when the project is our own product. */
   product: { view: string; challenge: string; approach: string; features: string };
 }
@@ -46,6 +48,7 @@ const TEXT: Record<Locale, ProjectText> = {
     lab: 'SASEL Lab, McGill University',
     fullPage: 'Full technology page at SASEL',
     more: 'More work at McGill',
+    screens: 'Screens from the app',
     product: {
       view: 'Play Morphink',
       challenge: 'The game',
@@ -71,6 +74,7 @@ const TEXT: Record<Locale, ProjectText> = {
     lab: 'SASEL Lab de l’Université McGill',
     fullPage: 'Page complète de la technologie au SASEL Lab (en anglais)',
     more: 'Autres travaux à McGill',
+    screens: 'Écrans de l’application',
     product: {
       view: 'Jouer à Morphink',
       challenge: 'Le jeu',
@@ -118,6 +122,9 @@ export default function ProjectView({
               <span>{project.year}</span>
             </div>
 
+            {project.icon && (
+              <Image src={project.icon} alt="" width={512} height={512} sizes="96px" className="mb-6 h-20 w-20 md:h-24 md:w-24" />
+            )}
             <h1 className="mb-6 font-display text-[clamp(min(2.25rem,12vw),6vw,4.5rem)] font-medium leading-[0.96] tracking-[-0.022em] text-[var(--ink)]">
               {project.title}
             </h1>
@@ -151,18 +158,10 @@ export default function ProjectView({
           </div>
         </Section>
 
-        {/* A screen of our own product is shown whole. The research photographs fill a band. */}
-        {project.image && isProduct && (
-          <div className="bg-[var(--cream)] px-5 pb-16 md:px-10 md:pb-24 lg:px-14">
-            <Image
-              src={project.image}
-              alt={project.imageAlt || project.title}
-              width={1600}
-              height={1000}
-              priority
-              sizes="(max-width: 1024px) 100vw, 1024px"
-              className="mx-auto h-auto w-full max-w-5xl border border-gray-400/45"
-            />
+        {/* Our own product shows its screens whole. The research photographs fill a band. */}
+        {project.screens && (
+          <div className="bg-[var(--cream)] pb-16 md:pb-24">
+            <PhoneScreens screens={project.screens} label={text.screens} />
           </div>
         )}
         {project.image && !isProduct && (
